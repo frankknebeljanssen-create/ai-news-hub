@@ -1,37 +1,65 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T05:25:23+01:00",
+ "generated_at": "2026-12-01T06:33:14+01:00",
  "overview": [
   {
    "id": "497c5039bc3e",
-   "text": "Ein Anthropic-Modell hat laut dem Unternehmen einen bisher unbekannten mathematischen Angriffsweg auf starke Verschlüsselungsverfahren gefunden."
+   "text": "Ein Anthropic-Modell hat laut dem Unternehmen einen bisher unbekannten mathematischen Angriffsweg auf starke Verschlüsselung gefunden."
   },
   {
-   "id": "aa13fbfd78a5",
-   "text": "Digitalminister Wildberger hält es für machbar, dass Europa im KI-Wettbewerb mit den USA und China aufholt, indem es Technik und Gesellschaft verknüpft."
+   "id": "ad0e05b63e4a",
+   "text": "Digitalminister Wildberger erwartet durch KI einen kräftigen Wachstumsschub, warnt aber vor deutlich schwierigeren Berufseinstiegen für Junge."
+  },
+  {
+   "id": "11fa5dff7ad5",
+   "text": "Anthropic verzögert das Training des nächsten Claude-Modells, Google ändert seine KI-Trainingsregeln und OpenAI kontert Apple mit einer Gegenklage."
+  },
+  {
+   "id": "adf3d2a6bcfa",
+   "text": "SAP muss klären, wie viel vom klassischen Softwaregeschäft im KI-Zeitalter bleibt, und ringt sichtbar um die eigene künftige Ausrichtung."
   },
   {
    "id": "ef5d42a70bb2",
-   "text": "Autonome KI-Agenten entscheiden in Firmen zunehmend selbst, doch für ihre Identitäten und Zugriffsrechte fehlen bislang passende Kontrollmechanismen."
+   "text": "Autonome KI-Agenten entscheiden in Firmen zunehmend selbst, während die auf Menschen zugeschnittene Rechteverwaltung bei der Zugriffskontrolle versagt."
   },
   {
-   "id": "6033d81066e2",
-   "text": "Eine Erhebung zeigt: 88 Prozent der Unternehmen setzen ein ERP-System ein, doch knappe Budgets und Personalmangel bremsen Cloud- und KI-Funktionen."
+   "id": "64082a4b2c45",
+   "text": "Vor dem Kauf einer Recruiting-KI sollten Betriebe fünf Punkte klären, vor allem nach welchen Kriterien die Software Bewerbungen aussortiert."
   },
   {
    "id": "0c70e116c5f8",
-   "text": "Weil KI-Assistenten Produkte vorab filtern, verlieren Händler Kunden unbemerkt, noch bevor diese einen Onlineshop überhaupt aufrufen."
+   "text": "KI-Assistenten sortieren Produkte schon vor dem Shopbesuch vor, sodass Händler Kundschaft verlieren, ohne davon überhaupt zu erfahren."
   },
   {
    "id": "55838af53620",
-   "text": "Auf der AWS re:Invent zeigte sich, dass Redundanz bei Sensorausfällen und nachvollziehbares Verhalten über das Vertrauen in fahrerlose 40-Tonner entscheiden."
-  },
-  {
-   "id": "3b36f7fdd482",
-   "text": "Ein Unternehmen untersuchte zuerst, wohin seine Arbeitsstunden fließen, und wählte erst danach KI-Werkzeuge aus, um Wildwuchs bei Eigenbauten zu vermeiden."
+   "text": "Bei fahrerlosen 40-Tonnern entscheiden technische Redundanz und nachvollziehbares Verhalten darüber, ob Menschen der Technik im Verkehr vertrauen."
   }
  ],
  "items": [
+  {
+   "id": "48f1f9d8d337",
+   "date": "2026-12-01",
+   "published": "2026-12-01T04:32+01:00",
+   "headline": "Anthropic-KI findet theoretischen Angriffsweg auf Internet-Verschlüsselung",
+   "summary": "Ein KI-System von Anthropic hat laut Bericht einen neuen theoretischen Ansatz gefunden, um komplexe mathematische Verfahren zu brechen, die der Verschlüsselung im Internet zugrunde liegen. Sollte sich der Ansatz praktisch nutzen lassen, stünde die Vertraulichkeit privater Daten im Netz infrage. Der Fall zeigt, dass KI-Modelle inzwischen eigenständig sicherheitsrelevante Mathematik vorantreiben können.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "anthropic",
+    "kryptografie",
+    "cybersicherheit",
+    "verschlüsselung"
+   ],
+   "source": "Handelsblatt Technologie",
+   "source_id": "handelsblatt-tech",
+   "added": "2026-12-01T06:28:20+01:00",
+   "kurios": "Eine KI rüttelt an den Mathefundamenten der Internetverschlüsselung.",
+   "paywall": true,
+   "quelle_titel": "Cybersicherheit: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung",
+   "url": "https://www.handelsblatt.com/technik/ki/cybersicherheit-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
+   "dup_of": "497c5039bc3e"
+  },
   {
    "id": "7bc72847fe41",
    "date": "2026-12-01",
@@ -54,34 +82,7 @@
    "quelle_titel": "A mystery cybersecurity paper is sowing panic in the AI world",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
    "kontext": "Hinter der Aufregung steht eine unabhängige Gruppe von rund 20 Fachleuten, die kryptanalytische Fortschritte bewerten und deren Offenlegung begleiten will. Der Anthropic-Ingenieur stellte später klar, er habe lediglich auf diese Gruppe hinweisen wollen, eine Ankündigung sei damit nicht gemeint. Dem Kryptografen Nadim Kobeissi liegt das Papier vor: Es betreffe gitterbasierte Verfahren, die eigentlich gegen Quantencomputer schützen sollen, nicht RSA oder große Kryptowährungen. Praktisch relevant wäre das erst mit Quantenrechnern, die es bislang nicht gibt.",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "heise Security",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html"
-    },
-    {
-     "source": "Spektrum der Wissenschaft",
-     "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
-     "paywall": true
-    },
-    {
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "paywall": true
-    }
-   ]
+   "dup_of": "81ec442034ee"
   },
   {
    "id": "aa13fbfd78a5",
@@ -103,7 +104,8 @@
    "added": "2026-12-01T00:45:12+01:00",
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Wildberger hält europäische KI-Aufholjagd für möglich",
-   "url": "https://www.zeit.de/digital/2026-11/ki-rechenzentren-deutschland-europa-wildberger-rechenkapazitaet"
+   "url": "https://www.zeit.de/digital/2026-11/ki-rechenzentren-deutschland-europa-wildberger-rechenkapazitaet",
+   "dup_of": "ad0e05b63e4a"
   },
   {
    "id": "4ae508c9b4ce",
@@ -150,7 +152,13 @@
    "paywall": true,
    "quelle_titel": "KI: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung",
    "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
+   "kontext": "Betroffen sind laut Berichten gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und auch Quantenrechnern standhalten sollen. Der beschriebene Angriff setzt nach Einschätzung von Fachleuten einen Quantencomputer voraus, den es bislang nicht gibt. Eine unabhängige Gruppe von Kryptografen aus mehreren US-Hochschulen bewertet solche Fortschritte und kündigt eine Stellungnahme an. Für heute eingesetzte Verschlüsselung ändert sich damit zunächst nichts, wohl aber für die langfristige Planung.",
    "also": [
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/ki/cybersicherheit-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
+     "paywall": true
+    },
     {
      "source": "Tagesspiegel Wirtschaft",
      "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-anthropic-keine-gefahr-durch-schwachen-in-verschlusselung-16350497.html",
@@ -169,8 +177,30 @@
      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
      "paywall": true
     }
+   ]
+  },
+  {
+   "id": "af3fba088349",
+   "date": "2026-12-01",
+   "published": "2026-12-01T04:35+01:00",
+   "headline": "EU-KI-Beauftragter will menschenunwürdige Tätigkeiten an Maschinen abgeben",
+   "summary": "Der Aufsichtsratschef von Siemens ist als Sonderbeauftragter für KI bei der EU-Kommission tätig und plädiert dafür, Aufgaben mit schlechten Arbeitsbedingungen durch Technik zu ersetzen. Er fordert neue Schwerpunkte unter anderem in der Automobilindustrie und sieht für einen Teil der Beschäftigten den Bedarf nach einer neuen Perspektive.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "eu-kommission",
+    "automatisierung",
+    "arbeitsmarkt",
+    "industrie"
    ],
-   "kontext": "Betroffen sind laut Berichten gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und auch Quantenrechnern standhalten sollen. Der beschriebene Angriff setzt nach Einschätzung von Fachleuten einen Quantencomputer voraus, den es bislang nicht gibt. Eine unabhängige Gruppe von Kryptografen aus mehreren US-Hochschulen bewertet solche Fortschritte und kündigt eine Stellungnahme an. Für heute eingesetzte Verschlüsselung ändert sich damit zunächst nichts, wohl aber für die langfristige Planung."
+   "source": "stern Digital",
+   "source_id": "stern-digital",
+   "added": "2026-12-01T06:27:59+01:00",
+   "quelle_titel": "Künstliche Intelligenz: Von der Leyens KI-Berater will unmenschliche Jobs ersetzen",
+   "url": "https://www.stern.de/digital/kuenstliche-intelligenz--von-der-leyens-ki-berater-will-unmenschliche-jobs-ersetzen-38633028.html",
+   "dup_of": "d2d7035e5d7d"
   },
   {
    "id": "96e4f8837045",
@@ -197,6 +227,29 @@
    "dup_of": "d2d7035e5d7d"
   },
   {
+   "id": "11fa5dff7ad5",
+   "date": "2026-12-01",
+   "published": "2026-12-01T04:48+01:00",
+   "headline": "KI-Tag im Überblick: Anthropic verschiebt Claude-Training, OpenAI klagt gegen Apple",
+   "summary": "Der Tagesrückblick bündelt mehrere Branchennachrichten: Anthropic schiebt das Training des nächsten Claude-Modells nach hinten und legt neue Arbeiten zur Kryptografie vor. Zudem korrigiert Google seine Regeln zum KI-Training, OpenAI reagiert mit einer Gegenklage gegen Apple und Amazon stellt eigene KI-Anwendungen für Büroarbeit vor.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "openai",
+    "google",
+    "amazon",
+    "branchennews"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-01T06:27:59+01:00",
+   "quelle_titel": "Everything That Happened in AI Today (Tuesday, December 1, 2026)",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+   "kontext": "Der Rückblick stammt aus dem US-Newsletter The Neuron und bündelt den 1. Dezember 2026. Auffällig ist die Mischung: Anthropic schiebt den Trainingsstart und veröffentlicht gleichzeitig Forschung zur Kryptografie, Google rückt von einer eigenen Vorgabe zum KI-Training ab. Die Gegenklage zeigt, dass der juristische Streit zwischen OpenAI und Apple weiterläuft. Dazu kommt die Frage, wie sich Rechenleistung künftig in normale Bürogebäude drücken lässt."
+  },
+  {
    "id": "3b36f7fdd482",
    "date": "2026-12-01",
    "published": "2026-12-01T05:00+01:00",
@@ -217,7 +270,8 @@
    "added": "2026-12-01T05:19:20+01:00",
    "praxis": true,
    "quelle_titel": "KI-Projekte: Erst die Stunden, dann die Werkzeuge",
-   "url": "https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html"
+   "url": "https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html",
+   "kontext": "Der Erfahrungsbericht dreht die übliche Reihenfolge um: erst messen, wofür die Arbeitszeit tatsächlich draufgeht, dann entscheiden, wo Software überhaupt helfen kann. Der Anlass ist ein praktisches Problem, denn eigene KI-Anwendungen lassen sich mit wenig Aufwand bauen, weshalb in Unternehmen schnell viele Einzellösungen nebeneinander entstehen. Die vorgeschaltete Analyse wirkt damit auch als Filter gegen diesen Wildwuchs."
   },
   {
    "id": "ef5d42a70bb2",
@@ -263,6 +317,82 @@
    "quelle_titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
    "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
    "dup_of": "bb44245f7f58"
+  },
+  {
+   "id": "adf3d2a6bcfa",
+   "date": "2026-12-01",
+   "published": "2026-12-01T05:30+01:00",
+   "headline": "SAP unter Zugzwang: Ringen um die Zukunft im KI-Zeitalter",
+   "summary": "Der Beitrag fragt, ob KI das klassische Geschäft von SAP infrage stellt. Im Mittelpunkt steht, wie das wertvollste Unternehmen Deutschlands um seine künftige Ausrichtung kämpft.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "sap",
+    "software",
+    "geschäftsmodell",
+    "transformation"
+   ],
+   "source": "NZZ",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-01T06:27:59+01:00",
+   "paywall": true,
+   "quelle_titel": "Beendet KI die SAP-Welt? Wie Deutschlands wertvollstes Unternehmen um die Zukunft ringt",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHB3d2pCXzNZSUNFSXpWNnh0bWxqWXpVM044a1RQMklJVVc2ZDBvN3cwTEU4REFBX0tPOG9DUUV1SjkyUUV2alRYaHliWnZpSGRiU3ZuMUJXS0JOdG81SXp2Mk5sbzRPM0lVZ2doZDFxaUpJcTFYMEViUmx5bVpGQXI2QUFhVUR4NGktV2NMWTdVTkstMVZjS3E4QndkZl9KSEU1MlBIMFBRWTFCRHBwdjdYMnJoYVJESm5DVWI2QkpQa2M2WGs0?oc=5"
+  },
+  {
+   "id": "ad0e05b63e4a",
+   "date": "2026-12-01",
+   "published": "2026-12-01T05:31+01:00",
+   "headline": "Wildberger erwartet KI-Wachstumsschub und schwierigeren Berufseinstieg",
+   "summary": "Im Interview rechnet Digitalminister Karsten Wildberger damit, dass KI der Wirtschaft deutlichen Schub gibt. Gleichzeitig warnt er, dass junge Menschen schwerer in den Beruf finden könnten, und beschreibt den Umgang damit als Aufgabe für die gesamte Generation.",
+   "thema": "Politik und Regulierung",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "politik",
+    "arbeitsmarkt",
+    "wachstum",
+    "berufseinstieg"
+   ],
+   "source": "Tagesspiegel Wirtschaft",
+   "source_id": "tagesspiegel-wirtschaft",
+   "added": "2026-12-01T06:27:59+01:00",
+   "paywall": true,
+   "quelle_titel": "Digitalminister im Interview: Wildberger erwartet kräftigen Wachstumsschub durch KI",
+   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-digitalminister-im-interview-wildberger-erwartet-kraftigen-wachstumsschub-durch-ki-16350549.html",
+   "also": [
+    {
+     "source": "ZEIT Digital",
+     "url": "https://www.zeit.de/digital/2026-11/ki-rechenzentren-deutschland-europa-wildberger-rechenkapazitaet",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "id": "64082a4b2c45",
+   "date": "2026-12-01",
+   "published": "2026-12-01T06:13+01:00",
+   "headline": "Recruiting-KI: fünf Fragen, die Betriebe vor dem Kauf klären sollten",
+   "summary": "KI-Werkzeuge versprechen, Bewerbungen vorzusortieren und der Personalabteilung Wochen Arbeit zu ersparen, weshalb Kaufentscheidungen oft schnell fallen und die Prüfung bei der IT landet. Dort stehen Schnittstellen, Datenschutz und Kosten im Mittelpunkt, während die entscheidende Frage nach den Auswahlkriterien offen bleibt. Der Beitrag nennt die Punkte, die Unternehmen mit dem Anbieter und intern vorher abklären sollten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "recruiting",
+    "hr",
+    "bias",
+    "beschaffung"
+   ],
+   "source": "CIO",
+   "source_id": "cio",
+   "added": "2026-12-01T06:27:59+01:00",
+   "praxis": true,
+   "quelle_titel": "KI im Recruiting: 5 Fragen, bevor Sie ein Tool kaufen",
+   "url": "https://www.cio.de/article/4252548/ki-im-recruiting-5-fragen-bevor-sie-ein-tool-kaufen.html",
+   "kontext": "Der Beitrag richtet sich an Betriebe, in denen die Entscheidung über solche Systeme mit dem Zeitdruck der Personalabteilung beginnt und als technisches Projekt in der IT endet. Genau dort fällt die wichtigste Frage durchs Raster, nämlich nach welchen Maßstäben eine Software Bewerber aussortiert. Wer das nicht vorab mit dem Anbieter klärt, automatisiert Kriterien, die er selbst nicht kennt. Die fünf Fragen setzen deshalb bewusst vor dem Kauf an."
   },
   {
    "id": "55838af53620",
@@ -350,7 +480,8 @@
    "added": "2026-12-01T05:19:20+01:00",
    "praxis": true,
    "quelle_titel": "Das bringt ein KI-Honeypot",
-   "url": "https://www.computerwoche.de/article/4151235/das-bringt-ein-ki-honeypot.html"
+   "url": "https://www.computerwoche.de/article/4151235/das-bringt-ein-ki-honeypot.html",
+   "kontext": "Honeypots gehören zum klassischen Werkzeugkasten der Verteidigung: Sie binden Angreifer, ohne produktive Systeme zu gefährden. Bislang scheiterten viele Fallen daran, dass Inhalte und Systemantworten künstlich wirkten und Eindringlinge rasch abbrachen. Generative Modelle können solche Kulissen mit plausiblen Dateien und Dialogen füllen, sodass Angreifer länger verweilen. Für Sicherheitsteams wächst damit der Einblick in Werkzeuge und Vorgehensweisen der Gegenseite."
   },
   {
    "id": "6033d81066e2",
@@ -372,7 +503,8 @@
    "source_id": "computerwoche",
    "added": "2026-12-01T05:19:20+01:00",
    "quelle_titel": "SAP S/4HANA: Cloud auf dem Vormarsch, Vorarbeiten im Rückstand",
-   "url": "https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html"
+   "url": "https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html",
+   "kontext": "Die Erhebung zeigt, dass die große Umstiegswelle auf S/4HANA vor allem in größeren Organisationen weit fortgeschritten ist. Der nächste Schritt, Cloud-Betrieb und KI-Funktionen produktiv zu nutzen, stockt dagegen. Die Hürden sind dabei weniger technischer Natur: Es fehlen saubere Daten und Prozesse, Fachleute und Investitionsspielraum. So bleibt ein erheblicher Teil des vorhandenen Potenzials der Systeme ungenutzt."
   },
   {
    "id": "0c70e116c5f8",
@@ -395,6 +527,73 @@
    "quelle_titel": "Der verlorene Kunde bleibt unsichtbar",
    "url": "https://www.it-daily.net/it-management/ki/der-verlorene-kunde-unsichtbar",
    "kontext": "Hinter der Entwicklung steht ein neuer Auswahlschritt außerhalb des eigenen Shops, ähnlich wie Händler ihn von Suchmaschinen und Marktplätzen kennen. Entscheidend wird, ob Assistenten verlässliche Angaben zu Beständen, Lieferterminen und Rückgabefristen abrufen können; ein etwas teureres Angebot mit zugesagter Zustellung vor Weihnachten kann dann vorn liegen. Adobe registrierte bereits für das Weihnachtsgeschäft 2025 einen massiven Anstieg der Weiterleitungen aus generativen Diensten auf US-Handelsseiten. Gute Daten erhöhen die Chance auf Berücksichtigung, garantieren aber keine Empfehlung."
+  },
+  {
+   "id": "1c958218ce07",
+   "date": "2026-12-01",
+   "published": "2026-12-01T05:30+01:00",
+   "headline": "SAP und VF Corporation testen KI-gestütztes Einkaufen im Feldversuch",
+   "summary": "Die VF Corporation, Dachunternehmen von Marken wie The North Face, Timberland, Vans und Eastpak, startet gemeinsam mit SAP einen Praxistest zum Einsatz von KI im Verkauf. Der Versuch soll zeigen, wie sich die Technik im Handel über eigene Läden und den Großhandel hinweg nutzen lässt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "sap",
+    "handel",
+    "pilotprojekt",
+    "e-commerce"
+   ],
+   "source": "CIO",
+   "source_id": "cio",
+   "added": "2026-12-01T06:27:59+01:00",
+   "quelle_titel": "SAP und Sportbekleidungshersteller VFC testen KI-Shop",
+   "url": "https://www.cio.de/article/4253651/sap-und-sportbekleidungshersteller-vfc-testen-ki-shop.html"
+  },
+  {
+   "id": "9149329a2146",
+   "date": "2026-12-01",
+   "published": "2026-12-01T05:45+01:00",
+   "headline": "Google-Patent beschreibt KI-Fernsehkanal mit Zuschauern in der Hauptrolle",
+   "summary": "Ein nun veröffentlichtes Google-Patent aus dem Mai 2025 skizziert einen durchgehend laufenden Fernsehkanal mit maschinell erzeugten Inhalten, der in einer TV-App läuft. Unter dem Namen My Channel sollen Nutzende selbst zur Hauptfigur der Sendungen werden, eingebettet in Werbung. Der Text ordnet das Konzept kommentierend ein.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "patent",
+    "generative video",
+    "werbung",
+    "streaming"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2026-12-01T06:27:59+01:00",
+   "kurios": "Ein KI-Kanal rund um die Uhr, in dem der Zuschauer selbst die Hauptrolle spielt",
+   "quelle_titel": "Google will dich in KI-Fernsehsender zum Star machen, direkt neben Werbung",
+   "url": "https://www.basicthinking.de/blog/2026/12/01/google-will-dich-in-ki-fernsehsender-zum-star-machen-direkt-neben-werbung/",
+   "kontext": "Die Anmeldung stammt bereits aus dem Mai 2025 und wurde erst jetzt öffentlich, 404 Media berichtete darüber. Beschrieben wird eine App mit Videokacheln, aus denen Zuschauer Formate wie eine Krimikomödie wählen; aus eigenen Fotos entsteht ein Avatar, der mit der Stimme des Nutzers spricht. Lieblingsgenres, Alter, Standort und YouTube-Nutzung sollen die Personalisierung steuern. Ob daraus ein Produkt wird, ist offen, für Werbung wäre die Datenbasis attraktiv."
+  },
+  {
+   "id": "915c60a22a2e",
+   "date": "2026-12-01",
+   "published": "2026-12-01T06:15+01:00",
+   "headline": "Tagesüberblick: Google korrigiert KI-Trainingsregeln, EU setzt auf eigene Produktion",
+   "summary": "Die Nachrichtenübersicht fasst Störungen bei Fahrkarten-Apps und die Kehrtwende von Google beim KI-Training zusammen. Weitere Themen sind ein Plan für mehr Fertigung in Europa, die EU-Antwort auf Zwangsmaßnahmen aus den USA sowie das Verhältnis von KI und Kryptografie.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "ki-training",
+    "eu",
+    "kryptografie"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-01T06:27:59+01:00",
+   "quelle_titel": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
+   "url": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Google wollte den Suchverlauf der Nutzer für das Training eigener Modelle verwenden, dagegen half bislang nur das vollständige Abschalten der Verlaufsfunktion. Nun lässt sich beides trennen, die Begründung für den Kurswechsel bleibt offen. Parallel empfiehlt eine EU-Blaupause neue Halbleiterwerke, ein europäisches Designhaus für KI-Chips und einen massiven Ausbau der Rechenkapazität. Dass Europa seine älteren Chipziele noch erreicht, gilt inzwischen als unwahrscheinlich."
   }
  ]
 }
