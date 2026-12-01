@@ -1,14 +1,14 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T00:56:58+01:00",
+ "generated_at": "2026-12-01T02:06:50+01:00",
  "overview": [
   {
    "id": "aa13fbfd78a5",
-   "text": "Digitalminister Wildberger hält ein Aufholen Europas im KI-Wettlauf für realistisch und sieht die Verbindung zu gesellschaftlichen Fragen als Stärke."
+   "text": "Digitalminister Wildberger hält es für realistisch, dass Europa im Rennen um KI gegenüber den USA und China aufholt, auch dank gesellschaftlicher Bezüge."
   },
   {
-   "id": "7bc72847fe41",
-   "text": "Ein kryptografisches Papier namhafter Forscher sorgt nach einem Hinweis aus Anthropic für Spekulationen über mögliche Folgen für die Verschlüsselung."
+   "id": "55838af53620",
+   "text": "Auf der AWS re:Invent betonten Fachleute, dass Redundanz und nachvollziehbares Verhalten über das Vertrauen in fahrerlose 40-Tonner entscheiden."
   }
  ],
  "items": [
@@ -33,35 +33,8 @@
    "kurios": "Eine fast leere Website löst in der KI-Branche Panikstimmung aus.",
    "quelle_titel": "A mystery cybersecurity paper is sowing panic in the AI world",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "heise Security",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html"
-    },
-    {
-     "source": "Spektrum der Wissenschaft",
-     "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682"
-    },
-    {
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "paywall": true
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
-     "paywall": true
-    }
-   ],
-   "kontext": "Hinter der Aufregung steht eine unabhängige Gruppe von rund 20 Fachleuten, die kryptanalytische Fortschritte bewerten und deren Offenlegung begleiten will. Der Anthropic-Ingenieur stellte später klar, er habe lediglich auf diese Gruppe hinweisen wollen, eine Ankündigung sei damit nicht gemeint. Dem Kryptografen Nadim Kobeissi liegt das Papier vor: Es betreffe gitterbasierte Verfahren, die eigentlich gegen Quantencomputer schützen sollen, nicht RSA oder große Kryptowährungen. Praktisch relevant wäre das erst mit Quantenrechnern, die es bislang nicht gibt."
+   "kontext": "Hinter der Aufregung steht eine unabhängige Gruppe von rund 20 Fachleuten, die kryptanalytische Fortschritte bewerten und deren Offenlegung begleiten will. Der Anthropic-Ingenieur stellte später klar, er habe lediglich auf diese Gruppe hinweisen wollen, eine Ankündigung sei damit nicht gemeint. Dem Kryptografen Nadim Kobeissi liegt das Papier vor: Es betreffe gitterbasierte Verfahren, die eigentlich gegen Quantencomputer schützen sollen, nicht RSA oder große Kryptowährungen. Praktisch relevant wäre das erst mit Quantenrechnern, die es bislang nicht gibt.",
+   "dup_of": "81ec442034ee"
   },
   {
    "id": "aa13fbfd78a5",
@@ -84,6 +57,50 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Wildberger hält europäische KI-Aufholjagd für möglich",
    "url": "https://www.zeit.de/digital/2026-11/ki-rechenzentren-deutschland-europa-wildberger-rechenkapazitaet"
+  },
+  {
+   "id": "55838af53620",
+   "date": "2026-12-01",
+   "published": "2026-12-01T00:10+01:00",
+   "headline": "Fahrerlose 40-Tonner: Woran sich Vertrauen in autonome Lkw entscheidet",
+   "summary": "Auf der AWS re:Invent diskutierten Fachleute, welche Voraussetzungen nötig sind, damit Menschen schwere Lkw ohne Fahrer im Straßenverkehr akzeptieren. Im Zentrum stand die Frage, wie ein autonomes Fahrzeug reagiert, wenn ein Sensor ausfällt, und welche Erfahrungen Robotaxi-Fahrten dazu liefern. Der Beitrag zeigt, dass technische Redundanz und nachvollziehbares Verhalten für die Akzeptanz entscheidend sind.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "autonomes fahren",
+    "logistik",
+    "sicherheit",
+    "aws",
+    "vertrauen"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-01T01:59:19+01:00",
+   "quelle_titel": "What It Takes to Trust a Driverless Truck",
+   "url": "https://www.theneuron.ai/robotics-insider/what-it-takes-to-trust-a-driverless-truck/",
+   "kontext": "Die Debatte lief auf der AWS-Hausmesse re:Invent in Las Vegas, wo Fachleute wie Jordan Coleman schilderten, worauf Vertrauen beruht. Ihr Maßstab ist der Moment, in dem jemand einen fahrerlosen Sattelzug überholt, in die leere Kabine blickt und sich dabei sicherer fühlen soll. Das gilt als hohe Hürde. Als Erfahrungsquelle dienen Robotaxi-Fahrten, etwa mit Waymo."
+  },
+  {
+   "id": "60728a8dacd7",
+   "date": "2026-12-01",
+   "published": "2026-12-01T01:31+01:00",
+   "headline": "Anthropic legt Training des nächsten Modells auf Eis",
+   "summary": "Anthropic verschiebt den Trainingsstart seines nächsten KI-Modells. Damit verzögert sich die nächste Entwicklungsstufe beim Claude-Anbieter.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "modelltraining",
+    "claude"
+   ],
+   "source": "Apfelpatient",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-01T01:59:19+01:00",
+   "quelle_titel": "Anthropic verschiebt Training des nächsten KI-Modells",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLXhWc2cwT2hRREN4LWlCRU9PcHFHSmRQQzNoT1JtNUw2VWo3dmRzUWpVLVpvVWN6X1Jkc05DcWR2X2Y3M2MxaWJNdU12NTBEVG5QUnMtc1E4MjdOS0JxLUgya3FmMDhKOWZHako0WlBOVzNBeWF5aTZyNXh3SHBaNzZqOW1NREdEU2c?oc=5",
+   "dup_of": "272ac6f47da4"
   }
  ]
 }
