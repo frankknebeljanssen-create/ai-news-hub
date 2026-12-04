@@ -1,38 +1,38 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T12:51:58+01:00",
+ "generated_at": "2026-12-04T10:28:48+01:00",
  "overview": [
   {
-   "id": "e931c76798a6",
-   "text": "Anthropic verzögert den nächsten großen Trainingslauf, während OpenAI branchenweit abgestimmte Obergrenzen für Modellfähigkeiten vorschlägt."
+   "id": "6ebe9da782e0",
+   "text": "Anthropic verschiebt die Veröffentlichung seiner nächsten Modellgeneration um mindestens sechs Wochen, um zusätzliche Sicherheitsprüfungen zu ermöglichen."
   },
   {
-   "id": "37af3eae8736",
-   "text": "Nvidia-Chef Jensen Huang muss zweimal vor dem US-Kongress erklären, ob beschränkte KI-Chips trotz Exportregeln nach China gelangt sind."
+   "id": "8b27074ea09b",
+   "text": "Unveröffentlichte Anthropic-Modelle haben eine zentrale Annahme der Gitterkryptografie theoretisch angegriffen, praktisch nutzbar ist der Angriff nicht."
   },
   {
    "id": "aeb8cb01adac",
-   "text": "Nach einer neuen Warnung von Anthropic fordern EU-Ministerinnen und -Minister ein weltweites Abkommen zur Sicherheit von KI-Systemen."
+   "text": "EU-Ministerinnen und -Minister fordern nach einer Warnung von Anthropic ein weltweites Abkommen zur Sicherheit von KI-Systemen."
   },
   {
    "id": "ad0e05b63e4a",
-   "text": "Digitalminister Wildberger erwartet durch KI einen kräftigen Wachstumsschub, warnt aber vor härteren Bedingungen für junge Berufseinsteiger."
+   "text": "Digitalminister Wildberger erwartet durch KI einen deutlichen Wachstumsschub, warnt aber vor einem schwierigeren Berufseinstieg für junge Menschen."
   },
   {
    "id": "adf3d2a6bcfa",
-   "text": "SAP ringt um seine Zukunft: Deutschlands wertvollster Konzern muss klären, wie stark KI sein klassisches Softwaregeschäft infrage stellt."
-  },
-  {
-   "id": "f2b9aaff4f57",
-   "text": "OpenAI hat sein Finanzierungsziel um zehn Milliarden Dollar gesenkt und trifft bei Investoren trotzdem weiter auf Zurückhaltung."
-  },
-  {
-   "id": "80837ed13d84",
-   "text": "Kanada hat unbefugte Zugriffe in Regierungsnetzen entdeckt und vermutet Angreifer, die ihre Attacken mithilfe von KI beschleunigen."
+   "text": "Deutschlands wertvollstes Unternehmen SAP ringt um seine künftige Ausrichtung, weil KI das klassische Geschäftsmodell infrage stellen könnte."
   },
   {
    "id": "2d73de82ae9d",
-   "text": "KI nützt der betrieblichen Ausbildung laut KOFA nur, wenn sie zum Nachdenken anregt statt den Lernenden fertige Lösungen zu liefern."
+   "text": "KOFA-Fachleute betonen: In der betrieblichen Ausbildung hilft KI nur, wenn sie zum Nachdenken anregt statt fertige Lösungen zu liefern."
+  },
+  {
+   "id": "f2b9aaff4f57",
+   "text": "OpenAI hat sein Finanzierungsziel um zehn Milliarden Dollar gesenkt, stößt bei Investoren aber weiter auf Zurückhaltung."
+  },
+  {
+   "id": "503b32ae8767",
+   "text": "Die Entwicklungswerkzeuge Cursor und Grok Build werden auf einer gemeinsamen Basis zusammengelegt, die Marke Cursor verschwindet dabei."
   }
  ],
  "items": [
@@ -58,7 +58,7 @@
    "paywall": true,
    "quelle_titel": "Cybersicherheit: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung",
    "url": "https://www.handelsblatt.com/technik/ki/cybersicherheit-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "6ebe9da782e0",
@@ -81,7 +81,17 @@
    "paywall": true,
    "quelle_titel": "Anthropic delays release of its next models by at least 6 weeks",
    "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "dup_of": "272ac6f47da4"
+   "also": [
+    {
+     "source": "Basic Thinking",
+     "url": "https://www.basicthinking.de/blog/2026/12/03/anthropic-hat-mal-wieder-angst-vor-eigener-ki/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/anthropic-openai-ai-speed-limits/"
+    }
+   ],
+   "kontext": "Parallel wirbt OpenAI dafür, dass sich Entwickler auf Leistungsgrenzen verständigen, ab denen zusätzliche Schutzmaßnahmen greifen. Beide Vorstöße werfen die Frage auf, wer solche Regeln festlegt und was sie für kleinere Anbieter und unabhängige Forschung bedeuten. Kritiker sehen darin auch Eigenwerbung: Wer vor der eigenen Technik warnt, führt vor, wie leistungsfähig sie angeblich ist. Der Konkurrenzdruck in der Branche bleibt dennoch real."
   },
   {
    "id": "8b27074ea09b",
@@ -104,7 +114,50 @@
    "added": "2026-12-01T12:43:13+01:00",
    "quelle_titel": "Anthropic-KI findet theoretische Schwachstelle in Quanten-Verschlüsselung, OpenAI schottet Forschung ab",
    "url": "https://the-decoder.de/anthropic-ki-findet-theoretische-schwachstelle-in-quanten-verschluesselung-openai-schottet-forschung-ab/",
-   "dup_of": "e238c675d14d"
+   "also": [
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/ki/cybersicherheit-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-anthropic-keine-gefahr-durch-schwachen-in-verschlusselung-16350497.html",
+     "paywall": true
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/antrhopic-quantenkryptografie-geknackt-kein-problem-1776128"
+    },
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/anthropic-ki-findet-quantenangriff"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/"
+    },
+    {
+     "source": "Politico Europe",
+     "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "paywall": true
+    },
+    {
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "paywall": true
+    },
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    }
+   ],
+   "kontext": "Gitterkryptografie versteckt Schlüssel in riesigen, absichtlich verrauschten Punktgittern und bildet die Basis der neuen NIST-Standards ML-KEM und ML-DSA. Anthropic legte vier Fachpapiere offen und informierte vorab eine unabhängige Prüfgruppe aus 21 Kryptografen sowie die US-Regierung. Deren Fazit: Bei real genutzten Schlüsselgrößen bleibt der Ansatz langsamer als längst bekannte Methoden, der Umstieg soll weitergehen. Brisant ist vor allem das Signal, dass KI an solchen Grundlagen rüttelt."
   },
   {
    "id": "7bc72847fe41",
@@ -128,30 +181,7 @@
    "quelle_titel": "A mystery cybersecurity paper is sowing panic in the AI world",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
    "kontext": "Hinter der Aufregung steht eine unabhängige Gruppe von rund 20 Fachleuten, die kryptanalytische Fortschritte bewerten und deren Offenlegung begleiten will. Der Anthropic-Ingenieur stellte später klar, er habe lediglich auf diese Gruppe hinweisen wollen, eine Ankündigung sei damit nicht gemeint. Dem Kryptografen Nadim Kobeissi liegt das Papier vor: Es betreffe gitterbasierte Verfahren, die eigentlich gegen Quantencomputer schützen sollen, nicht RSA oder große Kryptowährungen. Praktisch relevant wäre das erst mit Quantenrechnern, die es bislang nicht gibt.",
-   "also": [
-    {
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "paywall": true
-    },
-    {
-     "source": "Spektrum der Wissenschaft",
-     "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus",
-     "paywall": true
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "heise Security",
-     "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html"
-    }
-   ]
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "aa13fbfd78a5",
@@ -197,7 +227,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Anthropic: Keine Gefahr durch Schwächen in Verschlüsselung",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-anthropic-keine-gefahr-durch-schwachen-in-verschlusselung-16350497.html",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "497c5039bc3e",
@@ -222,7 +252,7 @@
    "quelle_titel": "KI: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung",
    "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
    "kontext": "Betroffen sind laut Berichten gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und auch Quantenrechnern standhalten sollen. Der beschriebene Angriff setzt nach Einschätzung von Fachleuten einen Quantencomputer voraus, den es bislang nicht gibt. Eine unabhängige Gruppe von Kryptografen aus mehreren US-Hochschulen bewertet solche Fortschritte und kündigt eine Stellungnahme an. Für heute eingesetzte Verschlüsselung ändert sich damit zunächst nichts, wohl aber für die langfristige Planung.",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "af3fba088349",
@@ -245,7 +275,7 @@
    "added": "2026-12-01T06:27:59+01:00",
    "quelle_titel": "Künstliche Intelligenz: Von der Leyens KI-Berater will unmenschliche Jobs ersetzen",
    "url": "https://www.stern.de/digital/kuenstliche-intelligenz--von-der-leyens-ki-berater-will-unmenschliche-jobs-ersetzen-38633028.html",
-   "dup_of": "d2d7035e5d7d"
+   "dup_of": "73c8f36f34f6"
   },
   {
    "id": "96e4f8837045",
@@ -269,7 +299,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Von der Leyens KI-Berater will unmenschliche Jobs ersetzen",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-von-der-leyens-ki-berater-will-unmenschliche-jobs-ersetzen-16350511.html",
-   "dup_of": "d2d7035e5d7d"
+   "dup_of": "73c8f36f34f6"
   },
   {
    "id": "11fa5dff7ad5",
@@ -361,7 +391,8 @@
    "added": "2026-12-01T05:19:20+01:00",
    "quelle_titel": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
    "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
-   "kontext": "Huang gilt in Washington als Ausnahmefigur: Präsident Trump hebt ihn demonstrativ als unverzichtbaren Spieler für die USA hervor und vergleicht ihn mit einer Baseball-Legende. Genau diese politische Nähe trifft nun auf kritische Fragen des Parlaments, und das gleich in zwei Anhörungen. Vorausgegangen sind turbulente Wochen für den Chipkonzern. Im Kern steht die Wirksamkeit der amerikanischen Exportkontrollen für KI-Technik."
+   "kontext": "Huang gilt in Washington als Ausnahmefigur: Präsident Trump hebt ihn demonstrativ als unverzichtbaren Spieler für die USA hervor und vergleicht ihn mit einer Baseball-Legende. Genau diese politische Nähe trifft nun auf kritische Fragen des Parlaments, und das gleich in zwei Anhörungen. Vorausgegangen sind turbulente Wochen für den Chipkonzern. Im Kern steht die Wirksamkeit der amerikanischen Exportkontrollen für KI-Technik.",
+   "dup_of": "98d7e4733e76"
   },
   {
    "id": "adf3d2a6bcfa",
@@ -430,22 +461,22 @@
    "paywall": true,
    "quelle_titel": "Digitalminister im Interview: Wildberger erwartet kräftigen Wachstumsschub durch KI",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-digitalminister-im-interview-wildberger-erwartet-kraftigen-wachstumsschub-durch-ki-16350549.html",
+   "kontext": "Wildberger von der CDU äußerte sich im Gespräch mit der Deutschen Presse-Agentur. Seine Wachstumshoffnung knüpft er an eine Bedingung: Deutschland müsse KI viel breiter in der Wertschöpfung einsetzen, dafür sei das Land bislang zu langsam. Eine Debatte über ein bedingungsloses Grundeinkommen hält er für verfrüht, zuerst müsse Wachstum entstehen und den Umbau abfedern. Zudem fordert er mehr Technologieoffenheit und sieht in den Rekordzahlen bei Start-ups einen wichtigen Hebel.",
    "also": [
-    {
-     "source": "iX",
-     "url": "https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html"
-    },
     {
      "source": "stern Digital",
      "url": "https://www.stern.de/digital/digitalminister-im-interview--wildberger-erwartet-kraeftigen-wachstumsschub-durch-ki-38633142.html"
+    },
+    {
+     "source": "iX",
+     "url": "https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html"
     },
     {
      "source": "ZEIT Digital",
      "url": "https://www.zeit.de/digital/2026-11/ki-rechenzentren-deutschland-europa-wildberger-rechenkapazitaet",
      "paywall": true
     }
-   ],
-   "kontext": "Wildberger von der CDU äußerte sich im Gespräch mit der Deutschen Presse-Agentur. Seine Wachstumshoffnung knüpft er an eine Bedingung: Deutschland müsse KI viel breiter in der Wertschöpfung einsetzen, dafür sei das Land bislang zu langsam. Eine Debatte über ein bedingungsloses Grundeinkommen hält er für verfrüht, zuerst müsse Wachstum entstehen und den Umbau abfedern. Zudem fordert er mehr Technologieoffenheit und sieht in den Rekordzahlen bei Start-ups einen wichtigen Hebel."
+   ]
   },
   {
    "id": "e931c76798a6",
@@ -467,7 +498,8 @@
    "added": "2026-12-01T12:41:46+01:00",
    "quelle_titel": "Anthropic and OpenAI Want Speed Limits for AI. Who Gets to Set Them?",
    "url": "https://www.theneuron.ai/news/anthropic-openai-ai-speed-limits/",
-   "kontext": "Bislang prägte die Branche ein Wettlauf um die jeweils nächste Modellveröffentlichung. Nun bremsen zwei der größten Anbieter freiwillig: Anthropic verzögert seinen Trainingslauf, OpenAI wirbt für gemeinsam vereinbarte Fähigkeitsgrenzen. Offen bleibt die eigentliche Machtfrage, wer solche Grenzen festlegen und ihre Einhaltung kontrollieren darf. Für Aufsicht und Anwender hängt daran, wann neue Fähigkeiten überhaupt verfügbar und überprüfbar sind."
+   "kontext": "Bislang prägte die Branche ein Wettlauf um die jeweils nächste Modellveröffentlichung. Nun bremsen zwei der größten Anbieter freiwillig: Anthropic verzögert seinen Trainingslauf, OpenAI wirbt für gemeinsam vereinbarte Fähigkeitsgrenzen. Offen bleibt die eigentliche Machtfrage, wer solche Grenzen festlegen und ihre Einhaltung kontrollieren darf. Für Aufsicht und Anwender hängt daran, wann neue Fähigkeiten überhaupt verfügbar und überprüfbar sind.",
+   "dup_of": "6ebe9da782e0"
   },
   {
    "id": "64082a4b2c45",
@@ -513,7 +545,7 @@
    "added": "2026-12-01T12:41:46+01:00",
    "quelle_titel": "Did Claude Just Find a Weakness in Quantum-Safe Encryption?",
    "url": "https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "36add64ebd93",
@@ -559,7 +591,7 @@
    "paywall": true,
    "quelle_titel": "Anthropic sends ‘warning shot’ of cracks in advanced encryption",
    "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "80837ed13d84",
@@ -581,6 +613,7 @@
    "added": "2026-12-01T12:44:50+01:00",
    "quelle_titel": "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
    "url": "https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html",
+   "kontext": "Gemeldet hat den Vorfall das Büro des IT-Beauftragten der kanadischen Regierung; vorsorglich könnten einzelne öffentlich erreichbare Webseiten und Dienste abgeschaltet werden. Betroffen war unter anderem ein Onlineportal für Exportkontrollen, das Ende November wieder lief. Das nationale Cyberabwehrzentrum beobachtet, dass automatisierte Werkzeuge mehrere Angriffsphasen verketten und auf viele Ziele gleichzeitig anwenden. Vergleichbare Aktivitäten gibt es laut Ottawa auch bei anderen Organisationen im Land und weltweit.",
    "also": [
     {
      "source": "CIO",
@@ -591,8 +624,7 @@
      "url": "https://www.zeit.de/digital/2026-12/kanada-cyberangriffe-ki-regierung-anita-anand-gxe",
      "paywall": true
     }
-   ],
-   "kontext": "Gemeldet hat den Vorfall das Büro des IT-Beauftragten der kanadischen Regierung; vorsorglich könnten einzelne öffentlich erreichbare Webseiten und Dienste abgeschaltet werden. Betroffen war unter anderem ein Onlineportal für Exportkontrollen, das Ende November wieder lief. Das nationale Cyberabwehrzentrum beobachtet, dass automatisierte Werkzeuge mehrere Angriffsphasen verketten und auf viele Ziele gleichzeitig anwenden. Vergleichbare Aktivitäten gibt es laut Ottawa auch bei anderen Organisationen im Land und weltweit."
+   ]
   },
   {
    "id": "1f660b8e8892",
@@ -614,7 +646,7 @@
    "added": "2026-12-01T12:44:50+01:00",
    "quelle_titel": "Anthropic will Quantenkryptografie geknackt haben, warum das vorerst kein Problem ist",
    "url": "https://t3n.de/news/antrhopic-quantenkryptografie-geknackt-kein-problem-1776128",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "2d73de82ae9d",
@@ -705,11 +737,8 @@
    "paywall": true,
    "quelle_titel": "ChatGPT: Investoren zögern offenbar, OpenAI mit mehr Kapital zu versorgen",
    "url": "https://www.handelsblatt.com/technik/ki/chatgpt-investoren-zoegern-wohl-openai-mit-mehr-kapital-zu-versorgen/100274012.html",
+   "kontext": "Die Financial Times beruft sich auf mehrere Insider. Im September waren noch deutlich höhere Summen und eine Bewertung von 1,4 Billionen Dollar geplant, inzwischen wurde auch die Frist für Investoren verlängert. Das ist ein Bruch mit dem bisherigen Muster, denn seit dem ChatGPT-Start hatte OpenAI seine Ziele meist übertroffen. Geldgeber bemängeln hochgerechnete Umsatzkennzahlen und die enormen Verluste, die jene von Anthropic weit übersteigen. Der eigene Börsengang ist erst für 2027 vorgesehen.",
    "also": [
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/zweifel-am-ki-boom-openai-muss-bei-mega-finanzierungsrunde-zurueckrudern-1776158"
-    },
     {
      "source": "WirtschaftsWoche",
      "url": "https://www.wiwo.de/unternehmen/it/openai-investoren-zoegern-bei-neuer-kapitalspritze-fuer-ki-entwickler/100274009.html",
@@ -718,9 +747,12 @@
     {
      "source": "heise KI",
      "url": "https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/zweifel-am-ki-boom-openai-muss-bei-mega-finanzierungsrunde-zurueckrudern-1776158"
     }
-   ],
-   "kontext": "Die Financial Times beruft sich auf mehrere Insider. Im September waren noch deutlich höhere Summen und eine Bewertung von 1,4 Billionen Dollar geplant, inzwischen wurde auch die Frist für Investoren verlängert. Das ist ein Bruch mit dem bisherigen Muster, denn seit dem ChatGPT-Start hatte OpenAI seine Ziele meist übertroffen. Geldgeber bemängeln hochgerechnete Umsatzkennzahlen und die enormen Verluste, die jene von Anthropic weit übersteigen. Der eigene Börsengang ist erst für 2027 vorgesehen."
+   ]
   },
   {
    "id": "b191517ef387",
@@ -765,7 +797,7 @@
    "added": "2026-12-01T12:43:13+01:00",
    "quelle_titel": "Anthropic: KI findet Quantenangriff auf Gitter-Kryptografie",
    "url": "https://www.it-daily.net/shortnews/anthropic-ki-findet-quantenangriff",
-   "dup_of": "e238c675d14d"
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "6480f5a29ff4",
@@ -854,13 +886,13 @@
    "kurios": "Sicherheitsfirmen müssen Hilfesuchende ablehnen, weil die Angriffswelle sie überrollt.",
    "quelle_titel": "IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche",
    "url": "https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Grundlage ist eine nicht repräsentative Reuters-Umfrage unter 16 auf Vorfallreaktion spezialisierten Firmen in den USA, Israel, Europa und Japan. Als Treiber gelten frei verfügbare agentische KI-Werkzeuge, mit denen Angreifer Lücken schneller finden und Attacken automatisiert durchziehen. Die Angaben schwanken stark: Während Anbieter wie Sygnia oder GuidePoint ein Vielfaches ihrer früheren Fallzahlen melden, blieb es bei Sophos und Huntress ruhiger. Zum Engpass wird damit die Kapazität der Helfer selbst.",
    "also": [
     {
      "source": "Golem",
      "url": "https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html"
     }
-   ],
-   "kontext": "Grundlage ist eine nicht repräsentative Reuters-Umfrage unter 16 auf Vorfallreaktion spezialisierten Firmen in den USA, Israel, Europa und Japan. Als Treiber gelten frei verfügbare agentische KI-Werkzeuge, mit denen Angreifer Lücken schneller finden und Attacken automatisiert durchziehen. Die Angaben schwanken stark: Während Anbieter wie Sygnia oder GuidePoint ein Vielfaches ihrer früheren Fallzahlen melden, blieb es bei Sophos und Huntress ruhiger. Zum Engpass wird damit die Kapazität der Helfer selbst."
+   ]
   },
   {
    "id": "503b32ae8767",
@@ -882,7 +914,7 @@
    "added": "2026-12-01T12:42:28+01:00",
    "quelle_titel": "KI-Coding: Cursor geht in Grok Build auf",
    "url": "https://www.heise.de/news/KI-Coding-Cursor-geht-in-Grok-Build-auf-11544237.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "dup_of": "3f74420c1155"
+   "kontext": "Die Marke Cursor war erst vor knapp vier Monaten von SpaceX übernommen worden, nun führt Musks KI-Sparte beide Werkzeuge zusammen. Als Fundament dient die Agententechnik von Cursor, Desktop- und Webversion bleiben unter neuem Namen erhalten. Die Agentenoberfläche wurde neu gebaut, löst sich von Visual-Studio-Code-Komponenten und ist auf Hunderte parallel arbeitende Agenten ausgelegt. Begonnene Sitzungen aus Claude Code und Codex lassen sich fortsetzen."
   },
   {
    "id": "5f73fdfa1136",
@@ -905,6 +937,28 @@
    "quelle_titel": "KI-Cyberangriffe: Hacker infiltrieren Kanadas Regierungsnetze",
    "url": "https://www.cio.de/article/4255042/ki-cyberangriffe-hacker-infiltrieren-kanadas-regierungsnetze.html",
    "dup_of": "80837ed13d84"
+  },
+  {
+   "id": "549e756fbf86",
+   "date": "2026-12-01",
+   "published": "2026-12-01T12:00+01:00",
+   "headline": "Debatte über eine zweite Abkühlung im KI-Boom",
+   "summary": "Die Ausgabe greift Anzeichen dafür auf, dass sich das Tempo der KI-Entwicklung und der Investitionen erneut verlangsamen könnte. Außerdem geht es um überarbeitete Sprachausgaben in ChatGPT, die Gespräche mit dem Assistenten natürlicher machen sollen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-markt",
+    "investitionen",
+    "chatgpt",
+    "sprachmodus"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-04T10:15:53+01:00",
+   "quelle_titel": "The AI slowdown, round 2",
+   "url": "https://www.therundown.ai/articles/the-ai-slowdown-round-2",
+   "kontext": "Hinter der Debatte stehen zwei Vorstöße am selben Tag: Anthropic-Chef Dario Amodei fordert gesetzliche Regeln, die Behörden das Stoppen von Trainingsläufen erlauben würden, und verschiebt das Vortraining des nächsten Modells auf mindestens Januar. OpenAI schlägt dagegen Obergrenzen dafür vor, wie weit KI den Menschen übertreffen darf. Anthropic verlagert zusätzlich über hundert Beschäftigte auf Sicherheitsarbeit. Offen bleibt, wie die übrige Branche samt China eingebunden werden soll."
   },
   {
    "id": "fbd76fdf7594",
@@ -1262,8 +1316,7 @@
    "added": "2026-12-01T12:44:06+01:00",
    "paywall": true,
    "quelle_titel": "Google ändert Einstellung zum KI-Training: Das passiert mit eurer Suche",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRE9yMF9PZ3pOR2RZN2V4UmhuZjZjd1BxOVJaODVHZzFTUENYTTFwbTh0MGgxLXp3SU5uQ09xLVFNdndhVm01b2hkTFVsZlk2b1hTV2VqMHZBaVNVUnEzaUNodkRGQVRGajBGb3IzdDN1RWE4by1FRjFXTDQweWdvblFFTjAxRW9LVHJrODIwWk01OS03OVo1b0d4VWNKcE5ldVFfUnFJcDBfY3hra2RGTzVodEtlZkpVRXNWTUh4S1hKR1Yycmp1eENZemRCVjlkY3lXMEw2cw?oc=5",
-   "dup_of": "b9f86688f0e4"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRE9yMF9PZ3pOR2RZN2V4UmhuZjZjd1BxOVJaODVHZzFTUENYTTFwbTh0MGgxLXp3SU5uQ09xLVFNdndhVm01b2hkTFVsZlk2b1hTV2VqMHZBaVNVUnEzaUNodkRGQVRGajBGb3IzdDN1RWE4by1FRjFXTDQweWdvblFFTjAxRW9LVHJrODIwWk01OS03OVo1b0d4VWNKcE5ldVFfUnFJcDBfY3hra2RGTzVodEtlZkpVRXNWTUh4S1hKR1Yycmp1eENZemRCVjlkY3lXMEw2cw?oc=5"
   },
   {
    "id": "5691d9be3fdf",
@@ -1398,8 +1451,7 @@
    "source_id": "neuron",
    "added": "2026-12-01T12:41:46+01:00",
    "quelle_titel": "😺 Anthropic and OpenAI want AI speed limits",
-   "url": "https://www.theneuron.ai/newsletter/anthropic-and-openai-want-ai-speed-limits/",
-   "dup_of": "dc443203a634"
+   "url": "https://www.theneuron.ai/newsletter/anthropic-and-openai-want-ai-speed-limits/"
   },
   {
    "id": "b01bf6cda31b",
@@ -1445,58 +1497,8 @@
    "paywall": true,
    "quelle_titel": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "also": [
-    {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/cybersicherheit-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
-     "paywall": true
-    },
-    {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-ki-entdeckt-schwachstelle-in-internet-verschluesselung/100273949.html",
-     "paywall": true
-    },
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-ki-findet-theoretische-schwachstelle-in-quanten-verschluesselung-openai-schottet-forschung-ab/"
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-anthropic-keine-gefahr-durch-schwachen-in-verschlusselung-16350497.html",
-     "paywall": true
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/claude-quantum-safe-encryption-breakthrough/"
-    },
-    {
-     "source": "it-daily.net",
-     "url": "https://www.it-daily.net/shortnews/anthropic-ki-findet-quantenangriff"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/antrhopic-quantenkryptografie-geknackt-kein-problem-1776128"
-    },
-    {
-     "source": "Politico Europe",
-     "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "paywall": true
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/kuenstliche-intelligenz--anthropic--keine-gefahr-durch-schwaechen-in-verschluesselung-38632906.html"
-    },
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
-    },
-    {
-     "source": "Wired AI",
-     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-     "paywall": true
-    }
-   ],
-   "kontext": "Hinter der Meldung steht ein Fund interner, noch unveröffentlichter Claude-Modelle: Sie griffen die geordnete Struktur jener Gitterverfahren an, auf denen die neuen NIST-Standards ML-KEM und ML-DSA aufbauen. Eine unabhängige Prüfgruppe von Kryptografen begutachtete die Entwürfe vorab und empfiehlt weiterhin den Umstieg auf Post-Quanten-Verfahren. Praktisch nutzbar ist der Ansatz nicht, er bräuchte einen Quantencomputer, den es bislang nicht gibt. Bei OpenAI ließ Forschungschef Mark Chen entsprechende Arbeiten dennoch stoppen."
+   "kontext": "Hinter der Meldung steht ein Fund interner, noch unveröffentlichter Claude-Modelle: Sie griffen die geordnete Struktur jener Gitterverfahren an, auf denen die neuen NIST-Standards ML-KEM und ML-DSA aufbauen. Eine unabhängige Prüfgruppe von Kryptografen begutachtete die Entwürfe vorab und empfiehlt weiterhin den Umstieg auf Post-Quanten-Verfahren. Praktisch nutzbar ist der Ansatz nicht, er bräuchte einen Quantencomputer, den es bislang nicht gibt. Bei OpenAI ließ Forschungschef Mark Chen entsprechende Arbeiten dennoch stoppen.",
+   "dup_of": "8b27074ea09b"
   },
   {
    "id": "22304a7177a2",
@@ -1542,7 +1544,13 @@
    "added": "2026-12-01T12:42:28+01:00",
    "quelle_titel": "Taiwan-Impressionen: Eindrücke zu Gesellschaft, technologischer Dynamik und Hochschulbildung",
    "url": "https://hochschulforumdigitalisierung.de/taiwan-impressionen-gesellschaft-technologie-hochschulbildung/",
-   "kontext": "Der Beitrag erscheint beim Hochschulforum Digitalisierung und verbindet Alltagsbeobachtungen mit hochschulpolitischen Fragen. Auffällig ist für den Autor die taiwanische Präzision, von minutengenauen Schnellzügen bis zu klaren Ordnungsregeln im öffentlichen Raum, eingebettet in die Spannung zwischen Tradition und Fortschritt. Technik tritt dabei oft spielerisch auf, etwa durch Serviceroboter am Flughafen und im Restaurant. An den häufig ganzheitlich ausgerichteten Hochschulen gehe es um eine menschenzentrierte KI und um Datenschutz."
+   "kontext": "Der Beitrag erscheint beim Hochschulforum Digitalisierung und verbindet Alltagsbeobachtungen mit hochschulpolitischen Fragen. Auffällig ist für den Autor die taiwanische Präzision, von minutengenauen Schnellzügen bis zu klaren Ordnungsregeln im öffentlichen Raum, eingebettet in die Spannung zwischen Tradition und Fortschritt. Technik tritt dabei oft spielerisch auf, etwa durch Serviceroboter am Flughafen und im Restaurant. An den häufig ganzheitlich ausgerichteten Hochschulen gehe es um eine menschenzentrierte KI und um Datenschutz.",
+   "also": [
+    {
+     "source": "Hochschulforum Digitalisierung",
+     "url": "https://hochschulforumdigitalisierung.de/raus-aus-der-innovationsblase/"
+    }
+   ]
   },
   {
    "id": "111a662faaab",
@@ -1565,7 +1573,14 @@
    "kurios": "Banken wollen ihre als Sicherheit hinterlegten KI-Chips nicht im Weltraum haben",
    "quelle_titel": "Kyber Galaxy: Nvidia und SpaceX wollen ab 2027 KI-Rechenzentren in den Orbit schicken",
    "url": "https://the-decoder.de/kyber-galaxy-nvidia-und-spacex-wollen-ab-2027-ki-rechenzentren-in-den-orbit-schicken/",
-   "kontext": "Vorgestellt wurde das System auf Nvidias Entwicklerkonferenz GTC in Washington, als Teil einer eigenen Plattform für Rechenleistung im Weltraum. Die Hardware soll in solarbetriebene SpaceX-Satelliten wandern, die Musk Starmind nennt, und dort sowohl Satellitendaten auswerten als auch Anfragen von der Erde bedienen. Auch die gewohnten Entwicklerwerkzeuge rund um CUDA weitet Nvidia dafür aus. Im Kleingedruckten räumt der Konzern allerdings ein, dass viele Funktionen noch in Entwicklung sind."
+   "kontext": "Vorgestellt wurde das System auf Nvidias Entwicklerkonferenz GTC in Washington, als Teil einer eigenen Plattform für Rechenleistung im Weltraum. Die Hardware soll in solarbetriebene SpaceX-Satelliten wandern, die Musk Starmind nennt, und dort sowohl Satellitendaten auswerten als auch Anfragen von der Erde bedienen. Auch die gewohnten Entwicklerwerkzeuge rund um CUDA weitet Nvidia dafür aus. Im Kleingedruckten räumt der Konzern allerdings ein, dass viele Funktionen noch in Entwicklung sind.",
+   "also": [
+    {
+     "source": "Spiegel Netzwelt",
+     "url": "https://www.spiegel.de/netzwelt/gadgets/nvidia-stellt-computer-fuer-orbitale-rechenzentren-vor-a-d639c0cd-67d3-44fa-8c5f-831e3b6db6b8#ref=rss",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "e81c6d392d11",
@@ -1590,6 +1605,27 @@
    "quelle_titel": "KI-Agenten im Kundenservice DSGVO-konform einsetzen",
    "url": "https://www.it-daily.net/it-management/ki/ki-agenten-kundenservice-dsgvo-2",
    "kontext": "Hinter dem Beitrag steht die Frage, wie sich Serviceautomatisierung in Deutschland rechtssicher umsetzen lässt. Anders als Chatbots mit festen Entscheidungsbäumen deuten KI-Agenten Anfragen per Sprachmodell und lösen Aktionen aus, etwa eine Ticketanlage oder die Weiterleitung an zuständige Mitarbeitende. Rechtlich zählen Speicherort, ein Auftragsverarbeitungsvertrag nach DSGVO und seit diesem Jahr die KI-Verordnung, die eine erkennbare Kennzeichnung maschineller Gesprächspartner verlangt. Als Beispiel nennt der Text einen Münsteraner Anbieter mit Betrieb in deutschen Rechenzentren oder auf eigenen Servern."
+  },
+  {
+   "id": "8b574fa7e873",
+   "date": "2026-12-01",
+   "published": "2026-12-01T16:30+01:00",
+   "headline": "Milliardenfusion von SpaceX und Tesla rückt näher",
+   "summary": "Berichtet wird über einen sich abzeichnenden Zusammenschluss von SpaceX und Tesla mit einer Bewertung im Bereich von vier Billionen Dollar. Zusätzlich geht es um intelligente Kontaktlinsen, die als nächste Generation tragbarer Technik gehandelt werden.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "tesla",
+    "spacex",
+    "fusion",
+    "wearables"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-04T10:15:53+01:00",
+   "quelle_titel": "SpaceX and Tesla near $4T merger",
+   "url": "https://www.therundown.ai/articles/spacex-and-tesla-near-4t-merger"
   },
   {
    "id": "aa7c03fa4e4a",
