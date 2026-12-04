@@ -1,41 +1,167 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-04T10:29:20+01:00",
+ "generated_at": "2026-12-04T13:07:06+01:00",
  "overview": [
   {
    "id": "090d4d32e5a1",
    "text": "Das Bundeskabinett hat Eckpunkte für KIPITZ beschlossen, eine zentrale KI-Plattform, die künftig allen Bundesbehörden gemeinsame Dienste bereitstellen soll."
   },
   {
-   "id": "ad2cd412f8a8",
-   "text": "Google Deepmind gibt Cellgemma frei, ein offenes Modell, das Zellreaktionen auf Tausende Medikamente vorhersagt und auf einer einzigen GPU läuft."
+   "id": "91f0b6b88edc",
+   "text": "Die EU verpflichtet KI-Anbieter ab sofort, Funktionen zur Erzeugung sexualisierter Deepfakes abzuschalten; Deutschland will das Erstellen zusätzlich bestrafen."
   },
   {
    "id": "7f6bd72db6e4",
-   "text": "Nach einem Beweis der Riemannschen Vermutung mit erheblicher Hilfe von Claude prüft das Clay Institute, ob die Millionenprämie überhaupt ausgezahlt wird."
-  },
-  {
-   "id": "f1ae23534b08",
-   "text": "Amazon veröffentlicht Ergo, ein offenes Mixture-of-Experts-Modell für Programmier- und Agentenaufgaben mit einem Kontextfenster von einer Million Tokens."
+   "text": "Beim Beweis der Riemannschen Vermutung half Anthropics Claude maßgeblich mit, nun prüft das Clay Institute den Anspruch auf die Million Dollar Prämie."
   },
   {
    "id": "65cff84f6961",
-   "text": "OpenAI öffnet seine proaktiven Agenten Dots für ChatGPT Plus und Pro im EWR, die Bezahlfunktion Wallet bleibt zunächst auf die USA begrenzt."
+   "text": "OpenAI bringt seine proaktiven Agenten Dots für Plus und Pro Kunden in den EWR, das Bezahlmodul ChatGPT Wallet bleibt zunächst den USA vorbehalten."
+  },
+  {
+   "id": "ad2cd412f8a8",
+   "text": "Deepminds offenes Modell Cellgemma simuliert, wie Zellen auf Tausende Wirkstoffe reagieren, und machte im Labor resistente Krebszellen wieder angreifbar."
+  },
+  {
+   "id": "64d8272fefed",
+   "text": "Eine neue Erhebung zeigt: Rund 40 Prozent der Menschen in Deutschland erzeugen bereits Texte, Bilder oder Videos mit KI, die Mehrheit bleibt außen vor."
   },
   {
    "id": "d83e59ea6105",
-   "text": "Weil der Widerstand gegen neue Rechenzentren wächst, sucht der Bund Wege, Kommunen finanziell am Ausbau zu beteiligen und so Akzeptanz zu schaffen."
+   "text": "Weil der Widerstand gegen stromhungrige Rechenzentren wächst, sucht der Bund Wege, Kommunen finanziell am Ausbau der Standorte zu beteiligen."
   },
   {
    "id": "5601e9efd432",
-   "text": "Meta nimmt realistische KI-Bilder ohne Kennzeichnung künftig aus den Empfehlungsfeeds von Instagram und Facebook."
-  },
-  {
-   "id": "925fcd9dc6cc",
-   "text": "Zentralbanker warnen, dass KI die Finanzstabilität gefährdet, etwa durch algorithmisch beschleunigte Bank-Runs und plötzliche Kursstürze an den Börsen."
+   "text": "Meta weitet die Kennzeichnungspflicht auf fotorealistische KI-Bilder aus und hält unmarkierte Inhalte künftig aus den Empfehlungsfeeds heraus."
   }
  ],
  "items": [
+  {
+   "id": "257bab04e1f6",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:00+01:00",
+   "headline": "GoDaddy nutzt OpenAI Daybreak für Codeprüfung und Schwachstellenanalyse",
+   "summary": "Der Hostinganbieter GoDaddy setzt OpenAI Daybreak ein, um Codeüberprüfungen und die Einordnung von Schwachstellen zu beschleunigen. Zusätzlich unterstützt das Modell die internen Angriffssimulationen und soll Sicherheitstests fester in die Produktentwicklung einbinden. Das Beispiel zeigt, wie KI in bestehende Sicherheitsprozesse eingepasst werden kann.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "godaddy",
+    "code review",
+    "red teaming",
+    "security"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-04T13:00:22+01:00",
+   "praxis": true,
+   "quelle_titel": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "kontext": "GoDaddy betreibt eine KI-gestützte Plattform für Penetrationstests, die bei jedem neuen Produkt und größeren Ausbau automatisch prüft. Daybreak Blue unterstützt Entwickler beim Code, Daybreak Red nimmt die Angreiferperspektive ein. Anlass ist das Tempo der Entwicklerteams, dem manuelle Prüfungen nicht mehr folgen können; bei schwer umkehrbaren Eingriffen entscheiden weiter Menschen. Künftig sollen auch gewachsene Altsysteme einbezogen werden, weil sich dort Lücken ansammeln."
+  },
+  {
+   "id": "43877257e4a7",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:02+01:00",
+   "headline": "Amazon Ergo setzt neue Marke bei offenen Gewichten in den USA",
+   "summary": "Amazon hat mit Ergo ein Modell mit 1,1 Billionen Parametern und 55 Milliarden aktiven Parametern veröffentlicht, das als neue Spitze unter den US-Modellen mit offenen Gewichten gilt. In der Bewertung wird es sogar vor Thinky eingeordnet. Damit positioniert sich Amazon unerwartet deutlich als Anbieter offener Spitzenmodelle.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "amazon",
+    "open weights",
+    "sprachmodelle",
+    "benchmark"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+   "dup_of": "f1ae23534b08"
+  },
+  {
+   "id": "a7ba952ed867",
+   "date": "2026-12-02",
+   "published": "2026-12-02T02:05+01:00",
+   "headline": "Salesforce-Workflows wandern direkt in ChatGPT",
+   "summary": "OpenAI und Salesforce vertiefen ihre Zusammenarbeit und bringen Abläufe aus Vertrieb, Marketing und Umsatzsteuerung über ein aktualisiertes Plugin in ChatGPT und dots. Nutzer sollen damit typische CRM-Aufgaben aus der Chatumgebung heraus anstoßen können, ohne das System zu wechseln. Für Unternehmen rückt damit die Verbindung von Assistenten und Geschäftsanwendungen näher an den Alltag.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "salesforce",
+    "chatgpt",
+    "crm",
+    "integration"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "kontext": "OpenAI und Salesforce bauen eine bestehende Partnerschaft aus. Das Plugin steckt noch in der Beta und greift neben Sales Cloud nun auch auf Marketing Cloud und Revenue Cloud zu, etwa um Angebote zu erstellen und durch die Freigabe zu schicken. Neu sind die Dots, dauerhaft mitlaufende Agenten, die Aufgaben in ChatGPT oder Slack weiterverfolgen. Bestehende Rechte und Kontrollen gelten weiter, Daten müssen nicht umziehen."
+  },
+  {
+   "id": "91f0b6b88edc",
+   "date": "2026-12-02",
+   "published": "2026-12-02T08:56+01:00",
+   "headline": "EU-Verbot sexualisierter Deepfakes greift ab sofort",
+   "summary": "KI-Anbieter müssen Funktionen abschalten, mit denen sexualisierte Deepfakes erzeugt werden können. Die neue EU-Regelung ist in Kraft getreten und verpflichtet Betreiber entsprechender Anwendungen unmittelbar. Deutschland plant zusätzlich, schon das Erstellen solcher Videos strafrechtlich zu verfolgen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "deepfakes",
+    "eu-recht",
+    "strafrecht",
+    "plattformen"
+   ],
+   "source": "ZEIT Digital",
+   "source_id": "zeit-digital",
+   "added": "2026-12-04T12:59:23+01:00",
+   "paywall": true,
+   "quelle_titel": "Deepfakes: EU-Verbot von sexualisierten Deepfakes tritt in Kraft",
+   "url": "https://www.zeit.de/digital/2026-12/deepfakes-internet-kuenstliche-intelligenz-eu-verbot-gxe",
+   "also": [
+    {
+     "source": "Basic Thinking",
+     "url": "https://www.basicthinking.de/blog/2026/12/04/perversapps-ki-tools-fuer-nacktbilder-in-europa-verboten/"
+    },
+    {
+     "source": "Wired AI",
+     "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+     "paywall": true
+    }
+   ],
+   "kontext": "Sogenannte Nudify-Dienste sind längst ein Massenphänomen: Die zehn größten Angebote kamen im Oktober zusammen auf Millionen Aufrufe. Zum Start der EU-Regel blieben neun davon erreichbar, abgesichert teils nur durch ein Häkchen, mit dem Nutzer eine Zustimmung der abgebildeten Person bestätigen. Auch Elon Musks Chatbot Grok ermöglichte solche Bilder, bis die Funktion eingeschränkt wurde. Da viele Betreiber außerhalb der EU sitzen, hängt die Wirkung des Verbots an der Durchsetzung."
+  },
+  {
+   "id": "64d8272fefed",
+   "date": "2026-12-02",
+   "published": "2026-12-02T10:20+01:00",
+   "headline": "Umfrage: Etwa vier von zehn Menschen in Deutschland nutzen generative KI",
+   "summary": "Laut einer aktuellen Erhebung erstellt die Mehrheit der Bevölkerung in Deutschland weiterhin keine Texte, Bilder oder Videos mit KI-Werkzeugen. Rund 40 Prozent greifen bereits darauf zurück, und die Zahl dürfte weiter steigen. Die Daten zeigen, wie groß der Abstand zwischen verfügbarer Technik und tatsächlicher Nutzung noch ist.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "umfrage",
+    "nutzung",
+    "generative ki",
+    "deutschland"
+   ],
+   "source": "ZEIT Digital",
+   "source_id": "zeit-digital",
+   "added": "2026-12-04T12:59:23+01:00",
+   "paywall": true,
+   "quelle_titel": "KI: Etwa 40 Prozent der Deutschen nutzen generative künstliche Intelligenz",
+   "url": "https://www.zeit.de/digital/2026-12/generative-kuenstliche-intelligenz-ki-nutzung-deutschland-gxe"
+  },
   {
    "id": "94acaad2b3de",
    "date": "2026-12-02",
@@ -58,6 +184,30 @@
    "quelle_titel": "Amazon, the open-weight AI lab",
    "url": "https://www.therundown.ai/articles/amazon-the-open-weight-ai-lab",
    "kontext": "Amazon hatte bislang Chips, Cloud und Kundschaft, aber kein überzeugendes eigenes Sprachmodell, nachdem die Nova-Reihe enttäuschte. Mit Ergo liegt nun ein frei herunterladbares Modell vor, das Rankings zufolge an der Spitze der US-Modelle mit offenen Gewichten steht und das Amazon als schnell und günstig bewirbt. AWS-Kunden setzen vielfach chinesische offene Modelle ein und fürchten Einschränkungen durch mögliche US-Vorgaben. Genau diese Lücke will Amazon füllen."
+  },
+  {
+   "id": "72525fb0f011",
+   "date": "2026-12-02",
+   "published": "2026-12-02T11:40+01:00",
+   "headline": "Browser-Erweiterung bewertet, wie eigenständig Jugendliche mit KI arbeiten",
+   "summary": "Die kostenlose Erweiterung Monkey Score lässt sich in ChatGPT, Gemini und Claude einbinden und misst, ob Nutzende die Antworten wirklich lesen, hinterfragen und um eigene Gedanken ergänzen. Rückmeldungen erfolgen spielerisch über Abzeichen, dazu kommen zwölf Lernvorlagen für den Umgang mit KI. Die Auswertung bleibt lokal auf dem Gerät, und für den Unterricht stehen eine fertige Stunde mit Arbeitsblatt sowie ein Elternhandout bereit.",
+   "thema": "KI & Lernen",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "ki-kompetenz",
+    "schule",
+    "tools",
+    "medienbildung"
+   ],
+   "source": "Deutscher Bildungsserver",
+   "source_id": "bildungsserver",
+   "added": "2026-12-04T12:59:23+01:00",
+   "praxis": true,
+   "quelle_titel": "Monkey Score: Browser-Erweiterung, die zeigt, wie viel Jugendliche bei der Arbeit mit KI selbst denken",
+   "url": "https://www.bildungsserver.de/onlineressource.html?onlineressourcen_id=67556&pk_campaign=no_campaign_rss&pk_source=neuigkeiten&pk_medium=rss",
+   "kontext": "Hinter Monkey Score steht die Idee, Jugendliche vom bloßen Abschreiben bei Chatbots wegzuführen; der Deutsche Bildungsserver listet das Angebot für Lehrkräfte. Die Erweiterung läuft in den gängigen Browsern, auch auf Mac und iPad, und verlangt kein Nutzerkonto. Weil keine Texte gespeichert werden und die Auswertung auf dem Gerät bleibt, entfallen typische Datenschutzbedenken im Schulalltag. Ergänzend gibt es Wissensartikel zur KI-Kompetenz."
   },
   {
    "id": "090d4d32e5a1",
@@ -103,18 +253,7 @@
    "added": "2026-12-03T21:02:17+01:00",
    "quelle_titel": "Von der Leyens KI-Berater Snabe will unmenschliche Jobs ersetzen",
    "url": "https://www.cio.de/article/4255691/von-der-leyens-ki-berater-snabe-will-unmenschliche-jobs-ersetzen.html",
-   "kontext": "Snabe ist Aufsichtsratschef von Siemens und wurde von der Kommissionspräsidentin zeitlich befristet als Berater berufen. Sein Bericht empfiehlt, dass Europa im Wettlauf mit den USA und China nicht auf alles setzt, sondern auf Felder wie Gesundheit, Transport, Fertigung, Landwirtschaft, Verteidigung und Robotik. Die Autoindustrie solle sich auf autonome Mobilitätsdienste verlagern. KI gehöre zuerst dorthin, wo Arbeitskräfte fehlen, etwa in Landwirtschaft und Güterverkehr.",
-   "also": [
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-von-der-leyens-ki-berater-will-unmenschliche-jobs-ersetzen-16350511.html",
-     "paywall": true
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/kuenstliche-intelligenz--von-der-leyens-ki-berater-will-unmenschliche-jobs-ersetzen-38633028.html"
-    }
-   ]
+   "kontext": "Snabe ist Aufsichtsratschef von Siemens und wurde von der Kommissionspräsidentin zeitlich befristet als Berater berufen. Sein Bericht empfiehlt, dass Europa im Wettlauf mit den USA und China nicht auf alles setzt, sondern auf Felder wie Gesundheit, Transport, Fertigung, Landwirtschaft, Verteidigung und Robotik. Die Autoindustrie solle sich auf autonome Mobilitätsdienste verlagern. KI gehöre zuerst dorthin, wo Arbeitskräfte fehlen, etwa in Landwirtschaft und Güterverkehr."
   },
   {
    "id": "ad4a2532d7bd",
@@ -272,6 +411,7 @@
    "added": "2026-12-03T21:00:38+01:00",
    "quelle_titel": "OpenAI öffnet KI-Agenten \"Dots\" für ChatGPT Plus und Pro in Deutschland und EU",
    "url": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/",
+   "kontext": "Vorgestellt hatte OpenAI die Dots Ende September, in Europa waren sie zunächst nur Geschäftskunden mit Premium-Abo zugänglich. Technisch laufen sie auf virtuellen Cloud-Rechnern, lesen verknüpfte Konten wie Mail, Kalender oder Slack und verteilen Aufgaben je nach Anspruch auf verschiedene Modellklassen. Neu ist weniger die Automatisierung, denn zeitgesteuerte Aufgaben gab es schon, sondern die dauerhafte Zuständigkeit für ein Ziel. Für Datenschutzfragen richtet OpenAI ein eigenes Privacy Center ein.",
    "also": [
     {
      "source": "Golem",
@@ -283,11 +423,15 @@
      "paywall": true
     },
     {
+     "source": "Handelsblatt",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMlFmOHl6aGRUMi1PaHAyMFhSYldYZVVqV1ZYU2lxU2tBb0k2SVVYMnZMN3NWVnhvMXZ6a2k2eGdmRy1UYUpybXFTNzhXa2l3bmlRbm5YRVpVRmxnZktCV2p3ZzlKbDVSVThLQXZ2dEIyNi1qcVl4dWJfNUQzb2k3bVZXeGV5enRacXpVMklaWnJ5U0d6RlptR1RoMFZSTFVPcXRLMGtyaWQ5WWo3SlQ4VWR4RkV2NVRrckkycExfNVd6ZDNM?oc=5",
+     "paywall": true
+    },
+    {
      "source": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
     }
-   ],
-   "kontext": "Vorgestellt hatte OpenAI die Dots Ende September, in Europa waren sie zunächst nur Geschäftskunden mit Premium-Abo zugänglich. Technisch laufen sie auf virtuellen Cloud-Rechnern, lesen verknüpfte Konten wie Mail, Kalender oder Slack und verteilen Aufgaben je nach Anspruch auf verschiedene Modellklassen. Neu ist weniger die Automatisierung, denn zeitgesteuerte Aufgaben gab es schon, sondern die dauerhafte Zuständigkeit für ein Ziel. Für Datenschutzfragen richtet OpenAI ein eigenes Privacy Center ein."
+   ]
   },
   {
    "id": "0308e8764067",
@@ -336,6 +480,30 @@
    "dup_of": "65cff84f6961"
   },
   {
+   "id": "3092f6f6eda5",
+   "date": "2026-12-02",
+   "published": "2026-12-02T15:30+01:00",
+   "headline": "OpenAI startet persönliche Agenten: Dots kommt nach Europa",
+   "summary": "OpenAI führt seinen persönlichen Assistenten Dots nun auch in Europa ein. Damit werden eigenständig agierende Agenten für europäische Nutzer verfügbar. Der Schritt markiert den Übergang von Chatbots zu Systemen, die Aufgaben selbst erledigen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "openai",
+    "dots",
+    "agenten",
+    "europa"
+   ],
+   "source": "Handelsblatt",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-04T12:58:28+01:00",
+   "paywall": true,
+   "quelle_titel": "OpenAI: Die persönlichen Agenten kommen - Dots wird in Europa eingeführt",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMlFmOHl6aGRUMi1PaHAyMFhSYldYZVVqV1ZYU2lxU2tBb0k2SVVYMnZMN3NWVnhvMXZ6a2k2eGdmRy1UYUpybXFTNzhXa2l3bmlRbm5YRVpVRmxnZktCV2p3ZzlKbDVSVThLQXZ2dEIyNi1qcVl4dWJfNUQzb2k3bVZXeGV5enRacXpVMklaWnJ5U0d6RlptR1RoMFZSTFVPcXRLMGtyaWQ5WWo3SlQ4VWR4RkV2NVRrckkycExfNVd6ZDNM?oc=5",
+   "dup_of": "65cff84f6961"
+  },
+  {
    "id": "5601e9efd432",
    "date": "2026-12-02",
    "published": "2026-12-02T17:00+01:00",
@@ -355,7 +523,13 @@
    "added": "2026-12-03T21:00:38+01:00",
    "quelle_titel": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "kontext": "Bisher mussten Instagram-Kreative nur realistisch wirkende Videos und Audios als KI-Erzeugnisse ausweisen, nun kommen fotorealistische Bilder hinzu. Maßstab ist laut Meta die Verwechselungsgefahr mit echten Aufnahmen; klar stilisierte Inhalte wie Zeichentrick bleiben ausgenommen. Der Konzern reagiert damit auf KI-Influencer, Nachahmerprofile und manipulierte Darstellungen, die für Nutzer immer schwerer erkennbar sind. Offen bleibt, ob Metas Erkennung zuverlässig genug greift."
+   "kontext": "Bisher mussten Instagram-Kreative nur realistisch wirkende Videos und Audios als KI-Erzeugnisse ausweisen, nun kommen fotorealistische Bilder hinzu. Maßstab ist laut Meta die Verwechselungsgefahr mit echten Aufnahmen; klar stilisierte Inhalte wie Zeichentrick bleiben ausgenommen. Der Konzern reagiert damit auf KI-Influencer, Nachahmerprofile und manipulierte Darstellungen, die für Nutzer immer schwerer erkennbar sind. Offen bleibt, ob Metas Erkennung zuverlässig genug greift.",
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/meta-schliesst-nicht-gekennzeichnete-ki-inhalte-auf-instagram-von-empfehlungen-aus/"
+    }
+   ]
   },
   {
    "id": "33f7c9fe6263",
@@ -378,7 +552,8 @@
    "kurios": "Ein frisch beschlossenes Verbot bleibt in der Praxis komplett wirkungslos.",
    "paywall": true,
    "quelle_titel": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+   "dup_of": "91f0b6b88edc"
   },
   {
    "id": "925fcd9dc6cc",
@@ -519,6 +694,10 @@
     {
      "source": "iX",
      "url": "https://www.heise.de/news/Amazon-Ergo-AWS-veroeffentlicht-KI-Modell-mit-offenen-Gewichten-fuer-Agenten-11546849.html"
+    },
+    {
+     "source": "Latent Space",
+     "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
     }
    ]
   },
@@ -567,14 +746,40 @@
    "kontext": "Echtzeit-Audio ist zum Wettbewerbsfeld geworden: Googles neues Live-Modell trifft in Sprachbenchmarks auf Angebote von OpenAI, xAI und kleineren Spezialisten, die teils noch vorn liegen. Neu sind abstufbare Denktiefen und eine Übersetzungsvariante, die schneller einsetzt und die Originalstimme nachbildet. Ausgerollt wird breit, von der Gemini-App über Translate und Meet bis zur KI-Brille. Die Audiopreise bleiben gegenüber der Vorgängergeneration unverändert.",
    "also": [
     {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/google-gemini-4-live-voice-ai-translation/"
+     "source": "Ars Technica AI",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
     },
     {
      "source": "The Verge AI",
      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/google-gemini-4-live-voice-ai-translation/"
     }
    ]
+  },
+  {
+   "id": "2f48306cefe0",
+   "date": "2026-12-02",
+   "published": "2026-12-02T20:21+01:00",
+   "headline": "Google bringt Gemini 4 Live und deutlich schnellere Live-Übersetzung",
+   "summary": "Google hat seine Sprachmodelle auf die Gemini 4 Generation umgestellt und stellt Gemini 4 Live sowie Gemini 4 Live Translate vor. Vor allem die Reaktionsgeschwindigkeit der Sprachinteraktion soll merklich zulegen. Damit rücken flüssigere Gespräche und Echtzeitübersetzung näher an den Alltagseinsatz.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "gemini",
+    "sprachmodell",
+    "übersetzung"
+   ],
+   "source": "Ars Technica AI",
+   "source_id": "ars-ai",
+   "added": "2026-12-04T12:58:28+01:00",
+   "quelle_titel": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "dup_of": "dfecba625b37"
   },
   {
    "id": "ee5ceee6e4a5",
@@ -597,6 +802,288 @@
    "quelle_titel": "The NHS Is Turning to AI to Find Heart Attack Risks That Scans Can Miss",
    "url": "https://www.theneuron.ai/news/nhs-cari-heart-ai-heart-attack-risk/",
    "kontext": "Hinter der Software CaRi-Heart steht die Oxforder Ausgründung Caristo Diagnostics, die jahrelange Universitätsforschung in ein Produkt überführt hat. Das britische Bewertungsinstitut NICE hat sie Anfang Dezember für den Einsatz im Gesundheitsdienst empfohlen. Der Nutzen liegt darin, dass auch Patienten mit unauffälligen Gefäßbildern gefährdet sein können. Weil die vorhandenen Aufnahmen neu ausgewertet werden, sind keine zusätzlichen Untersuchungen nötig."
+  },
+  {
+   "id": "e2bfff6989ac",
+   "date": "2026-12-02",
+   "published": "2026-12-02T20:31+01:00",
+   "headline": "Praxistest: Was OpenAIs Assistent Dots im Alltag wirklich leistet",
+   "summary": "Mit Dots bringt OpenAI einen persönlichen Assistenten, der Aufgaben eigenständig übernehmen soll. Im Test geht es um die Verwaltung überfüllter Postfächer und die Organisation alltäglicher Abläufe. Der Erfahrungsbericht zeigt, wo das System hilft und wo es im praktischen Einsatz noch hakt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "dots",
+    "ki-assistent",
+    "produktivität"
+   ],
+   "source": "ZEIT Digital",
+   "source_id": "zeit-digital",
+   "added": "2026-12-04T12:58:28+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "OpenAI Dots: Diese KI will Ihnen Aufgaben abnehmen, jetzt wirklich",
+   "url": "https://www.zeit.de/digital/mobil/2026-12/openai-dots-ki-agent-alltag-aufgaben"
+  },
+  {
+   "id": "deac1f5f54df",
+   "date": "2026-12-02",
+   "published": "2026-12-02T20:38+01:00",
+   "headline": "Neuer Benchmark: KI-Modelle scheitern noch an der eigenen Verbesserung",
+   "summary": "Ein neu vorgestellter Benchmark prüft, wie gut aktuelle Spitzenmodelle sich selbst weiterentwickeln können. Das Ergebnis fällt ernüchternd aus und legt unerwartete Schwächen der Systeme offen. Für die Debatte über selbstverstärkende KI-Entwicklung ist das ein wichtiger Realitätscheck.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "benchmark",
+    "selbstverbesserung",
+    "modellgrenzen",
+    "evaluation"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-04T12:58:28+01:00",
+   "paywall": true,
+   "quelle_titel": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/"
+  },
+  {
+   "id": "f2921a416040",
+   "date": "2026-12-02",
+   "published": "2026-12-02T21:00+01:00",
+   "headline": "OpenAI-Analyse: Unternehmen setzen Reasoning-Modelle in immer mehr Rollen ein",
+   "summary": "Die Wirtschaftsforschung von OpenAI hat untersucht, wie stark die geschäftliche Nutzung leistungsfähiger Reasoning-Modelle zunimmt. Die Auswertung zeigt deutliche Unterschiede je nach Berufsrolle und je nach benötigter Fähigkeit. Daraus lassen sich Hinweise ableiten, in welchen Tätigkeitsfeldern der Qualifizierungsbedarf am schnellsten wächst.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "openai",
+    "reasoning",
+    "arbeitsmarkt",
+    "studie"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-04T12:58:28+01:00",
+   "quelle_titel": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "kontext": "Die Untersuchung stammt von OpenAIs Wirtschaftsforschung und beobachtet Geschäftsnutzer rund um drei Modellgenerationen dieses Jahres. Anfragen an die stärksten Reasoning-Modelle wachsen demnach klar schneller als die Nutzung insgesamt. Technische Bereiche wie Entwicklung und IT greifen häufiger darauf zu als Verwaltung oder Vertrieb. Und dort, wo die Fähigkeiten im Benchmark GDPval am stärksten zulegten, stieg auch die Nutzung am schnellsten. Nachfrage folgt also sichtbar dem Leistungssprung."
+  },
+  {
+   "id": "6d88e1a304dd",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:00+01:00",
+   "headline": "Kurzüberblick: Amazon Ergo, Nemotron 4 und Stand des Post-Trainings",
+   "summary": "Eine Branchenübersicht bündelt die aktuellen Themen rund um Amazons Modell Ergo, Nvidias Nemotron 4 und den derzeitigen Entwicklungsstand beim Post-Training von Modellen. Der Rückblick gibt einen schnellen Einstieg in die wichtigsten Neuerungen der Woche.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "amazon ergo",
+    "nemotron",
+    "post-training",
+    "überblick"
+   ],
+   "source": "TLDR AI",
+   "source_id": "tldr-ai",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+   "url": "https://tldr.tech/ai/2026-12-02"
+  },
+  {
+   "id": "5c2ffaef248a",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:00+01:00",
+   "headline": "Anthropic unterstützt gemeinsamen Vorstoß zur Post-Quanten-Kryptografie",
+   "summary": "Anthropic hat eine gemeinsame Erklärung zum Umstieg auf quantensichere Verschlüsselungsverfahren mitgetragen. Hintergrund ist die Sorge, dass heutige Verfahren künftigen Quantenrechnern nicht standhalten und Systeme deshalb frühzeitig umgestellt werden müssen. Für Betreiber sensibler Infrastruktur erhöht das den Druck, Migrationspläne vorzubereiten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "kryptografie",
+    "quantencomputer",
+    "it-sicherheit"
+   ],
+   "source": "Anthropic",
+   "source_id": "anthropic",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
+   "id": "f9f78bf75028",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:00+01:00",
+   "headline": "Momentic lässt KI-Agenten Softwaretests selbst mitwachsen",
+   "summary": "Momentic baut auf GPT-6.2 Sol und GPT-6 Luna Agenten, die Arbeitsabläufe testen, Anwendungen auf Fehler abklopfen und Ursachen von Fehlschlägen eingrenzen. Die Tests sollen sich automatisch anpassen, wenn sich ein Produkt verändert. Entwicklungsteams gewinnen so Zeit, die sonst in die Pflege von Testfällen fließt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "agenten",
+    "softwaretests",
+    "gpt-6",
+    "qualitätssicherung"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic"
+  },
+  {
+   "id": "d477ee79a8a9",
+   "date": "2026-12-02",
+   "published": "2026-12-02T01:00+01:00",
+   "headline": "Neuer Sprachcode-Benchmark erweitert Hugging Faces ASR-Rangliste",
+   "summary": "Der Voice Code Bench ist Teil des offenen Rankings für automatische Spracherkennung bei Hugging Face geworden. Damit lässt sich die Leistung von Erkennungsmodellen auf einem weiteren Aufgabenfeld vergleichen.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "hugging face",
+    "spracherkennung",
+    "benchmark",
+    "open source"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-04T13:00:22+01:00",
+   "quelle_titel": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench"
+  },
+  {
+   "id": "57d28b3af5a4",
+   "date": "2026-12-02",
+   "published": "2026-12-02T05:00+01:00",
+   "headline": "Microsofts Alarmstufe Rot zeigt, wie fragil Cloud-Abhängigkeit ist",
+   "summary": "Am 12. November 2026 fielen Exchange Online, Outlook, Teams und Copilot fast einen ganzen Tag weltweit aus, intern rief Microsoft daraufhin Code Red aus. Ursache war nach bisherigem Stand kein KI-System, sondern ein seit Juli unentdeckter Fehler in den Netzwerk-Gateways, den die Labortests mit abweichendem Datenverkehr nicht aufgedeckt hatten. Der Fall wirft Fragen zur Resilienz zentraler Cloud-Infrastruktur auf.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "microsoft",
+    "ausfall",
+    "cloud",
+    "resilienz"
+   ],
+   "source": "Computerwoche",
+   "source_id": "computerwoche",
+   "added": "2026-12-04T12:59:23+01:00",
+   "quelle_titel": "Was Microsofts Code Red über die Verwundbarkeit unserer IT verrät",
+   "url": "https://www.computerwoche.de/article/4254010/was-microsofts-code-red-uber-die-verwundbarkeit-unserer-it-verrat.html"
+  },
+  {
+   "id": "05b9cace5b57",
+   "date": "2026-12-02",
+   "published": "2026-12-02T05:00+01:00",
+   "headline": "Detection Engineering: eigene Erkennungsregeln als Standard im Security-Betrieb",
+   "summary": "Was früher nur Großkonzerne beschäftigte, gilt inzwischen branchenübergreifend als Pflichtdisziplin: der systematische Aufbau eigener Erkennungslogiken für Angriffe. Der Beitrag erklärt die Abgrenzung zur klassischen Threat Detection, nennt Treiber der Verbreitung und die nötigen organisatorischen Voraussetzungen. Außerdem wird beleuchtet, wo KI und Automatisierung dabei sinnvoll unterstützen können.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "security",
+    "detection engineering",
+    "automatisierung",
+    "soc"
+   ],
+   "source": "Computerwoche",
+   "source_id": "computerwoche",
+   "added": "2026-12-04T12:59:23+01:00",
+   "praxis": true,
+   "quelle_titel": "Detection Engineering erklärt",
+   "url": "https://www.computerwoche.de/article/4193741/detection-engineering-erklart.html"
+  },
+  {
+   "id": "380e0e7585a0",
+   "date": "2026-12-02",
+   "published": "2026-12-02T09:10+01:00",
+   "headline": "Datenarbeiter hinter KI-Systemen bauen globales Netzwerk auf",
+   "summary": "Die Initiative Data Workers United will Beschäftigte vernetzen, die Trainingsdaten aufbereiten und Inhalte moderieren, und sie bei Arbeitskämpfen unterstützen. Diese Arbeitskräfte gelten weiterhin als schlecht bezahlt und öffentlich kaum sichtbar. In mehreren Ländern organisieren sie sich bereits, nun soll die Bündelung über Ländergrenzen hinweg erfolgen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "datenarbeit",
+    "arbeitsbedingungen",
+    "gewerkschaft",
+    "lieferkette"
+   ],
+   "source": "netzpolitik.org",
+   "source_id": "netzpolitik",
+   "added": "2026-12-04T12:59:23+01:00",
+   "quelle_titel": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
+   "url": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/"
+  },
+  {
+   "id": "2153157ea672",
+   "date": "2026-12-02",
+   "published": "2026-12-02T10:33+01:00",
+   "headline": "Gerücht um geknackte Verschlüsselung offenbart die große KI-Nervosität",
+   "summary": "Ende November behauptete ein Beitrag auf X, ein führendes KI-Labor habe den Verschlüsselungsstandard RSA-2048 gebrochen, woraufhin Warnungen vor einem Kollaps von Online-Banking und Datensicherheit die Runde machten. Nach prominenter Zustimmung ohne Quellenangabe musste sich sogar das BSI äußern. Der Kommentar plädiert dafür, solcher KI-getriebenen Panik regulatorisch etwas entgegenzusetzen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "verschlüsselung",
+    "desinformation",
+    "bsi",
+    "regulierung"
+   ],
+   "source": "Computerwoche",
+   "source_id": "computerwoche",
+   "added": "2026-12-04T12:59:23+01:00",
+   "kurios": "Ein unbelegter Tweet über gebrochenes RSA 2048 löste globale Sicherheitspanik aus.",
+   "quelle_titel": "Die allgemeine KI-Verunsicherung, und was dagegen hilft",
+   "url": "https://www.computerwoche.de/article/4255592/die-allgemeine-ki-verunsicherung-und-was-dagegen-hilft.html"
+  },
+  {
+   "id": "6a2404f9cc8c",
+   "date": "2026-12-02",
+   "published": "2026-12-02T10:56+01:00",
+   "headline": "Diversity-Strategien lassen den KI-Wandel bislang außen vor",
+   "summary": "Nur wenige Unternehmen denken Vielfalt, Gleichstellung und Inklusion mit, wenn sie KI einführen. Expertin Patrizia Fazli empfiehlt ein eigenes Governance-Board, gezielte Sensibilisierung der Belegschaft und verbindliche gesetzliche Vorgaben. Entscheidend sei eine enge Zusammenarbeit zwischen DEI-Verantwortlichen und der Technikabteilung.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "dei",
+    "governance",
+    "personal",
+    "ethik"
+   ],
+   "source": "Personalwirtschaft",
+   "source_id": "personalwirtschaft",
+   "added": "2026-12-04T12:59:23+01:00",
+   "quelle_titel": "DEI: Bisherige Strategien blenden KI meist aus",
+   "url": "https://www.personalwirtschaft.de/news/hr-organisation/dei-bisherige-strategien-blenden-ki-meist-aus-212030/"
+  },
+  {
+   "id": "1c2bacc00998",
+   "date": "2026-12-02",
+   "published": "2026-12-02T11:00+01:00",
+   "headline": "Umfrage: KI-Bewerbungen sind verbreitet, bringen aber kaum Erfolg",
+   "summary": "Eine Erhebung von Appinio für Indeed zeigt, dass rund 79 Prozent der Befragten KI für Bewerbungen einsetzen. Besonders massenhaft erstellte Serienbewerbungen führen demnach selten zum Ziel. Die Ergebnisse unterstreichen, wie stark sich Recruiting verändert, und sprechen für klare betriebliche Regeln zum KI-Einsatz.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "bewerbung",
+    "recruiting",
+    "umfrage",
+    "arbeitsmarkt"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2026-12-04T12:59:23+01:00",
+   "quelle_titel": "79 Prozent nutzen KI für Bewerbungen, mit wenig Erfolg",
+   "url": "https://www.basicthinking.de/blog/2026/12/02/79-prozent-nutzen-ki-fuer-bewerbungen-mit-wenig-erfolg/"
   },
   {
    "id": "cd00dbfc6a8c",
@@ -884,6 +1371,27 @@
    "added": "2026-12-03T20:12:10+01:00",
    "quelle_titel": "ServiceNow-Aktie: Konzern baut KI-Governance mit AWS aus",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXVmT2NGeXFIUC1BaS0yUmtneXI2MFFXOW9heHBSRFpYTGlHZVo2eVd2dlZxVDdEcnVtdkZsXzJKcGg3YnBJanRFQUloM3lwSlJUUEJNNFdrLUhoNDVxVzVPRGU2NGhhYjRIN0xNbzYzRk53Z3l6UkUyOG1hX2NGenpQUVBtdkdRZmptSEhrc1c2aFFmUTMwUVJCS3hmbjhxUlNEN1JxWG4xZzFGTDlXeThMNUlrLU9sMWc?oc=5"
+  },
+  {
+   "id": "e2e4c1f1e634",
+   "date": "2026-12-02",
+   "published": "2026-12-02T19:00+01:00",
+   "headline": "Meta nutzt KI für neue Angriffe auf die Verschlüsselung AEGIS-128L",
+   "summary": "Meta hat mit KI-Unterstützung die Sicherheitsreserven der verbreiteten Verschlüsselung AEGIS-128L vermessen. Die Angriffe dringen tiefer in die Chiffre vor als bisher veröffentlichte Arbeiten und benötigen dafür nur einen Bruchteil der Daten. Das zeigt, wie KI die Kryptanalyse als Forschungswerkzeug verändert.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "meta",
+    "kryptografie",
+    "kryptanalyse",
+    "sicherheitsforschung"
+   ],
+   "source": "Meta (Engineering, ML)",
+   "source_id": "meta-ai",
+   "added": "2026-12-04T12:58:28+01:00",
+   "quelle_titel": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
   },
   {
    "id": "ab70fd87896b",
