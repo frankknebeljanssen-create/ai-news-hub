@@ -8,6 +8,7 @@ Aufruf:  pipeline.py [--force] [--no-git] [--only ID] [--limit N]
 from __future__ import annotations
 
 import argparse
+import contextlib
 import fcntl
 import hashlib
 import html
@@ -19,6 +20,7 @@ import re
 import signal
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -69,23 +71,60 @@ def now() -> datetime:
 
 
 RECENT_DAYS = 10
+DATA_LOCK = ROOT / ".data.lock"   # gemeinsame Sperre fuer Datendateien und git (Pipeline, Newsletter, Wartung)
+RUN_LOCK = ROOT / ".lock"         # nur ein Pipeline-Lauf gleichzeitig
 
 
-def _write_plain(path: Path, obj, indent=1) -> None:
+class DatenFehler(RuntimeError):
+    """Datendatei ist beschaedigt: der Lauf bricht ab, statt einen unvollstaendigen Bestand zu schreiben."""
+
+
+def atomic_write_text(path: Path, text: str) -> bool:
+    """Schreibt atomar (temporaere Datei im selben Ordner, dann Ersetzen). Unveraenderter Inhalt wird nicht neu geschrieben.
+
+    Liefert True, wenn die Datei geaendert wurde."""
+    path = Path(path)
+    data = text.encode("utf-8")
+    try:
+        if path.read_bytes() == data:
+            return False
+    except FileNotFoundError:
+        pass
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
-    tmp.replace(path)
+    fd, tmp = tempfile.mkstemp(prefix="." + path.name + ".", suffix=".tmp", dir=str(path.parent))
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+            f.flush()
+            os.fsync(f.fileno())
+        os.chmod(tmp, 0o644)
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
+        raise
+    return True
 
 
-def write_json(path: Path, obj) -> None:
-    _write_plain(path, obj)
-    if Path(path) == INDEX and isinstance(obj, dict) and obj.get("items"):
-        write_app_indexes(obj)
+def _write_plain(path: Path, obj, indent=1) -> bool:
+    return atomic_write_text(path, json.dumps(obj, ensure_ascii=False, indent=indent) + "\n")
+
+
+def write_json(path: Path, obj) -> bool:
+    return _write_plain(path, obj)
+
+
+def save_index(index: dict) -> None:
+    """Gesamtbestand (nur lokal) und die daraus abgeleiteten Dateien fuer die App schreiben."""
+    write_json(INDEX, index)
+    if index.get("items"):
+        write_app_indexes(index)
 
 
 def write_app_indexes(index: dict) -> None:
-    """Fuer die App: recent.json (letzte 14 Tage, schnell) und archive.json (aelter, wird bei Bedarf geladen). index.json bleibt die Gesamtdatei."""
+    """Fuer die App: recent.json (letzte Tage, schnell) und archive.json (aelter, wird bei Bedarf geladen)."""
     items = index["items"]
     last = max(x["date"] for x in items)
     cut = (datetime.fromisoformat(last) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
@@ -102,10 +141,47 @@ def write_app_indexes(index: dict) -> None:
 
 
 def read_json(path: Path, default):
+    """Fehlt die Datei, gilt der Vorgabewert. Ist sie beschaedigt, bricht der Lauf ab (nie einen Bestand ohne Archiv schreiben)."""
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except FileNotFoundError:
         return default
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+        log.error("Datei beschaedigt, Lauf abgebrochen: %s (%s)", path, exc)
+        raise DatenFehler(f"{path} ist beschaedigt: {exc}") from exc
+
+
+def day_path(d: str) -> Path:
+    """Pfad der Tagesdatei zu einem Datum JJJJ-MM-TT."""
+    return day_path(d)
+
+
+@contextlib.contextmanager
+def data_lock(timeout: int = 1800, label: str = ""):
+    """Gemeinsame Sperre (fcntl.flock) fuer Lesen, Aendern, Schreiben und Veroeffentlichen der Daten.
+
+    Wartet hoechstens timeout Sekunden, danach TimeoutError."""
+    f = open(DATA_LOCK, "a")
+    t0 = time.monotonic()
+    waited = False
+    try:
+        while True:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if not waited:
+                    log.info("Warte auf Datensperre%s", f" ({label})" if label else "")
+                    waited = True
+                if time.monotonic() - t0 > timeout:
+                    raise TimeoutError(f"Datensperre nach {timeout} s nicht frei")
+                time.sleep(2)
+        yield
+    finally:
+        try:
+            fcntl.flock(f, fcntl.LOCK_UN)
+        finally:
+            f.close()
 
 
 class _Redirect308(urllib.request.HTTPRedirectHandler):
@@ -438,12 +514,12 @@ def backfill(flag: str) -> int:
             else:
                 x.pop(flag, None)
         log.info("Backfill %s %d/%d, %d markiert", flag, min(i + 40, len(items)), len(items), len(marks))
-    write_json(INDEX, index)
+    save_index(index)
     by_day: dict[str, list[dict]] = {}
     for x in items:
         by_day.setdefault(x["date"], []).append(x)
     for d, lst in by_day.items():
-        path = DATA / d[:4] / d[5:7] / f"{d}.json"
+        path = day_path(d)
         day = read_json(path, None)
         if day:
             day["items"] = sorted(lst, key=lambda x: (-x["relevanz"], x["published"]))
@@ -560,7 +636,7 @@ def backfill_paywall() -> int:
             a.pop("paywall", None)
             if flag_by_url.get(a["url"]) or is_paywall(a["source"]) or PAYWALL_MARKER.search(a["url"]):
                 a["paywall"] = True
-    write_json(INDEX, index)
+    save_index(index)
     sync_day_files(index["items"])
     log.info("Bezahlschranke markiert: %d Meldungen", sum(1 for x in index["items"] if x.get("paywall")))
     return 0
@@ -570,7 +646,7 @@ def backfill_kontext() -> int:
     """Einmalig: Hintergrundtexte fuer aktuelle Meldungen aus freien Quellen erzeugen."""
     index = read_json(INDEX, {"items": []})
     make_kontext(kontext_candidates(index["items"]), limit=80)
-    write_json(INDEX, index)
+    save_index(index)
     sync_day_files(index["items"])
     return 0
 
@@ -633,7 +709,7 @@ def sync_day_files(items: list[dict], only: set | None = None) -> None:
     for d, lst in by_day.items():
         if only is not None and d not in only:
             continue
-        path = DATA / d[:4] / d[5:7] / f"{d}.json"
+        path = day_path(d)
         day = read_json(path, None)
         if day:
             day["items"] = sorted(lst, key=lambda x: (-x["relevanz"], x["published"]))
@@ -650,7 +726,7 @@ def backfill_cluster() -> int:
     if n < 0:
         log.error("Zusammenfuehren: keine brauchbare Antwort, Daten unveraendert")
         return 1
-    write_json(INDEX, index)
+    save_index(index)
     sync_day_files(index["items"])
     log.info("Zusammenfuehren fertig: %d Gruppen, %d Nebenmeldungen", n, sum(1 for x in index["items"] if x.get("dup_of")))
     return 0
@@ -727,7 +803,7 @@ def backfill_werbung() -> int:
             if not x["also"]:
                 x.pop("also")
     index["items"], index["count"] = keep, len(keep)
-    write_json(INDEX, index)
+    save_index(index)
     write_json(STATE, state)
     for path in _day_files():
         day = read_json(path, None)
@@ -759,7 +835,7 @@ def backfill_aiti() -> int:
         if x["id"] in moved:
             log.info("Nach KI & Lernen: [%s] %s", x["thema"], x["headline"][:90])
             x["thema"] = "KI & Lernen"
-    write_json(INDEX, index)
+    save_index(index)
     sync_day_files(items)
     log.info("KI & Lernen: %d umbenannt, %d verschoben, gesamt %d", renamed, len(moved), sum(1 for x in items if x["thema"] == "KI & Lernen"))
     return 0
@@ -781,7 +857,7 @@ def backfill_aititag() -> int:
             n += 1
             if x["thema"] != "KI & Lernen":
                 log.info("AITI-Tag: [%s] %s", x["thema"], x["headline"][:90])
-    write_json(INDEX, index)
+    save_index(index)
     sync_day_files(items)
     log.info("AITI-Tag gesetzt: %d Meldungen", n)
     return 0
@@ -945,15 +1021,15 @@ def run(args) -> int:
             overview = make_overview(d, [x for x in day_items if not x.get("dup_of")])
         except Exception as exc:
             log.error("Ueberblick %s fehlgeschlagen: %s", d, exc)
-            old = read_json(DATA / d[:4] / d[5:7] / f"{d}.json", {})
+            old = read_json(day_path(d), {})
             overview = old.get("overview", [])
-        write_json(DATA / d[:4] / d[5:7] / f"{d}.json",
+        write_json(day_path(d),
                    {"date": d, "generated_at": now().isoformat(timespec="seconds"), "overview": overview, "items": day_items})
         log.info("Geschrieben: %s (%d Artikel, %d Top-Stories)", d, len(day_items), len(overview))
 
     items_idx.sort(key=lambda x: x["published"], reverse=True)
     index = {"updated": now().isoformat(timespec="seconds"), "count": len(items_idx), "items": items_idx}
-    write_json(INDEX, index)
+    save_index(index)
 
     state["sources"] = status
     state["skipped"] = {k: v for k, v in state["skipped"].items() if v >= (now() - timedelta(days=30)).strftime("%Y-%m-%d")}
