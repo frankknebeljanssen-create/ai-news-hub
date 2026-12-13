@@ -817,7 +817,7 @@ async function viewDay(dateArg, q) {
         h('a', { class: 'brief-btn', href: '#/briefing' + (pos === 0 ? '' : '?d=' + date) },
           h('span', null, h('strong', null, 'Kurzbriefing'), h('small', null, 'Der Tag in Kürze'))),
         h('a', { class: 'brief-btn week', href: '#/woche' + (pos === 0 ? '' : '?w=' + wk.key) },
-          h('span', null, h('strong', null, 'Wochenbriefing'), h('small', null, `Die Woche in Kürze, KW ${wk.week}${wk.end < todayStr() ? ' komplett' : ' läuft'}`))))),
+          h('span', null, h('strong', null, 'Wochenbriefing'), h('small', null, 'Die Woche in Kürze'))))),
     aitiN ? h('a', { class: 'brief-btn aiti', href: '#/aiti' },
       h('span', null, h('strong', null, 'Für AITI'), h('small', null, 'Weiterbildung, KI-Kompetenz, Bildungsmarkt')),
       h('span', { class: 'aiti-n' }, h('span', { 'aria-hidden': 'true' }, aitiN), srOnly(`, ${aitiN} Meldungen`))) : null,
