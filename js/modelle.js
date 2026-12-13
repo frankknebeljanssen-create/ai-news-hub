@@ -31,6 +31,9 @@ const METRIKEN = [
   { k: 'speed', t: 'Geschwindigkeit', u: 'Token je Sekunde', get: (m) => mu(m).tokens_pro_sekunde, fmt: fmtNum, grp: 'Tempo' },
 ];
 const metr = (k) => METRIKEN.find((x) => x.k === k);
+// Englische Fachbegriffe (Benchmarks) fuer Bildschirmleser als Englisch auszeichnen
+const EN_METRIK = new Set(['gpqa', 'swe', 'mmlu', 'aime', 'ai_index']);
+const metName = (me, text = me.t) => (EN_METRIK.has(me.k) ? h('span', { lang: 'en' }, text) : text);
 
 /* ----- kleine SVG-Helfer ----- */
 const SVGNS = 'http://www.w3.org/2000/svg';
@@ -135,7 +138,7 @@ function fact(label, value) {
 function steckbrief(m) {
   const on = MDL.cmp.includes(m.id);
   const bench = BENCH_ZEILEN.map((k) => [metr(k), metr(k).get(m)]).filter(([, v]) => v != null);
-  const cmpBtn = h('button', { class: 'btn small', type: 'button', 'aria-pressed': String(on), onclick: () => { toggleCmp(m.id); redoModelle(); } }, on ? '✓ Im Vergleich' : '+ Vergleichen');
+  const cmpBtn = h('button', { class: 'btn small', type: 'button', 'aria-pressed': String(on), 'aria-label': `${m.name} vergleichen`, 'data-key': 'cmpbtn:' + m.id, onclick: () => { toggleCmp(m.id); redoModelle(); } }, h('span', { 'aria-hidden': 'true' }, on ? '✓ Im Vergleich' : '+ Vergleichen'));
   return h('article', { class: 'mdl-card', style: `--c:${mFarbe(m)}` },
     h('header', null,
       h('div', null, h('h3', null, m.name), h('p', { class: 'mdl-sub' }, `${m.anbieter} · ${m.release ? m.release.split('-').reverse().join('/') : ''}`)),
@@ -151,14 +154,14 @@ function steckbrief(m) {
       fact('Eingaben', (m.modalitaeten || []).join(', ') || '–')),
     bench.length ? h('div', { class: 'mdl-mini' }, h('h4', null, 'Leistung'), bench.map(([me, v]) => {
       const pct = me.u === '%' ? v : null;
-      return h('div', { class: 'mini-row' }, h('span', null, me.t.replace(' (Artificial Analysis)', '').replace(' (LMArena)', '')),
+      return h('div', { class: 'mini-row' }, h('span', null, metName(me, me.t.replace(' (Artificial Analysis)', '').replace(' (LMArena)', ''))),
         pct != null ? h('span', { class: 'mini-track' }, h('i', { style: `width:${Math.min(100, pct)}%` })) : h('span', { class: 'mini-track none' }), h('b', null, me.fmt(v)));
     }), m.benchmark_quelle ? h('p', { class: 'mdl-note' }, `Quelle der Werte: ${m.benchmark_quelle}`) : null) : null,
     m.staerken && m.staerken.length ? h('div', { class: 'tags' }, m.staerken.map((t) => h('span', null, t))) : null,
     m.hinweis ? h('p', { class: 'mdl-hint' }, m.hinweis) : null,
     h('div', { class: 'row-meta' },
       cmpBtn,
-      (m.quellen || []).slice(0, 2).map((u, i) => h('a', { class: 'b-src', href: safeUrl(u), target: '_blank', rel: 'noopener noreferrer' }, `Quelle ${i + 1} ↗`))));
+      (m.quellen || []).slice(0, 2).map((u, i) => extLink(u, { class: 'b-src' }, `Quelle ${i + 1} ↗`))));
 }
 
 function toggleCmp(id) {
@@ -170,12 +173,12 @@ function toggleCmp(id) {
 function vergleich(models) {
   const sel = MDL.cmp.map((id) => models.find((m) => m.id === id)).filter(Boolean);
   const picker = h('div', { class: 'chips wrap', role: 'group', 'aria-label': 'Modelle auswählen' },
-    models.map((m) => h('button', { class: 'chip', type: 'button', style: `--c:${mFarbe(m)}`, 'aria-pressed': String(MDL.cmp.includes(m.id)), onclick: () => { toggleCmp(m.id); redoModelle(); } }, m.name)));
+    models.map((m) => h('button', { class: 'chip', type: 'button', style: `--c:${mFarbe(m)}`, 'aria-pressed': String(MDL.cmp.includes(m.id)), 'data-key': 'cmp:' + m.id, onclick: () => { toggleCmp(m.id); redoModelle(); } }, m.name)));
   if (sel.length < 2) return [h('p', { class: 'set-text' }, 'Wähle mindestens zwei Modelle (bis zu vier) zum Vergleichen aus.'), picker];
   const rows = [], gaps = [];
   let lastGrp = '';
-  const mkRow = (me, vals, best) => h('tr', null, h('th', { scope: 'row' }, h('span', null, me.t), h('small', null, me.u)),
-    vals.map((v) => h('td', { class: v != null && v === best ? 'best' : (v == null ? 'na' : null) }, v == null ? '–' : me.fmt(v))));
+  const mkRow = (me, vals, best) => h('tr', null, h('th', { scope: 'row' }, h('span', null, metName(me)), h('small', null, me.u)),
+    vals.map((v) => h('td', { class: v != null && v === best ? 'best' : (v == null ? 'na' : null) }, v == null ? h('span', { 'aria-label': 'nicht belegt' }, '–') : me.fmt(v), v != null && v === best ? srOnly(' (bester Wert)') : null)));
   METRIKEN.forEach((me) => {
     const vals = sel.map((m) => me.get(m));
     const nums = vals.filter((v) => v != null);
@@ -221,23 +224,30 @@ function diagramme(models) {
       donutChart(models, MDL.donut))];
 }
 
-let redoModelle = () => {};
+/* Neu zeichnen ohne Router: Fokus bleibt auf dem gleichwertigen Bedienelement, die Scrollposition bleibt */
+async function redoModelle() {
+  const key = activeKey(), y = window.scrollY;
+  await viewModelle();
+  window.scrollTo(0, y);
+  refocus(key);
+}
 
 async function viewModelle() {
+  const tok = route.seq;
   if (!MDL.data) MDL.data = await getJSON('content/modelle.json');
+  if (isStale(tok)) return;
   const all = MDL.data.modelle || [];
   const anbieter = [...new Set(all.map((m) => m.anbieter))];
   const models = all.filter((m) => !MDL.filter || m.anbieter === MDL.filter);
-  redoModelle = () => { viewModelle(); };
   render(
     h('h1', null, 'Modelle'),
     h('p', { class: 'sub' }, `Stand ${MDL.data.stand ? MDL.data.stand.split('-').reverse().join('.') : ''}`),
-    chipRow([['steck', 'Steckbriefe'], ['vergleich', 'Vergleich'], ['charts', 'Diagramme']], MDL.tab, (v) => { MDL.tab = v; viewModelle(); }, 'Ansicht'),
-    h('div', { class: 'mdl-filter' }, selectField('Anbieter', [['', `Alle Anbieter (${all.length})`], ...anbieter.map((a) => [a, `${a} (${all.filter((m) => m.anbieter === a).length})`])], MDL.filter, (v) => { MDL.filter = v; viewModelle(); })),
+    chipRow([['steck', 'Steckbriefe'], ['vergleich', 'Vergleich'], ['charts', 'Diagramme']], MDL.tab, (v) => { MDL.tab = v; redoModelle(); }, 'Ansicht'),
+    h('div', { class: 'mdl-filter' }, selectField('Anbieter', [['', `Alle Anbieter (${all.length})`], ...anbieter.map((a) => [a, `${a} (${all.filter((m) => m.anbieter === a).length})`])], MDL.filter, (v) => { MDL.filter = v; redoModelle(); })),
     MDL.tab === 'steck' ? h('div', { class: 'mdl-grid' }, models.map(steckbrief)) : null,
     ...(MDL.tab === 'vergleich' ? vergleich(models) : []),
     ...(MDL.tab === 'charts' ? diagramme(models) : []),
     h('section', { class: 'set-card mdl-disclaimer' }, h('h2', null, 'Hinweise zu den Zahlen'),
       h('p', { class: 'set-text' }, 'Preise und Kontextfenster stammen von den Anbieterseiten und ändern sich häufig. Benchmarkwerte sind teils Herstellerangaben und nur bedingt vergleichbar, unabhängige Werte sind als solche gekennzeichnet. Fehlende Angaben sind nicht belegt. Bitte vor Entscheidungen die Originalquellen prüfen.'),
-      MDL.data.quellen && MDL.data.quellen.length ? h('p', { class: 'set-text' }, 'Unabhängige Quellen: ', ...MDL.data.quellen.flatMap((q, i) => [i ? ' · ' : '', h('a', { href: safeUrl(q.url), target: '_blank', rel: 'noopener noreferrer' }, q.name)])) : null));
+      MDL.data.quellen && MDL.data.quellen.length ? h('p', { class: 'set-text' }, 'Unabhängige Quellen: ', ...MDL.data.quellen.flatMap((q, i) => [i ? ' · ' : '', extLink(q.url, null, q.name)])) : null));
 }

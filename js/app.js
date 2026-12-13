@@ -15,7 +15,7 @@ const THEMA_SHORT = {
 };
 const THEMA_VAR = Object.fromEntries(THEMEN.map(([n, k]) => [n, `var(--t-${k})`]));
 const REGIONEN = [['', 'Alle'], ['intl', 'International'], ['de', 'Deutschland']];
-const PAGE = 30;
+const PAGE = 30; // Karten je Seite in Archiv-Gruppen
 
 const $app = document.getElementById('app');
 
@@ -44,8 +44,13 @@ function relTime(ms) {
   const d = Math.round(hrs / 24);
   return `vor ${d} ${d === 1 ? 'Tag' : 'Tagen'}`;
 }
-const render = (...nodes) => $app.replaceChildren(...nodes.filter((n) => n != null && n !== false));
-const store = { index: null, days: {}, fuse: null };
+const render = (...nodes) => $app.replaceChildren(...nodes.flat().filter((n) => n != null && n !== false));
+const store = { index: null, days: {}, fuse: null, shards: new Map(), gen: 0 };
+// Jede Navigation bekommt eine Nummer; eine langsame, inzwischen ueberholte Ansicht rendert nicht mehr
+const isStale = (tok) => tok !== route.seq;
+const motionOk = () => matchMedia('(prefers-reduced-motion: no-preference)').matches;
+const scrollToEl = (el, block = 'start') => { if (el) el.scrollIntoView({ behavior: motionOk() ? 'smooth' : 'auto', block }); };
+const idle = (fn, timeout = 3000) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout }) : setTimeout(fn, 200));
 
 /* ---------- Helfer ---------- */
 
@@ -107,7 +112,22 @@ function standText(iso) {
   return { text: `aktualisiert ${when} ${fmtTime(d)}`, old: day !== t };
 }
 
-const safeUrl = (u) => { try { const p = new URL(u); return /^https?:$/.test(p.protocol) ? p.href : '#'; } catch { return '#'; } };
+// Nur http(s)-Adressen werden verlinkt; alles andere ergibt null und damit keinen Link
+const safeUrl = (u) => { try { const p = new URL(u); return /^https?:$/.test(p.protocol) ? p.href : null; } catch { return null; } };
+// Externer Link in neuem Tab; ohne gueltige Adresse nur Text (kein toter Link mit target=_blank)
+function extLink(url, attrs, ...kids) {
+  const href = safeUrl(url);
+  return href ? h('a', { ...attrs, href, target: '_blank', rel: 'noopener noreferrer' }, ...kids) : h('span', { class: attrs && attrs.class }, ...kids);
+}
+const srOnly = (t) => h('span', { class: 'sr-only' }, t);
+const LOCK = '🔒';
+// Schloss fuer Bezahlquellen: mit verstecktem Klartext, ausserhalb von Links als kleiner Info-Link
+function lockMark(asLink) {
+  return asLink
+    ? h('a', { class: 'pw-info', href: '#/einstellungen?info=quellen', title: 'Bezahlschranke: Was heißt das?' }, h('span', { 'aria-hidden': 'true' }, LOCK), srOnly('(Bezahlschranke, Infos)'))
+    : h('span', { class: 'pw' }, h('span', { 'aria-hidden': 'true' }, LOCK), srOnly('(Bezahlschranke)'));
+}
+const paySrc = (it, asLink) => (it.paywall ? [lockMark(asLink), ' ', it.source] : [it.source]);
 
 function parseHash() {
   const raw = location.hash.replace(/^#/, '') || '/';
@@ -123,49 +143,108 @@ function go(path, q, replace) {
   else location.hash = target;
 }
 
-async function getJSON(url) {
-  const r = await fetch(url, { cache: 'no-cache' });
+async function getJSON(url, fresh) {
+  // fresh: am Zwischenspeicher vorbei; der Marker ?fresh= laesst auch den Service Worker direkt ans Netz
+  const r = await fetch(fresh ? `${url}?fresh=${Date.now()}` : url, { cache: fresh ? 'no-store' : 'no-cache' });
   if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
   return r.json();
 }
+const dayFile = (d) => `data/${d.slice(0, 4)}/${d.slice(5, 7)}/${d}.json`;
 
-/* Der Bestand ist zweigeteilt: recent.json (letzte Tage, schnell) startet die App, archive.json (alles Aeltere) wird nur bei Bedarf nachgeladen. */
-function buildIndex(items, updated, days) {
+/* Der Bestand ist zweigeteilt: recent.json (letzte Tage, schnell) startet die App. Aeltere Meldungen liegen
+   monatsweise in data/archive/JJJJ-MM.json (Liste in months.json) und werden nur bei Bedarf nachgeladen. */
+function rebuildIndex() {
   // Nebenmeldungen (dup_of) stecken als "auch bei" in der Hauptmeldung und werden nicht einzeln gelistet
-  store.allItems = items;
-  store.allItems.forEach((i) => { i.thema = normThema(i.thema); });
-  store.index = { updated, items: store.allItems.filter((i) => !i.dup_of) };
-  store.index.count = store.index.items.length;
-  document.getElementById('gq').placeholder = `Suchen in ${store.index.count} Meldungen`;
-  store.dayCounts = null;
-  if (days) store.dayMeta = days;
-  store.dates = store.dayMeta ? Object.keys(store.dayMeta).sort().reverse() : [...new Set(store.index.items.map((i) => i.date))].sort().reverse();
-  store.byId = new Map(store.allItems.map((i) => [i.id, i]));
-  store.resolve = (id) => { const i = store.byId.get(id); return i && i.dup_of ? (store.byId.get(i.dup_of) || i) : i; };
+  const have = new Set(store.recentItems.map((i) => i.id));
+  const all = store.recentItems.slice();
+  [...store.shards.keys()].sort().reverse().forEach((m) => store.shards.get(m).forEach((i) => { if (!have.has(i.id)) { have.add(i.id); all.push(i); } }));
+  all.forEach((i) => { i.thema = normThema(i.thema); });
+  const items = all.filter((i) => !i.dup_of);
+  const byId = new Map(all.map((i) => [i.id, i]));
+  // alles auf einmal austauschen: eine laufende Ansicht sieht nie einen halben Stand
+  Object.assign(store, {
+    allItems: all, byId, fuse: null, gen: store.gen + 1,
+    index: { updated: store.updated, items, count: items.length },
+    full: store.months ? store.months.every((m) => store.shards.has(m.month)) : false,
+  });
   paintNewCount();
 }
+store.resolve = (id) => { const i = store.byId.get(id); return i && i.dup_of ? (store.byId.get(i.dup_of) || i) : i; };
 
+function applyRecent(r) {
+  store.updated = r.updated;
+  store.recentItems = r.items || [];
+  store.recentMin = store.recentItems.reduce((m, i) => (i.date < m ? i.date : m), '9999-99-99');
+  store.dayMeta = r.days || null;
+  store.dates = store.dayMeta ? Object.keys(store.dayMeta).sort().reverse() : [...new Set(store.recentItems.filter((i) => !i.dup_of).map((i) => i.date))].sort().reverse();
+  // Gesamtzahl aus der Tagesliste (ohne Nebenmeldungen), damit Zaehler ohne Archiv stimmen
+  store.total = store.dayMeta ? Object.values(store.dayMeta).reduce((a, b) => a + b, 0) : null;
+  store.shards = new Map(); store.monthLoads = {}; store.days = {}; store.renderDay = null;
+  rebuildIndex();
+  document.getElementById('gq').placeholder = `Suchen in ${store.total || store.index.count} Meldungen`;
+}
+
+let recentLoad = null;
 async function loadIndex(full) {
   if (!store.index) {
-    const r = await getJSON('data/recent.json');
-    store.recentRaw = r;
-    store.recentMin = r.items.reduce((m, i) => (i.date < m ? i.date : m), '9999-99-99');
-    buildIndex(r.items, r.updated, r.days);
+    // eine gemeinsame Anfrage, auch wenn mehrere Ansichten gleichzeitig fragen
+    if (!recentLoad) recentLoad = getJSON('data/recent.json').then(applyRecent).finally(() => { recentLoad = null; });
+    await recentLoad;
   }
-  if (full && !store.full) {
-    let old = [];
-    try { old = (await getJSON('data/archive.json')).items || []; } catch (e) { /* ohne Archiv weiterarbeiten */ }
-    const have = new Set(store.allItems.map((i) => i.id));
-    buildIndex([...store.allItems, ...old.filter((i) => !have.has(i.id))], store.index.updated);
-    store.full = true;
-  }
+  if (full && !store.full) await loadMonths((await monthList()).map((m) => m.month));
   return store.index;
 }
 
+let monthsLoad = null;
+async function monthList() {
+  if (store.months) return store.months;
+  if (!monthsLoad) {
+    monthsLoad = getJSON('data/archive/months.json')
+      .then((d) => { store.months = (d.months || []).filter((m) => /^\d{4}-\d{2}$/.test(m.month)).sort((a, b) => b.month.localeCompare(a.month)); return store.months; })
+      .finally(() => { monthsLoad = null; });
+  }
+  try { return await monthsLoad; } catch (e) { return []; } // Fehler nicht merken: beim naechsten Mal neu versuchen
+}
+
+/* Monate nachladen (je Monat nur eine Anfrage gleichzeitig, Fehler werden nicht gemerkt) */
+async function loadMonths(months) {
+  await loadIndex();
+  const known = new Set((await monthList()).map((m) => m.month));
+  const want = [...new Set(months)].filter((m) => known.has(m) && !store.shards.has(m));
+  if (!want.length) return store.index;
+  const shards = store.shards;
+  await Promise.all(want.map((m) => {
+    if (!store.monthLoads[m]) {
+      store.monthLoads[m] = getJSON(`data/archive/${m}.json`)
+        .then((d) => { if (store.shards === shards) shards.set(m, d.items || []); })
+        .catch(() => { /* ohne diesen Monat weiterarbeiten */ })
+        .finally(() => { delete store.monthLoads[m]; });
+    }
+    return store.monthLoads[m];
+  }));
+  if (store.shards === shards) rebuildIndex();
+  return store.index;
+}
+// Zeitraum sicherstellen: nur wenn er vor die letzten Tage reicht, werden Monate geladen
+function monthsBetween(from, to) {
+  const out = [];
+  for (let m = from.slice(0, 7); m <= to.slice(0, 7);) {
+    out.push(m);
+    const [y, mo] = m.split('-').map(Number);
+    m = mo === 12 ? `${y + 1}-01` : `${y}-${String(mo + 1).padStart(2, '0')}`;
+  }
+  return out;
+}
+async function loadRange(from, to) {
+  await loadIndex();
+  if (from >= store.recentMin) return store.index;
+  return loadMonths(monthsBetween(from, to < store.recentMin ? to : store.recentMin));
+}
+
 async function loadDay(date) {
-  if (!(date in store.days)) {
-    try { store.days[date] = await getJSON(`data/${date.slice(0, 4)}/${date.slice(5, 7)}/${date}.json`); (store.days[date].items || []).forEach((i) => { i.thema = normThema(i.thema); }); }
-    catch { store.days[date] = null; }
+  if (!store.days[date]) {
+    try { const d = await getJSON(dayFile(date)); (d.items || []).forEach((i) => { i.thema = normThema(i.thema); }); store.days[date] = d; }
+    catch { return null; } // Fehler nicht merken, beim naechsten Aufruf neu versuchen
   }
   return store.days[date];
 }
@@ -175,11 +254,23 @@ async function loadDay(date) {
 const FAV_KEY = 'favs';
 const FAV_FIELDS = ['id', 'date', 'published', 'headline', 'summary', 'thema', 'region', 'relevanz', 'tags', 'source', 'source_id', 'quelle_titel', 'url', 'kurios', 'praxis', 'kontext', 'paywall'];
 let favMem = null;
+const ID_RE = /^[\w-]{1,64}$/;
+// Speicher ohne Prototyp: Schluessel wie "constructor" oder "__proto__" sind gewoehnliche Eintraege
+function readStore(key) {
+  const out = Object.create(null);
+  let raw = null;
+  try { raw = JSON.parse(localStorage.getItem(key)); } catch (e) { raw = null; }
+  if (raw && typeof raw === 'object' && !Array.isArray(raw)) Object.keys(raw).forEach((k) => { if (ID_RE.test(k)) out[k] = raw[k]; });
+  return out;
+}
 
 function favLoad() {
   if (!favMem) {
-    try { favMem = JSON.parse(localStorage.getItem(FAV_KEY)) || {}; } catch (e) { favMem = {}; }
-    Object.values(favMem).forEach((e) => { if (e && e.item) e.item.thema = normThema(e.item.thema); });
+    favMem = readStore(FAV_KEY);
+    Object.keys(favMem).forEach((k) => {
+      const e = favMem[k], item = e && cleanItem(e.item);
+      if (item && item.id === k) favMem[k] = { savedAt: Number(e.savedAt) || 0, item }; else delete favMem[k];
+    });
   }
   return favMem;
 }
@@ -198,7 +289,7 @@ const SEEN_KEY = 'seen';
 let seenMem = null;
 function seenLoad() {
   if (!seenMem) {
-    try { seenMem = JSON.parse(localStorage.getItem(SEEN_KEY)) || {}; } catch (e) { seenMem = {}; }
+    seenMem = readStore(SEEN_KEY);
     const cut = Date.now() - 90 * 864e5;
     Object.keys(seenMem).forEach((k) => { if (!(seenMem[k] > cut)) delete seenMem[k]; });
   }
@@ -213,13 +304,13 @@ function paintFavCount() {
   document.querySelectorAll('[data-fav-count]').forEach((el) => { el.textContent = n || ''; el.hidden = !n; });
 }
 function cleanItem(raw) {
-  if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || typeof raw.headline !== 'string' || typeof raw.url !== 'string') return null;
+  if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || !ID_RE.test(raw.id) || typeof raw.headline !== 'string' || typeof raw.url !== 'string' || !safeUrl(raw.url)) return null;
   const it = {};
   FAV_FIELDS.forEach((k) => { if (raw[k] != null) it[k] = raw[k]; });
   it.tags = Array.isArray(it.tags) ? it.tags.map(String).slice(0, 5) : [];
   it.relevanz = Math.min(5, Math.max(1, parseInt(it.relevanz, 10) || 3));
   it.summary = String(it.summary || ''); it.quelle_titel = String(it.quelle_titel || it.headline);
-  it.source = String(it.source || ''); it.thema = String(it.thema || ''); it.date = String(it.date || todayStr());
+  it.source = String(it.source || ''); it.thema = normThema(String(it.thema || '')); it.date = String(it.date || todayStr());
   it.published = String(it.published || it.date);
   return it;
 }
@@ -243,13 +334,12 @@ async function importFavs(file) {
 }
 
 function starBtn(item) {
-  const b = h('button', { class: 'star', type: 'button' });
+  // feste Beschriftung, der Zustand steckt in aria-pressed
+  const b = h('button', { class: 'star', type: 'button', 'aria-label': 'Merken', title: 'Merken' });
   const paint = () => {
     const on = isFav(item.id);
     b.setAttribute('aria-pressed', String(on));
-    b.setAttribute('aria-label', on ? 'Aus Merkliste entfernen' : 'Merken');
-    b.title = on ? 'Aus Merkliste entfernen' : 'Merken';
-    b.textContent = on ? '\u2605' : '\u2606';
+    b.textContent = on ? '★' : '☆';
   };
   b.addEventListener('click', () => { toggleFav(item); paint(); if (route.last === 'merkliste') route(); });
   paint();
@@ -273,36 +363,51 @@ async function copyText(txt) {
   } catch (e) { return false; }
 }
 
-let shareMenu = null;
-function closeShare() { if (shareMenu) { shareMenu.remove(); shareMenu = null; } }
-document.addEventListener('click', (e) => { if (shareMenu && !shareMenu.contains(e.target) && !e.target.closest('.share-btn')) closeShare(); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeShare(); });
-window.addEventListener('hashchange', closeShare);
+/* Teilen-Liste: einfache Schaltflaechen (kein role=menu), Escape gibt den Fokus an den Ausloeser zurueck.
+   Die Dokument-Listener leben nur, solange die Liste offen ist, und enden spaetestens mit der Ansicht. */
+let share = null;
+function closeShare(refocus) {
+  if (!share) return;
+  const { menu, anchor, ac } = share;
+  share = null; ac.abort(); menu.remove();
+  anchor.setAttribute('aria-expanded', 'false');
+  if (refocus && anchor.isConnected) anchor.focus();
+}
 
 function shareItem(item, anchor) {
+  const again = share && share.anchor === anchor;
   closeShare();
-  const url = safeUrl(item.url), title = item.headline, text = `${title}\n${url}`;
+  if (again) return;
+  const url = safeUrl(item.url) || '', title = item.headline, text = `${title}\n${url}`;
   const open = (u) => { window.open(u, '_blank', 'noopener'); closeShare(); };
   const row = (label, fn) => h('button', { class: 'share-row', type: 'button', onclick: fn }, label);
   const rows = [
-    row('Link kopieren', async () => { closeShare(); toast((await copyText(url)) ? 'Link kopiert' : 'Kopieren nicht möglich'); }),
+    row('Link kopieren', async () => { closeShare(true); toast((await copyText(url)) ? 'Link kopiert' : 'Kopieren nicht möglich'); }),
     row('WhatsApp', () => open('https://wa.me/?text=' + encodeURIComponent(text))),
     row('Microsoft Teams', () => open('https://teams.microsoft.com/share?href=' + encodeURIComponent(url) + '&msgText=' + encodeURIComponent(title))),
     row('E-Mail', () => { location.href = 'mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(text); closeShare(); }),
   ];
-  if (navigator.share) rows.push(row('Mehr …', async () => { closeShare(); try { await navigator.share({ title, text: title, url }); } catch (e) { /* abgebrochen */ } }));
-  shareMenu = h('div', { class: 'share-menu', role: 'menu', 'aria-label': 'Teilen' }, h('div', { class: 'share-title' }, 'Teilen'), rows);
-  document.body.append(shareMenu);
-  const r = anchor.getBoundingClientRect(), w = shareMenu.offsetWidth, hgt = shareMenu.offsetHeight;
+  if (navigator.share) rows.push(row('Mehr …', async () => { closeShare(true); try { await navigator.share({ title, text: title, url }); } catch (e) { /* abgebrochen */ } }));
+  const menu = h('div', { class: 'share-menu', id: 'share-menu', role: 'group', 'aria-label': 'Teilen' }, h('div', { class: 'share-title', 'aria-hidden': 'true' }, 'Teilen'), rows);
+  const ac = new AbortController();
+  share = { menu, anchor, ac };
+  document.body.append(menu);
+  anchor.setAttribute('aria-expanded', 'true');
+  const r = anchor.getBoundingClientRect(), w = menu.offsetWidth, hgt = menu.offsetHeight;
   const left = Math.max(8, Math.min(window.innerWidth - w - 8, r.right - w));
   const top = r.bottom + 6 + hgt > window.innerHeight ? Math.max(8, r.top - hgt - 6) : r.bottom + 6;
-  shareMenu.style.left = `${left + window.scrollX}px`; shareMenu.style.top = `${top + window.scrollY}px`;
+  menu.style.left = `${left + window.scrollX}px`; menu.style.top = `${top + window.scrollY}px`;
+  const opts = { signal: ac.signal };
+  document.addEventListener('click', (e) => { if (!menu.contains(e.target) && !anchor.contains(e.target)) closeShare(); }, opts);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); closeShare(true); } }, opts);
+  if (store.viewAbort) store.viewAbort.signal.addEventListener('abort', () => closeShare(), opts);
+  menu.querySelector('.share-row').focus();
 }
 
 const SHARE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6"/></svg>';
 function shareBtn(item, label) {
-  const b = h('button', { class: 'share-btn', type: 'button', title: 'Teilen', 'aria-label': 'Teilen: ' + item.headline, 'aria-haspopup': 'menu' });
-  b.innerHTML = SHARE_ICON + (label ? `<span>${label}</span>` : '');
+  const b = h('button', { class: 'share-btn', type: 'button', title: 'Teilen', 'aria-label': 'Teilen: ' + item.headline, 'aria-expanded': 'false', 'aria-controls': 'share-menu' });
+  b.innerHTML = SHARE_ICON + (label ? `<span aria-hidden="true">${label}</span>` : '');
   b.addEventListener('click', (e) => { e.stopPropagation(); shareItem(item, b); });
   return b;
 }
@@ -310,24 +415,31 @@ function shareBtn(item, label) {
 /* ---------- Offline speichern: alle Daten und App-Dateien in den Zwischenspeicher des Service Workers laden ---------- */
 
 const OFFLINE_KEY = 'offlineSaved';
-const SW_CACHE = 'kinews-v7'; // gleicher Name wie in sw.js (CACHE)
 function offlineInfo() { try { return JSON.parse(localStorage.getItem(OFFLINE_KEY)) || null; } catch (e) { return null; } }
+// Der Name des Zwischenspeichers steht nur in sw.js; hier wird der aktuelle kinews-Speicher gesucht (der neueste zuletzt)
+async function swCache() {
+  const names = (await caches.keys()).filter((k) => k.startsWith('kinews-'));
+  if (!names.length) throw new Error('kein Service-Worker-Speicher');
+  return caches.open(names[names.length - 1]);
+}
 
 async function offlineUrls() {
-  const index = await loadIndex(true);
-  const days = [...new Set(index.items.map((i) => i.date))];
+  await loadIndex();
+  const months = await monthList();
   const html = await (await fetch('index.html', { cache: 'no-cache' })).text();
   const assets = [...html.matchAll(/(?:href|src)="((?:css|js|icons)\/[^"]+)"/g)].map((m) => m[1]);
-  const urls = ['./', 'index.html', 'manifest.webmanifest', 'data/recent.json', 'data/archive.json', 'data/state.json', 'content/glossar.json', 'content/modelle.json', 'impressum.json',
-    'icons/icon-192.png?v=4', 'icons/icon.svg?v=4', 'icons/apple-touch-icon.png?v=4', ...assets, ...days.map((d) => `data/${d.slice(0, 4)}/${d.slice(5, 7)}/${d}.json`)];
+  // recent.json fehlt absichtlich: die haelt der Service Worker selbst aktuell
+  const urls = ['./', 'index.html', 'manifest.webmanifest', 'data/state.json', 'data/archive/months.json', 'content/glossar.json', 'content/modelle.json', 'impressum.json',
+    'icons/icon-192.png?v=4', 'icons/icon.svg?v=4', 'icons/apple-touch-icon.png?v=4', ...assets,
+    ...months.map((m) => `data/archive/${m.month}.json`), ...store.dates.map(dayFile)];
   return [...new Set(urls)];
 }
 
-/* Laedt alles herunter (der Service Worker legt es ab) und prueft danach, dass jede Datei im Speicher liegt. */
+/* Laedt alles herunter und legt es im Speicher des Service Workers ab; prueft danach, dass jede Datei dort liegt. */
 async function offlineSync(onProgress) {
   if (!navigator.onLine) throw new Error('offline');
+  const cache = await swCache();
   const urls = await offlineUrls();
-  const cache = await caches.open(SW_CACHE);
   let done = 0, bytes = 0, failed = 0;
   const queue = urls.slice();
   const worker = async () => {
@@ -345,13 +457,20 @@ async function offlineSync(onProgress) {
   return info;
 }
 
-const offlineText = (i) => (i ? `Zuletzt gespeichert am ${new Date(i.at).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })} Uhr: ${i.stored} von ${i.total} Dateien (${i.mb} MB)` : 'Noch nichts für Offline gespeichert.');
+const fmtMb = (mb) => `${String(mb).replace('.', ',')} MB`;
+const offlineText = (i) => (i ? `Zuletzt gespeichert am ${new Date(i.at).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })} Uhr: ${i.stored} von ${i.total} Dateien (${fmtMb(i.mb)})` : 'Noch nichts für Offline gespeichert.');
+
+/* Mobilfunk oder Datensparmodus: automatisches Offline-Speichern ist dann standardmaessig aus */
+function meteredNet() {
+  const c = navigator.connection;
+  return !!(c && (c.saveData || c.type === 'cellular'));
+}
 
 /* Automatisch: sobald die App offen ist und es neue Daten gibt (oder nach Rueckkehr in die App), alles fuer Offline nachladen.
-   Mindestens 20 Minuten Abstand, nur mit Netz, abschaltbar in den Einstellungen. */
+   Mindestens 20 Minuten Abstand, nur mit Netz und im Leerlauf, abschaltbar in den Einstellungen. */
 let offlineBusy = false;
 async function autoOffline() {
-  if (offlineBusy || !getSettings().autoOffline || !navigator.onLine) return;
+  if (offlineBusy || !getSettings().autoOffline || !navigator.onLine || !('caches' in window) || (navigator.connection && navigator.connection.saveData)) return;
   const i = offlineInfo();
   if (i && Date.now() - i.at < 20 * 60 * 1000) return;
   offlineBusy = true;
@@ -360,13 +479,13 @@ async function autoOffline() {
     if (!i || i.updated !== idx.updated || i.stored < i.total) await offlineSync();
   } catch (e) { /* ignorieren */ } finally { offlineBusy = false; }
 }
-window.addEventListener('load', () => setTimeout(autoOffline, 4000));
-document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(autoOffline, 1500); });
+window.addEventListener('load', () => setTimeout(() => idle(autoOffline, 15000), 4000));
+document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(() => idle(autoOffline, 15000), 1500); });
 
 /* ---------- Einstellungen (nur localStorage) ---------- */
 
 const SET_KEY = 'settings';
-const SET_DEFAULT = { startBriefing: false, region: '', grouping: 'woche', showTop: true, showDE: true, showKurios: true, expandAll: false, showTags: true, autoOffline: true, hidden: [] };
+const SET_DEFAULT = { startBriefing: false, region: '', grouping: 'woche', showTop: true, showDE: true, showKurios: true, expandAll: false, showTags: true, autoOffline: !meteredNet(), hidden: [] };
 let setMem = null;
 
 function getSettings() {
@@ -403,51 +522,67 @@ function dedupeSimilar(list, max) {
   return out.map((o) => o.it);
 }
 
+/* Einfachauswahl (Chips oder Segmente) als Radiogruppe: Pfeiltasten wechseln die Auswahl, nur die gewaehlte Option ist per Tab erreichbar.
+   data-key erlaubt es, nach dem Neuzeichnen den Fokus auf dieselbe Option zu setzen. */
 function chipRow(options, current, onPick, label) {
   const themed = options.some(([v]) => v === PRAXIS || v in THEMA_VAR);
-  if (themed) {
-    const colorFor = (v) => (v === PRAXIS ? 'var(--t-business)' : THEMA_VAR[v] || 'var(--muted)');
-    return h('div', { class: 'chips cats', role: 'group', 'aria-label': label },
-      options.map(([val, text]) => h('button', {
-        class: 'chip cat', type: 'button', style: `--c:${colorFor(val)}`, 'aria-pressed': String(val === current), onclick: () => onPick(val),
-      }, text)));
-  }
+  const colorFor = (v) => (v === PRAXIS ? 'var(--t-business)' : THEMA_VAR[v] || 'var(--muted)');
+  const hasCur = options.some(([v]) => v === current);
+  const btns = options.map(([val, text], k) => h('button', {
+    class: themed ? 'chip cat' : 'seg-btn', type: 'button', role: 'radio', style: themed ? `--c:${colorFor(val)}` : null,
+    'aria-checked': String(val === current), tabindex: val === current || (!hasCur && k === 0) ? '0' : '-1', 'data-key': `${label}:${val}`,
+    onclick: () => { if (val !== current) onPick(val); },
+  }, text));
+  const onKey = (e) => {
+    const k = btns.indexOf(document.activeElement);
+    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1, Home: -k, End: btns.length - 1 - k }[e.key];
+    if (k < 0 || step === undefined) return;
+    e.preventDefault();
+    const n = (k + step + btns.length) % btns.length;
+    btns[n].focus();
+    if (options[n][0] !== current) onPick(options[n][0]);
+  };
+  if (themed) return h('div', { class: 'chips cats', role: 'radiogroup', 'aria-label': label, onkeydown: onKey }, btns);
   // wenige Optionen: ruhiger segmentierter Schalter
   return h('div', { class: 'seg-wrap' },
-    h('span', { class: 'seg-label' }, label),
-    h('div', { class: 'seg', role: 'group', 'aria-label': label },
-      options.map(([val, text]) => h('button', { class: 'seg-btn', type: 'button', 'aria-pressed': String(val === current), onclick: () => onPick(val) }, text))));
+    h('span', { class: 'seg-label', 'aria-hidden': 'true' }, label),
+    h('div', { class: 'seg', role: 'radiogroup', 'aria-label': label, onkeydown: onKey }, btns));
 }
 
-/* Inline "Mehr lesen": zeigt die Kurzfassung direkt unter dem Eintrag, ohne die Quelle zu oeffnen */
-function seenPill(item) {
-  const b = h('button', { class: 'seen-btn mini', type: 'button' });
+/* Gelesen-Schalter: feste Beschriftung, der Zustand steckt in aria-pressed */
+function seenToggle(item, cls, onChange) {
+  const b = h('button', { class: cls, type: 'button', 'aria-pressed': 'false', title: 'Als gelesen markieren und einklappen' }, h('span', { 'aria-hidden': 'true' }, '✓ '), 'Gelesen');
   const paint = () => {
-    const on = isSeen(item.id), box = b.closest('li, .b-one');
-    if (box) box.classList.toggle('seen', on);
-    b.textContent = on ? 'Einblenden' : '\u2713 Gelesen';
-    b.title = on ? 'Wieder ausklappen' : 'Als gelesen markieren und einklappen';
-    b.setAttribute('aria-label', b.title);
+    const on = isSeen(item.id);
     b.setAttribute('aria-pressed', String(on));
+    b.title = on ? 'Gelesen: antippen zum Wieder-Ausklappen' : 'Als gelesen markieren und einklappen';
+    if (onChange) onChange(on);
   };
   b.addEventListener('click', () => { toggleSeen(item.id); paint(); });
-  Promise.resolve().then(paint);
+  b.paint = paint;
   return b;
 }
+function seenPill(item) {
+  const b = seenToggle(item, 'seen-btn mini', (on) => { const box = b.closest('li, .b-one'); if (box) box.classList.toggle('seen', on); });
+  Promise.resolve().then(b.paint);
+  return b;
+}
+
+const origLink = (item, cls = 'b-src') => extLink(item.url, { class: cls }, 'Zum Original ↗');
 
 function withMore(meta, item, opts = {}) {
   // opts.skipFirst: der erste Satz der Kurzfassung steht oben schon, im Aufklapptext nicht wiederholen
   const parts = splitSentences(item.summary);
   const rest = opts.skipFirst && parts.length > 1 ? parts.slice(1).join(' ') : (opts.skipFirst ? '' : item.summary);
   const hasAlso = !!(item.also && item.also.length);
-  if (!rest && !hasAlso && !item.kontext) return [h('div', { class: 'row-meta' }, ...meta, h('a', { class: 'b-src', href: safeUrl(item.url), target: '_blank', rel: 'noopener noreferrer' }, 'Zum Original \u2197'), shareBtn(item), seenPill(item))];
+  if (!rest && !hasAlso && !item.kontext) return [h('div', { class: 'row-meta' }, ...meta, origLink(item), shareBtn(item), seenPill(item))];
   const open0 = getSettings().expandAll;
   const [kBtn, kP] = kontextBlock(item);
   const panel = h('div', { class: 'more-panel', hidden: !open0 },
     rest ? h('p', null, rest) : null,
     kBtn, kP,
     alsoLine(item),
-    h('a', { class: 'b-src', href: safeUrl(item.url), target: '_blank', rel: 'noopener noreferrer' }, 'Zum Original \u2197'));
+    origLink(item));
   const btn = h('button', { class: 'more-link', type: 'button', 'aria-expanded': String(!!open0) }, open0 ? 'Weniger' : 'Mehr lesen');
   btn.addEventListener('click', () => {
     const open = panel.hidden;
@@ -458,77 +593,82 @@ function withMore(meta, item, opts = {}) {
   return [h('div', { class: 'row-meta' }, ...meta, btn, shareBtn(item), seenPill(item)), panel];
 }
 
-/* Tagesauswahl: Antippen der Datums-Karte oeffnet die Liste der letzten 4 Wochen */
+/* Tagesauswahl: Antippen der Datums-Karte klappt die Liste der letzten 4 Wochen auf (einfache Liste von Schaltflaechen) */
 const weekdayName = (d) => new Intl.DateTimeFormat('de-DE', { weekday: 'long', timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'));
 const fmtWeekdayDate = (s) => new Intl.DateTimeFormat('de-DE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(s + 'T12:00:00Z'));
 
+let daySelN = 0;
 function daySelect(date, text, pick) {
   const wrap = h('div', { class: 'daysel' });
-  const pop = h('div', { class: 'daypop', role: 'listbox', 'aria-label': 'Tag wählen', hidden: true });
-  const btn = h('button', { class: 'daybtn', type: 'button', 'aria-haspopup': 'listbox', 'aria-expanded': 'false' }, text, h('span', { class: 'caret', 'aria-hidden': 'true' }, '▾'));
-  const onDoc = (e) => { if (!wrap.contains(e.target)) close(); };
-  const onKey = (e) => { if (e.key === 'Escape') { close(); btn.focus(); } };
-  function close() {
+  const popId = 'daypop-' + (++daySelN);
+  const pop = h('div', { class: 'daypop', id: popId, role: 'group', 'aria-label': 'Tag wählen', hidden: true });
+  const btn = h('button', { class: 'daybtn', type: 'button', 'aria-expanded': 'false', 'aria-controls': popId, 'data-key': 'daysel' }, text, h('span', { class: 'caret', 'aria-hidden': 'true' }, '▾'));
+  let ac = null; // Dokument-Listener nur, solange die Liste offen ist; endet auch mit der Ansicht
+  function close(refocus) {
     pop.hidden = true; btn.setAttribute('aria-expanded', 'false');
-    document.removeEventListener('click', onDoc, true); document.removeEventListener('keydown', onKey);
+    if (ac) { ac.abort(); ac = null; }
+    if (refocus) btn.focus();
   }
   function build() {
     pop.replaceChildren();
-    if (!store.dayCounts) {
-      store.dayCounts = new Map(store.dayMeta ? Object.entries(store.dayMeta) : []);
-      if (!store.dayMeta) store.index.items.forEach((i) => store.dayCounts.set(i.date, (store.dayCounts.get(i.date) || 0) + 1));
-    }
+    const counts = store.dayMeta || {};
     const newest = store.dates[0], t = todayStr();
     let lastWeek = '';
     store.dates.filter((d) => d >= dayShift(newest, -27)).forEach((d) => {
       const w = isoWeek(d);
       if (w.key !== lastWeek) { lastWeek = w.key; pop.append(h('div', { class: 'daypop-week' }, `KW ${w.week} · ${fmtShort(w.start)} bis ${fmtShort(w.end)}`)); }
       const tag = d === t ? 'Heute' : d === dayShift(t, -1) ? 'Gestern' : '';
-      pop.append(h('button', { class: 'daypop-item', type: 'button', role: 'option', 'aria-selected': String(d === date), onclick: () => { close(); pick(d); } },
-        h('span', { class: 'dp-day' }, fmtWeekdayDate(d)), tag ? h('span', { class: 'dp-tag' }, tag) : null, h('span', { class: 'dp-n' }, store.dayCounts.get(d) || 0)));
+      const n = counts[d] || 0;
+      pop.append(h('button', { class: 'daypop-item', type: 'button', 'aria-current': d === date ? 'date' : null, onclick: () => { close(); pick(d); } },
+        h('span', { class: 'dp-day' }, fmtWeekdayDate(d)), tag ? h('span', { class: 'dp-tag' }, tag) : null,
+        h('span', { class: 'dp-n' }, h('span', { 'aria-hidden': 'true' }, n), srOnly(`, ${n} Meldungen`))));
     });
     pop.append(h('a', { class: 'daypop-more', href: '#/archiv?g=tag' }, 'Ältere Tage im Archiv ›'));
   }
   btn.addEventListener('click', () => {
     if (!pop.hidden) return close();
     build(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true');
-    document.addEventListener('click', onDoc, true); document.addEventListener('keydown', onKey);
+    ac = new AbortController();
+    const opts = { signal: ac.signal };
+    document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) close(); }, { ...opts, capture: true });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); close(true); } }, opts);
+    if (store.viewAbort) store.viewAbort.signal.addEventListener('abort', () => close(), opts);
     // am Rand des Inhaltsbereichs ausrichten, damit nichts abgeschnitten wird
     pop.style.left = '0'; pop.style.right = 'auto';
-    const lim = document.getElementById('app').getBoundingClientRect(), r = pop.getBoundingClientRect();
+    const lim = $app.getBoundingClientRect(), r = pop.getBoundingClientRect();
     if (r.right > lim.right - 4) { pop.style.left = 'auto'; pop.style.right = '0'; }
-    const sel = pop.querySelector('[aria-selected="true"]');
-    if (sel) pop.scrollTop = Math.max(0, sel.offsetTop - 60);
+    const sel = pop.querySelector('[aria-current]') || pop.querySelector('.daypop-item');
+    if (sel) { pop.scrollTop = Math.max(0, sel.offsetTop - 60); sel.focus({ preventScroll: true }); }
   });
   wrap.append(btn, pop);
   return wrap;
 }
 
-function sourceOptions() {
-  const counts = new Map();
-  store.index.items.forEach((i) => counts.set(i.source, (counts.get(i.source) || 0) + 1));
-  return [['', 'Alle Quellen'], ...[...counts.keys()].sort((a, b) => a.localeCompare(b, 'de')).map((n) => [n, `${n} (${counts.get(n)})`])];
+// Quellen mit Anzahl, einmal je Datenstand gezaehlt
+function sourceCounts() {
+  if (store.srcGen !== store.gen) {
+    const counts = new Map();
+    store.index.items.forEach((i) => counts.set(i.source, (counts.get(i.source) || 0) + 1));
+    store.srcCounts = [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], 'de'));
+    store.srcGen = store.gen;
+  }
+  return store.srcCounts;
 }
+const sourceOptions = () => [['', 'Alle Quellen'], ...sourceCounts().map(([n, c]) => [n, `${n} (${c})`])];
 
 const regionCounts = (list) => ({ '': list.length, intl: list.filter((i) => i.region === 'intl').length, de: list.filter((i) => i.region === 'de').length });
 const regionOptions = (list) => { const c = regionCounts(list); return REGIONEN.map(([v, t]) => [v, h('span', null, t, h('span', { class: 'seg-n' }, c[v]))]); };
 
 function selectField(label, options, current, onPick) {
   return h('label', { class: 'field sel' }, h('span', { class: 'f-label' }, label),
-    h('select', { onchange: (e) => onPick(e.target.value) }, options.map(([v, t]) => h('option', { value: v, selected: v === current }, t))));
+    h('select', { onchange: (e) => onPick(e.target.value), 'data-key': 'sel:' + label }, options.map(([v, t]) => h('option', { value: v, selected: v === current }, t))));
 }
 
 function sourceSelect(current, onPick) {
-  const counts = new Map();
-  store.index.items.forEach((i) => counts.set(i.source, (counts.get(i.source) || 0) + 1));
-  const names = [...counts.keys()].sort((a, b) => a.localeCompare(b, 'de'));
   return h('label', { class: 'src-pick' }, h('span', null, 'Quelle'),
-    h('select', { onchange: (e) => onPick(e.target.value), 'aria-label': 'Quelle wählen' },
-      h('option', { value: '', selected: !current }, 'Alle Quellen'),
-      names.map((n) => h('option', { value: n, selected: n === current }, `${n} (${counts.get(n)})`))));
+    h('select', { onchange: (e) => onPick(e.target.value), 'data-key': 'sel:Quelle' },
+      sourceOptions().map(([v, t]) => h('option', { value: v, selected: v === current }, t))));
 }
-
-const LOCK = '\uD83D\uDD12';
 
 function alsoLine(item) {
   if (!item.also || !item.also.length) return null;
@@ -539,8 +679,8 @@ function alsoLine(item) {
   // Jede zusammengefasste Meldung bleibt als eigene schmale Zeile sichtbar: Quelle, Schlagzeile, Link
   const rows = sorted.map((a) => {
     const d = byUrl.get(a.url);
-    return h('a', { class: 'also-row', href: safeUrl(a.url), target: '_blank', rel: 'noopener noreferrer', title: a.paywall ? 'Bezahlquelle' : null },
-      h('b', null, `${a.paywall ? LOCK + ' ' : ''}${a.source}`), d ? h('span', null, d.headline) : null, h('i', null, '\u2197'));
+    return extLink(a.url, { class: 'also-row' },
+      h('b', null, ...paySrc(a)), d ? h('span', null, d.headline) : null, h('i', { 'aria-hidden': 'true' }, '↗'));
   });
   return h('div', { class: 'also' }, h('div', { class: 'also-label' }, label), ...rows);
 }
@@ -554,63 +694,62 @@ function kontextBlock(item) {
   return [b, p];
 }
 
+const relDots = (n) => h('span', { class: 'rel', role: 'img', title: `Relevanz ${n} von 5`, 'aria-label': `Relevanz ${n} von 5` }, '●'.repeat(n));
+
 function card(item, query) {
   const color = THEMA_VAR[item.thema] || 'var(--accent)';
   const mark = (txt) => (query ? highlight(txt, query) : txt);
-  const more = h('button', { class: 'more-btn', type: 'button', hidden: true }, 'Mehr lesen');
+  const more = h('button', { class: 'more-btn', type: 'button', hidden: true, 'aria-expanded': 'false' }, 'Mehr lesen');
   const [kB, kT] = kontextBlock(item);
-  const el = h('article', { class: 'card', style: `--c:${color}` },
+  const el = h('article', { class: 'card', style: `--c:${color}` });
+  const seenBtn = seenToggle(item, 'seen-btn', (on) => { el.classList.toggle('seen', on); });
+  el.append(...[
     h('div', { class: 'card-top' },
       h('span', { class: 'tag-thema' }, item.thema),
       isNew(item) ? h('span', { class: 'badge new' }, 'Neu') : null,
       item.praxis ? h('span', { class: 'badge praxis' }, 'Praxistipp') : null,
       item.kurios ? h('span', { class: 'badge kur-badge' }, 'Kurios') : null,
       item.region === 'de' ? h('span', { class: 'badge' }, 'DE') : null,
-      h('button', { class: 'seen-btn', type: 'button', title: 'Als gelesen markieren und einklappen', 'aria-label': 'Als gelesen markieren' }, '\u2713 Gelesen'),
+      seenBtn,
       starBtn(item)),
-    h('h3', null, h('a', { href: safeUrl(item.url), target: '_blank', rel: 'noopener noreferrer' }, mark(item.headline))),
+    h('h3', null, extLink(item.url, null, mark(item.headline))),
     item.kurios ? h('p', { class: 'k-hook card-hook' }, item.kurios) : null,
     h('p', { class: 'summary' }, mark(item.summary)),
     h('div', { class: 'card-actions' }, more, kB),
     kT,
     h('div', { class: 'card-foot' },
-      h('span', { class: 'src-name', title: item.paywall ? 'Bezahlquelle' : null }, item.paywall ? LOCK + ' ' + item.source : item.source),
+      h('span', { class: 'src-name' }, ...paySrc(item, true)),
       h('span', null, fmtShort(item.date)),
-      h('span', { class: 'rel', title: `Relevanz ${item.relevanz} von 5`, 'aria-label': `Relevanz ${item.relevanz} von 5` }, '\u25CF'.repeat(item.relevanz)),
+      relDots(item.relevanz),
       shareBtn(item, 'Teilen'),
-      h('a', { class: 'orig', href: safeUrl(item.url), target: '_blank', rel: 'noopener noreferrer', title: item.quelle_titel }, 'Zum Original \u2197')),
+      extLink(item.url, { class: 'orig', title: item.quelle_titel }, 'Zum Original ↗')),
     alsoLine(item),
-    item.tags && item.tags.length ? h('div', { class: 'tags' }, item.tags.map((t) => h('span', { class: t === 'AITI' ? 'tag-aiti' : null }, '#' + t))) : null);
-  if (getSettings().expandAll) { el.classList.add('open'); more.textContent = 'Weniger'; }
-  more.addEventListener('click', () => { const on = el.classList.toggle('open'); more.textContent = on ? 'Weniger' : 'Mehr lesen'; });
-  const seenBtn = el.querySelector('.seen-btn');
-  const paintSeen = () => {
-    const on = isSeen(item.id);
-    el.classList.toggle('seen', on);
-    seenBtn.textContent = on ? 'Einblenden' : '\u2713 Gelesen';
-    seenBtn.title = on ? 'Wieder ausklappen' : 'Als gelesen markieren und einklappen';
-    seenBtn.setAttribute('aria-label', on ? 'Wieder ausklappen' : 'Als gelesen markieren');
-    seenBtn.setAttribute('aria-pressed', String(on));
-  };
-  seenBtn.addEventListener('click', () => { toggleSeen(item.id); paintSeen(); fitCards(el.parentNode); });
-  paintSeen();
+    item.tags && item.tags.length ? h('div', { class: 'tags' }, item.tags.map((t) => h('span', { class: t === 'AITI' ? 'tag-aiti' : null }, '#' + t))) : null,
+  ].filter(Boolean));
+  const setOpen = (on) => { el.classList.toggle('open', on); more.textContent = on ? 'Weniger' : 'Mehr lesen'; more.setAttribute('aria-expanded', String(on)); };
+  if (getSettings().expandAll) setOpen(true);
+  more.addEventListener('click', () => setOpen(!el.classList.contains('open')));
+  seenBtn.addEventListener('click', () => fitCards(el.parentNode));
+  seenBtn.paint();
   return el;
 }
 
-/* Auf dem Handy sind Kurztexte gekuerzt: "Mehr lesen" nur zeigen, wenn wirklich etwas abgeschnitten ist */
+/* Auf dem Handy sind Kurztexte gekuerzt: "Mehr lesen" nur zeigen, wenn wirklich etwas abgeschnitten ist.
+   Erst alle Masse lesen, dann alles schreiben, damit der Browser nur einmal neu berechnet. */
 function fitCards(root) {
-  (root || document).querySelectorAll('.card').forEach((c) => {
-    if (c.classList.contains('open')) return;
-    const p = c.querySelector('.summary'), btn = c.querySelector('.more-btn');
-    const clipped = p.scrollHeight > p.clientHeight + 1;
-    btn.hidden = !clipped;
-    const act = c.querySelector('.card-actions'); if (act) act.hidden = !clipped && !act.querySelector('.kontext-btn');
-    c.classList.toggle('fits', !clipped);
+  const cards = [...(root || document).querySelectorAll('.card:not(.open)')];
+  const clipped = cards.map((c) => { const p = c.querySelector('.summary'); return p.scrollHeight > p.clientHeight + 1; });
+  cards.forEach((c, k) => {
+    c.querySelector('.more-btn').hidden = !clipped[k];
+    const act = c.querySelector('.card-actions'); if (act) act.hidden = !clipped[k] && !act.querySelector('.kontext-btn');
+    c.classList.toggle('fits', !clipped[k]);
   });
 }
+let fitFrame = 0;
+window.addEventListener('resize', () => { cancelAnimationFrame(fitFrame); fitFrame = requestAnimationFrame(() => fitCards()); });
 
 function highlight(text, query) {
-  const words = query.split(/\s+/).filter((w) => w.length > 1).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const words = query.split(/\s+/).filter((w) => w.length > 1).map(escRe);
   if (!words.length) return text;
   const re = new RegExp('(' + words.join('|') + ')', 'ig');
   const frag = document.createDocumentFragment();
@@ -623,13 +762,17 @@ function stateBox(msg) { return h('p', { class: 'state' }, msg); }
 /* ---------- Ansicht: Tag ---------- */
 
 async function viewDay(dateArg, q) {
-  let index = await loadIndex();
+  const tok = route.seq;
+  await loadIndex();
+  if (isStale(tok)) return;
   if (!store.dates.length) return render(stateBox('Noch keine Nachrichten vorhanden.'));
   const date = dateArg && store.dates.includes(dateArg) ? dateArg : store.dates[0];
-  if (!store.full && date < store.recentMin) index = await loadIndex(true); // aelterer Tag: Archiv nachladen
+  // aelterer Tag: nur die Monate fuer diesen Tag und die Woche davor nachladen
+  const [day] = await Promise.all([loadDay(date), loadRange(dayShift(date, -6), date)]);
+  if (isStale(tok)) return;
+  const index = store.index;
   const st = getSettings();
   const region = q.region !== undefined ? q.region : (store.regionSel !== undefined ? store.regionSel : st.region);
-  const day = await loadDay(date);
   const dayAll = day ? day.items.filter((i) => !i.dup_of) : index.items.filter((i) => i.date === date);
   const items = dayAll.filter((i) => !region || i.region === region);
   const newN = dayAll.filter(isNew).length;
@@ -658,6 +801,7 @@ async function viewDay(dateArg, q) {
   const deList = dedupeSimilar(deDay.length >= 3 ? deDay : deWeek, 6);
 
   const secItems = store.onlyNew && newN ? items.filter(isNew) : items;
+  const aitiN = aitiItems().length;
   const sections = THEMEN.map(([name]) => [name, secItems.filter((i) => i.thema === name).sort((a, b) => b.relevanz - a.relevanz)]).filter(([n, l]) => l.length && !st.hidden.includes(n));
 
   render(
@@ -665,7 +809,7 @@ async function viewDay(dateArg, q) {
       h('div', { class: 'day-title' },
         h('h1', null, 'KI News'),
         h('p', { class: 'sub' }, h('span', { class: 'stand' + (stand.old ? ' old' : '') }, stand.text), ` \u00B7 ${items.length} Meldungen`,
-          newN ? [' \u00B7 ', h('button', { class: 'newonly', type: 'button', 'aria-pressed': String(!!(store.onlyNew && newN)), title: 'Nur neue Meldungen zeigen', onclick: () => { store.onlyNew = !store.onlyNew; route(); } }, store.onlyNew ? `Nur Neues (${newN}) \u2715` : `${newN} neu`)] : null)),
+          newN ? [' \u00B7 ', h('button', { class: 'newonly', type: 'button', 'data-key': 'newonly', 'aria-pressed': String(!!(store.onlyNew && newN)), title: 'Nur neue Meldungen zeigen', onclick: () => { store.onlyNew = !store.onlyNew; route(); } }, store.onlyNew ? `Nur Neues (${newN}) \u2715` : `${newN} neu`)] : null)),
       nav),
     h('div', { class: 'day-tools' },
       chipRow(regionOptions(dayAll), region, (v) => { store.regionSel = v; go(dateArg ? '/tag/' + date : '/', { region: v }, true); route(); }, 'Bereich'),
@@ -674,9 +818,9 @@ async function viewDay(dateArg, q) {
           h('span', null, h('strong', null, 'Kurzbriefing'), h('small', null, 'Der Tag in Kürze'))),
         h('a', { class: 'brief-btn week', href: '#/woche' + (pos === 0 ? '' : '?w=' + wk.key) },
           h('span', null, h('strong', null, 'Wochenbriefing'), h('small', null, `Die Woche in Kürze, KW ${wk.week}${wk.end < todayStr() ? ' komplett' : ' läuft'}`))))),
-    aitiItems().length ? h('a', { class: 'brief-btn aiti', href: '#/aiti' },
+    aitiN ? h('a', { class: 'brief-btn aiti', href: '#/aiti' },
       h('span', null, h('strong', null, 'Für AITI'), h('small', null, 'Weiterbildung, KI-Kompetenz, Bildungsmarkt')),
-      h('span', { class: 'aiti-n' }, String(aitiItems().length))) : null,
+      h('span', { class: 'aiti-n' }, h('span', { 'aria-hidden': 'true' }, aitiN), srOnly(`, ${aitiN} Meldungen`))) : null,
     st.showTop && top.length ? h('section', { class: 'top-stories', 'aria-labelledby': 'ts' },
       h('h2', { id: 'ts' }, 'Top-Stories'),
       h('ol', null, top.map(({ o, item }) => h('li', { style: `--c:${THEMA_VAR[item.thema] || 'var(--accent)'}` }, h('div', null,
@@ -684,22 +828,22 @@ async function viewDay(dateArg, q) {
         isNew(item) ? h('span', { class: 'ts-label new' }, 'Neu') : null,
         item.praxis ? h('span', { class: 'ts-label praxis' }, 'Praxistipp') : null,
         h('p', null, o.text),
-        withMore([h('a', { class: 'src', href: safeUrl(item.url), target: '_blank', rel: 'noopener noreferrer' }, `${item.paywall ? LOCK + ' ' : ''}${item.source} ↗`)], item, { skipFirst: true })))))) : null,
+        withMore([extLink(item.url, { class: 'src' }, ...paySrc(item), ' \u2197')], item, { skipFirst: true })))))) : null,
     st.showDE && !region && deList.length ? h('section', { class: 'kurios de-box', 'aria-labelledby': 'deb' },
       h('div', { class: 'kurios-head' }, h('h2', { id: 'deb' }, 'Aus Deutschland'), h('span', { class: 'k-scope' }, deScope)),
       h('ul', null, deList.map((i) => h('li', { style: `--c:${THEMA_VAR[i.thema] || 'var(--accent)'}` },
         h('span', null, h('span', { class: 'ts-label' }, THEMA_SHORT[i.thema] || i.thema), i.praxis ? h('span', { class: 'ts-label praxis' }, 'Praxistipp') : null),
-        h('a', { class: 'k-title', href: safeUrl(i.url), target: '_blank', rel: 'noopener noreferrer' }, i.headline),
-        withMore([h('span', { class: 'k-meta' }, `${i.paywall ? LOCK + ' ' : ''}${i.source} \u00B7 ${fmtShort(i.date)}`)], i))))) : null,
+        extLink(i.url, { class: 'k-title' }, i.headline),
+        withMore([h('span', { class: 'k-meta' }, ...paySrc(i, true), ` \u00B7 ${fmtShort(i.date)}`)], i))))) : null,
     st.showKurios && kList.length ? h('section', { class: 'kurios', 'aria-labelledby': 'kur' },
       h('div', { class: 'kurios-head' }, h('h2', { id: 'kur' }, 'Kurios & krass'), h('span', { class: 'k-scope' }, kScope), h('a', { class: 'k-all', href: '#/archiv?thema=' + KURIOS }, 'Alle ansehen \u203A')),
       h('ul', null, kList.map((i) => h('li', null,
         h('span', { class: 'k-hook' }, i.kurios),
-        h('a', { class: 'k-title', href: safeUrl(i.url), target: '_blank', rel: 'noopener noreferrer' }, i.headline),
-        withMore([h('span', { class: 'k-meta' }, `${i.paywall ? LOCK + ' ' : ''}${i.source} · ${fmtShort(i.date)}`)], i))))) : null,
+        extLink(i.url, { class: 'k-title' }, i.headline),
+        withMore([h('span', { class: 'k-meta' }, ...paySrc(i, true), ` \u00B7 ${fmtShort(i.date)}`)], i))))) : null,
     sections.length > 1 ? h('nav', { class: 'jump', 'aria-label': 'Zu Thema springen' }, sections.map(([name, list]) => h('button', {
       class: 'chip jump-chip', type: 'button', style: `--c:${THEMA_VAR[name]}`,
-      onclick: () => document.getElementById('sec-' + name.replace(/\W+/g, '-'))?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+      onclick: () => scrollToEl(document.getElementById('sec-' + name.replace(/\W+/g, '-'))),
     }, `${THEMA_SHORT[name] || name} ${list.length}`))) : null,
     ...(sections.length ? sections.map(([name, list]) => h('section', { class: 'section', id: 'sec-' + name.replace(/\W+/g, '-'), style: `--c:${THEMA_VAR[name]}` },
       h('div', { class: 'section-head' }, h('span', { class: 'dot' }), h('h2', null, name), h('span', { class: 'count' }, list.length)),
@@ -734,92 +878,164 @@ function groupKey(mode, item) {
   return { key: w.key, label: `KW ${w.week} · ${fmtShort(w.start)} bis ${fmtShort(w.end)}${w.end.slice(0, 4)}` };
 }
 
+/* Archiv: die letzten Tage sind immer da, aeltere Monate kommen bei Bedarf dazu (neueste zuerst).
+   Mit Themen-, Quellen- oder Datumsfilter werden die dafuer noetigen Monate geladen. */
 async function viewArchive(q) {
-  const index = await loadIndex(true);
+  const tok = route.seq;
+  await loadIndex();
+  const months = await monthList();
+  if (isStale(tok)) return;
   const g = GROUPINGS.some(([k]) => k === q.g) ? q.g : getSettings().grouping;
   const sort = q.s === 'rel' ? 'rel' : 'neu';
   const f = { thema: q.thema || '', region: q.region || '', von: q.von || '', bis: q.bis || '', quelle: q.quelle || '', g, s: sort };
+  const inRange = (m) => (!f.von || m >= f.von.slice(0, 7)) && (!f.bis || m <= f.bis.slice(0, 7));
+  const wanted = months.filter((m) => inRange(m.month)).map((m) => m.month);
+  store.archMonths = Math.max(1, store.archMonths || 1);
+  const need = f.thema || f.quelle || f.von || f.bis ? wanted : wanted.slice(0, store.archMonths);
+  if (need.some((m) => !store.shards.has(m))) {
+    render(h('h1', null, 'Archiv'), stateBox('Archiv wird geladen …'));
+    await loadMonths(need);
+    if (isStale(tok)) return;
+  }
+  const index = store.index;
+  const missing = wanted.filter((m) => !store.shards.has(m)); // noch nicht geladene Monate, neueste zuerst
   const matchOther = (i) => (!f.thema || (f.thema === PRAXIS ? i.praxis : f.thema === KURIOS ? i.kurios : i.thema === f.thema)) &&
     (!f.quelle || i.source === f.quelle) && (!f.von || i.date >= f.von) && (!f.bis || i.date <= f.bis);
   const rc = regionCounts(index.items.filter(matchOther));
   const filtered = index.items.filter((i) => matchOther(i) && (!f.region || i.region === f.region))
     .sort((a, b) => b.published.localeCompare(a.published));
   const set = (patch) => { go('/archiv', { ...f, ...patch }, true); route(); };
+  const loadOlder = async (n) => {
+    store.archMonths = Math.min(months.length, store.archMonths + n);
+    await loadMonths(months.slice(0, store.archMonths).map((m) => m.month));
+    if (!isStale(tok)) route();
+  };
 
   const minD = store.dates[store.dates.length - 1], maxD = store.dates[0];
   const groups = new Map();
   filtered.forEach((i) => {
     const k = groupKey(g, i);
-    if (!groups.has(k.key)) groups.set(k.key, { label: k.label, order: k.order, items: [] });
+    if (!groups.has(k.key)) groups.set(k.key, { key: k.key, label: k.label, order: k.order, items: [] });
     groups.get(k.key).items.push(i);
   });
   let ordered = [...groups.values()];
   if (g === 'kategorie') ordered.sort((a, b) => a.order - b.order);
   if (sort === 'rel') ordered.forEach((grp) => grp.items.sort((a, b) => b.relevanz - a.relevanz || b.published.localeCompare(a.published)));
 
-  // Gruppen sind einklappbar, Karten werden erst beim Aufklappen gebaut
+  // Gruppen sind einklappbar; Karten entstehen erst beim Aufklappen und dann in Seiten zu je PAGE Stueck
+  const view = JSON.stringify(f);
+  if (!store.archOpen || store.archOpen.view !== view) store.archOpen = Object.assign(new Set(ordered[0] ? [ordered[0].key] : []), { view });
   const list = h('div', { class: 'groups' });
-  ordered.forEach((grp, n) => {
+  ordered.forEach((grp) => {
     const body = h('div', { class: 'group-body' });
-    const fill = () => { if (!body.childElementCount) body.append(...(g !== 'tag' && sort === 'neu' ? withDayDividers(grp.items) : grp.items.map((i) => card(i)))); };
-    const det = h('details', { class: 'group', open: n === 0 }, h('summary', null, h('span', { class: 'g-title' }, grp.label), h('span', { class: 'count' }, grp.items.length)), body);
-    if (n === 0) fill();
-    det.addEventListener('toggle', () => { if (det.open) { fill(); fitCards(body); } });
+    const perDay = new Map();
+    grp.items.forEach((i) => perDay.set(i.date, (perDay.get(i.date) || 0) + 1));
+    const dividers = g !== 'tag' && sort === 'neu';
+    let shown = 0, lastDate = null;
+    const moreBtn = h('button', { class: 'btn more-cards', type: 'button' });
+    const page = (focusNew) => {
+      const slice = grp.items.slice(shown, shown + PAGE);
+      const nodes = [];
+      slice.forEach((i) => {
+        if (dividers && i.date !== lastDate) { lastDate = i.date; nodes.push(dayDivider(i.date, perDay.get(i.date))); }
+        nodes.push(card(i));
+      });
+      moreBtn.before(...nodes);
+      shown += slice.length;
+      const rest = grp.items.length - shown;
+      moreBtn.hidden = rest <= 0;
+      moreBtn.textContent = `Mehr anzeigen (${rest} weitere)`;
+      fitCards(body);
+      if (focusNew) { const a = nodes.find((x) => x.classList.contains('card')); const l = a && a.querySelector('h3 a'); if (l) l.focus(); }
+    };
+    moreBtn.addEventListener('click', () => page(true));
+    const fill = () => { if (!shown) { body.append(moreBtn); page(false); } };
+    const open = store.archOpen.has(grp.key);
+    const det = h('details', { class: 'group', open }, h('summary', null, h('span', { class: 'g-title' }, grp.label), h('span', { class: 'count' }, grp.items.length)), body);
+    if (open) fill();
+    det.addEventListener('toggle', () => {
+      if (det.open) { store.archOpen.add(grp.key); fill(); } else store.archOpen.delete(grp.key);
+    });
     list.append(det);
   });
-  const toggleAll = (open) => list.querySelectorAll('details').forEach((d) => { d.open = open; });
-  const unit = { tag: 'Tagen', woche: 'Wochen', monat: 'Monaten', kategorie: 'Kategorien' }[g];
+  // Monatsansicht: noch nicht geladene Monate stehen als zugeklappte Gruppen da und laden beim Aufklappen
+  if (g === 'monat' && !f.thema && !f.quelle) {
+    missing.forEach((m) => {
+      const meta = months.find((x) => x.month === m);
+      const det = h('details', { class: 'group pending' }, h('summary', null, h('span', { class: 'g-title' }, fmtMonth(m + '-15')), h('span', { class: 'count' }, meta ? meta.count : '')),
+        h('div', { class: 'group-body' }, stateBox('Wird geladen …')));
+      det.addEventListener('toggle', () => { if (det.open) { store.archOpen.add(m); loadOlder(months.findIndex((x) => x.month === m) + 1 - store.archMonths); } });
+      list.append(det);
+    });
+  }
+  const toggleAll = (open) => list.querySelectorAll('details:not(.pending)').forEach((d) => { d.open = open; });
+  const unit = (groups.size === 1 ? { tag: 'Tag', woche: 'Woche', monat: 'Monat', kategorie: 'Kategorie' } : { tag: 'Tagen', woche: 'Wochen', monat: 'Monaten', kategorie: 'Kategorien' })[g];
   const praxisN = index.items.filter((i) => i.praxis).length;
   const kuriosN = index.items.filter((i) => i.kurios).length;
   const activeN = [f.thema, f.region, f.quelle, f.von, f.bis].filter(Boolean).length + (g !== getSettings().grouping ? 1 : 0) + (sort !== 'neu' ? 1 : 0);
+  const next = missing.length ? months.find((m) => m.month === missing[0]) : null;
+  const oldestLoaded = [...store.shards.keys()].sort()[0];
 
   render(
     h('h1', null, 'Archiv'),
-    h('p', { class: 'sub' }, `${filtered.length} von ${index.items.length} Meldungen in ${groups.size} ${unit}`),
+    h('p', { class: 'sub' }, `${filtered.length} ${filtered.length === 1 ? 'Meldung' : 'Meldungen'} in ${groups.size === 1 ? (g === 'tag' || g === 'monat' ? 'einem' : 'einer') : groups.size} ${unit}`,
+      missing.length ? ` · geladen ab ${oldestLoaded ? fmtMonth(oldestLoaded + '-15') : 'den letzten Tagen'}, insgesamt ${store.total || '?'}` : ''),
     h('details', { class: 'filterbox', open: store.filterOpen ?? matchMedia('(min-width: 720px)').matches, ontoggle: (e) => { store.filterOpen = e.target.open; } },
-      h('summary', null, 'Filter & Sortierung', activeN ? h('span', { class: 'count-badge' }, activeN) : null),
+      h('summary', null, 'Filter & Sortierung', activeN ? h('span', { class: 'count-badge' }, h('span', { 'aria-hidden': 'true' }, activeN), srOnly(` (${activeN} aktiv)`)) : null),
       h('div', { class: 'filter-grid' },
         selectField('Kategorie', [['', 'Alle Themen'], [PRAXIS, `Praxistipps & Tools (${praxisN})`], [KURIOS, `Kurios & krass (${kuriosN})`], ...THEMEN.map(([n]) => [n, n])], f.thema, (v) => set({ thema: v })),
         selectField('Quelle', sourceOptions(), f.quelle, (v) => set({ quelle: v })),
         selectField('Bereich', REGIONEN.map(([v, t]) => [v, `${t} (${rc[v]})`]), f.region, (v) => set({ region: v })),
         selectField('Gruppierung', GROUPINGS, g, (v) => set({ g: v })),
         selectField('Sortierung', SORTS, sort, (v) => set({ s: v })),
-        h('label', { class: 'field sel' }, h('span', { class: 'f-label' }, 'Von'), h('input', { type: 'date', value: f.von, min: minD, max: maxD, onchange: (e) => set({ von: e.target.value }) })),
-        h('label', { class: 'field sel' }, h('span', { class: 'f-label' }, 'Bis'), h('input', { type: 'date', value: f.bis, min: minD, max: maxD, onchange: (e) => set({ bis: e.target.value }) })),
+        h('label', { class: 'field sel' }, h('span', { class: 'f-label' }, 'Von'), h('input', { type: 'date', value: f.von, min: minD, max: maxD, 'data-key': 'von', onchange: (e) => set({ von: e.target.value }) })),
+        h('label', { class: 'field sel' }, h('span', { class: 'f-label' }, 'Bis'), h('input', { type: 'date', value: f.bis, min: minD, max: maxD, 'data-key': 'bis', onchange: (e) => set({ bis: e.target.value }) })),
         (f.thema || f.region || f.von || f.bis || f.quelle) ? h('button', { class: 'btn reset-btn', type: 'button', onclick: () => { go('/archiv', { g, s: sort }, true); route(); } }, 'Zurücksetzen') : null)),
     groups.size > 1 ? h('div', { class: 'row actions' },
       h('button', { class: 'btn', type: 'button', onclick: () => toggleAll(true) }, 'Alle öffnen'),
       h('button', { class: 'btn', type: 'button', onclick: () => toggleAll(false) }, 'Alle schließen')) : null,
-    filtered.length ? list : h('p', { class: 'empty' }, 'Keine Meldungen für diese Filter.'));
+    filtered.length || missing.length ? list : h('p', { class: 'empty' }, 'Keine Meldungen für diese Filter.'),
+    next && g !== 'monat' ? h('div', { class: 'row actions load-older' },
+      h('button', { class: 'btn', type: 'button', 'data-key': 'older', onclick: () => loadOlder(1) }, `Ältere Monate laden (${fmtMonth(next.month + '-15')}, ${next.count} Meldungen)`),
+      missing.length > 1 ? h('button', { class: 'btn', type: 'button', onclick: () => loadOlder(months.length) }, 'Ganzes Archiv laden') : null) : null);
 }
 
 /* ---------- Ansicht: Suche ---------- */
 
-async function viewSearch(q) {
-  const index = await loadIndex(true);
-  if (!store.fuse) {
-    store.fuse = new Fuse(index.items, {
+// Suchindex erst bei Bedarf bauen (erste Eingabe oder Leerlauf); er gilt fuer genau einen Datenstand
+function getFuse() {
+  if (!store.fuse && store.index) {
+    store.fuse = new Fuse(store.index.items, {
       keys: [{ name: 'headline', weight: 3 }, { name: 'tags', weight: 2 }, { name: 'summary', weight: 1.2 }, { name: 'source', weight: 1 }, { name: 'quelle_titel', weight: 1 }],
       threshold: 0.32, ignoreLocation: true, minMatchCharLength: 2, ignoreDiacritics: true,
     });
   }
+  return store.fuse;
+}
+
+async function viewSearch(q) {
+  const tok = route.seq;
+  await loadIndex();
+  if (isStale(tok)) return;
   const query = (q.q || '').trim();
   const region = q.region || '';
   const quelle = q.quelle || '';
   const results = h('div');
-  const status = h('p', { class: 'sub' });
+  const status = h('p', { class: 'sub', role: 'status' });
 
   const showResults = (text) => {
     results.replaceChildren();
-    const base = text.length >= 2 ? store.fuse.search(text).map((r) => r.item) : (quelle ? index.items.slice() : []);
+    const index = store.index;
+    const base = text.length >= 2 ? getFuse().search(text).map((r) => r.item) : (quelle ? index.items.slice() : []);
     const hits = base.filter((i) => (!region || i.region === region) && (!quelle || i.source === quelle)).slice(0, 80);
-    status.textContent = text.length < 2 && !quelle ? `Suche in ${index.items.length} Meldungen (Titel, Text, Tags, Quelle).` : `${hits.length} Treffer`;
-    if ((text.length >= 2 || quelle) && !hits.length) results.append(h('p', { class: 'empty' }, 'Keine Treffer.'));
+    const scope = store.full ? `${index.items.length} Meldungen` : `${index.items.length} Meldungen der letzten Tage (Archiv wird geladen …)`;
+    status.textContent = text.length < 2 && !quelle ? `Suche in ${scope} (Titel, Text, Tags, Quelle).` : `${hits.length} Treffer${store.full ? '' : ' in den letzten Tagen, Archiv wird geladen …'}`;
+    if ((text.length >= 2 || quelle) && !hits.length && store.full) results.append(h('p', { class: 'empty' }, 'Keine Treffer.'));
     hits.forEach((i) => results.append(card(i, text)));
     fitCards(results);
   };
 
-  const input = h('input', { type: 'search', value: query, placeholder: 'Suchen, z. B. AI Act, OpenAI, Weiterbildung', 'aria-label': 'Suchbegriff', autocomplete: 'off', enterkeyhint: 'search' });
+  const input = h('input', { type: 'search', value: query, placeholder: 'Suchen, z. B. AI Act, OpenAI, Weiterbildung', 'aria-label': 'Suchbegriff', autocomplete: 'off', enterkeyhint: 'search', 'data-key': 'q' });
   let timer;
   input.addEventListener('input', () => {
     clearTimeout(timer);
@@ -828,12 +1044,17 @@ async function viewSearch(q) {
 
   render(
     h('h1', null, 'Suche'),
-    h('div', { class: 'filters' }, h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); clearTimeout(timer); input.blur(); go('/suche', { q: input.value.trim(), region, quelle }, true); showResults(input.value.trim()); } }, input, h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}\uFE0E')), chipRow(REGIONEN, region, (v) => { go('/suche', { q: input.value.trim(), region: v, quelle }, true); route(); }, 'Bereich'),
+    h('div', { class: 'filters' }, h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); clearTimeout(timer); input.blur(); go('/suche', { q: input.value.trim(), region, quelle }, true); showResults(input.value.trim()); } }, input, h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}︎')), chipRow(REGIONEN, region, (v) => { go('/suche', { q: input.value.trim(), region: v, quelle }, true); route(); }, 'Bereich'),
       h('div', { class: 'row' }, sourceSelect(quelle, (v) => { go('/suche', { q: input.value.trim(), region, quelle: v }, true); route(); }))),
     h('p', { class: 'sub gl-hint' }, 'Begriff unklar? ', h('a', { href: '#/glossar' }, 'Im Glossar nachschlagen')),
     status, results);
   showResults(query);
-  if (!query) input.focus({ preventScroll: true });
+  if (!query) { input.focus({ preventScroll: true }); store.focusDone = true; }
+  // Volltextsuche ueber das ganze Archiv: Monate im Hintergrund laden, dann die Treffer auffrischen
+  if (!store.full) {
+    await loadIndex(true);
+    if (!isStale(tok)) showResults(input.value.trim());
+  } else if (!query) idle(getFuse);
 }
 
 /* ---------- Ansicht: Merkliste ---------- */
@@ -843,13 +1064,15 @@ function viewFavs(q) {
   const thema = q.thema || '';
   const list = entries.filter((e) => !thema || e.item.thema === thema);
   const fileInput = h('input', { type: 'file', accept: 'application/json,.json', hidden: true });
-  const note = h('p', { class: 'sub', role: 'status' }, `${entries.length} gemerkt. Die Liste liegt nur in diesem Browser, per Export lässt sie sich sichern oder auf ein anderes Gerät übertragen.`);
+  // Meldung nach dem Import ueberlebt das Neuzeichnen: sie steht in store.favNote und wird hier einmal gezeigt
+  const msg = store.favNote; store.favNote = null;
+  const note = h('p', { class: 'sub', role: 'status' }, msg || `${entries.length} gemerkt. Die Liste liegt nur in diesem Browser, per Export lässt sie sich sichern oder auf ein anderes Gerät übertragen.`);
   fileInput.addEventListener('change', async () => {
     if (!fileInput.files[0]) return;
     const n = await importFavs(fileInput.files[0]);
     if (n < 0) { note.textContent = 'Datei konnte nicht gelesen werden.'; return; }
-    route.last = null; await route();
-    const el = document.querySelector('[role=status]'); if (el) el.textContent = `${n} neue Einträge importiert.`;
+    store.favNote = n === 1 ? '1 neuer Eintrag importiert.' : `${n} neue Einträge importiert.`;
+    route();
   });
   const used = new Set(entries.map((e) => e.item.thema));
 
@@ -858,8 +1081,8 @@ function viewFavs(q) {
     note,
     h('div', { class: 'row actions' },
       h('button', { class: 'btn', type: 'button', disabled: !entries.length, onclick: exportFavs }, 'Exportieren'),
-      h('button', { class: 'btn', type: 'button', onclick: () => fileInput.click() }, 'Importieren'),
-      h('button', { class: 'btn', type: 'button', disabled: !entries.length, onclick: () => { if (confirm('Alle gemerkten Meldungen entfernen?')) { favMem = {}; favSave(); route(); } } }, 'Leeren'),
+      h('button', { class: 'btn', type: 'button', 'data-key': 'import', onclick: () => fileInput.click() }, 'Importieren'),
+      h('button', { class: 'btn', type: 'button', disabled: !entries.length, onclick: () => { if (confirm('Alle gemerkten Meldungen entfernen?')) { favMem = Object.create(null); favSave(); route(); } } }, 'Leeren'),
       fileInput),
     entries.length > 1 ? h('div', { class: 'filter-grid solo' }, selectField('Thema', [['', 'Alle Themen'], ...THEMEN.filter(([n]) => used.has(n)).map(([n]) => [n, n])], thema, (v) => { go('/merkliste', { thema: v }, true); route(); })) : null,
     ...(list.length ? withDayDividers(list.map((e) => e.item).sort((x, y) => y.date.localeCompare(x.date) || y.published.localeCompare(x.published))) : [h('p', { class: 'empty' }, entries.length ? 'Keine Einträge für dieses Thema.' : 'Noch nichts gemerkt. Tippe bei einer Meldung auf den Stern, um sie hier zu sammeln.')]));
@@ -879,6 +1102,23 @@ function glLetter(t) {
   return /[A-Z]/.test(c) ? c : '#';
 }
 
+/* Meldungen je Glossarbegriff: einmal je Datenstand gezaehlt und gemerkt, nicht bei jedem Tastendruck */
+function glossaryCounts(gl) {
+  if (store.glCountGen === store.gen && store.glCounts) return store.glCounts;
+  const hay = store.index.items.map((i) => `${i.headline} ${i.summary} ${(i.tags || []).join(' ')}`.toLowerCase());
+  const counts = new Map();
+  gl.forEach((x) => {
+    const base = glBase(x.term).toLowerCase();
+    if (base.length < 2) return;
+    const re = base.length <= 4 ? new RegExp('\\b' + escRe(base) + '\\b', 'i') : null;
+    let n = 0;
+    for (const t of hay) if (re ? re.test(t) : t.includes(base)) n++;
+    counts.set(x.term, n);
+  });
+  store.glCounts = counts; store.glCountGen = store.gen;
+  return counts;
+}
+
 function backLabel(hsh) {
   const a = hsh.replace(/^#\//, '').split('?')[0].split('/')[0];
   return ({ '': 'Heute', tag: 'Heute', briefing: 'Kurzbriefing', woche: 'Wochenbriefing', aiti: 'AITI', modelle: 'Modelle', archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Optionen', status: 'Status' })[a] || 'vorheriger Seite';
@@ -886,42 +1126,47 @@ function backLabel(hsh) {
 
 /* ---------- Ansicht: AITI (alle Meldungen mit dem Tag "AITI") ---------- */
 
-const aitiItems = () => store.index.items.filter((i) => !i.dup_of && (i.tags || []).includes('AITI')).sort((a, b) => b.date.localeCompare(a.date) || b.relevanz - a.relevanz);
+const aitiItems = () => store.index.items.filter((i) => (i.tags || []).includes('AITI')).sort((a, b) => b.date.localeCompare(a.date) || b.relevanz - a.relevanz);
 
+// Zuerst die letzten Tage; aeltere AITI-Meldungen erst auf Wunsch aus dem Archiv
 async function viewAiti() {
-  await loadIndex(true);
+  const tok = route.seq;
+  await loadIndex();
+  if (isStale(tok)) return;
   const list = aitiItems();
   const days = [...new Set(list.map((i) => i.date))];
+  const more = async (e) => {
+    e.currentTarget.disabled = true; e.currentTarget.textContent = 'Wird geladen …';
+    await loadIndex(true);
+    if (!isStale(tok)) route();
+  };
   render(
     h('h1', null, 'AITI'),
-    h('p', { class: 'sub' }, `${list.length} Meldungen, die für uns interessant sind: Weiterbildung, KI-Kompetenz, Bildungsmarkt, Qualifizierung und mehr.`),
+    h('p', { class: 'sub' }, `${list.length} Meldungen${store.full ? '' : ' aus den letzten Tagen'}, die für uns interessant sind: Weiterbildung, KI-Kompetenz, Bildungsmarkt, Qualifizierung und mehr.`),
     !list.length ? h('p', { class: 'empty' }, 'Noch keine Meldungen mit AITI-Bezug.') : null,
     ...days.map((d) => h('section', { class: 'section day-section', style: '--c:var(--t-aiti, var(--accent))' },
       dayDivider(d, list.filter((i) => i.date === d).length),
-      list.filter((i) => i.date === d).map((i) => card(i)))));
+      list.filter((i) => i.date === d).map((i) => card(i)))),
+    store.full ? null : h('div', { class: 'row actions load-older' }, h('button', { class: 'btn', type: 'button', 'data-key': 'aiti-older', onclick: more }, 'Ältere AITI-Meldungen laden')));
 }
 
 async function viewGlossary(q) {
+  const tok = route.seq;
   const backHref = store.hashPrev && !store.hashPrev.startsWith('#/glossar') ? store.hashPrev : null;
-  const [gl, index] = await Promise.all([loadGlossary(), loadIndex(true).catch(() => null)]);
-  const hay = index ? index.items.map((i) => `${i.headline} ${i.summary} ${(i.tags || []).join(' ')}`.toLowerCase()) : [];
+  const [gl] = await Promise.all([loadGlossary(), loadIndex().catch(() => null)]);
+  if (isStale(tok)) return;
   const byName = new Map(gl.map((x) => [x.term.toLowerCase(), x]));
-  const newsCount = (term) => {
-    const base = glBase(term).toLowerCase();
-    if (base.length < 2) return 0;
-    const re = base.length <= 4 ? new RegExp('\\b' + escRe(base) + '\\b', 'i') : null;
-    return hay.filter((t) => (re ? re.test(t) : t.includes(base))).length;
-  };
+  let counts = store.index ? glossaryCounts(gl) : new Map();
 
-  const status = h('p', { class: 'sub' });
+  const status = h('p', { class: 'sub', role: 'status' });
   const checkedMax = gl.reduce((m, x) => (x.geprueft && x.geprueft > m ? x.geprueft : m), '');
   const note = checkedMax ? h('p', { class: 'gl-note' }, `Rechtliche und zeitabhängige Einträge zuletzt geprüft am ${checkedMax.split('-').reverse().join('.')}. Das Glossar ersetzt keine Rechtsberatung.`) : null;
   const alpha = h('nav', { class: 'alpha', 'aria-label': 'Anfangsbuchstabe' });
   const list = h('div', { class: 'gl-list' });
-  const input = h('input', { type: 'search', value: q.s || '', placeholder: `Im Glossar suchen (${gl.length} Begriffe)`, 'aria-label': 'Glossar durchsuchen', autocomplete: 'off', enterkeyhint: 'search' });
+  const input = h('input', { type: 'search', value: q.s || '', placeholder: `Im Glossar suchen (${gl.length} Begriffe)`, 'aria-label': 'Glossar durchsuchen', autocomplete: 'off', enterkeyhint: 'search', 'data-key': 'gls' });
 
   const entry = (x, text) => {
-    const n = newsCount(x.term);
+    const n = counts.get(x.term) || 0;
     const rel = (x.related || []).map((r) => (typeof r === 'string' ? r : r.term)).filter((r) => r && byName.has(String(r).toLowerCase()));
     return h('article', { class: 'gl-item', id: 'gl-' + glSlug(x.term) },
       h('h3', null, text ? highlight(x.term, text) : x.term),
@@ -948,8 +1193,8 @@ async function viewGlossary(q) {
     else hits.forEach((x) => { const l = glLetter(x.term); if (!groups.has(l)) groups.set(l, []); groups.get(l).push(x); });
     if (!t) {
       'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('').forEach((l) => alpha.append(h('button', {
-        type: 'button', class: 'alpha-btn', disabled: !groups.has(l),
-        onclick: () => document.getElementById('gl-letter-' + (l === '#' ? 'x' : l))?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
+        type: 'button', class: 'alpha-btn', disabled: !groups.has(l), 'aria-label': l === '#' ? 'Ziffern und Zeichen' : l,
+        onclick: () => scrollToEl(document.getElementById('gl-letter-' + (l === '#' ? 'x' : l))),
       }, l)));
     }
     [...groups.keys()].sort((a, b) => (a === '#') - (b === '#') || a.localeCompare(b)).forEach((l) => {
@@ -964,14 +1209,14 @@ async function viewGlossary(q) {
   input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { go('/glossar', { s: input.value.trim() }, true); paint(input.value); }, 140); });
 
   render(
-    backHref ? h('a', { class: 'back-link', href: backHref, onclick: () => { store.restore = true; } }, `\u2039 Zurück zu ${backLabel(backHref)}`) : null,
-    backHref ? h('a', { class: 'back-fab', href: backHref, onclick: () => { store.restore = true; } }, `\u2039 Zurück zu ${backLabel(backHref)}`) : null,
+    backHref ? h('a', { class: 'back-link', href: backHref, onclick: () => { store.restore = true; } }, `‹ Zurück zu ${backLabel(backHref)}`) : null,
+    backHref ? h('a', { class: 'back-fab', href: backHref, 'aria-hidden': 'true', tabindex: '-1', onclick: () => { store.restore = true; } }, `‹ Zurück zu ${backLabel(backHref)}`) : null,
     h('h1', null, 'Glossar'),
     status,
     note,
     h('div', { class: 'gl-sticky' },
       h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); input.blur(); paint(input.value); } }, input,
-        h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}\uFE0E')),
+        h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}︎')),
       alpha),
     list);
   paint(q.s || '');
@@ -980,10 +1225,19 @@ async function viewGlossary(q) {
     const el = document.getElementById('gl-' + glSlug(target.term));
     if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('flash'); }
   }
+  // Zaehler "Meldungen dazu" ueber das ganze Archiv: im Hintergrund laden, dann nur die Zaehler neu zeichnen
+  if (!store.full) {
+    await loadIndex(true);
+    if (isStale(tok)) return;
+    counts = glossaryCounts(gl);
+    const y = window.scrollY, had = document.activeElement === input;
+    paint(input.value);
+    window.scrollTo(0, y);
+    if (had) input.focus({ preventScroll: true });
+  }
 }
 
 /* ---------- Ansicht: Einstellungen ---------- */
-
 
 const BUILD = ([...document.scripts].map((el) => /app\.js\?v=(\d+)/.exec(el.src)).find(Boolean) || [0, '0'])[1];
 
@@ -995,7 +1249,7 @@ function toggleRow(label, hint, key) {
   const st = getSettings();
   return h('label', { class: 'toggle' },
     h('span', null, h('b', null, label), hint ? h('small', null, hint) : null),
-    h('input', { type: 'checkbox', checked: !!st[key], onchange: (e) => saveSettings({ [key]: e.target.checked }) }));
+    h('input', { type: 'checkbox', checked: !!st[key], 'data-key': 'set:' + key, onchange: (e) => saveSettings({ [key]: e.target.checked }) }));
 }
 
 function setTheme(mode) {
@@ -1004,16 +1258,46 @@ function setTheme(mode) {
   paintTheme();
 }
 
-async function viewSettings() {
-  const index = await loadIndex(true).catch(() => null);
+const fmtDateTime = (iso) => `${new Date(iso).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Berlin' })} Uhr`;
+
+/* Info "Quellen, Bezahlschranken und Urheberrecht" (vom Schloss-Symbol aus verlinkt: #/einstellungen?info=quellen) */
+function infoQuellen(imp, open) {
+  const sec = (title, ...kids) => [h('h3', { class: 'info-h' }, title), ...kids];
+  const p = (t) => h('p', { class: 'set-text' }, t);
+  return h('details', { class: 'acc', id: 'info-quellen', open },
+    h('summary', null, 'Quellen, Bezahlschranken und Urheberrecht'),
+    h('div', { class: 'acc-body info' },
+      sec('Woher kommen die Meldungen?',
+        p('KI News sammelt Meldungen aus öffentlich zugänglichen Quellen: Nachrichtenseiten, Fachmedien, Blogs von Unternehmen und Forschungseinrichtungen sowie abonnierte Newsletter. Wir lesen nur, was frei im Netz steht. Bezahlschranken umgehen wir nicht.')),
+      sec('Was zeigt die App, und was nicht?',
+        h('ul', { class: 'set-text info-list' },
+          h('li', null, 'Zu jeder Meldung schreiben wir eine eigene, kurze Zusammenfassung auf Deutsch, mit Hilfe von KI erstellt.'),
+          h('li', null, 'Wir übernehmen keine Volltexte und keine längeren Zitate. Der Originaltitel und der Link zur Quelle sind immer dabei.'),
+          h('li', null, 'Die Rechte an den Originalartikeln liegen bei den jeweiligen Verlagen und Autorinnen und Autoren.'))),
+      sec('Warum brauche ich für manche Artikel ein Abo?',
+        p('Viele gute Medien finanzieren ihren Journalismus über Abonnements. Diese Artikel sind mit einem Schloss markiert. Die App enthält keine Abos und kann sie auch nicht ersetzen. Ob ein Abo für dich sinnvoll ist, entscheidest du selbst.')),
+      sec('Und wenn ein Artikel hinter einer Bezahlschranke liegt?',
+        p('Oft berichten mehrere Medien über dasselbe Thema. Dann zeigt die App unter "Frei lesbar bei" oder "Auch berichtet bei" weitere Quellen, die du ohne Abo lesen kannst. Unsere eigene Kurzfassung gibt dir in jedem Fall einen ersten Überblick.')),
+      sec('Ein Hinweis zur KI',
+        p('Die Zusammenfassungen entstehen automatisch und können Fehler enthalten. Für Entscheidungen lies bitte immer den Originalartikel.')),
+      h('p', { class: 'set-text' }, 'Du siehst ein Problem mit einer Quelle oder einem Text? Schreib uns: ',
+        imp.email ? h('a', { href: 'mailto:' + imp.email }, imp.email) : 'Kontakt siehe Impressum', '.')));
+}
+
+async function viewSettings(q = {}) {
+  const tok = route.seq;
+  const index = await loadIndex().catch(() => null);
   const st = getSettings();
   let stored = 'auto';
   try { stored = localStorage.getItem('theme') || 'auto'; } catch (e) { /* ignorieren */ }
   const redo = () => route();
   const favN = Object.keys(favLoad()).length;
   const [imp, runState, glossary] = await Promise.all([getJSON('impressum.json').catch(() => ({})), getJSON('data/state.json').catch(() => null), loadGlossary().catch(() => [])]);
+  if (isStale(tok)) return;
   const glN = glossary.length;
+  const total = store.total || (index ? index.count : 0);
 
+  // Quellen der letzten Tage (aus recent.json, ohne das Archiv zu laden)
   const bySource = new Map();
   (index ? index.items : []).forEach((i) => {
     const e = bySource.get(i.source) || { n: 0, last: '' };
@@ -1022,6 +1306,8 @@ async function viewSettings() {
   });
   const sources = [...bySource.entries()].sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0], 'de'));
   const stand = index ? standText(index.updated) : null;
+  const off = offlineInfo();
+  const sizeHint = off && off.mb ? `zuletzt ${fmtMb(off.mb)}` : 'die Größe steht hier nach dem ersten Speichern';
 
   const card_ = (title, ...kids) => h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
 
@@ -1030,40 +1316,43 @@ async function viewSettings() {
     h('p', { class: 'sub' }, 'Alles wird nur in diesem Browser gespeichert.'),
 
     card_('Darstellung',
-      h('div', { class: 'set-label' }, 'Farbschema'),
+      h('div', { class: 'set-label', 'aria-hidden': 'true' }, 'Farbschema'),
       chipRow([['auto', 'System'], ['light', 'Hell'], ['dark', 'Dunkel']], stored, (v) => { setTheme(v); redo(); }, 'Farbschema'),
-      h('div', { class: 'set-label' }, 'Schriftgröße'),
-      h('div', { class: 'fs-row' },
-        h('button', { class: 'btn', type: 'button', disabled: fsNow <= FS_STEPS[0], onclick: () => { stepFs(-1); redo(); } }, 'A−'),
-        h('span', { class: 'fs-val' }, `${fsNow} px`),
-        h('button', { class: 'btn', type: 'button', disabled: fsNow >= FS_STEPS[FS_STEPS.length - 1], onclick: () => { stepFs(1); redo(); } }, 'A+'),
-        h('button', { class: 'btn', type: 'button', onclick: () => { try { localStorage.removeItem('fs'); } catch (e) { /* ignorieren */ } applyFs(FS_DEFAULT); redo(); } }, `Standard (${FS_DEFAULT} px)`))),
+      h('div', { class: 'set-label', id: 'fs-label' }, 'Schriftgröße'),
+      h('div', { class: 'fs-row', role: 'group', 'aria-labelledby': 'fs-label' },
+        h('button', { class: 'btn', type: 'button', 'data-key': 'fs-', 'aria-label': 'Schrift kleiner', disabled: fsNow <= FS_STEPS[0], onclick: () => { stepFs(-1); redo(); } }, 'A−'),
+        h('span', { class: 'fs-val', role: 'status' }, fsLabel(fsNow)),
+        h('button', { class: 'btn', type: 'button', 'data-key': 'fs+', 'aria-label': 'Schrift größer', disabled: fsNow >= FS_STEPS[FS_STEPS.length - 1], onclick: () => { stepFs(1); redo(); } }, 'A+'),
+        h('button', { class: 'btn', type: 'button', 'data-key': 'fs0', onclick: () => { try { localStorage.removeItem('fs'); } catch (e) { /* ignorieren */ } applyFs(FS_DEFAULT); redo(); } }, 'Standard (100 %)')),
+      h('p', { class: 'set-text fs-hint' }, 'Die Schrift richtet sich nach der Grundschrift deines Browsers oder Systems.')),
 
     card_('Offline lesen',
       h('p', { class: 'set-text' }, 'Speichert alle Meldungen, das Glossar, die Modelle und die App auf diesem Gerät, damit du sie auch ohne Netz lesen kannst, zum Beispiel im Flugzeug. Vorher mit WLAN oder Mobilfunk verbinden.'),
       (() => {
-        const status = h('p', { class: 'set-text off-status', role: 'status', 'aria-live': 'polite' }, offlineText(offlineInfo()));
+        const status = h('p', { class: 'set-text off-status', role: 'status' }, offlineText(off));
         const bar = h('div', { class: 'off-bar', hidden: true }, h('i', null));
         const btn = h('button', { class: 'btn primary', type: 'button' }, 'Für Offline speichern');
         btn.addEventListener('click', async () => {
           btn.disabled = true; bar.hidden = false; status.textContent = 'Wird gespeichert …';
           try {
             const info = await offlineSync((d, t) => { bar.firstChild.style.width = `${Math.round((d / t) * 100)}%`; status.textContent = `Wird gespeichert … ${d} von ${t}`; });
-            status.textContent = (info.failed || info.stored < info.total ? `Nicht vollständig: ${info.total - info.stored} Datei(en) fehlen. ` : 'Fertig. ') + offlineText(info) + ('serviceWorker' in navigator ? '' : ' Dieser Browser unterstützt den Offline-Modus nicht.');
+            status.textContent = (info.failed || info.stored < info.total ? `Nicht vollständig: ${info.total - info.stored} Datei(en) fehlen. ` : 'Fertig. ') + offlineText(info);
             toast(info.failed ? 'Teilweise gespeichert' : 'Alles offline gespeichert');
-          } catch (e) { status.textContent = navigator.onLine ? 'Speichern fehlgeschlagen. Bitte später erneut versuchen.' : 'Kein Netz. Zum Speichern bitte online gehen.'; }
+          } catch (e) {
+            status.textContent = !('serviceWorker' in navigator) || !('caches' in window) ? 'Dieser Browser unterstützt den Offline-Modus nicht.' : navigator.onLine ? 'Speichern fehlgeschlagen. Bitte später erneut versuchen.' : 'Kein Netz. Zum Speichern bitte online gehen.';
+          }
           bar.hidden = true; btn.disabled = false;
         });
         return [btn, bar, status];
       })(),
-      toggleRow('Automatisch aktualisieren', 'Sobald es neue Meldungen gibt, wenn die App offen ist (ca. 2 MB, nur mit Netz)', 'autoOffline')),
+      toggleRow('Automatisch aktualisieren', `Lädt neue Meldungen für Offline nach, wenn die App offen ist und das Gerät gerade nichts zu tun hat (nur mit Netz, ${sizeHint}). Bei Mobilfunk oder Datensparmodus ist das anfangs aus.`, 'autoOffline')),
 
     card_('Startansicht',
       toggleRow('Kurzbriefing als Startseite', 'Beim Öffnen direkt das Kurzbriefing des Tages zeigen (2 bis 3 Minuten)', 'startBriefing'),
-      h('div', { class: 'set-label' }, 'Bereich in der Tagesansicht'),
-      chipRow(REGIONEN, st.region, (v) => { saveSettings({ region: v }); store.regionSel = undefined; redo(); }, 'Bereich'),
-      h('div', { class: 'set-label' }, 'Gruppierung im Archiv'),
-      chipRow(GROUPINGS, st.grouping, (v) => { saveSettings({ grouping: v }); redo(); }, 'Gruppierung')),
+      h('div', { class: 'set-label', 'aria-hidden': 'true' }, 'Bereich in der Tagesansicht'),
+      chipRow(REGIONEN, st.region, (v) => { saveSettings({ region: v }); store.regionSel = undefined; redo(); }, 'Bereich in der Tagesansicht'),
+      h('div', { class: 'set-label', 'aria-hidden': 'true' }, 'Gruppierung im Archiv'),
+      chipRow(GROUPINGS, st.grouping, (v) => { saveSettings({ grouping: v }); redo(); }, 'Gruppierung im Archiv')),
 
     card_('Anzeige',
       toggleRow('Top-Stories', 'Der Tagesüberblick oben', 'showTop'),
@@ -1072,26 +1361,26 @@ async function viewSettings() {
       toggleRow('Kurztexte immer ausklappen', 'Auf dem Handy sind sie sonst gekürzt', 'expandAll'),
       toggleRow('Tags anzeigen', null, 'showTags'),
       toggleRow('Gelesene ganz ausblenden', 'Als gelesen markierte Meldungen sind sonst auf eine Zeile eingeklappt', 'hideSeen'),
-      Object.keys(seenLoad()).length ? h('button', { class: 'btn', type: 'button', onclick: () => { seenMem = {}; seenSave(); redo(); } }, `Alle ${Object.keys(seenLoad()).length} Gelesen-Markierungen aufheben`) : null,
-      h('div', { class: 'set-label' }, 'Themen in der Tagesansicht (antippen zum Ausblenden)'),
-      h('div', { class: 'chips wrap', role: 'group', 'aria-label': 'Themen' },
+      Object.keys(seenLoad()).length ? h('button', { class: 'btn', type: 'button', onclick: () => { seenMem = Object.create(null); seenSave(); redo(); } }, `Alle ${Object.keys(seenLoad()).length} Gelesen-Markierungen aufheben`) : null,
+      h('div', { class: 'set-label', id: 'themen-label' }, 'Themen in der Tagesansicht (antippen zum Ausblenden)'),
+      h('div', { class: 'chips wrap', role: 'group', 'aria-labelledby': 'themen-label' },
         THEMEN.map(([n]) => h('button', {
-          class: 'chip', type: 'button', 'aria-pressed': String(!st.hidden.includes(n)), style: `--c:${THEMA_VAR[n]}`,
+          class: 'chip', type: 'button', 'aria-pressed': String(!st.hidden.includes(n)), style: `--c:${THEMA_VAR[n]}`, 'data-key': 'thema:' + n,
           onclick: () => { saveSettings({ hidden: st.hidden.includes(n) ? st.hidden.filter((x) => x !== n) : [...st.hidden, n] }); redo(); },
         }, n)))),
 
     card_('Daten',
-      h('p', { class: 'set-text' }, stand ? `Stand: ${stand.text}. ${index.count} Meldungen im Archiv.` : 'Daten konnten nicht geladen werden.'),
+      h('p', { class: 'set-text' }, stand ? `Stand: ${stand.text}. ${total} Meldungen im Archiv.` : 'Daten konnten nicht geladen werden.'),
       h('p', { class: 'set-text' }, `Merkliste: ${favN} ${favN === 1 ? 'Eintrag' : 'Einträge'}.`),
       h('div', { class: 'row actions' },
         h('a', { class: 'btn', href: '#/merkliste' }, 'Merkliste öffnen'),
         h('a', { class: 'btn', href: '#/status' }, 'Systemstatus'),
         h('button', { class: 'btn', type: 'button', onclick: () => { VISIT.base = Date.now(); try { localStorage.setItem('visitBase', String(VISIT.base)); } catch (e) { /* ignorieren */ } paintNewCount(); redo(); } }, 'Alles als gelesen markieren'),
         h('button', { class: 'btn', type: 'button', onclick: () => { if (confirm('Alle Einstellungen auf Standard zurücksetzen? Die Merkliste bleibt erhalten.')) { ['settings', 'theme', 'fs'].forEach((k) => { try { localStorage.removeItem(k); } catch (e) { /* ignorieren */ } }); setMem = null; delete document.documentElement.dataset.theme; store.regionSel = undefined; applySettings(); applyFs(FS_DEFAULT); paintTheme(); redo(); } } }, 'Einstellungen zurücksetzen'),
-        h('button', { class: 'btn danger', type: 'button', disabled: !favN, onclick: () => { if (confirm('Die gesamte Merkliste löschen? Das lässt sich nicht rückgängig machen.')) { favMem = {}; favSave(); redo(); } } }, 'Merkliste löschen'))),
+        h('button', { class: 'btn danger', type: 'button', disabled: !favN, onclick: () => { if (confirm('Die gesamte Merkliste löschen? Das lässt sich nicht rückgängig machen.')) { favMem = Object.create(null); favSave(); redo(); } } }, 'Merkliste löschen'))),
 
     card_('Quellen',
-      acc(`${sources.length} Quellen mit Meldungen im Archiv`, false,
+      acc(`${sources.length} Quellen mit Meldungen der letzten Tage`, false,
         h('ul', { class: 'src-list' }, sources.map(([name, e]) => h('li', null,
           h('a', { href: '#/archiv?quelle=' + encodeURIComponent(name) }, name),
           h('span', null, `${e.n} · zuletzt ${fmtShort(e.last)}`)))))),
@@ -1100,26 +1389,35 @@ async function viewSettings() {
       acc('Version', true,
         h('dl', { class: 'kv' },
           h('dt', null, 'App'), h('dd', null, `KI News ${APP_VERSION} (Build ${BUILD}, ${APP_DATE.split('-').reverse().join('.')})`),
-          h('dt', null, 'Datenstand'), h('dd', null, index ? `${new Date(index.updated).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Berlin' })} Uhr` : 'unbekannt'),
-          h('dt', null, 'Letzter Lauf'), h('dd', null, runState && runState.last_success ? `${new Date(runState.last_success).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Berlin' })} Uhr` : 'unbekannt'),
-          h('dt', null, 'Inhalt'), h('dd', null, `${index ? index.count : 0} Meldungen, ${sources.length} Quellen, ${glN} Glossarbegriffe`),
+          h('dt', null, 'Datenstand'), h('dd', null, index ? fmtDateTime(index.updated) : 'unbekannt'),
+          h('dt', null, 'Letzter Lauf'), h('dd', null, runState && runState.last_success ? fmtDateTime(runState.last_success) : 'unbekannt'),
+          h('dt', null, 'Inhalt'), h('dd', null, `${total} Meldungen, ${glN} Glossarbegriffe`),
           h('dt', null, 'Projekt'), h('dd', null, h('a', { href: 'https://github.com/frankknebeljanssen-create/ai-news-hub', target: '_blank', rel: 'noopener noreferrer' }, 'GitHub ↗')))),
       acc('Impressum', false,
         imp.name ? h('div', null,
+          imp.hinweis ? h('p', { class: 'set-text imp-note' }, imp.hinweis) : null,
           h('p', { class: 'set-text' }, 'Angaben gemäß § 5 DDG'),
-          h('p', { class: 'imp' }, imp.name, imp.anschrift ? [h('br'), ...imp.anschrift.split('\n').flatMap((l, i) => (i ? [h('br'), l] : [l]))] : null),
+          h('p', { class: 'imp' }, imp.name, h('br'), imp.anschrift ? imp.anschrift.split('\n').flatMap((l, i) => (i ? [h('br'), l] : [l])) : h('span', { class: 'muted' }, 'Anschrift folgt')),
           imp.email || imp.telefon ? h('p', { class: 'imp' }, imp.email ? ['E-Mail: ', h('a', { href: 'mailto:' + imp.email }, imp.email)] : null, imp.email && imp.telefon ? h('br') : null, imp.telefon ? 'Telefon: ' + imp.telefon : null) : null,
           h('p', { class: 'set-text' }, 'Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV): ' + imp.name))
-        : h('p', { class: 'warn' }, 'Die Anbieterangaben (Name, Anschrift, E-Mail) fehlen noch. Sie werden aus der Datei impressum.json im Projekt gelesen.'),
+          : h('p', { class: 'warn' }, 'Die Anbieterangaben (Name, Anschrift, E-Mail) fehlen noch. Sie werden aus der Datei impressum.json im Projekt gelesen.'),
         h('p', { class: 'set-text' }, 'Haftung für Links: Für die Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.')),
       acc('Datenschutz', false,
-        h('p', { class: 'set-text' }, 'Diese Seite setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und lädt keine Schriften oder Skripte von Dritten. Einstellungen, Merkliste und Schriftgröße werden ausschließlich lokal in Ihrem Browser gespeichert (localStorage) und nicht übertragen.'),
-        h('p', { class: 'set-text' }, 'Die Seite wird über GitHub Pages ausgeliefert. Dabei verarbeitet GitHub technisch bedingt Ihre IP-Adresse in Server-Logfiles (GitHub Inc., USA). Beim Aufruf verlinkter Quellen gelten die Datenschutzbestimmungen der jeweiligen Anbieter.')),
+        imp.name ? h('p', { class: 'set-text' }, `Verantwortlich: ${imp.name}`, imp.email ? [', ', h('a', { href: 'mailto:' + imp.email }, imp.email)] : null, '.') : null,
+        h('p', { class: 'set-text' }, 'Kein Tracking: Diese Seite setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und lädt keine Schriften oder Skripte von Dritten.'),
+        h('p', { class: 'set-text' }, 'Einstellungen, Merkliste, Gelesen-Markierungen und Schriftgröße liegen nur auf deinem Gerät im Speicher des Browsers (localStorage). Sie werden nicht übertragen und lassen sich hier unter Daten oder über die Browser-Einstellungen löschen.'),
+        h('p', { class: 'set-text' }, 'Hosting: Die Seite wird über GitHub Pages ausgeliefert (GitHub Inc., USA). Dabei verarbeitet GitHub technisch bedingt deine IP-Adresse in Server-Logfiles. Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework.'),
+        h('p', { class: 'set-text' }, 'Die tägliche Zusammenfassung per E-Mail geht nur an eine interne Verteilerliste des Teams. Beim Aufruf verlinkter Quellen gelten die Datenschutzbestimmungen der jeweiligen Anbieter.')),
       acc('Hinweis zu KI-Inhalten', false,
-        h('p', { class: 'set-text' }, 'Schlagzeilen, Kurzfassungen, Themenzuordnung, Kennzeichnung als Praxistipp oder Kurioses und der Tagesüberblick werden automatisch mit KI (Claude von Anthropic) aus Titel und Teaser der Quellen erstellt. Sie können Fehler enthalten und ersetzen nicht die Lektüre der Quelle. Maßgeblich ist stets der verlinkte Originalartikel.'),
-        h('p', { class: 'set-text' }, 'Gespeichert werden nur eigene Kurzfassungen mit Titel und Link zur Quelle, keine Volltexte und keine Zitate.')),
+        h('p', { class: 'set-text' }, 'Schlagzeilen, Kurzfassungen, Hintergrundtexte, Themenzuordnung, die Kennzeichnung als Praxistipp oder Kurioses und der Tagesüberblick werden automatisch mit KI (Claude von Anthropic) erstellt. Grundlage sind Titel und Teaser der Quellen, frei zugängliche Artikeltexte und abonnierte Newsletter.'),
+        h('p', { class: 'set-text' }, 'Die Texte können Fehler enthalten und ersetzen nicht die Lektüre der Quelle. Maßgeblich ist stets der verlinkte Originalartikel. Angezeigt werden nur eigene Kurzfassungen mit Originaltitel und Link zur Quelle, keine Volltexte und keine längeren Zitate.')),
+      infoQuellen(imp, q.info === 'quellen'),
       acc('Lizenzen', false,
-        h('p', { class: 'set-text' }, 'Fuse.js 7.0.0 (Apache License 2.0) für die Suche. Symbole angelehnt an Feather Icons (MIT). Das Glossar besteht aus eigenen Texten.'))));
+        h('p', { class: 'set-text' }, 'Fuse.js 7.0.0 (', h('span', { lang: 'en' }, 'Apache License 2.0'), ') für die Suche. Symbole angelehnt an ', h('span', { lang: 'en' }, 'Feather Icons'), ' (MIT). Das Glossar besteht aus eigenen Texten.'))));
+  if (q.info === 'quellen') {
+    const box = document.getElementById('info-quellen');
+    if (box) { box.scrollIntoView({ block: 'start' }); const s = box.querySelector('summary'); s.focus({ preventScroll: true }); store.focusDone = true; store.keepPos = true; }
+  }
 }
 
 /* Farbige Kopfkarte fuer Kurzbriefing und Wochenbriefing */
@@ -1154,12 +1452,15 @@ function splitSentences(t) {
 const firstSentence = (t) => splitSentences(t)[0] || (t || '');
 
 async function viewBriefing(q) {
-  let index = await loadIndex();
+  const tok = route.seq;
+  await loadIndex();
+  if (isStale(tok)) return;
   if (!store.dates.length) return render(stateBox('Noch keine Nachrichten vorhanden.'));
   const date = q.d && store.dates.includes(q.d) ? q.d : store.dates[0];
-  if (!store.full && date < store.recentMin) index = await loadIndex(true);
   const pos = store.dates.indexOf(date);
-  const [day, gl] = await Promise.all([loadDay(date), loadGlossary().catch(() => [])]);
+  const [day, gl] = await Promise.all([loadDay(date), loadGlossary().catch(() => []), loadRange(dayShift(date, -7), date)]);
+  if (isStale(tok)) return;
+  const index = store.index;
   const dayAll = day ? day.items.filter((i) => !i.dup_of) : index.items.filter((i) => i.date === date);
   const stand = standText(index.updated);
   const newN = dayAll.filter(isNew).length;
@@ -1196,8 +1497,8 @@ async function viewBriefing(q) {
     kurios && kurios.kurios, kurios && kurios.headline, term && term.term, term && term.def].filter(Boolean).join(' ').split(/\s+/).length;
   const minutes = Math.max(1, Math.ceil(words / 150));
 
-  const srcLink = (it) => h('a', { class: 'b-src', href: safeUrl(it.url), target: '_blank', rel: 'noopener noreferrer' }, `${it.paywall ? LOCK + ' ' : ''}${it.source} \u2197`);
-  const title = (it, txt) => h('a', { class: 'b-title', href: safeUrl(it.url), target: '_blank', rel: 'noopener noreferrer' }, txt || it.headline);
+  const srcLink = (it) => extLink(it.url, { class: 'b-src' }, ...paySrc(it), ' \u2197');
+  const title = (it, txt) => extLink(it.url, { class: 'b-title' }, txt || it.headline);
   const sec = (name, ...kids) => h('section', { class: 'brief-sec' }, h('h2', null, name), ...kids);
   const secTerm = (name, ...kids) => h('section', { class: 'brief-sec brief-term' }, h('h2', null, name), ...kids);
 
@@ -1208,9 +1509,9 @@ async function viewBriefing(q) {
     const p = max > 0 ? Math.min(100, Math.round((scrollY / max) * 100)) : 100;
     fill.style.width = p + '%'; bar.setAttribute('aria-valuenow', String(p));
   };
-  store.briefAbort = new AbortController();
-  window.addEventListener('scroll', update, { passive: true, signal: store.briefAbort.signal });
-  window.addEventListener('resize', update, { signal: store.briefAbort.signal });
+  const sig = store.viewAbort.signal;
+  window.addEventListener('scroll', update, { passive: true, signal: sig });
+  window.addEventListener('resize', update, { signal: sig });
 
   render(
     bar,
@@ -1258,12 +1559,18 @@ async function viewBriefing(q) {
 /* ---------- Ansicht: Wochenrückblick ---------- */
 
 async function viewWeek(q) {
-  const index = await loadIndex(true);
+  const tok = route.seq;
+  await loadIndex();
+  if (isStale(tok)) return;
   if (!store.dates.length) return render(stateBox('Noch keine Nachrichten vorhanden.'));
   const weeks = [], seen = new Set();
   store.dates.forEach((d) => { const w = isoWeek(d); if (!seen.has(w.key)) { seen.add(w.key); weeks.push(w); } });
   const cur = weeks.find((w) => w.key === q.w) || weeks[0];
   const wi = weeks.indexOf(cur);
+  // die laufende Woche kommt aus recent.json; aeltere Wochen laden nur ihre Monate nach
+  await loadRange(cur.start, cur.end);
+  if (isStale(tok)) return;
+  const index = store.index;
   const items = index.items.filter((i) => i.date >= cur.start && i.date <= cur.end);
   const score = (i) => i.relevanz * 2 + Math.min((i.also || []).length, 5);
   const byScore = (a, b) => score(b) - score(a) || b.published.localeCompare(a.published);
@@ -1298,8 +1605,8 @@ async function viewWeek(q) {
 
   const dayTag = (it) => h('span', { class: 'wk-day' }, weekdayName(it.date));
   const sec = (name, ...kids) => h('section', { class: 'brief-sec' }, h('h2', null, name), ...kids);
-  const srcLink = (it) => h('a', { class: 'b-src', href: safeUrl(it.url), target: '_blank', rel: 'noopener noreferrer' }, `${it.paywall ? LOCK + ' ' : ''}${it.source} ↗`);
-  const title = (it) => h('a', { class: 'b-title', href: safeUrl(it.url), target: '_blank', rel: 'noopener noreferrer' }, it.headline);
+  const srcLink = (it) => extLink(it.url, { class: 'b-src' }, ...paySrc(it), ' \u2197');
+  const title = (it) => extLink(it.url, { class: 'b-title' }, it.headline);
 
   render(
     hero({
@@ -1327,7 +1634,7 @@ async function viewWeek(q) {
       h('div', { class: 'wk-bars' }, themaStats.map(([n, l]) => h('div', { class: 'wk-row', style: `--c:${THEMA_VAR[n]}` },
         h('div', { class: 'wk-head' }, h('span', { class: 'wk-name' }, n), h('span', { class: 'wk-n' }, l.length)),
         h('div', { class: 'wk-bar' }, h('i', { style: `width:${Math.round((l.length / maxN) * 100)}%` })),
-        h('div', { class: 'wk-top' }, l.slice(0, 2).map((i) => h('a', { class: 'wk-item', href: safeUrl(i.url), target: '_blank', rel: 'noopener noreferrer' }, h('span', { class: 'wk-title' }, i.headline), h('span', { class: 'wk-src' }, `${weekdayName(i.date)} \u00B7 ${i.source} \u2197`)))))))) : null,
+        h('div', { class: 'wk-top' }, l.slice(0, 2).map((i) => extLink(i.url, { class: 'wk-item' }, h('span', { class: 'wk-title' }, i.headline), h('span', { class: 'wk-src' }, `${weekdayName(i.date)} \u00B7 ${i.source} \u2197`)))))))) : null,
 
     praxis.length ? sec('Praxistipps der Woche', h('ul', { class: 'b-list' }, praxis.map((i) => h('li', null, title(i), withMore([dayTag(i), srcLink(i)], i))))) : null,
     kurios.length ? sec('Kurios & krass', h('ul', { class: 'b-list' }, kurios.map((i) => h('li', null, h('span', { class: 'k-hook' }, i.kurios), title(i), withMore([dayTag(i), srcLink(i)], i))))) : null,
@@ -1348,8 +1655,9 @@ async function viewWeek(q) {
 /* ---------- Ansicht: Systemstatus ---------- */
 
 async function viewStatus() {
-  const index = await loadIndex(true);
-  const [state, gl] = await Promise.all([getJSON('data/state.json').catch(() => null), loadGlossary().catch(() => [])]);
+  const tok = route.seq;
+  const [index, state, gl] = await Promise.all([loadIndex(), getJSON('data/state.json').catch(() => null), loadGlossary().catch(() => [])]);
+  if (isStale(tok)) return;
   if (!state) return render(h('h1', null, 'Status'), stateBox('Der Status konnte nicht geladen werden.'));
   const names = new Map();
   store.allItems.forEach((i) => names.set(i.source_id, i.source));
@@ -1389,9 +1697,9 @@ async function viewStatus() {
 
     h('section', { class: 'set-card' }, h('h2', null, 'Datenbestand'),
       h('dl', { class: 'kv' },
-        h('dt', null, 'Meldungen'), h('dd', null, `${index.items.length} sichtbar, ${dup} Mehrfachmeldungen zusammengeführt`),
+        h('dt', null, 'Meldungen'), h('dd', null, `${store.total || index.items.length} im Archiv; in den letzten Tagen ${index.items.length}, dazu ${dup} Mehrfachmeldungen zusammengeführt`),
         h('dt', null, 'Zeitraum'), h('dd', null, dates.length ? `${fmtShort(dates[dates.length - 1])}${dates[dates.length - 1].slice(0, 4)} bis ${fmtShort(dates[0])}${dates[0].slice(0, 4)} (${dates.length} Tage)` : 'leer'),
-        h('dt', null, 'Quellen'), h('dd', null, `${new Set(index.items.map((i) => i.source)).size} mit Meldungen im Archiv`),
+        h('dt', null, 'Quellen'), h('dd', null, `${new Set(index.items.map((i) => i.source)).size} mit Meldungen in den letzten Tagen`),
         h('dt', null, 'Glossar'), h('dd', null, `${gl.length} Begriffe`))),
 
     h('div', { class: 'row actions' }, h('a', { class: 'btn', href: '#/einstellungen' }, 'Zu den Optionen')));
@@ -1399,25 +1707,44 @@ async function viewStatus() {
 
 /* ---------- Router und Start ---------- */
 
+const TITLES = { heute: 'KI News', archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Optionen', glossar: 'Glossar', briefing: 'Kurzbriefing', woche: 'Wochenbriefing', status: 'Status', aiti: 'AITI', modelle: 'Modelle' };
+const pathOf = (hsh) => (hsh || '#/').split('?')[0];
+route.seq = 0;
 
-
-
+/* Fokus: nach dem Neuzeichnen derselben Seite bleibt er auf dem gleichwertigen Bedienelement (data-key) */
+function activeKey() {
+  const a = document.activeElement;
+  return a && $app.contains(a) && a.dataset && a.dataset.key ? a.dataset.key : null;
+}
+function refocus(key) {
+  if (!key) return false;
+  const el = [...$app.querySelectorAll('[data-key]')].find((x) => x.dataset.key === key && !x.disabled);
+  if (el) { el.focus({ preventScroll: true }); return true; }
+  return false;
+}
 
 async function route() {
   touchActive();
+  const seq = ++route.seq;
   const curHash = location.hash || '#/';
+  const prevHash = store.hashCur;
   const areaOf = (hsh) => (hsh.replace(/^#\//, '').split('?')[0].split('/')[0] || 'heute').replace(/^tag$/, 'heute');
   store.scrollMem = store.scrollMem || {};
-  if (store.hashCur && store.hashCur !== curHash) {
-    store.scrollMem[store.hashCur] = window.scrollY;
-    if (areaOf(store.hashCur) !== areaOf(curHash)) store.hashPrev = store.hashCur;
+  if (prevHash && prevHash !== curHash) {
+    store.scrollMem[prevHash] = window.scrollY;
+    if (areaOf(prevHash) !== areaOf(curHash)) store.hashPrev = prevHash;
   }
   store.stack = store.stack || [];
   if (store.stack[store.stack.length - 2] === curHash) store.stack.pop();
   else if (store.stack[store.stack.length - 1] !== curHash) store.stack.push(curHash);
-  const cameBack = !store.linkNav && !!store.hashCur && store.hashCur !== curHash && curHash in store.scrollMem;
+  const cameBack = !store.linkNav && !!prevHash && prevHash !== curHash && curHash in store.scrollMem;
+  const navigated = !!prevHash && pathOf(prevHash) !== pathOf(curHash);
+  const focusKey = activeKey();
   store.hashCur = curHash;
-  if (store.briefAbort) { store.briefAbort.abort(); store.briefAbort = null; }
+  // Listener der vorigen Ansicht (Tagesauswahl, Teilen, Fortschrittsbalken) beenden
+  if (store.viewAbort) store.viewAbort.abort();
+  store.viewAbort = new AbortController();
+  store.focusDone = false; store.keepPos = false;
   if (!location.hash && getSettings().startBriefing && !store.startDone) { store.startDone = true; history.replaceState(null, '', '#/briefing'); }
   const { parts, q } = parseHash();
   const area = ['archiv', 'suche', 'merkliste', 'einstellungen', 'glossar', 'briefing', 'woche', 'status', 'aiti', 'modelle'].includes(parts[0]) ? parts[0] : 'heute';
@@ -1429,11 +1756,12 @@ async function route() {
   document.getElementById('gsearch').hidden = area === 'suche' || area === 'modelle' || area === 'glossar' || area === 'briefing' || area === 'woche';
   const keepScroll = ['archiv', 'suche', 'merkliste', 'einstellungen', 'glossar'].includes(area) && route.last === area;
   route.last = area;
+  store.renderDay = todayStr();
   try {
     if (area === 'archiv') await viewArchive(q);
     else if (area === 'suche') await viewSearch(q);
     else if (area === 'merkliste') viewFavs(q);
-    else if (area === 'einstellungen') await viewSettings();
+    else if (area === 'einstellungen') await viewSettings(q);
     else if (area === 'glossar') await viewGlossary(q);
     else if (area === 'briefing') await viewBriefing(q);
     else if (area === 'woche') await viewWeek(q);
@@ -1443,39 +1771,70 @@ async function route() {
     else await viewDay(parts[0] === 'tag' ? parts[1] : null, q);
   } catch (err) {
     console.error(err);
-    render(stateBox('Die Nachrichten konnten nicht geladen werden. Bitte später erneut versuchen.'));
+    if (seq === route.seq) render(stateBox('Die Nachrichten konnten nicht geladen werden. Bitte später erneut versuchen.'));
   }
-  document.title = area === 'heute' ? 'KI News' : { archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Optionen', glossar: 'Glossar', briefing: 'Kurzbriefing', woche: 'Wochenbriefing', status: 'Status', aiti: 'AITI', modelle: 'Modelle' }[area] + ' | KI News';
+  if (seq !== route.seq) return; // inzwischen weiternavigiert
+  document.title = area === 'heute' ? 'KI News' : TITLES[area] + ' | KI News';
   fitCards();
   if (cameBack || store.restore) window.scrollTo(0, store.scrollMem[curHash] || 0);
-  else if (!keepScroll && !(area === 'glossar' && q.t)) window.scrollTo(0, 0);
+  else if (!keepScroll && !store.keepPos && !(area === 'glossar' && q.t)) window.scrollTo(0, 0);
+  // Fokus und Ansage: gleiches Bedienelement wieder fokussieren, sonst bei neuer Seite auf die Ueberschrift
+  if (!refocus(focusKey) && navigated && !store.focusDone) {
+    const h1 = $app.querySelector('h1');
+    if (h1) { h1.setAttribute('tabindex', '-1'); if (!cameBack) h1.focus({ preventScroll: true }); }
+  }
+  if (navigated) announce(($app.querySelector('h1') || {}).textContent || TITLES[area]);
   store.linkNav = false; store.restore = false;
+}
+
+// Bildschirmleser: Seitenwechsel in einer unsichtbaren Live-Region ansagen
+function announce(text) {
+  const live = document.getElementById('sr-live');
+  if (!live) return;
+  live.textContent = '';
+  setTimeout(() => { live.textContent = `${text}, Seite geladen`; }, 60);
 }
 
 document.getElementById('topback').addEventListener('click', () => {
   if ((store.stack || []).length > 1) history.back(); else location.hash = '#/';
 });
 
-/* Schriftgroesse (Standard 15px) */
-const FS_STEPS = [12, 13, 14, 15, 16, 17, 18, 20];
-const FS_DEFAULT = matchMedia('(max-width: 719px)').matches ? 14 : 15;
+/* Sprunglink "Zum Inhalt springen": ohne Hash-Wechsel, sonst wuerde der Router reagieren */
+document.getElementById('skip').addEventListener('click', (e) => {
+  e.preventDefault();
+  const h1 = $app.querySelector('h1');
+  const target = h1 || $app;
+  target.setAttribute('tabindex', '-1');
+  target.focus();
+});
+
+/* Schriftgroesse: Faktor zur Grundschrift des Browsers (100 % = Standard dieser App), gespeichert in Prozent */
+const FS_STEPS = [75, 81.25, 87.5, 93.75, 100, 106.25, 112.5, 125]; // in Prozent der Browser-Grundschrift
+const FS_DEFAULT = matchMedia('(max-width: 719px)').matches ? 87.5 : 93.75;
 const $fsDown = document.getElementById('fs-down'), $fsUp = document.getElementById('fs-up');
+const fsLabel = (v) => `${Math.round((v / FS_DEFAULT) * 100)} %`;
 function getFs() {
-  try { const v = parseInt(localStorage.getItem('fs'), 10); if (FS_STEPS.includes(v)) return v; } catch (e) { /* kein Speicher */ }
+  try {
+    let v = parseFloat(localStorage.getItem('fs'));
+    if (v >= 10 && v <= 24) v = (v / 16) * 100; // frueher in Pixeln gespeichert
+    const near = FS_STEPS.reduce((a, b) => (Math.abs(b - v) < Math.abs(a - v) ? b : a), FS_STEPS[0]);
+    if (v && Math.abs(near - v) < 3) return near;
+  } catch (e) { /* kein Speicher */ }
   return FS_DEFAULT;
 }
 let fsNow = getFs();
 function applyFs(v) {
   fsNow = v;
-  document.documentElement.style.fontSize = v + 'px';
+  document.documentElement.style.fontSize = v === FS_DEFAULT ? '' : v + '%';
   $fsDown.disabled = v <= FS_STEPS[0];
   $fsUp.disabled = v >= FS_STEPS[FS_STEPS.length - 1];
-  $fsDown.title = $fsUp.title = `Schriftgröße ${v} px`;
+  $fsDown.title = $fsUp.title = `Schriftgröße ${fsLabel(v)}`;
 }
 function stepFs(dir) {
   const v = FS_STEPS[Math.min(FS_STEPS.length - 1, Math.max(0, FS_STEPS.indexOf(fsNow) + dir))];
   try { localStorage.setItem('fs', String(v)); } catch (e) { /* privater Modus */ }
   applyFs(v);
+  requestAnimationFrame(() => fitCards());
 }
 $fsDown.addEventListener('click', () => stepFs(-1));
 $fsUp.addEventListener('click', () => stepFs(1));
@@ -1483,8 +1842,8 @@ applyFs(fsNow);
 
 /* Darstellung (Hell/Dunkel) */
 const ICONS = {
-  light: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>',
-  dark: '<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
+  light: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>',
+  dark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
 };
 function currentTheme() {
   return document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -1514,26 +1873,65 @@ document.getElementById('gsearch').addEventListener('submit', (e) => {
 });
 paintFavCount();
 window.addEventListener('storage', (e) => { if (e.key === FAV_KEY) { favMem = null; paintFavCount(); if (route.last === 'merkliste') route(); } });
-window.addEventListener('resize', () => fitCards());
 document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a[href^="#/"]')) store.linkNav = true; }, true);
 window.addEventListener('hashchange', route);
 route();
 
+/* ---------- Frische Daten: nach Rueckkehr in die App, wieder online oder auf Hinweis des Service Workers ---------- */
+
+/* Holt recent.json am Zwischenspeicher vorbei. Ist der Stand neuer, wird alles ausgetauscht und die Ansicht
+   an derselben Stelle neu gezeichnet. Ist nur der Kalendertag weitergerueckt, wird ebenfalls neu gezeichnet,
+   damit "Heute" nie den gestrigen Tag meint. */
+let freshBusy = false;
+async function refreshData(force) {
+  if (freshBusy || !navigator.onLine) return;
+  if (!force && Date.now() - (refreshData.last || 0) < 60000) { if (store.renderDay && store.renderDay !== todayStr()) redraw(); return; }
+  refreshData.last = Date.now();
+  freshBusy = true;
+  try {
+    const r = await getJSON('data/recent.json', true);
+    const newer = r.updated && (!store.updated || Date.parse(r.updated) > Date.parse(store.updated));
+    if (newer) {
+      applyRecent(r);
+      putRecent(r);
+      await redraw();
+      toast('Neue Meldungen geladen');
+    } else if (store.renderDay && store.renderDay !== todayStr()) await redraw();
+  } catch (e) { /* offline oder Fehler: beim naechsten Mal */ } finally { freshBusy = false; }
+}
+async function redraw() {
+  const y = window.scrollY;
+  store.restore = false;
+  await route();
+  window.scrollTo(0, y);
+}
+// den frischen Stand auch im Speicher des Service Workers ablegen, damit der naechste Start ihn sofort hat
+async function putRecent(r) {
+  try { (await swCache()).put(new Request('data/recent.json'), new Response(JSON.stringify(r), { headers: { 'Content-Type': 'application/json' } })); } catch (e) { /* kein Service Worker */ }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshData(); });
+window.addEventListener('online', () => refreshData(true));
+
 /* ---------- Offline ---------- */
 (function () {
   const banner = document.getElementById('offline');
-  const paint = () => { banner.hidden = navigator.onLine; };
+  const paint = () => {
+    banner.hidden = navigator.onLine;
+    // mitlaufende Leisten unter dem Kopf ruecken um die Hoehe des Hinweises nach unten
+    document.documentElement.style.setProperty('--offline-h', banner.hidden ? '0px' : banner.offsetHeight + 'px');
+  };
   window.addEventListener('online', paint);
   window.addEventListener('offline', paint);
   paint();
   if ('serviceWorker' in navigator) {
-    // neue Daten im Hintergrund erhalten: Ansicht ohne Seitensprung auffrischen
-    navigator.serviceWorker.addEventListener('message', async (e) => {
+    // Hinweis des Service Workers auf neue Daten: hoechstens alle 30 Sekunden auffrischen, ein spaeter Hinweis wird nachgeholt
+    let lastRun = 0, pending = null;
+    const run = () => { pending = null; lastRun = Date.now(); refreshData(true); };
+    navigator.serviceWorker.addEventListener('message', (e) => {
       if (!e.data || e.data.type !== 'data-updated') return;
-      if (Date.now() - (window.__lastDataUpdate || 0) < 30000) return; // Schutz gegen Dauerschleifen: hoechstens alle 30 Sekunden
-      window.__lastDataUpdate = Date.now();
-      const y = window.scrollY; store.index = null; store.full = false; store.days = {};
-      try { await route(); window.scrollTo(0, y); toast('Neue Meldungen geladen'); } catch (err) { /* ignorieren */ }
+      const wait = 30000 - (Date.now() - lastRun);
+      if (wait <= 0) run();
+      else if (!pending) pending = setTimeout(run, wait);
     });
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => { /* z. B. privater Modus */ }); });
   }
@@ -1563,6 +1961,3 @@ route();
   window.addEventListener('load', check);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
 })();
-
-/* Nach Mausklick den Fokusrahmen von Schaltflaechen wieder abgeben (Tastatur bleibt unveraendert) */
-document.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && e.detail > 0) setTimeout(() => b.blur(), 0); });
