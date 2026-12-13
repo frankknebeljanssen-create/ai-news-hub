@@ -626,45 +626,201 @@ def sync_day_files(items: list[dict], only: set | None = None) -> None:
 
 # ---------- Hauptlauf ----------
 
-def git(*args: str) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+GIT_TIMEOUT = 120       # lokale git-Befehle
+GIT_NET_TIMEOUT = 300   # fetch, push
+ZEITSTEMPEL = {"checked", "last_success", "updated", "generated_at"}
 
 
-def notify_once(text: str) -> None:
-    """macOS-Hinweis, hoechstens einmal pro Tag (stuendliche Laeufe sollen nicht nerven)."""
-    marker = ROOT / ".notified"
-    today = now().strftime("%Y-%m-%d")
-    if marker.exists() and marker.read_text().strip() == today:
-        return
-    marker.write_text(today)
-    safe = text.replace('"', "'")[:180]
-    subprocess.run(["osascript", "-e", f'display notification "{safe}" with title "ai-news-hub"'], capture_output=True)
+def git(*args: str, timeout: int = GIT_TIMEOUT) -> subprocess.CompletedProcess:
+    try:
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        log.error("Git %s: Zeitlimit von %d s ueberschritten", args[0] if args else "", timeout)
+        return subprocess.CompletedProcess(["git", *args], 124, "", f"Zeitlimit von {timeout} s ueberschritten")
 
 
-def publish(msg: str) -> None:
-    git("add", "data")
-    if git("diff", "--cached", "--quiet").returncode == 0:
-        log.info("Git: keine Aenderungen")
-        return
-    c = git("commit", "-m", msg)
-    if c.returncode != 0:
-        log.error("Git commit fehlgeschlagen: %s", c.stderr.strip())
-        return
-    if git("remote").stdout.strip():
-        pull = git("pull", "--rebase", "--autostash", "-q")
-        if pull.returncode != 0:
-            git("rebase", "--abort")
-            log.error("Git pull --rebase fehlgeschlagen: %s", pull.stderr.strip()[:300])
-            notify_once("Git-Push nicht moeglich (Rebase-Konflikt), siehe Log")
+def _fehlermail(text: str, typ: str) -> None:
+    """Fehlermail an den Betreiber ueber den Helfer der Tagesmail (Gmail-SMTP, Passwort aus dem Schluesselbund)."""
+    try:
+        tools = str(ROOT / "tools")
+        if tools not in sys.path:
+            sys.path.insert(0, tools)
+        import keychain
+        import send_tagesmail
+        pw = keychain.gmail_passwort()
+        if not pw:
+            log.warning("Fehlermail nicht moeglich: kein App-Passwort im Schluesselbund")
             return
-        p = git("push")
-        if p.returncode != 0:
-            log.error("Git push fehlgeschlagen: %s", p.stderr.strip()[:300])
-            notify_once("Git-Push fehlgeschlagen, siehe Log")
-        else:
+        send_tagesmail.fehlermail(text + "\n\nSiehe ~/Library/Logs/ai-news-hub.log", pw, betreff=f"KI News: Pipeline-Fehler ({typ})")
+    except Exception as exc:  # noqa: BLE001  Hinweis darf den Lauf nie stoppen
+        log.warning("Fehlermail nicht gesendet: %s", exc)
+
+
+def notify_once(text: str, typ: str = "allgemein", mail: bool = False) -> None:
+    """macOS-Hinweis (und auf Wunsch Fehlermail), je Meldungsart hoechstens einmal pro Tag (stuendliche Laeufe sollen nicht nerven)."""
+    if os.environ.get("KINEWS_KEINE_HINWEISE"):  # fuer Tests
+        log.info("Hinweis (%s, unterdrueckt): %s", typ, text)
+        return
+    marker = ROOT / f".notified-{typ}"
+    today = now().strftime("%Y-%m-%d")
+    try:
+        if marker.read_text().strip() == today:
+            return
+    except FileNotFoundError:
+        pass
+    atomic_write_text(marker, today)
+    safe = text.replace('"', "'").replace("\\", "/")[:180]
+    try:
+        subprocess.run(["osascript", "-e", f'display notification "{safe}" with title "ai-news-hub"'], capture_output=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+    if mail:
+        _fehlermail(text, typ)
+
+
+def _ohne_zeitstempel(o):
+    if isinstance(o, dict):
+        return {k: _ohne_zeitstempel(v) for k, v in o.items() if k not in ZEITSTEMPEL}
+    if isinstance(o, list):
+        return [_ohne_zeitstempel(v) for v in o]
+    return o
+
+
+def _state_nur_zeitstempel() -> bool:
+    """True, wenn sich state.json gegenueber dem letzten Commit nur in Zeitstempeln unterscheidet."""
+    head = git("show", "HEAD:data/state.json")
+    if head.returncode != 0:
+        return False
+    try:
+        old = json.loads(head.stdout)
+        new = json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    return _ohne_zeitstempel(old) == _ohne_zeitstempel(new)
+
+
+def _staged() -> list[str]:
+    return [x for x in git("diff", "--cached", "--name-only").stdout.splitlines() if x]
+
+
+def _git_aufraeumen() -> None:
+    """Reste eines abgebrochenen Rebase oder Merge (z. B. Absturz, Ruhezustand) beseitigen, bevor committet wird."""
+    for sub, cmd in (("rebase-merge", "rebase"), ("rebase-apply", "rebase"), ("MERGE_HEAD", "merge")):
+        pfad = git("rev-parse", "--git-path", sub).stdout.strip()
+        if pfad and (ROOT / pfad).exists():
+            log.warning("Git: unterbrochener %s gefunden, wird abgebrochen", cmd)
+            git(cmd, "--abort")
+
+
+def _nach_abgleich(vorher: str) -> None:
+    """Nach dem Abgleich mit dem Server: abgeleitete Dateien aus dem lokalen Bestand neu erzeugen und Dateien pruefen.
+
+    Die Daten werden hier erzeugt, der lokale Bestand (index.json) ist massgeblich: unsere Fassung gewinnt."""
+    geaendert = [x for x in git("diff", "--name-only", vorher, "HEAD", "--", "data").stdout.splitlines() if x.endswith(".json")]
+    if not geaendert:
+        return
+    index = read_json(INDEX, None)
+    items = (index or {}).get("items") or []
+    if items:
+        write_app_indexes(index)
+    by_day: dict[str, list[dict]] = {}
+    for x in items:
+        by_day.setdefault(x["date"], []).append(x)
+    for rel in geaendert:
+        path = ROOT / rel
+        if not path.exists():
+            continue
+        m = re.search(r"/(\d{4}-\d{2}-\d{2})\.json$", rel)
+        try:
+            obj = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            obj = None
+        if m and items:
+            d = m.group(1)
+            if obj is None:
+                log.warning("Git: Tagesdatei nach Abgleich ungueltig, neu erzeugt: %s", rel)
+                obj = {"date": d, "generated_at": now().isoformat(timespec="seconds"), "overview": []}
+            obj["items"] = sorted(by_day.get(d, []), key=lambda x: (-x["relevanz"], x["published"]))
+            write_json(path, obj)
+        elif obj is None:
+            log.warning("Git: Datei nach Abgleich ungueltig, eigene Fassung wiederhergestellt: %s", rel)
+            git("checkout", vorher, "--", rel)
+    git("add", "-A", "--", "data")
+    if _staged():
+        c = git("commit", "-q", "-m", "Daten nach Abgleich neu erzeugt")
+        log.info("Git: Daten nach Abgleich neu erzeugt%s", "" if c.returncode == 0 else f" (Commit fehlgeschlagen: {c.stderr.strip()[:200]})")
+
+
+def _integrieren(upstream: str) -> str | None:
+    """Neuere Server-Commits einarbeiten, ohne lokale Daten-Commits zu verlieren. Liefert None oder eine Fehlerbeschreibung."""
+    vorher = git("rev-parse", "HEAD").stdout.strip()
+    # Beim Rebase ist "theirs" der eigene, gerade neu erzeugte Commit: bei Konflikten gewinnen unsere Daten
+    r = git("rebase", "-q", "--autostash", "-X", "theirs", upstream)
+    if r.returncode != 0:
+        git("rebase", "--abort")
+        log.warning("Git: Konflikt beim Rebase, Abgleich per Merge (eigene Daten gewinnen): %s", (r.stderr or r.stdout).strip()[:300])
+        m = git("merge", "-q", "--autostash", "--no-edit", "-X", "ours", upstream)
+        if m.returncode != 0:
+            git("merge", "--abort")
+            log.error("Git: Konflikt, automatisch nicht loesbar: %s", (m.stderr or m.stdout).strip()[:300])
+            return "Git-Konflikt beim Abgleich mit dem Server (Rebase und Merge gescheitert)"
+    _nach_abgleich(vorher)
+    return None
+
+
+def _push() -> str | None:
+    branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() or "main"
+    upstream = f"origin/{branch}"
+    for versuch in range(2):
+        f = git("fetch", "-q", "origin", branch, timeout=GIT_NET_TIMEOUT)
+        if f.returncode != 0:
+            log.error("Git: Abruf vom Server fehlgeschlagen (Netzwerk): %s", f.stderr.strip()[:300])
+            return "Netzwerkfehler bei git fetch: " + f.stderr.strip()[:200]
+        behind = git("rev-list", "--count", f"HEAD..{upstream}").stdout.strip()
+        if behind.isdigit() and int(behind) > 0:
+            fehler = _integrieren(upstream)
+            if fehler:
+                return fehler
+        pu = git("push", "-q", "origin", f"HEAD:{branch}", timeout=GIT_NET_TIMEOUT)
+        if pu.returncode == 0:
             log.info("Git: gepusht")
+            return None
+        err = pu.stderr.strip()
+        abgelehnt = any(k in err for k in ("rejected", "non-fast-forward", "fetch first"))
+        if abgelehnt and versuch == 0:
+            log.warning("Git: Push abgelehnt (Server hat neuere Commits), neuer Abgleich")
+            continue
+        if abgelehnt:
+            log.error("Git: Push erneut abgelehnt: %s", err[:300])
+            return "Push abgelehnt: " + err[:200]
+        log.error("Git: Push fehlgeschlagen (Netzwerk): %s", err[:300])
+        return "Netzwerkfehler bei git push: " + err[:200]
+    return "Push nicht moeglich"
+
+
+def publish(msg: str) -> str | None:
+    """Daten committen und pushen (unter der Datensperre aufrufen). Liefert None bei Erfolg, sonst eine kurze Fehlerbeschreibung."""
+    _git_aufraeumen()
+    git("add", "-A", "--", "data")
+    staged = _staged()
+    if staged == ["data/state.json"] and _state_nur_zeitstempel():
+        git("reset", "-q", "--", "data/state.json")
+        log.info("Git: state.json nur mit neuen Zeitstempeln, kein Commit")
+        staged = []
+    if staged:
+        c = git("commit", "-q", "-m", msg)
+        if c.returncode != 0:
+            log.error("Git commit fehlgeschlagen: %s", (c.stderr or c.stdout).strip()[:300])
+            return "git commit fehlgeschlagen: " + (c.stderr or c.stdout).strip()[:200]
+        log.info("Git: committet (%d Dateien)", len(staged))
     else:
-        log.info("Git: committet (kein Remote)")
+        log.info("Git: keine Aenderungen")
+    if not git("remote").stdout.strip():
+        return None
+    ahead = git("rev-list", "--count", "@{u}..HEAD").stdout.strip()
+    if not staged and ahead == "0":
+        return None  # nichts Neues und nichts Ausstehendes: kein Netz noetig
+    return _push()
 
 
 def run(args) -> int:
@@ -801,12 +957,14 @@ def run(args) -> int:
     write_json(STATE, state)
 
     if not args.no_git:
-        publish(f"Daten {today}")
+        fehler = publish(f"Daten {today}")
+        if fehler:
+            notify_once(f"Veroeffentlichen fehlgeschlagen: {fehler}", "push", mail=True)
     log.info("=== Lauf Ende, %d Batches fehlgeschlagen ===", failed_batches)
     if auth_failed:
-        notify_once("Claude-Anmeldung abgelaufen. Im Terminal 'claude /login' ausfuehren, dann laeuft alles wieder")
+        notify_once("Claude-Anmeldung abgelaufen. Im Terminal 'claude /login' ausfuehren (oder den Token im Schluesselbund erneuern), dann laeuft alles wieder", "anmeldung", mail=True)
     elif failed_batches:
-        notify_once("Kuratierung unvollstaendig (Mac im Ruhezustand oder Anmeldung abgelaufen?). Der naechste Lauf holt nach, siehe Log")
+        notify_once("Kuratierung unvollstaendig (Mac im Ruhezustand oder Anmeldung abgelaufen?). Der naechste Lauf holt nach, siehe Log", "kuratierung")
     return 0 if failed_batches == 0 else 1
 
 
@@ -834,7 +992,7 @@ def main() -> int:
         return run(args)
     except Exception:
         log.exception("Unerwarteter Fehler")
-        notify_once("Unerwarteter Fehler in der Pipeline, siehe Log")
+        notify_once("Unerwarteter Fehler in der Pipeline, siehe Log", "absturz", mail=True)
         return 1
 
 
