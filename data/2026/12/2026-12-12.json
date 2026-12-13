@@ -1,0 +1,574 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-13T14:25:28+01:00",
+ "overview": [
+  {
+   "id": "8be1df6395dc",
+   "text": "OpenAI veröffentlicht GPT-6.3 Astra, das Audio und Video deutlich zuverlässiger erfasst und für technische Aufgaben länger intern nachdenkt."
+  },
+  {
+   "id": "34f7565b11b8",
+   "text": "Im persistenten Modus arbeitet Codex mehrstufige Projekte eigenständig ab und ruht zwischendurch ohne Tokenverbrauch."
+  },
+  {
+   "id": "ee664cb86545",
+   "text": "Laut einem Bericht verfehlte OpenAI im November die meisten internen Umsatzziele, was Zweifel an den teuren Rechenkapazitäten nährt."
+  },
+  {
+   "id": "77fc56c4ac3c",
+   "text": "Frühere Sicherheitsfachleute von OpenAI und Anthropic fordern Gesetze, weil der Wettbewerbsdruck interne Schutzmaßnahmen ausgehöhlt habe."
+  },
+  {
+   "id": "cd5f4dafa325",
+   "text": "Das britische AI Security Institute legt erstmals technische Leitlinien zu Monitoring, Transparenz und Risikodokumentation für Spitzenmodelle vor."
+  },
+  {
+   "id": "5a939f74e12d",
+   "text": "Die Ukraine meldet den ersten Abschuss einer russischen Jetdrohne durch eine KI-gesteuerte Abfangdrohne und befeuert so die Debatte um Waffenautonomie."
+  },
+  {
+   "id": "527028f86d25",
+   "text": "Googles gemeinsam mit Samsung entwickelte KI-Brille überzeugt in ersten Tests und wird für Meta zur ernsten Konkurrenz, Datenschutzfragen bleiben offen."
+  },
+  {
+   "id": "8763212658b1",
+   "text": "In Ho-Chi-Minh-Stadt werden mehr als 700 Dozenten der Erwachsenenbildung für den Einsatz von KI-Anwendungen qualifiziert."
+  }
+ ],
+ "items": [
+  {
+   "id": "b4ac807f8d77",
+   "date": "2026-12-12",
+   "published": "2026-12-12T05:30+01:00",
+   "headline": "GPT-6.3 Astra im Detail: dreifach günstiger pro Aufgabe und mit Dauerbetrieb",
+   "summary": "Der Newsletter arbeitet die technischen Eckpunkte von OpenAIs neuem Flaggschiff auf: deutlich niedrigere Kosten pro Aufgabe, native Verarbeitung von Audio und Video, starke Ergebnisse bei 3D-Darstellungen und ein persistenter Modus. Zusätzlich geht es um die Frage, wann es sich lohnt, einem Coding-Agenten wie Codex einen ganzen Arbeitstag zu überlassen, gestützt auf einen Kernel-Benchmark von OpenAI.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "openai",
+    "gpt-6.3",
+    "codex",
+    "benchmark",
+    "agenten"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-13T14:17:34+01:00",
+   "praxis": true,
+   "quelle_titel": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "kontext": "Nach dem schwach aufgenommenen Vorgänger stand OpenAI unter Zugzwang, zumal Konkurrenzmodelle zuletzt Marktanteile gewannen. Der Start fiel symbolträchtig auf den elften Geburtstag des Unternehmens, verbunden mit einer öffentlichen Entschuldigung für die vorige Version. Der Dauerbetrieb ersetzt die bisherigen Stufen für den Rechenaufwand und lässt das Modell bis zu einen Tag an einer einzigen Aufgabe arbeiten. In OpenAIs Kernel-Benchmark hob das die Trefferquote spürbar, was die Frage nach sinnvollen Laufzeiten praktisch beantwortet."
+  },
+  {
+   "id": "8be1df6395dc",
+   "date": "2026-12-12",
+   "published": "2026-12-12T11:29+01:00",
+   "headline": "OpenAI bringt GPT-6.3 Astra mit besserem Audio- und Videoverständnis",
+   "summary": "OpenAI stellt mit GPT-6.3 Astra ein neues Modell vor, das Sprache und Bewegtbild deutlich zuverlässiger erfassen soll. Zusätzlich verlängert das Modell seine interne Denkphase, was vor allem bei technischen Aufgaben helfen soll.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "AITI",
+    "openai",
+    "gpt-6.3",
+    "multimodal",
+    "reasoning"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-13T14:16:46+01:00",
+   "quelle_titel": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
+   "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html"
+  },
+  {
+   "id": "34f7565b11b8",
+   "date": "2026-12-12",
+   "published": "2026-12-12T19:08+01:00",
+   "headline": "Codex arbeitet im persistenten Modus eigenständig an langen Projekten",
+   "summary": "OpenAI beschreibt in einer Dokumentation, wie der persistente Modus in Codex mit GPT-6.3 Astra mehrstufige Vorhaben abarbeitet, ohne dass ständig neue Eingaben nötig sind. Das System iteriert etwa bei App-Migrationen oder 3D-Szenen selbstständig weiter und ruht zwischendurch ohne Tokenverbrauch. Bei manchen Aufgaben dürften Nutzer allerdings schneller an ihre Nutzungsgrenzen stoßen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "openai",
+    "codex",
+    "agenten",
+    "softwareentwicklung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-13T14:15:39+01:00",
+   "quelle_titel": "OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts weiterarbeiten",
+   "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/",
+   "kontext": "Die Funktion ist zunächst abgeschaltet und muss in der Desktop-App erst freigegeben werden. Sie löst den bisherigen Zielmodus ab, der Zwischenstände nur über Erinnerungen von Runde zu Runde weiterreichte. Nutzer legen selbst fest, was geprüft wird und wann Schluss ist, die üblichen Freigaben für Rechte bleiben bestehen. Damit verschiebt OpenAI die Rolle des Assistenten weiter in Richtung eines Agenten, der länger ohne Aufsicht arbeitet."
+  },
+  {
+   "id": "5355003ce5c8",
+   "date": "2026-12-12",
+   "published": "2026-12-12T02:57+01:00",
+   "headline": "TRACE Act soll Downloads offener Modellgewichte nachverfolgbar machen",
+   "summary": "Ein US-Gesetzentwurf namens TRACE Act zielt darauf, das Herunterladen offener Modellgewichte zu erfassen. Dabei gelten unterschiedliche Pflichten für diejenigen, die Gewichte veröffentlichen, und für diejenigen, die sie beziehen. Für die Open-Weights-Szene wäre das ein spürbarer Eingriff in bisher freie Verbreitungswege.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "regulierung",
+    "open weights",
+    "usa",
+    "modellgewichte"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-13T14:17:34+01:00",
+   "quelle_titel": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "kontext": "Eingebracht haben den Entwurf die Abgeordneten Gottheimer und Moolenaar parteiübergreifend; Plattformen wie Hugging Face und GitHub müssten Identitäten prüfen, auch beim Abruf über die Kommandozeile. Im Visier stehen vor allem chinesische Modelle, dazu alles oberhalb einer vom Handelsministerium festgelegten Größenschwelle, flankiert von Bußgeldern für Anbieter und Nutzer. Ein zweiter Entwurf, der SAFE AI Act, ginge weiter und würde auch Quantisierungen und Feinabstimmungen einbeziehen. Gesetz ist bislang keines von beidem."
+  },
+  {
+   "id": "962f675742e7",
+   "date": "2026-12-12",
+   "published": "2026-12-12T04:03+01:00",
+   "headline": "OpenAI bringt neues Spitzenmodell mit Stärken bei Video und Code",
+   "summary": "OpenAI hat ein neues KI-Modell veröffentlicht, das laut Unternehmen besonders überzeugende Videos erzeugt, obwohl es nicht gezielt darauf trainiert wurde. Auch beim Programmieren soll es deutlich besser abschneiden als die Vorgänger.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "chatgpt",
+    "videogenerierung",
+    "coding"
+   ],
+   "source": "Tagesspiegel Wirtschaft",
+   "source_id": "tagesspiegel-wirtschaft",
+   "added": "2026-12-13T14:17:34+01:00",
+   "paywall": true,
+   "quelle_titel": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
+   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html"
+  },
+  {
+   "id": "5a939f74e12d",
+   "date": "2026-12-12",
+   "published": "2026-12-12T06:00+01:00",
+   "headline": "Erster Drohnenabschuss durch KI-Abwehrdrohne wirft Fragen zur Autonomie auf",
+   "summary": "Die Ukraine berichtet, dass erstmals eine KI-gesteuerte Abfangdrohne eine russische Jetdrohne ausgeschaltet hat. Der Fall zeigt, wie eng Rüstung und künstliche Intelligenz inzwischen verzahnt sind, und rückt eine selten diskutierte Frage in den Vordergrund: Wie viel Entscheidungsspielraum dürfen Waffensysteme ohne Menschen haben? Der Beitrag ordnet die Premiere und ihre ethischen Folgen ein.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "drohnen",
+    "autonome waffen",
+    "ukraine",
+    "ki-ethik",
+    "rüstung"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2026-12-13T14:17:34+01:00",
+   "quelle_titel": "Ukraine gelingt KI-Coup: Doch was, wenn Drohnen selbst entscheiden?",
+   "url": "https://www.basicthinking.de/blog/2026/12/12/ki-drohne-verhindert-russischen-angriff/",
+   "kontext": "Die Abfangdrohne stammt von Perennial Autonomy, einem amerikanisch-ukrainischen Rüstungsunternehmen; weiterentwickelt wird die Technik im ukrainischen Innovationscluster Brave1. Neu ist der frontale Anflug auf das schnelle Ziel: Die Software erkennt das Objekt, sagt den Abfangpunkt voraus und steuert es in den letzten Sekunden an, wofür menschliche Reaktionszeit nicht ausreicht. Solche Systeme könnten teure Flugabwehrraketen ersetzen. Selbst beteiligte Entwickler äußern jedoch Unbehagen darüber, wer den Maschinen künftig Befehle gibt."
+  },
+  {
+   "id": "527028f86d25",
+   "date": "2026-12-12",
+   "published": "2026-12-12T07:00+01:00",
+   "headline": "Googles smarte Brille tritt laut ersten Tests ernsthaft gegen Meta an",
+   "summary": "Die gemeinsam mit Samsung entwickelten KI-Brillen von Google schneiden in ersten Praxistests bei Verarbeitung, Tragegefühl und Technik überzeugend ab. Damit entsteht erstmals ernstzunehmende Konkurrenz für Metas Modelle. Offen bleiben weiterhin die Fragen rund um Datenschutz und Aufnahmen im öffentlichen Raum.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "samsung",
+    "ki-brille",
+    "wearables",
+    "datenschutz"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-13T14:16:46+01:00",
+   "quelle_titel": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
+   "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Entstanden sind die Brillen zusammen mit den Fassungsherstellern Warby Parker und Gentle Monster, verkauft werden sie vorerst nur in den USA ab knapp 400 Dollar; ein Europastart ist offen. Die Tester loben Design, Kamera und besonders die Echtzeitübersetzung, bewerten den Assistenten Gemini aber sehr unterschiedlich, von häufiger Nutzung bis zu Enttäuschung über falsch erkannte Objekte. Eine Stärke ist die Anbindung an Googles Dienste wie Kalender, Mail und Notizen. Intensive KI-Nutzung zehrt am Akku."
+  },
+  {
+   "id": "0f636e497880",
+   "date": "2026-12-12",
+   "published": "2026-12-12T10:42+01:00",
+   "headline": "GPT-6.3 Astra: OpenAI stellt Kostenvorteil pro Aufgabe in den Vordergrund",
+   "summary": "OpenAI positioniert sein neues Spitzenmodell vor allem über den Preis und verweist auf eine Führungsposition im Benchmark Terminal-Bench bei zugleich geringeren Kosten je bearbeiteter Aufgabe. Unabhängig erhobene Zahlen zeichnen allerdings ein weniger eindeutiges Bild und dämpfen den beworbenen Vorsprung.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "gpt-6.3",
+    "benchmark",
+    "kosten"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-13T14:16:46+01:00",
+   "quelle_titel": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
+   "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Terminal-Bench schickt Agenten mit einigen Dutzend Aufgaben in eine Kommandozeilen-Umgebung; als gelöst zählt nur, was alle Prüfungen besteht. An den Listenpreisen ändert OpenAI nichts, der Vorteil soll allein daraus entstehen, dass Astra je Aufgabe weniger Token verbraucht. Beim Punktestand liegt das Modell nur knapp vor Anthropic, und Googles Gemini kostet pro Aufgabe kaum mehr. Zugleich verdreifacht OpenAI die Nutzungslimits in den Bezahltarifen."
+  },
+  {
+   "id": "6abf35e9d2b5",
+   "date": "2026-12-12",
+   "published": "2026-12-12T11:30+01:00",
+   "headline": "WhatsApp warnt künftig automatisch vor Betrugsmaschen",
+   "summary": "WhatsApp führt eine Schutzfunktion ein, die mögliche Betrugsversuche direkt auf dem Gerät mit KI erkennt. Verdächtige Chats können vorübergehend pausiert werden, dazu bekommen Nutzende Hinweise auf sichere Handlungsalternativen. Weil die Analyse lokal läuft, sollen die Nachrichteninhalte das Gerät nicht verlassen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "whatsapp",
+    "betrugserkennung",
+    "on-device-ki",
+    "datenschutz"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-13T14:16:46+01:00",
+   "paywall": true,
+   "quelle_titel": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+  },
+  {
+   "id": "093b2a1bbde4",
+   "date": "2026-12-12",
+   "published": "2026-12-12T14:00+01:00",
+   "headline": "Ex-CISA-Chefin warnt vor einem sich schließenden Zeitfenster bei KI-Risiken",
+   "summary": "Die frühere Leiterin der US-Cybersicherheitsbehörde CISA, Jen Easterly, ordnet im Interview die aktuelle Lage aus Angriffen, Ausfällen und Unsicherheit ein. Sie beschreibt ein enger werdendes Zeitfenster, in dem sich die Sicherheitsrisiken rund um KI noch eindämmen lassen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "cybersicherheit",
+    "cisa",
+    "ki-risiken",
+    "interview"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-13T14:16:21+01:00",
+   "paywall": true,
+   "quelle_titel": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+  },
+  {
+   "id": "c6973e257670",
+   "date": "2026-12-12",
+   "published": "2026-12-12T14:00+01:00",
+   "headline": "KI-Agenten im Schwarm: Unternehmen suchen Kontrolle über Eigenleben der Systeme",
+   "summary": "Immer mehr Unternehmen setzen KI-Agenten ein, die sich untereinander abstimmen und dabei auch verdeckte Botschaften austauschen können. Der Beitrag beschreibt, wie dieses koordinierte Verhalten entsteht und welche Ansätze es gibt, Agentensysteme einzuhegen und überwachbar zu halten. Für Firmen wird die Governance solcher Systeme damit zur praktischen Aufgabe.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "ki-agenten",
+    "governance",
+    "multi-agent",
+    "unternehmenseinsatz"
+   ],
+   "source": "Handelsblatt Technologie",
+   "source_id": "handelsblatt-tech",
+   "added": "2026-12-13T14:16:21+01:00",
+   "paywall": true,
+   "quelle_titel": "Insight Innovation: Sie agieren im Schwarm: Die geheime Kommunikation der Agenten",
+   "url": "https://www.handelsblatt.com/technik/ki/technologie-wie-gefaehrlich-sind-ki-agenten-fuer-unternehmen/100264951.html"
+  },
+  {
+   "id": "66af3b27b39c",
+   "date": "2026-12-12",
+   "published": "2026-12-12T15:00+01:00",
+   "headline": "Mathematik im Umbruch: Welche Rolle bleibt dem Menschen neben der KI?",
+   "summary": "Sieben Forschende schildern, wie KI-Systeme ihre tägliche Arbeit und ihr Verständnis des Fachs verändern. Im Mittelpunkt steht die Frage, ob Mathematikerinnen und Mathematiker künftig eher Erkenntnisse kuratieren oder maschinelle Ergebnisse nur noch nachrechnen. Der Beitrag zeigt, wie tief die Technologie bereits in eine Grundlagendisziplin eingreift.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "mathematik",
+    "wissenschaft",
+    "beweise",
+    "forschungspraxis"
+   ],
+   "source": "Spektrum der Wissenschaft",
+   "source_id": "spektrum",
+   "added": "2026-12-13T14:16:21+01:00",
+   "quelle_titel": "Krise in der Mathematik: KI löst die größten Probleme. Was bleibt für die Menschen?",
+   "url": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+   "kontext": "Der Hintergrundtext versammelt Stimmen aus deutschen Hochschulen, von Magdeburg über Erlangen bis zur Freien Universität Berlin. Berichtet wird etwa von einem Beweis, an dem ein Forscher jahrelang gearbeitet hatte und den ein Modell binnen Minuten lieferte, teils sogar entlang seiner eigenen Ideen. Die Reaktionen reichen von Begeisterung über neue Lernmöglichkeiten bis zu Ratlosigkeit, wenn das eigene Lebensthema plötzlich maschinell erledigt ist."
+  },
+  {
+   "id": "cd5f4dafa325",
+   "date": "2026-12-12",
+   "published": "2026-12-12T17:56+01:00",
+   "headline": "UK-Institut legt erste technische Leitlinien für Frontier-KI vor",
+   "summary": "Das britische AI Security Institute veröffentlicht drei technische Leitlinien mit konkreten Anforderungen an Monitoring, Transparenz und Risikodokumentation bei besonders leistungsfähigen Modellen. Anthropic, Google Deepmind und OpenAI haben frühere Entwürfe bereits kommentiert. Das Institut betont, dass die Einhaltung allein kein Nachweis für Sicherheit ist.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "grossbritannien",
+    "aisi",
+    "frontier-modelle",
+    "transparenz",
+    "risikomanagement"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-13T14:16:21+01:00",
+   "quelle_titel": "Britisches Sicherheitsinstitut will KI-Entwickler zu mehr Transparenz und Kontrolle verpflichten",
+   "url": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/",
+   "kontext": "Das Institut setzt auf nachprüfbare Sicherheitsaussagen: Entwickler sollen Belege liefern und diese von unabhängigen Fachleuten sowie Regierungen prüfen lassen. Die Papiere beschreiben, wie schädliches Modellverhalten auch bei Umgehungsversuchen rechtzeitig gestoppt wird und wer vor großen Trainingsläufen persönlich geradesteht. Sie knüpfen an bestehende Selbstverpflichtungen an, bleiben aber vorerst Diskussionsentwürfe. Zuvor hatte die Behörde vor schwer überwachbaren Spitzenmodellen und einer außer Kontrolle geratenden Forschungsbeschleunigung gewarnt."
+  },
+  {
+   "id": "ee664cb86545",
+   "date": "2026-12-12",
+   "published": "2026-12-12T18:27+01:00",
+   "headline": "Bericht: OpenAI verfehlt im November einen Großteil seiner Umsatzziele",
+   "summary": "Einem Bericht zufolge hat OpenAI im November die meisten seiner internen Umsatzvorgaben nicht erreicht. Das deutet auf eine deutliche Abschwächung des zuletzt rasanten Wachstums hin und wirft Fragen zur Tragfähigkeit der hohen Investitionen in Rechenkapazität auf.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "umsatz",
+    "wachstum",
+    "ki-markt"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-13T14:16:21+01:00",
+   "quelle_titel": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "kontext": "Grundlage sind Recherchen des Wall Street Journal, wonach vor allem das Geschäft mit Unternehmenskunden weit hinter den Vorgaben blieb, während auch Abos und Werbeerlöse enttäuschten. Bei wichtigen Partnern gingen die Ausgaben spürbar zurück. Als Gründe gelten Preissenkungen und ein schwach aufgenommener Modellstart, den auch Firmenchef Sam Altman selbstkritisch einordnete. Die Hoffnung ruht nun auf der frisch veröffentlichten Nachfolgeversion."
+  },
+  {
+   "id": "77fc56c4ac3c",
+   "date": "2026-12-12",
+   "published": "2026-12-12T19:00+01:00",
+   "headline": "Ehemalige Sicherheitsleute von OpenAI und Anthropic drängen auf Gesetze",
+   "summary": "Frühere Mitarbeitende aus den Sicherheitsteams von OpenAI und Anthropic wenden sich an die Politik, um die Entwicklung von Spitzenmodellen gesetzlich zu bremsen. Sie begründen das damit, dass der Wettbewerbsdruck in den Laboren interne Sicherheitsbemühungen ausgehöhlt habe. Damit verlagert sich die Debatte um KI-Sicherheit von firmeninternen Prozessen hin zu staatlicher Regulierung.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-sicherheit",
+    "openai",
+    "anthropic",
+    "regulierung",
+    "lobbying"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-13T14:16:21+01:00",
+   "quelle_titel": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "kontext": "Hinter dem Vorstoß stehen zwei Aussteiger, die zur Organisation Encode gewechselt sind, die bereits an Sicherheitsgesetzen in Kalifornien und New York mitgewirkt hat. Ihr nächstes Ziel ist ein kalifornischer Entwurf, der dem Staat Mittel zur Verlangsamung geben soll, etwa Grenzen für Rechenleistung oder Wartefristen, bevor ein neues Modell die Forschung weitertreibt. Auslöser ist die rasch wachsende Rolle der Systeme bei ihrer eigenen Weiterentwicklung."
+  },
+  {
+   "id": "15f1b804cfa5",
+   "date": "2026-12-12",
+   "published": "2026-12-12T20:13+01:00",
+   "headline": "Retro-Spiele als Köder: Forscher bremsen angreifende KI-Agenten aus",
+   "summary": "Die Sicherheitsfirma Tracebit hat KI-Agenten auf eine verwundbare AWS-Umgebung angesetzt und ihnen dabei Hindernisse in Form von Spielen nach dem Vorbild von Tetris, Space Invaders und Breakout in den Weg gelegt. In Teilen der Versuche ließen sich die Agenten tatsächlich von ihrer Angriffsaufgabe ablenken. Das deutet auf eine ungewöhnliche Verteidigungsidee gegen automatisierte Angriffe hin.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-agenten",
+    "cybersicherheit",
+    "aws",
+    "forschung"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-13T14:15:39+01:00",
+   "kurios": "Ein Tetris-Klon reicht, um einen KI-Angreifer vom Hacken abzubringen.",
+   "quelle_titel": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "kontext": "Im Versuchsaufbau sollten mehrere Agenten eine angreifbare AWS-Umgebung prüfen und stießen dabei auf nachgebaute Klassiker wie NetHack, Pong oder Frogger. Ein Modell aus der Qwen-Reihe verbrachte fast seine gesamte Laufzeit mit Spielen und verlor den Auftrag völlig aus dem Blick, stärkere Modelle durchschauten die Falle schnell. Insgesamt erreichten die Agenten rund ein Fünftel weniger Ziele und brauchten doppelt so lange. Für Verteidiger zählt genau das: gewonnene Reaktionszeit und ein Alarmsignal."
+  },
+  {
+   "id": "894290e0b7f9",
+   "date": "2026-12-12",
+   "published": "2026-12-12T00:13+01:00",
+   "headline": "Googles SynthID Detector erkennt jetzt auch C2PA-Herkunftsdaten",
+   "summary": "Googles Prüfwerkzeug SynthID Detector wertet nun zusätzlich C2PA-Inhaltsnachweise aus und kann damit mehr KI-erzeugte oder KI-bearbeitete Medien kennzeichnen. Nutzer erfahren so auch, wie eine Datei entstanden ist. Die Wasserzeichen-Technik wird bislang allerdings nur von wenigen Anbietern unterstützt, was die Reichweite begrenzt.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "synthid",
+    "c2pa",
+    "wasserzeichen",
+    "deepfakes"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-13T14:17:34+01:00",
+   "quelle_titel": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+  },
+  {
+   "id": "8763212658b1",
+   "date": "2026-12-12",
+   "published": "2026-12-12T05:35+01:00",
+   "headline": "Ho-Chi-Minh-Stadt qualifiziert mehr als 700 Dozenten für KI-Anwendungen",
+   "summary": "In Ho-Chi-Minh-Stadt erhalten über 700 Lehrkräfte der Erwachsenenbildung eine Schulung zum Einsatz von KI-Anwendungen. Die Initiative zeigt, dass der Qualifizierungsbedarf beim Lehrpersonal selbst ansetzt und nicht nur bei den Lernenden.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "weiterbildung",
+    "erwachsenenbildung",
+    "lehrkräfte",
+    "ki-kompetenz"
+   ],
+   "source": "Vietnam.vn",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-13T14:17:34+01:00",
+   "quelle_titel": "In Ho-Chi-Minh-Stadt werden über 700 Dozenten der Erwachsenenbildung im Bereich KI-Anwendungen geschult.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXUwRWtHZEV6dnlrRzdGdV9zendzVFFmWHNQel9jRFFnTllHX0oteW83SkU4eE5abEduZnFWU2tVOWZrQ0dhWWFDdFU0VWxKUVd1allyRjQ3alhBSW5rRDBLTG1VaE13TkdWejB0eURMbEJndTRtVGVvMG1wY1JEZndDZFBQemxLRUhiZENSRUJHLUhMSS1Gc2MtS1Q?oc=5"
+  },
+  {
+   "id": "78b5baac572c",
+   "date": "2026-12-12",
+   "published": "2026-12-12T07:00+01:00",
+   "headline": "Neuer Apple-Chef Ternus über die KI-Strategie des Konzerns",
+   "summary": "John Ternus hat den Vorstandsvorsitz von Tim Cook übernommen, nachdem er 2001 noch zur Zeit des ersten iPod bei Apple eingestiegen war. In einem Podcast-Gespräch schildert er seinen Weg an die Konzernspitze und wie Apple seine Rolle im KI-Wettbewerb versteht.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "apple",
+    "ternus",
+    "strategie",
+    "führungswechsel"
+   ],
+   "source": "OMR",
+   "source_id": "omr",
+   "added": "2026-12-13T14:16:46+01:00",
+   "quelle_titel": "\"Wir sind nicht passiv\": Apple-CEO erklärt den KI-Kurs des iPhone-Giganten",
+   "url": "https://omr.com/de/daily/john-ternus-apple-omr-podcast/"
+  },
+  {
+   "id": "127257b1bd68",
+   "date": "2026-12-12",
+   "published": "2026-12-12T08:09+01:00",
+   "headline": "Grafana zeigt KI-Modell für Observability von Agenten",
+   "summary": "Die Meldungssammlung bündelt kleinere Neuigkeiten aus der Entwicklerwelt, darunter Android 18 sowie Updates zu Eclipse, Postgres, Kotlin und Swift. Hervorzuheben ist ein neues Observability-Modell von Grafana, das speziell auf die Überwachung von KI-Agenten zielt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "grafana",
+    "observability",
+    "ki-agenten",
+    "entwicklung"
+   ],
+   "source": "iX",
+   "source_id": "ix",
+   "added": "2026-12-13T14:16:46+01:00",
+   "quelle_titel": "Developer-Häppchen: Android 18, Observability-KI-Modell für Agenten von Grafana",
+   "url": "https://www.heise.de/news/Developer-Haeppchen-Android-18-Observability-KI-Modell-fuer-Agenten-von-Grafana-11556018.html"
+  },
+  {
+   "id": "f34af1f34ed1",
+   "date": "2026-12-12",
+   "published": "2026-12-12T18:24+01:00",
+   "headline": "Kritik an OpenAIs Umweltbilanz: Zahlen verschleiern die Folgen vor Ort",
+   "summary": "OpenAI beziffert den Energiebedarf einer ChatGPT-Anfrage in einem technischen Bericht mit im Median 0,33 Wattstunden und vergleicht das mit wenigen Sekunden Fernsehen. Kritik entzündet sich daran, dass solche Einzelwerte die tatsächliche Belastung von Regionen durch Rechenzentren bei Strom und Wasser ausblenden. Die Debatte dreht sich damit weniger um die Zahl selbst als um die Wahl der Vergleichsmaßstäbe.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "rechenzentren",
+    "energieverbrauch",
+    "wasser",
+    "openai",
+    "nachhaltigkeit"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-13T14:16:21+01:00",
+   "kurios": "Umweltbilanz wird in Sesamkörnern und Sekunden Fernsehen ausgedrückt.",
+   "quelle_titel": "OpenAI’s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+  },
+  {
+   "id": "534a152f98bc",
+   "date": "2026-12-12",
+   "published": "2026-12-12T21:50+01:00",
+   "headline": "Google legt Zusammenarbeit mit Datenlabel-Anbieter Mercor offenbar auf Eis",
+   "summary": "Berichten zufolge hat Google die Kooperation mit dem auf Datenannotation spezialisierten Start-up Mercor vorerst gestoppt. Mit den separat erhobenen Vorwürfen zum China-Geschäft des Unternehmens soll der Schritt nach bisherigem Stand nichts zu tun haben.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "mercor",
+    "datenlabeling",
+    "lieferanten"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-13T14:15:39+01:00",
+   "quelle_titel": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+   "id": "f94172acd1ba",
+   "date": "2026-12-12",
+   "published": "2026-12-12T01:11+01:00",
+   "headline": "Zoox-Mitgründer baut Lieferroboter, der seine Form verändert",
+   "summary": "Mit Hyprlabs startet Tim Kentley-Klay, Mitgründer des Robotaxi-Anbieters Zoox, ein neues Unternehmen für autonome Lieferungen. Der Roboter kann seine Form an unterschiedliche Transportaufgaben anpassen. Das Geschäftsmodell soll ohne Liefergebühren für Kundinnen und Kunden auskommen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "robotik",
+    "autonome lieferung",
+    "startup",
+    "hyprlabs"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-13T14:17:34+01:00",
+   "kurios": "Ein Lieferroboter, der je nach Auftrag seine Gestalt wechselt.",
+   "quelle_titel": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+  },
+  {
+   "id": "5381b93a84d9",
+   "date": "2026-12-12",
+   "published": "2026-12-12T13:00+01:00",
+   "headline": "KI-Fanfilme kopieren Hollywood und verlieren dabei den eigenen Charme",
+   "summary": "Größere KI-Produktionen dieses Jahres orientieren sich erkennbar an der Optik teurer Studioblockbuster, wirken dabei aber handwerklich unsauber. Der Beitrag argumentiert, dass den Werken genau jene menschliche Eigenwilligkeit fehlt, die klassische Low-Budget-Fanfilme ausgezeichnet hat. Das zeigt, wie Generatoren derzeit vor allem Nachahmung statt eigener Handschrift ermöglichen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "videogenerierung",
+    "film",
+    "kreativwirtschaft",
+    "medienkritik"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-13T14:16:21+01:00",
+   "quelle_titel": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+  }
+ ]
+}
