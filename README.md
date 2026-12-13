@@ -84,28 +84,32 @@ Es gibt keinen Server und keine Datenbank. Die Pipeline läuft lokal auf einem M
 2. **Auswahl.**
    - Zeitfenster: 3 bis 10 Tage, abhängig vom letzten erfolgreichen Lauf. Verpasste Tage werden so nachgeholt.
    - Optionaler Keyword-Filter je Quelle für allgemeine Feeds. Kurze Kürzel wie "KI" werden exakt, andere Begriffe am Wortanfang geprüft.
-   - Dubletten: normalisierte URL (ohne Tracking-Parameter) und Titelähnlichkeit (`difflib`, Schwelle 0,88) gegen Bestand und aktuellen Lauf.
+   - Nur Links mit `http` oder `https` werden aufgenommen.
+   - Dubletten: normalisierte URL (ohne Tracking-Parameter) und Titelähnlichkeit (`difflib`, Schwelle 0,88) gegen die 400 neuesten Meldungen und den aktuellen Lauf.
    - Limit je Quelle (Standard 6), Prioritätsquellen zuerst, höchstens 100 Artikel pro Lauf.
-3. **Kuratierung.** Die Artikel werden in Batches zu je 10 an `claude -p --output-format json --no-session-persistence --tools ""` übergeben. Pro Artikel liefert das Modell als JSON: `headline`, `summary` (2 bis 3 Sätze in eigenen Worten), `thema`, `region`, `relevanz` (1 bis 5), `tags` sowie optional `kurios`, `praxis` und `ki_bezug`. Die Antwort wird validiert. Artikel ohne KI-Bezug werden 30 Tage lang gemerkt und verworfen. Unvollständige oder ungültige Antworten werden beim nächsten Lauf erneut versucht.
+3. **Kuratierung.** Die Artikel werden in Batches zu je 10 an `claude -p --output-format json --no-session-persistence --tools "" --strict-mcp-config --setting-sources ""` übergeben (ohne globale Einstellungen, Hooks und MCP-Server). Pro Artikel liefert das Modell als JSON: `headline`, `summary` (2 bis 3 Sätze in eigenen Worten), `thema`, `region`, `relevanz` (1 bis 5), `tags` sowie optional `kurios`, `praxis` und `ki_bezug`. Die Antwort wird validiert. Artikel ohne KI-Bezug werden 30 Tage lang gemerkt und verworfen. Unvollständige oder ungültige Antworten werden beim nächsten Lauf erneut versucht. Ist die Antwort kein lesbares JSON, folgt ein zweiter Versuch, danach wird jede Meldung einzeln kuratiert. Eine Meldung, die dreimal hintereinander scheitert, wird übersprungen.
 4. **Zusammenführen.** Ein weiterer `claude -p`-Aufruf erkennt Meldungen, die dasselbe Ereignis behandeln (Fenster: betroffene Tage und je der Vortag, höchstens 180 Meldungen). Die Hauptmeldung erhält `also` (Quelle und Link der übrigen), die Nebenmeldungen `dup_of`. Eine leere oder unbrauchbare Antwort ändert bestehende Gruppen nicht.
-5. **Tagesüberblick.** Für jeden betroffenen Tag wählt ein weiterer Aufruf aus den Hauptmeldungen 5 bis 8 Top-Stories aus und formuliert je einen Satz. Wenn Meldungen aus Deutschland vorhanden sind, werden mindestens zwei berücksichtigt.
-6. **Speichern.** Tagesdateien, Index und Status werden atomar geschrieben (temporäre Datei, dann Ersetzen).
-7. **Git.** Commit "Daten JJJJ-MM-TT", `git pull --rebase --autostash`, `git push`.
+5. **Tagesüberblick.** Für heute und gestern (ältere Tage nur bei einer neuen Meldung mit Relevanz ab 4) wählt ein weiterer Aufruf aus den Hauptmeldungen 5 bis 8 Top-Stories aus und formuliert je einen Satz. Wenn Meldungen aus Deutschland vorhanden sind, werden mindestens zwei berücksichtigt.
+6. **Speichern.** Abruf und Kuratierung laufen ohne Sperre. Danach nimmt die Pipeline die gemeinsame Datensperre (`.data.lock`, `fcntl.flock`), liest `index.json` neu und schreibt Tagesdateien, Bestand, App-Dateien und Status atomar (temporäre Datei im selben Ordner, dann Ersetzen). Hat der Newsletter-Dienst den Bestand inzwischen geändert, gewinnt dessen Stand und die neuen Meldungen kommen dazu. Unveränderte Dateien werden nicht neu geschrieben.
+7. **Git.** Unter derselben Sperre: Commit "Daten JJJJ-MM-TT", `git fetch`, bei neueren Server-Commits `git rebase -X theirs` (unsere frisch erzeugten Daten gewinnen), notfalls Merge mit eigener Fassung, danach werden die abgeleiteten Dateien aus dem lokalen Bestand neu erzeugt; dann `git push`. Ändert sich in `state.json` nur ein Zeitstempel, entsteht kein Commit. Alle git-Aufrufe haben Zeitlimits (120 s, Netz 300 s), Netzfehler und Konflikte werden im Log unterschieden.
 
 **Abrechnung.** Der Aufruf von `claude` erfolgt mit einer bereinigten Umgebung. Die Variablen `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, `ANTHROPIC_BASE_URL` sowie alle `CLAUDE_CODE_*`-Variablen werden entfernt, sodass ausschließlich die Anmeldung des Abonnements verwendet wird.
 
 **Betriebssicherheit.**
 
-- Ein Lauf pro Tag: `state.json` merkt sich den letzten erfolgreichen Tag. Ein weiterer Start am selben Tag beendet sich sofort.
-- Lockfile (`fcntl`) verhindert parallele Läufe.
+- Zwei Tagesläufe: ab 6 Uhr und ab 12 Uhr. `state.json` merkt sich den Start des letzten erfolgreichen Laufs (`last_success`). Ein weiterer Start im selben Abschnitt beendet sich sofort. Zwischen 0 und 6 Uhr genügt ein Erfolg nach Mitternacht.
+- `.lock` verhindert parallele Pipeline-Läufe, `.data.lock` schützt Datendateien und git gegen Pipeline, Newsletter-Aufnahme und Wartung.
+- Eine beschädigte JSON-Datei bricht den Lauf ab, statt einen Bestand ohne Archiv zu schreiben.
 - Log in `~/Library/Logs/ai-news-hub.log` (rotierend, 3 x 1 MB).
-- Bei fehlgeschlagener Kuratierung oder Push-Fehlern erscheint höchstens einmal pro Tag eine macOS-Mitteilung.
-- Nur bei vollständigem Erfolg wird der Tag als erledigt markiert, sonst wiederholt der stündliche Start den Lauf.
+- Fehler erscheinen höchstens einmal pro Tag und Art als macOS-Mitteilung (Merker `.notified-<art>`). Abgelaufene Anmeldung, gescheiterter Push, beschädigte Daten und Abstürze kommen zusätzlich als Fehlermail.
+- Nur bei vollständigem Erfolg wird der Tag als erledigt markiert, sonst wiederholt der stündliche Start den Lauf. Teilläufe (`--only`, `--limit`) zählen nie als Tageslauf und ändern den Status anderer Quellen nicht.
 
 **Kommandozeile.**
 
 ```
-pipeline.py [--force] [--no-git] [--only ID] [--limit N] [--backfill {kurios,praxis}]
+pipeline.py [--force] [--no-git] [--only ID] [--limit N]
+tools/maintenance.py --backfill {kurios,praxis,cluster,werbung,aiti,aititag,paywall,kontext} [--no-git]
+tools/maintenance.py --app-daten [--no-git]
 ```
 
 | Option | Wirkung |
@@ -114,20 +118,24 @@ pipeline.py [--force] [--no-git] [--only ID] [--limit N] [--backfill {kurios,pra
 | `--no-git` | kein Commit und kein Push |
 | `--only ID` | nur die Quelle mit dieser ID |
 | `--limit N` | höchstens N Artikel in diesem Lauf |
-| `--backfill kurios`, `praxis` oder `cluster` | bestehende Artikel nachträglich auf das Merkmal prüfen bzw. Mehrfachmeldungen neu zusammenführen |
+| `maintenance.py --backfill X` | bestehende Artikel nachträglich auf ein Merkmal prüfen bzw. Mehrfachmeldungen neu zusammenführen (`pipeline.py --backfill X` leitet dorthin weiter) |
+| `maintenance.py --app-daten` | `recent.json` und Archiv-Monatsdateien aus `index.json` neu erzeugen (ohne KI) |
 
 ## Datenmodell
 
 ```
 data/
-  index.json                 alle Meldungen (für Suche und Archiv)
+  index.json                 alle Meldungen, nur lokal (Quelle für alles andere, nicht im Repository)
+  recent.json                Meldungen der letzten 10 Tage, Tage mit Anzahl (days)
+  archive/months.json        Archiv-Monate mit Anzahl, neueste zuerst
+  archive/JJJJ-MM.json       ältere Meldungen eines Monats ({"items": [...]}), wird nur bei Änderung neu geschrieben
   state.json                 Laufstatus, Quellenstatus (mit Namen), verworfene URLs
   JJJJ/MM/JJJJ-MM-TT.json    Tagesdatei: Überblick und Meldungen des Tages
 content/
   glossar.json               Glossar
 ```
 
-**Meldung** (in `index.json` und in den Tagesdateien):
+**Meldung** (in `index.json`, `recent.json`, den Archiv-Monaten und den Tagesdateien):
 
 | Feld | Bedeutung |
 |---|---|
@@ -199,7 +207,7 @@ Single-Page-App aus `index.html`, `css/style.css` und `js/app.js`, ohne Framewor
 
 ## Automatisierung
 
-Der launchd-Job `com.frank.ai-news-hub` startet `run.sh`:
+Der launchd-Job `com.frank.ai-news-hub` startet `run.sh` (Pipeline):
 
 - täglich um 07:00 (Systemzeitzone Europe/Berlin)
 - beim Anmelden (`RunAtLoad`)
@@ -207,12 +215,26 @@ Der launchd-Job `com.frank.ai-news-hub` startet `run.sh`:
 
 Das Skript prüft zuerst, ob für heute schon ein Lauf existiert, und beendet sich dann sofort. Ist der Mac zur Startzeit aus oder im Ruhezustand, holt der nächste Start (Anmeldung oder stündlicher Takt) alles nach. Die Datei `run.sh` setzt einen minimalen `PATH`, so wie launchd ihn auch vorgibt.
 
+Weitere Jobs:
+
+| Job | Programm | Zeit |
+|---|---|---|
+| `com.frank.ai-news-mail` | `tools/send_tagesmail.py` | alle 20 Minuten, sendet höchstens einmal pro Tag (nicht samstags) zwischen 12 und 18 Uhr, sobald der Mittagslauf erfolgreich war |
+| `com.frank.ai-news-newsletter` | `tools/fetch_newsletters.py` (über `with_token.sh`) | täglich 14:00 und 21:00 |
+| `com.frank.ai-news-modellpruefung` | `tools/run_pruefung.sh modellpruefung` | montags 9:06 |
+| `com.frank.ai-news-glossarpruefung` | `tools/run_pruefung.sh glossarpruefung` | dienstags 9:05 |
+
 ```
-launchd/install.sh              # installieren oder aktualisieren
-launchd/install.sh --uninstall  # entfernen
+launchd/install.sh                  # alle Jobs installieren oder aktualisieren
+launchd/install.sh mail newsletter  # nur diese Jobs
+launchd/install.sh --uninstall      # alle Jobs entfernen
 ```
 
-Die Vorlage `launchd/com.frank.ai-news-hub.plist.template` enthält Platzhalter für Repository- und Home-Pfad, `install.sh` setzt sie ein und lädt den Job mit `launchctl bootstrap`.
+Die Vorlagen `launchd/com.frank.ai-news-*.plist.template` enthalten Platzhalter für Repository- und Home-Pfad, `install.sh` setzt sie ein und lädt die Jobs mit `launchctl bootstrap`.
+
+**Tagesmail.** Merker in `~/Developer/ai-news-hub-berichte` (`.tagesmail-gesendet`, `.tagesmail-sendet`, `.tagesmail-fehler`, `.tagesmail-verpasst`, `.tagesmail-anschreiben`) verhindern Doppelversand. Sind die Daten um 14 Uhr nicht aktuell, geht eine Fehlermail raus, die Tagesmail folgt trotzdem, wenn die Daten bis 18 Uhr aktuell werden. Ging am letzten fälligen Tag keine Mail raus (Mac aus), meldet der nächste Start das per Mail. Bricht die Verbindung während der Übertragung ab, wird nicht automatisch erneut gesendet (`--force` sendet manuell).
+
+**Newsletter.** Gelesen werden nur Mails der drei Absender, die Adresse aus dem From-Kopf wird exakt geprüft, und wenn Gmail ein DKIM-Ergebnis eingetragen hat, muss es zur Absenderdomain passen. Links zur Web-Ausgabe werden nur für bekannte Hosts übernommen.
 
 ## Installation und Betrieb
 
@@ -270,9 +292,13 @@ python3 -m http.server 8000   # danach http://localhost:8000
 ├── content/glossar.json         Glossar (309 Begriffe)
 ├── data/                        Ausgabe der Pipeline (siehe Datenmodell)
 ├── pipeline.py                  Abruf, Auswahl, Kuratierung, Speicherung, Git
+├── tools/maintenance.py         einmalige Nachträge (Backfills), Neuaufbau der App-Dateien
+├── tools/send_tagesmail.py      Tagesmail und Fehlermails (Gmail-SMTP)
+├── tools/fetch_newsletters.py   Newsletter per IMAP, Aufnahme über tools/ingest_stories.py
+├── tools/keychain.py            Zugangsdaten aus dem macOS-Schlüsselbund
 ├── sources.yaml                 Quellenliste
 ├── run.sh                       Startskript für launchd
-├── launchd/                     Plist-Vorlage und Installationsskript
+├── launchd/                     Plist-Vorlagen aller Jobs und Installationsskript
 ├── impressum.json               Anbieterangaben
 ├── requirements.txt             feedparser, pyyaml
 └── .nojekyll
