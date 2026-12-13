@@ -1,0 +1,12 @@
+
+Aufgabe: Wöchentliche Aktualisierung der Modell-Steckbriefe der Web-App "KI News" (Projekt ~/Developer/ai-news-hub, Datei content/modelle.json, Anzeige in js/modelle.js). Deutsch, keine Em-Dashes, nur eigene Formulierungen.
+
+Schema je Modell: id (kebab-case), name, anbieter, familie, release (YYYY-MM), typ ("proprietär" oder "open weights"), lizenz, kontext (Tokens), max_output, preis_in und preis_out (USD je 1 Mio Token, Standardtarif), preis_cache_read, modalitaeten, reasoning, wissensstand, params, benchmarks {swe_bench_verified, gpqa_diamond, mmlu_pro, hle, aime_2025, arena_elo}, benchmark_quelle, unabhaengig {ai_index, tokens_pro_sekunde, arena_elo, hle, halluzination_prozent}, staerken (2 bis 4 Stichworte), hinweis (ein Satz), quellen (URLs). Top-Level: stand (Datum, YYYY-MM-DD), quellen [{name,url,abgerufen}], modelle.
+
+Vorgehen:
+1. Lies content/modelle.json. Prüfe per WebSearch/WebFetch mit Primärquellen (Anbieter-Preisseiten und Doku, Modellkarten, Release-Blogs) und unabhängigen Quellen (Artificial Analysis Leaderboard, LMArena) für jedes Modell: Preise, Kontextfenster, max. Ausgabe, Deprecation/Abkündigungen, neue Benchmarkwerte, Releasedaten.
+2. Ergänze neue wichtige Modelle (neue Flaggschiffe großer Anbieter: Anthropic, OpenAI, Google, xAI, Meta, Mistral, DeepSeek, Alibaba, Moonshot, Zhipu und aktuell relevante weitere). Entferne oder markiere im Hinweis abgekündigte Modelle.
+3. Regeln: Nichts erfinden. Unbelegte Werte bleiben null. Zahlen nur aus den abgerufenen Quellen. Bei widersprüchlichen Quellen null und im Hinweis erwähnen. Herstellerangaben und unabhängige Werte nicht vermischen. Setze stand auf das heutige Datum.
+4. Schreibe die Datei gültig zurück (UTF-8, Einrückung 1), prüfe mit python3 -c "import json; json.load(open('content/modelle.json'))".
+5. Test und Veröffentlichung: Der Service-Worker-Test unter dem Scratchpad existiert nur in der Entwicklungssitzung, nutze stattdessen "node --check js/modelle.js" und prüfe, dass die JSON-Datei gültig ist. Dann: cd ~/Developer/ai-news-hub, git add content/modelle.json, kurze Commit-Nachricht auf Deutsch (z. B. "Modelldaten aktualisiert") mit der Zeile "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>", git pull --rebase --autostash, git push. Wenn irgendetwas fehlschlägt, nicht pushen.
+6. Bericht nach ~/Developer/ai-news-hub-berichte/modellpruefung-JJJJ-MM-TT.md (außerhalb des Repos): neue Modelle, geänderte Preise/Kontextfenster, entfernte Modelle, offene Unsicherheiten, Quellen. Schließe mit einer kurzen Zusammenfassung ab.
