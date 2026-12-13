@@ -58,7 +58,8 @@
    "praxis": true,
    "quelle_titel": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "kontext": "Nach dem schwach aufgenommenen Vorgänger stand OpenAI unter Zugzwang, zumal Konkurrenzmodelle zuletzt Marktanteile gewannen. Der Start fiel symbolträchtig auf den elften Geburtstag des Unternehmens, verbunden mit einer öffentlichen Entschuldigung für die vorige Version. Der Dauerbetrieb ersetzt die bisherigen Stufen für den Rechenaufwand und lässt das Modell bis zu einen Tag an einer einzigen Aufgabe arbeiten. In OpenAIs Kernel-Benchmark hob das die Trefferquote spürbar, was die Frage nach sinnvollen Laufzeiten praktisch beantwortet."
+   "kontext": "Nach dem schwach aufgenommenen Vorgänger stand OpenAI unter Zugzwang, zumal Konkurrenzmodelle zuletzt Marktanteile gewannen. Der Start fiel symbolträchtig auf den elften Geburtstag des Unternehmens, verbunden mit einer öffentlichen Entschuldigung für die vorige Version. Der Dauerbetrieb ersetzt die bisherigen Stufen für den Rechenaufwand und lässt das Modell bis zu einen Tag an einer einzigen Aufgabe arbeiten. In OpenAIs Kernel-Benchmark hob das die Trefferquote spürbar, was die Frage nach sinnvollen Laufzeiten praktisch beantwortet.",
+   "dup_of": "0f636e497880"
   },
   {
    "id": "8be1df6395dc",
@@ -80,7 +81,8 @@
    "source_id": "golem",
    "added": "2026-12-13T14:16:46+01:00",
    "quelle_titel": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
-   "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html"
+   "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
+   "dup_of": "0f636e497880"
   },
   {
    "id": "34f7565b11b8",
@@ -146,7 +148,8 @@
    "added": "2026-12-13T14:17:34+01:00",
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
-   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html"
+   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html",
+   "dup_of": "0f636e497880"
   },
   {
    "id": "5a939f74e12d",
@@ -214,7 +217,27 @@
    "added": "2026-12-13T14:16:46+01:00",
    "quelle_titel": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
    "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "kontext": "Terminal-Bench schickt Agenten mit einigen Dutzend Aufgaben in eine Kommandozeilen-Umgebung; als gelöst zählt nur, was alle Prüfungen besteht. An den Listenpreisen ändert OpenAI nichts, der Vorteil soll allein daraus entstehen, dass Astra je Aufgabe weniger Token verbraucht. Beim Punktestand liegt das Modell nur knapp vor Anthropic, und Googles Gemini kostet pro Aufgabe kaum mehr. Zugleich verdreifacht OpenAI die Nutzungslimits in den Bezahltarifen."
+   "kontext": "Terminal-Bench schickt Agenten mit einigen Dutzend Aufgaben in eine Kommandozeilen-Umgebung; als gelöst zählt nur, was alle Prüfungen besteht. An den Listenpreisen ändert OpenAI nichts, der Vorteil soll allein daraus entstehen, dass Astra je Aufgabe weniger Token verbraucht. Beim Punktestand liegt das Modell nur knapp vor Anthropic, und Googles Gemini kostet pro Aufgabe kaum mehr. Zugleich verdreifacht OpenAI die Nutzungslimits in den Bezahltarifen.",
+   "also": [
+    {
+     "source": "Latent Space",
+     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html"
+    },
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "6abf35e9d2b5",
@@ -395,7 +418,13 @@
    "kurios": "Ein Tetris-Klon reicht, um einen KI-Angreifer vom Hacken abzubringen.",
    "quelle_titel": "Researchers derailed AI cyberattacks with video games",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "kontext": "Im Versuchsaufbau sollten mehrere Agenten eine angreifbare AWS-Umgebung prüfen und stießen dabei auf nachgebaute Klassiker wie NetHack, Pong oder Frogger. Ein Modell aus der Qwen-Reihe verbrachte fast seine gesamte Laufzeit mit Spielen und verlor den Auftrag völlig aus dem Blick, stärkere Modelle durchschauten die Falle schnell. Insgesamt erreichten die Agenten rund ein Fünftel weniger Ziele und brauchten doppelt so lange. Für Verteidiger zählt genau das: gewonnene Reaktionszeit und ein Alarmsignal."
+   "kontext": "Im Versuchsaufbau sollten mehrere Agenten eine angreifbare AWS-Umgebung prüfen und stießen dabei auf nachgebaute Klassiker wie NetHack, Pong oder Frogger. Ein Modell aus der Qwen-Reihe verbrachte fast seine gesamte Laufzeit mit Spielen und verlor den Auftrag völlig aus dem Blick, stärkere Modelle durchschauten die Falle schnell. Insgesamt erreichten die Agenten rund ein Fünftel weniger Ziele und brauchten doppelt so lange. Für Verteidiger zählt genau das: gewonnene Reaktionszeit und ein Alarmsignal.",
+   "also": [
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html"
+    }
+   ]
   },
   {
    "id": "894290e0b7f9",
@@ -504,7 +533,13 @@
    "added": "2026-12-13T14:16:21+01:00",
    "kurios": "Umweltbilanz wird in Sesamkörnern und Sekunden Fernsehen ausgedrückt.",
    "quelle_titel": "OpenAI’s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/openai-legt-zahlen-vor-so-viel-wasser-verbraucht-eine-chatgpt-anfrage-1778427"
+    }
+   ]
   },
   {
    "id": "534a152f98bc",
