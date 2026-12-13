@@ -893,3 +893,12 @@ td.na { color: var(--muted); }
 .back-btn { flex: none; margin-left: -6px; color: var(--accent); }
 .back-btn[hidden] { display: none; }
 .back-btn svg { stroke-width: 2.4; }
+
+/* Kurzbriefing als klar umrahmter Block: alles im Rahmen gehoert zum Briefing */
+.brief-frame { border: 2px solid var(--accent); border-radius: 18px; padding: 0 0 6px; margin: 4px 0 18px; overflow: hidden; background: var(--surface); }
+.brief-frame > .hero { margin: 0 0 6px; border-radius: 0; }
+.brief-frame > .brief-sec { margin-left: 14px; margin-right: 14px; }
+.brief-frame > .brief-end { margin: 14px 14px 8px; padding: 12px 14px; border-radius: 12px; background: var(--accent-soft); color: var(--text); text-align: center; }
+.brief-frame > .brief-end p { margin: 0; }
+.brief-after { margin-top: 6px; }
+.brief-after .sub { margin: 0 0 8px; }

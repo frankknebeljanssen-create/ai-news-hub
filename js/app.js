@@ -671,9 +671,9 @@ async function viewDay(dateArg, q) {
       chipRow(regionOptions(dayAll), region, (v) => { store.regionSel = v; go(dateArg ? '/tag/' + date : '/', { region: v }, true); route(); }, 'Bereich'),
       h('div', { class: 'brief-pair' },
         h('a', { class: 'brief-btn', href: '#/briefing' + (pos === 0 ? '' : '?d=' + date) },
-          h('span', null, h('strong', null, 'Der Tag in Kürze'), h('small', null, 'Short Briefing'))),
+          h('span', null, h('strong', null, 'Kurzbriefing'), h('small', null, 'Der Tag in Kürze'))),
         h('a', { class: 'brief-btn week', href: '#/woche' + (pos === 0 ? '' : '?w=' + wk.key) },
-          h('span', null, h('strong', null, 'Die Woche in Kürze'), h('small', null, wk.end < todayStr() ? `KW ${wk.week} komplett` : `KW ${wk.week} läuft`))))),
+          h('span', null, h('strong', null, 'Wochenbriefing'), h('small', null, `Die Woche in Kürze, KW ${wk.week}${wk.end < todayStr() ? ' komplett' : ' läuft'}`))))),
     aitiItems().length ? h('a', { class: 'brief-btn aiti', href: '#/aiti' },
       h('span', null, h('strong', null, 'Für AITI'), h('small', null, 'Weiterbildung, KI-Kompetenz, Bildungsmarkt')),
       h('span', { class: 'aiti-n' }, String(aitiItems().length))) : null,
@@ -881,7 +881,7 @@ function glLetter(t) {
 
 function backLabel(hsh) {
   const a = hsh.replace(/^#\//, '').split('?')[0].split('/')[0];
-  return ({ '': 'Heute', tag: 'Heute', briefing: 'Kurz-Briefing', woche: 'Die Woche in Kürze', aiti: 'AITI', modelle: 'Modelle', archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Einstellungen', status: 'Status' })[a] || 'vorheriger Seite';
+  return ({ '': 'Heute', tag: 'Heute', briefing: 'Kurzbriefing', woche: 'Wochenbriefing', aiti: 'AITI', modelle: 'Modelle', archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Optionen', status: 'Status' })[a] || 'vorheriger Seite';
 }
 
 /* ---------- Ansicht: AITI (alle Meldungen mit dem Tag "AITI") ---------- */
@@ -1026,7 +1026,7 @@ async function viewSettings() {
   const card_ = (title, ...kids) => h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
 
   render(
-    h('h1', null, 'Einstellungen'),
+    h('h1', null, 'Optionen'),
     h('p', { class: 'sub' }, 'Alles wird nur in diesem Browser gespeichert.'),
 
     card_('Darstellung',
@@ -1059,7 +1059,7 @@ async function viewSettings() {
       toggleRow('Automatisch aktualisieren', 'Sobald es neue Meldungen gibt, wenn die App offen ist (ca. 2 MB, nur mit Netz)', 'autoOffline')),
 
     card_('Startansicht',
-      toggleRow('Briefing als Startseite', 'Beim Öffnen direkt das 3-Minuten-Briefing zeigen', 'startBriefing'),
+      toggleRow('Kurzbriefing als Startseite', 'Beim Öffnen direkt das Kurzbriefing des Tages zeigen (2 bis 3 Minuten)', 'startBriefing'),
       h('div', { class: 'set-label' }, 'Bereich in der Tagesansicht'),
       chipRow(REGIONEN, st.region, (v) => { saveSettings({ region: v }); store.regionSel = undefined; redo(); }, 'Bereich'),
       h('div', { class: 'set-label' }, 'Gruppierung im Archiv'),
@@ -1122,7 +1122,7 @@ async function viewSettings() {
         h('p', { class: 'set-text' }, 'Fuse.js 7.0.0 (Apache License 2.0) für die Suche. Symbole angelehnt an Feather Icons (MIT). Das Glossar besteht aus eigenen Texten.'))));
 }
 
-/* Farbige Kopfkarte fuer Kurz-Briefing und Woche */
+/* Farbige Kopfkarte fuer Kurzbriefing und Wochenbriefing */
 function hero({ title, backHref, active, meta, nav }) {
   return h('header', { class: 'hero' + (active === 'woche' ? ' week' : '') },
     h('div', { class: 'hero-top' },
@@ -1201,7 +1201,7 @@ async function viewBriefing(q) {
   const sec = (name, ...kids) => h('section', { class: 'brief-sec' }, h('h2', null, name), ...kids);
   const secTerm = (name, ...kids) => h('section', { class: 'brief-sec brief-term' }, h('h2', null, name), ...kids);
 
-  const bar = h('div', { class: 'brief-progress', role: 'progressbar', 'aria-label': 'Fortschritt im Briefing', 'aria-valuemin': '0', 'aria-valuemax': '100' }, h('i'));
+  const bar = h('div', { class: 'brief-progress', role: 'progressbar', 'aria-label': 'Fortschritt im Kurzbriefing', 'aria-valuemin': '0', 'aria-valuemax': '100' }, h('i'));
   const fill = bar.firstChild;
   const update = () => {
     const max = document.documentElement.scrollHeight - innerHeight;
@@ -1214,8 +1214,9 @@ async function viewBriefing(q) {
 
   render(
     bar,
+    h('div', { class: 'brief-frame', role: 'region', 'aria-label': 'Kurzbriefing' },
     hero({
-      title: 'Kurz-Briefing - der Tag', backHref: '#/' + (pos === 0 ? '' : 'tag/' + date), active: 'tag',
+      title: 'Kurzbriefing: der Tag', backHref: '#/' + (pos === 0 ? '' : 'tag/' + date), active: 'tag',
       meta: [h('div', null, `${dayLabel(date)} \u00B7 ca. ${minutes} Min`),
         h('div', { class: 'hero-sub' }, h('span', { class: 'stand' + (stand.old ? ' old' : '') }, stand.text), newN ? ` \u00B7 ${newN} neu` : null)],
       nav: h('div', { class: 'daynav' },
@@ -1245,7 +1246,9 @@ async function viewBriefing(q) {
         h('a', { class: 'b-src', href: '#/glossar?t=' + encodeURIComponent(term.term) }, 'Im Glossar \u203A'))) : null,
 
     h('div', { class: 'brief-end' },
-      h('p', null, h('strong', null, 'Fertig.'), ' Das war das Briefing, du bist auf dem Stand.'),
+      h('p', null, h('strong', null, 'Ende des Kurzbriefings.'), ' Du bist auf dem Stand.'))),
+    h('div', { class: 'brief-after' },
+      h('p', { class: 'sub' }, 'Mehr Details:'),
       h('div', { class: 'row actions' },
         h('a', { class: 'btn primary', href: '#/' + (pos === 0 ? '' : 'tag/' + date) }, 'Alle Meldungen des Tages'),
         h('a', { class: 'btn', href: '#/archiv' }, 'Archiv'))));
@@ -1300,7 +1303,7 @@ async function viewWeek(q) {
 
   render(
     hero({
-      title: 'Die Woche in Kürze', backHref: '#/', active: 'woche',
+      title: 'Wochenbriefing: die Woche in Kürze', backHref: '#/', active: 'woche',
       meta: [h('div', null, `${items.length} Meldungen an ${days} ${days === 1 ? 'Tag' : 'Tagen'} \u00B7 ca. ${minutes} Min`),
         h('div', { class: 'hero-sub' }, running ? h('span', { class: 'stand' }, 'Zwischenstand, die Woche läuft noch') : 'Die Woche ist abgeschlossen')],
       nav: h('div', { class: 'daynav' },
@@ -1338,7 +1341,7 @@ async function viewWeek(q) {
 
     h('div', { class: 'brief-end' },
       h('div', { class: 'row actions' },
-        h('a', { class: 'btn primary', href: '#/briefing' }, 'Zum Tages-Briefing'),
+        h('a', { class: 'btn primary', href: '#/briefing' }, 'Zum Kurzbriefing'),
         h('a', { class: 'btn', href: '#/archiv?g=woche' }, 'Archiv nach Wochen'))));
 }
 
@@ -1362,7 +1365,7 @@ async function viewStatus() {
   const order = (s) => (s.ok === false ? 0 : s.ok === true ? 1 : 2);
 
   render(
-    h('h1', null, 'Systemstatus'),
+    h('h1', null, 'Status'),
     h('p', { class: 'sub' }, 'Zustand der täglichen Pipeline und der Quellen.'),
     h('div', { class: 'status-banner ' + level, role: 'status' },
       h('strong', null, msg),
@@ -1391,7 +1394,7 @@ async function viewStatus() {
         h('dt', null, 'Quellen'), h('dd', null, `${new Set(index.items.map((i) => i.source)).size} mit Meldungen im Archiv`),
         h('dt', null, 'Glossar'), h('dd', null, `${gl.length} Begriffe`))),
 
-    h('div', { class: 'row actions' }, h('a', { class: 'btn', href: '#/einstellungen' }, 'Zu den Einstellungen')));
+    h('div', { class: 'row actions' }, h('a', { class: 'btn', href: '#/einstellungen' }, 'Zu den Optionen')));
 }
 
 /* ---------- Router und Start ---------- */
@@ -1442,7 +1445,7 @@ async function route() {
     console.error(err);
     render(stateBox('Die Nachrichten konnten nicht geladen werden. Bitte später erneut versuchen.'));
   }
-  document.title = area === 'heute' ? 'KI News' : { archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Einstellungen', glossar: 'Glossar', briefing: 'Briefing', woche: 'Die Woche in Kürze', status: 'Status', aiti: 'AITI', modelle: 'Modelle' }[area] + ' | KI News';
+  document.title = area === 'heute' ? 'KI News' : { archiv: 'Archiv', suche: 'Suche', merkliste: 'Merkliste', einstellungen: 'Optionen', glossar: 'Glossar', briefing: 'Kurzbriefing', woche: 'Wochenbriefing', status: 'Status', aiti: 'AITI', modelle: 'Modelle' }[area] + ' | KI News';
   fitCards();
   if (cameBack || store.restore) window.scrollTo(0, store.scrollMem[curHash] || 0);
   else if (!keepScroll && !(area === 'glossar' && q.t)) window.scrollTo(0, 0);
