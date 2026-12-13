@@ -59,9 +59,12 @@ log = logging.getLogger("ai-news-hub")
 def setup_logging() -> None:
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
     fmt = logging.Formatter("%(asctime)s %(levelname)-7s %(message)s", "%Y-%m-%d %H:%M:%S")
-    fh = logging.handlers.RotatingFileHandler(LOG_FILE, maxBytes=1_000_000, backupCount=3, encoding="utf-8")
-    sh = logging.StreamHandler(sys.stdout)
-    for h in (fh, sh):
+    if log.handlers:
+        return
+    handlers = [logging.handlers.RotatingFileHandler(LOG_FILE, maxBytes=1_000_000, backupCount=3, encoding="utf-8")]
+    if sys.stdout.isatty():  # unter launchd landet stdout ohnehin im launchd-Log, sonst stuende alles doppelt da
+        handlers.append(logging.StreamHandler(sys.stdout))
+    for h in handlers:
         h.setFormatter(fmt)
         log.addHandler(h)
     log.setLevel(logging.INFO)
@@ -194,7 +197,7 @@ def read_json(path: Path, default):
 
 def day_path(d: str) -> Path:
     """Pfad der Tagesdatei zu einem Datum JJJJ-MM-TT."""
-    return day_path(d)
+    return DATA / d[:4] / d[5:7] / f"{d}.json"
 
 
 @contextlib.contextmanager
@@ -345,6 +348,9 @@ def select_new(src: dict, items: list[dict], known_urls: set[str], known_titles:
            for k in src.get("keywords", [])]
     picked = []
     for it in sorted(items, key=lambda i: i["published"] or now(), reverse=True):
+        if urlparse(it["url"].strip()).scheme.lower() not in ("http", "https"):
+            log.info("  Kein http(s)-Link, verworfen: %s", it["url"][:80])
+            continue
         n = norm_url(it["url"])
         if n in known_urls:
             continue
@@ -379,7 +385,8 @@ def claude_env() -> dict:
 
 def _run_claude(prompt: str):
     """Startet `claude -p` in eigener Prozessgruppe; bei Zeitueberschreitung wird die ganze Gruppe beendet (sonst haengt der Lauf)."""
-    cmd = ["claude", "-p", "--output-format", "json", "--no-session-persistence", "--tools", ""]
+    cmd = ["claude", "-p", "--output-format", "json", "--no-session-persistence", "--tools", "",
+           "--strict-mcp-config", "--setting-sources", ""]  # keine globalen Einstellungen, Hooks oder MCP-Server laden
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
                             cwd=str(Path.home()), env=claude_env(), start_new_session=True)
     try:
@@ -392,6 +399,10 @@ def _run_claude(prompt: str):
         proc.communicate()
         raise
     return subprocess.CompletedProcess(cmd, proc.returncode, out, err)
+
+
+class AntwortFehler(RuntimeError):
+    """Claude hat geantwortet, aber kein brauchbares JSON geliefert (erneuter Versuch sinnvoll)."""
 
 
 def claude_json(prompt: str):
@@ -417,8 +428,11 @@ def claude_json(prompt: str):
     start = min([i for i in (text.find("["), text.find("{")) if i >= 0], default=-1)
     end = max(text.rfind("]"), text.rfind("}"))
     if start < 0 or end < start:
-        raise RuntimeError("Kein JSON in der Antwort")
-    return json.loads(text[start:end + 1])
+        raise AntwortFehler("Kein JSON in der Antwort")
+    try:
+        return json.loads(text[start:end + 1])
+    except json.JSONDecodeError as exc:
+        raise AntwortFehler(f"JSON nicht lesbar: {exc}") from exc
 
 
 SUMMARY_PROMPT = """Du bist Redakteur eines deutschsprachigen KI-Newsletters.
@@ -472,10 +486,12 @@ def summarize(batch: list[dict]) -> dict[str, dict]:
     arts = "\n\n".join(
         f'id: {a["id"]}\nquelle: {a["source"]}\ntitel: {a["title"]}\nteaser: {a["snippet"] or "(keiner)"}' for a in batch)
     res = claude_json(SUMMARY_PROMPT.format(themen=", ".join(THEMEN), articles=arts))
+    if not isinstance(res, list):
+        raise AntwortFehler("Antwort ist keine Liste")
     ids = {a["id"] for a in batch}
     out = {}
-    for r in res if isinstance(res, list) else []:
-        if r.get("id") in ids:
+    for r in res:
+        if isinstance(r, dict) and r.get("id") in ids:
             out[r["id"]] = r
     return out
 
@@ -792,19 +808,49 @@ def _nach_abgleich(vorher: str) -> None:
         log.info("Git: Daten nach Abgleich neu erzeugt%s", "" if c.returncode == 0 else f" (Commit fehlgeschlagen: {c.stderr.strip()[:200]})")
 
 
+def _konflikte_eigene_daten() -> bool:
+    """Offenen Merge-Konflikt loesen, wenn er nur erzeugte Daten betrifft: unsere Fassung gewinnt (auch bei geloescht/geaendert).
+
+    Liefert False, wenn andere Dateien betroffen sind (dann bricht der Aufrufer den Merge ab)."""
+    offen = [x for x in git("diff", "--name-only", "--diff-filter=U").stdout.splitlines() if x]
+    if not offen or any(not x.startswith("data/") for x in offen):
+        return False
+    for rel in offen:
+        if git("cat-file", "-e", f"HEAD:{rel}").returncode == 0:
+            git("checkout", "--ours", "--", rel)
+            git("add", "--", rel)
+        else:
+            git("rm", "-q", "--", rel)
+    c = git("commit", "-q", "--no-edit")
+    if c.returncode != 0:
+        log.error("Git: Merge-Commit fehlgeschlagen: %s", (c.stderr or c.stdout).strip()[:300])
+        return False
+    log.warning("Git: Konflikt in %d Datendateien zugunsten der eigenen Fassung geloest", len(offen))
+    return True
+
+
 def _integrieren(upstream: str) -> str | None:
     """Neuere Server-Commits einarbeiten, ohne lokale Daten-Commits zu verlieren. Liefert None oder eine Fehlerbeschreibung."""
     vorher = git("rev-parse", "HEAD").stdout.strip()
-    # Beim Rebase ist "theirs" der eigene, gerade neu erzeugte Commit: bei Konflikten gewinnen unsere Daten
-    r = git("rebase", "-q", "--autostash", "-X", "theirs", upstream)
-    if r.returncode != 0:
-        git("rebase", "--abort")
-        log.warning("Git: Konflikt beim Rebase, Abgleich per Merge (eigene Daten gewinnen): %s", (r.stderr or r.stdout).strip()[:300])
-        m = git("merge", "-q", "--autostash", "--no-edit", "-X", "ours", upstream)
-        if m.returncode != 0:
-            git("merge", "--abort")
-            log.error("Git: Konflikt, automatisch nicht loesbar: %s", (m.stderr or m.stdout).strip()[:300])
-            return "Git-Konflikt beim Abgleich mit dem Server (Rebase und Merge gescheitert)"
+    # Die lokale index.json ist nicht versioniert. Solange der Server sie noch fuehrt (Umstellung), wuerden Rebase und Merge
+    # sie ueberschreiben oder loeschen: deshalb vorher sichern und danach zuruecklegen.
+    sicherung = INDEX.read_bytes() if INDEX.exists() else None
+    try:
+        # Beim Rebase ist "theirs" der eigene, gerade neu erzeugte Commit: bei Konflikten gewinnen unsere Daten
+        r = git("rebase", "-q", "--autostash", "-X", "theirs", upstream)
+        if r.returncode != 0:
+            git("rebase", "--abort")
+            log.warning("Git: Konflikt beim Rebase, Abgleich per Merge (eigene Daten gewinnen): %s", (r.stderr or r.stdout).strip()[:300])
+            m = git("merge", "-q", "--autostash", "--no-edit", "-X", "ours", upstream)
+            if m.returncode != 0 and not _konflikte_eigene_daten():
+                git("merge", "--abort")
+                log.error("Git: Konflikt, automatisch nicht loesbar: %s", (m.stderr or m.stdout).strip()[:300])
+                return "Git-Konflikt beim Abgleich mit dem Server (Rebase und Merge gescheitert)"
+    finally:
+        if sicherung is not None and (not INDEX.exists() or INDEX.read_bytes() != sicherung):
+            log.info("Git: lokale index.json nach dem Abgleich wiederhergestellt")
+            atomic_write_text(INDEX, sicherung.decode("utf-8"))
+    _nur_lokal()
     _nach_abgleich(vorher)
     return None
 
@@ -872,30 +918,191 @@ def publish(msg: str) -> str | None:
     return _push()
 
 
-def run(args) -> int:
-    today = now().strftime("%Y-%m-%d")
-    state = read_json(STATE, {"last_run_date": None, "last_success": None, "sources": {}, "skipped": {}})
-    # Ein Lauf vor 6 Uhr (z. B. kurz nach Mitternacht beim Anmelden) zaehlt nicht als Tageslauf, sonst fehlen die Meldungen des Tages
+def make_item(a: dict, r: dict, date: str, pub: datetime) -> dict:
+    """Meldung im gemeinsamen Format (Pipeline und Newsletter) aus Artikel a und Kuratierung r."""
+    return {
+        "id": a["id"], "date": date, "published": pub.isoformat(timespec="minutes"),
+        "headline": no_dashes(r["headline"]), "summary": no_dashes(r["summary"]),
+        "thema": r["thema"], "region": r["region"], "relevanz": r["relevanz"],
+        "tags": with_aiti([str(t).lower() for t in (r.get("tags") or []) if isinstance(t, (str, int))][:5], r["thema"] == "KI & Lernen" or r.get("aiti") is True),
+        "source": a["source"], "source_id": a["source_id"], "added": now().isoformat(timespec="seconds"),
+        **({"kurios": no_dashes(r["kurios"])[:120]} if isinstance(r.get("kurios"), str) and r["kurios"].strip() else {}),
+        **({"praxis": True} if r.get("praxis") is True else {}),
+        **({"paywall": True} if paywall_item({"source": a["source"], "title": a["title"], "url": a["url"]}) else {}),
+        "quelle_titel": no_dashes(a["title"]), "url": a["url"],
+    }
+
+
+def schon_gelaufen(state: dict, t: datetime) -> bool:
+    """True, wenn fuer den aktuellen Zeitabschnitt schon ein erfolgreicher Lauf existiert.
+
+    Nachts (00 bis 06 Uhr) genuegt ein Erfolg nach Mitternacht. Danach zaehlt bis 12 Uhr nur ein Lauf ab 6 Uhr,
+    ab 12 Uhr nur ein Lauf ab 12 Uhr (zweiter Tageslauf)."""
     ls = state.get("last_success")
-    # Zweiter Tageslauf ab 12 Uhr: davor zaehlt nur ein Lauf ab 6 Uhr, danach nur ein Lauf ab 12 Uhr
-    slot_start = 12 if now().hour >= 12 else 6
-    morning_done = bool(ls) and datetime.fromisoformat(ls).hour >= slot_start
-    if state.get("last_run_date") == today and morning_done and not args.force:
+    if not ls or state.get("last_run_date") != t.strftime("%Y-%m-%d"):
+        return False
+    try:
+        last = datetime.fromisoformat(ls).astimezone(TZ)
+    except (TypeError, ValueError):
+        return False
+    if last.date() != t.date():
+        return False
+    if t.hour < 6:
+        return True
+    return last.hour >= (12 if t.hour >= 12 else 6)
+
+
+def braucht_ueberblick(d: str, neue: list[dict], alt: dict, t: datetime) -> bool:
+    """Tagesueberblick nur fuer heute und gestern neu erzeugen, aeltere Tage nur bei einer neuen wichtigen Meldung (Relevanz ab 4)."""
+    if d >= (t - timedelta(days=1)).strftime("%Y-%m-%d"):
+        return True
+    if not alt.get("overview"):
+        return True
+    return any(x["relevanz"] >= 4 for x in neue if x["date"] == d)
+
+
+def summarize_robust(batch: list[dict], state: dict, today: str) -> tuple[dict, int]:
+    """Batch kuratieren. Bei unlesbarer Antwort ein zweiter Versuch, danach einzeln.
+
+    Eine Meldung, die dreimal hintereinander scheitert, kommt auf die Liste der uebersprungenen URLs.
+    Liefert die Ergebnisse und die Zahl der gescheiterten Meldungen."""
+    for versuch in range(2):
+        try:
+            return summarize(batch), 0
+        except AntwortFehler as exc:
+            log.warning("Batch: unlesbare Antwort (Versuch %d): %s", versuch + 1, exc)
+    out, failed = {}, 0
+    fails = state.setdefault("fehlversuche", {})
+    for a in batch:
+        if len(batch) > 1:  # einzeln nachversuchen (ein einzelner Batch wurde eben schon zweimal versucht)
+            try:
+                out.update(summarize([a]))
+                continue
+            except AntwortFehler as exc:
+                log.warning("  Einzeln gescheitert: %s (%s)", a["title"][:70], exc)
+        key = norm_url(a["url"])
+        fails[key] = fails.get(key, 0) + 1
+        if fails[key] >= 3:
+            state["skipped"][key] = today  # endgueltig uebersprungen, blockiert den Tageslauf nicht mehr
+            fails.pop(key, None)
+            log.warning("  Nach 3 Fehlversuchen uebersprungen: %s", a["url"])
+        else:
+            failed += 1
+    return out, failed
+
+
+def curate(candidates: list[dict], state: dict, today: str) -> tuple[list[dict], int, bool]:
+    """Kuratiert alle Kandidaten in Batches. Liefert neue Meldungen, Zahl der Fehlschlaege und ob die Anmeldung abgelaufen ist."""
+    new_items, failed, auth_failed = [], 0, False
+    fails = state.setdefault("fehlversuche", {})
+    n_batches = -(-len(candidates) // BATCH_SIZE)
+    for i in range(0, len(candidates), BATCH_SIZE):
+        batch = candidates[i:i + BATCH_SIZE]
+        try:
+            res, item_failed = summarize_robust(batch, state, today)
+        except Exception as exc:
+            failed += 1
+            log.error("Batch %d fehlgeschlagen: %s", i // BATCH_SIZE + 1, exc)
+            if "authenticat" in str(exc).lower() or "oauth" in str(exc).lower() or "login" in str(exc).lower():
+                auth_failed = True
+                log.error("Claude-Anmeldung abgelaufen, restliche Batches uebersprungen")
+                break
+            continue
+        failed += item_failed
+        for a in batch:
+            r = res.get(a["id"])
+            if r is None:
+                continue  # wird beim naechsten Lauf erneut versucht
+            fails.pop(norm_url(a["url"]), None)
+            if r.get("ki_bezug") is False or r.get("werbung") is True:
+                state["skipped"][norm_url(a["url"])] = today
+                if r.get("werbung") is True:
+                    log.info("Werbung verworfen: %s", a["title"][:80])
+                continue
+            if not valid(r):
+                log.warning("Ungueltige Antwort fuer %s", a["id"])
+                continue
+            pub = a["published"] or now()
+            new_items.append(make_item(a, r, pub.strftime("%Y-%m-%d"), pub))
+        log.info("Batch %d/%d fertig", i // BATCH_SIZE + 1, n_batches)
+    return new_items, failed, auth_failed
+
+
+def prepare_days(items_idx: list[dict], added: list[dict], t: datetime, kontext: bool = True) -> dict[str, dict]:
+    """Zusammenfuehren, Kontext und Tagesueberblick fuer die betroffenen Tage (und je den Vortag).
+
+    Veraendert die Meldungen in items_idx und liefert die neuen Tagesdateien (Datum -> Inhalt), schreibt aber nichts."""
+    touched = {x["date"] for x in added}
+    if not touched:
+        return {}
+    prev = {(datetime.fromisoformat(d) - timedelta(days=1)).strftime("%Y-%m-%d") for d in touched}
+    window = [x for x in items_idx if x["date"] in touched | prev]
+    try:
+        n = cluster_items(window)
+        log.info("Zusammenfuehren: %s", f"{n} Gruppen" if n >= 0 else "keine brauchbare Antwort, bisherige Gruppen bleiben")
+    except Exception as exc:
+        log.error("Zusammenfuehren fehlgeschlagen: %s", exc)
+    if kontext:
+        try:
+            make_kontext(kontext_candidates(window), limit=30)
+        except Exception as exc:
+            log.error("Kontext fehlgeschlagen: %s", exc)
+    by_day: dict[str, list[dict]] = {}
+    for x in window:
+        by_day.setdefault(x["date"], []).append(x)
+    days = {}
+    for d in sorted(touched | prev):
+        day_items = sorted(by_day.get(d, []), key=lambda x: (-x["relevanz"], x["published"]))
+        alt = read_json(day_path(d), None)
+        if d not in touched:
+            if alt:  # Vortag: nur Meldungen abgleichen, Ueberblick bleibt
+                days[d] = {**alt, "items": day_items}
+            continue
+        alt = alt or {}
+        overview, generated = alt.get("overview", []), alt.get("generated_at") or now().isoformat(timespec="seconds")
+        if braucht_ueberblick(d, added, alt, t):
+            try:
+                overview = make_overview(d, [x for x in day_items if not x.get("dup_of")])
+                generated = now().isoformat(timespec="seconds")
+            except Exception as exc:
+                log.error("Ueberblick %s fehlgeschlagen: %s", d, exc)
+        else:
+            log.info("Ueberblick %s bleibt (aelterer Tag ohne neue wichtige Meldung)", d)
+        days[d] = {"date": d, "generated_at": generated, "overview": overview, "items": day_items}
+    return days
+
+
+def run(args) -> int:
+    started = now()
+    today = started.strftime("%Y-%m-%d")
+    partial = bool(args.only or args.limit)  # Teillauf: zaehlt nicht als Tageslauf und laesst den Quellenstatus stehen
+    state = read_json(STATE, None) or {}
+    state.setdefault("last_run_date", None)
+    state.setdefault("last_success", None)
+    state.setdefault("sources", {})
+    state.setdefault("skipped", {})
+    if not args.force and schon_gelaufen(state, started):
         log.info("Lauf fuer %s existiert bereits, Ende", today)
         return 0
 
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))["sources"]
-    index = read_json(INDEX, {"updated": None, "items": []})
-    items_idx: list[dict] = index["items"]
-    known_urls = {norm_url(i["url"]) for i in items_idx} | {k for k in state["skipped"]}
-    known_titles = [norm_title(i["quelle_titel"]) for i in items_idx[-400:]]
+    # Stand des Bestands ohne Sperre lesen (atomar geschrieben); geschrieben wird erst spaeter unter der Sperre
+    snap = read_json(INDEX, {"updated": None, "items": []})
+    items_idx: list[dict] = snap["items"]
+    snap_mark = (snap.get("updated"), len(items_idx))
+    known_urls = {norm_url(i["url"]) for i in items_idx} | set(state["skipped"])
+    newest = sorted(items_idx, key=lambda x: x["published"], reverse=True)[:400]
+    known_titles = [norm_title(i["quelle_titel"]) for i in newest]
 
     last = state.get("last_success")
     days = 3
     if last:
-        days = min(10, max(3, (now().date() - datetime.fromisoformat(last).date()).days + 2))
-    cutoff = now() - timedelta(days=days)
-    log.info("=== Lauf %s, Rueckblick %d Tage ===", today, days)
+        try:
+            days = min(10, max(3, (started.date() - datetime.fromisoformat(last).astimezone(TZ).date()).days + 2))
+        except (TypeError, ValueError):
+            pass
+    cutoff = started - timedelta(days=days)
+    log.info("=== Lauf %s, Rueckblick %d Tage%s ===", today, days, ", Teillauf" if partial else "")
 
     candidates, status = [], {}
     for src in cfg:
@@ -925,96 +1132,54 @@ def run(args) -> int:
         c["id"] = art_id(c["url"])
     log.info("%d neue Artikel zu kuratieren", len(candidates))
 
-    touched, failed_batches, auth_failed = set(), 0, False
-    for i in range(0, len(candidates), BATCH_SIZE):
-        batch = candidates[i:i + BATCH_SIZE]
-        try:
-            res = summarize(batch)
-        except Exception as exc:
-            failed_batches += 1
-            log.error("Batch %d fehlgeschlagen: %s", i // BATCH_SIZE + 1, exc)
-            if "authenticate" in str(exc).lower() or "oauth" in str(exc).lower():
-                auth_failed = True
-                log.error("Claude-Anmeldung abgelaufen, restliche Batches uebersprungen")
-                break
-            continue
-        for a in batch:
-            r = res.get(a["id"])
-            if r is None:
-                continue  # wird beim naechsten Lauf erneut versucht
-            if r.get("ki_bezug") is False or r.get("werbung") is True:
-                state["skipped"][norm_url(a["url"])] = today
-                if r.get("werbung") is True:
-                    log.info("Werbung verworfen: %s", a["title"][:80])
-                continue
-            if not valid(r):
-                log.warning("Ungueltige Antwort fuer %s", a["id"])
-                continue
-            pub = (a["published"] or now())
-            items_idx.append({
-                "id": a["id"], "date": pub.strftime("%Y-%m-%d"), "published": pub.isoformat(timespec="minutes"),
-                "headline": no_dashes(r["headline"]), "summary": no_dashes(r["summary"]),
-                "thema": r["thema"], "region": r["region"], "relevanz": r["relevanz"],
-                "tags": with_aiti([str(t).lower() for t in r.get("tags", [])][:5], r["thema"] == "KI & Lernen" or r.get("aiti") is True),
-                "source": a["source"], "source_id": a["source_id"], "added": now().isoformat(timespec="seconds"),
-                **({"kurios": no_dashes(r["kurios"])[:120]} if isinstance(r.get("kurios"), str) and r["kurios"].strip() else {}),
-                **({"praxis": True} if r.get("praxis") is True else {}),
-                **({"paywall": True} if paywall_item({"source": a["source"], "title": a["title"], "url": a["url"]}) else {}),
-                "quelle_titel": no_dashes(a["title"]), "url": a["url"],
-            })
-            touched.add(pub.strftime("%Y-%m-%d"))
-        log.info("Batch %d/%d fertig", i // BATCH_SIZE + 1, -(-len(candidates) // BATCH_SIZE))
+    added, failed, auth_failed = curate(candidates, state, today)
+    items_idx.extend(added)
+    days_out = prepare_days(items_idx, added, started)
 
-    # Dubletten zusammenfuehren (betroffene Tage und je der Vortag)
-    if touched:
-        prev = {(datetime.fromisoformat(d) - timedelta(days=1)).strftime("%Y-%m-%d") for d in touched}
-        window = [x for x in items_idx if x["date"] in touched | prev]
-        try:
-            n = cluster_items(window)
-            log.info("Zusammenfuehren: %s", f"{n} Gruppen" if n >= 0 else "keine brauchbare Antwort, bisherige Gruppen bleiben")
-        except Exception as exc:
-            log.error("Zusammenfuehren fehlgeschlagen: %s", exc)
-        try:
-            make_kontext(kontext_candidates([x for x in items_idx if x['date'] in touched | prev]), limit=30)
-        except Exception as exc:
-            log.error('Kontext fehlgeschlagen: %s', exc)
-        sync_day_files(items_idx, prev - touched)
+    fehler = None
+    with data_lock(timeout=1200, label="Pipeline"):
+        fresh = read_json(INDEX, {"updated": None, "items": []})
+        if (fresh.get("updated"), len(fresh["items"])) != snap_mark:
+            # Waehrend der Kuratierung hat ein anderer Dienst (Newsletter) den Bestand geaendert: dessen Stand gewinnt, unsere Meldungen kommen dazu
+            log.info("Bestand wurde inzwischen geaendert, Abgleich unter Sperre")
+            kontext_by = {x["id"]: x["kontext"] for x in items_idx if x.get("kontext")}
+            have = {x["id"] for x in fresh["items"]}
+            added = [x for x in added if x["id"] not in have]
+            items_idx = fresh["items"]
+            items_idx.extend(added)
+            for x in items_idx:
+                if not x.get("kontext") and x["id"] in kontext_by:
+                    x["kontext"] = kontext_by[x["id"]]
+            days_out = prepare_days(items_idx, added, started, kontext=False)
+        for d, obj in sorted(days_out.items()):
+            if write_json(day_path(d), obj):
+                log.info("Geschrieben: %s (%d Artikel, %d Top-Stories)", d, len(obj["items"]), len(obj.get("overview", [])))
 
-    # Tagesdateien neu schreiben (inkl. Ueberblick) fuer betroffene Tage
-    for d in sorted(touched):
-        day_items = sorted([x for x in items_idx if x["date"] == d], key=lambda x: (-x["relevanz"], x["published"]))
-        try:
-            overview = make_overview(d, [x for x in day_items if not x.get("dup_of")])
-        except Exception as exc:
-            log.error("Ueberblick %s fehlgeschlagen: %s", d, exc)
-            old = read_json(day_path(d), {})
-            overview = old.get("overview", [])
-        write_json(day_path(d),
-                   {"date": d, "generated_at": now().isoformat(timespec="seconds"), "overview": overview, "items": day_items})
-        log.info("Geschrieben: %s (%d Artikel, %d Top-Stories)", d, len(day_items), len(overview))
+        items_idx.sort(key=lambda x: x["published"], reverse=True)
+        updated = now().isoformat(timespec="seconds") if added or days_out else (fresh.get("updated") or now().isoformat(timespec="seconds"))
+        save_index({"updated": updated, "count": len(items_idx), "items": items_idx})
 
-    items_idx.sort(key=lambda x: x["published"], reverse=True)
-    index = {"updated": now().isoformat(timespec="seconds"), "count": len(items_idx), "items": items_idx}
-    save_index(index)
+        if partial:
+            state["sources"].update(status)
+        else:
+            state["sources"] = status
+        state["skipped"] = {k: v for k, v in state["skipped"].items() if v >= (started - timedelta(days=30)).strftime("%Y-%m-%d")}
+        # Erfolg nur bei vollstaendigem Tageslauf; Zeitpunkt ist der Start des Laufs (alles danach Veroeffentlichte faengt der naechste Lauf)
+        if failed == 0 and not partial:
+            state["last_run_date"] = today
+            state["last_success"] = started.isoformat(timespec="seconds")
+        write_json(STATE, state)
 
-    state["sources"] = status
-    state["skipped"] = {k: v for k, v in state["skipped"].items() if v >= (now() - timedelta(days=30)).strftime("%Y-%m-%d")}
-    # Erfolg nur, wenn nichts an der Kuratierung scheiterte
-    if failed_batches == 0:
-        state["last_run_date"] = today
-        state["last_success"] = now().isoformat(timespec="seconds")
-    write_json(STATE, state)
-
-    if not args.no_git:
-        fehler = publish(f"Daten {today}")
-        if fehler:
-            notify_once(f"Veroeffentlichen fehlgeschlagen: {fehler}", "push", mail=True)
-    log.info("=== Lauf Ende, %d Batches fehlgeschlagen ===", failed_batches)
+        if not args.no_git:
+            fehler = publish(f"Daten {today}")
+    if fehler:
+        notify_once(f"Veroeffentlichen fehlgeschlagen: {fehler}", "push", mail=True)
+    log.info("=== Lauf Ende, %d Fehlschlaege bei der Kuratierung ===", failed)
     if auth_failed:
         notify_once("Claude-Anmeldung abgelaufen. Im Terminal 'claude /login' ausfuehren (oder den Token im Schluesselbund erneuern), dann laeuft alles wieder", "anmeldung", mail=True)
-    elif failed_batches:
+    elif failed:
         notify_once("Kuratierung unvollstaendig (Mac im Ruhezustand oder Anmeldung abgelaufen?). Der naechste Lauf holt nach, siehe Log", "kuratierung")
-    return 0 if failed_batches == 0 else 1
+    return 0 if failed == 0 and not fehler else 1
 
 
 def main() -> int:
@@ -1039,6 +1204,9 @@ def main() -> int:
         return 0
     try:
         return run(args)
+    except DatenFehler as exc:
+        notify_once(f"Datendatei beschaedigt, Lauf abgebrochen: {exc}", "daten", mail=True)
+        return 1
     except Exception:
         log.exception("Unerwarteter Fehler")
         notify_once("Unerwarteter Fehler in der Pipeline, siehe Log", "absturz", mail=True)
