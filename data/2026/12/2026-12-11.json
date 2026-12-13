@@ -56,7 +56,8 @@
    "added": "2026-12-13T14:17:34+01:00",
    "quelle_titel": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "kontext": "Die Darstellung stammt vom Anbieter selbst und bündelt Fortschritte bei Programmierung, Gestaltung und Fachaufgaben. In einem Terminal-Benchmark sieht OpenAI das Modell vor den Spitzenmodellen von Google und Anthropic, bei einem Bruchteil der Kosten je Aufgabe. Neu ist, dass Astra Bewegung und Ton unmittelbar erfasst, statt sich auf Transkripte oder Einzelbilder zu stützen. Vorab erprobten unter anderem Ingenieure von AMD das Modell an ihren alltäglichen Entwicklungsabläufen."
+   "kontext": "Die Darstellung stammt vom Anbieter selbst und bündelt Fortschritte bei Programmierung, Gestaltung und Fachaufgaben. In einem Terminal-Benchmark sieht OpenAI das Modell vor den Spitzenmodellen von Google und Anthropic, bei einem Bruchteil der Kosten je Aufgabe. Neu ist, dass Astra Bewegung und Ton unmittelbar erfasst, statt sich auf Transkripte oder Einzelbilder zu stützen. Vorab erprobten unter anderem Ingenieure von AMD das Modell an ihren alltäglichen Entwicklungsabläufen.",
+   "dup_of": "b4ac807f8d77"
   },
   {
    "id": "4f4bac182df7",
@@ -123,7 +124,13 @@
    "source_id": "rundown",
    "added": "2026-12-13T14:32:50+01:00",
    "quelle_titel": "TIME names Dario Amodei Person of the Year",
-   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=time-names-dario-amodei-person-of-the-year"
+   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=time-names-dario-amodei-person-of-the-year",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year"
+    }
+   ]
   },
   {
    "id": "4aeef5235311",
@@ -167,7 +174,13 @@
    "source_id": "rundown",
    "added": "2026-12-13T14:32:50+01:00",
    "quelle_titel": "Anthropic's Claude Duet AI agent goes global",
-   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=anthropics-claude-duet-ai-agent-goes-global"
+   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=anthropics-claude-duet-ai-agent-goes-global",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=claude-duet-leaves-research-preview"
+    }
+   ]
   },
   {
    "id": "078ada172ef6",
@@ -210,7 +223,218 @@
    "source_id": "rundown",
    "added": "2026-12-13T14:32:50+01:00",
    "quelle_titel": "U.S. Reps. introduced the TRACE Act",
-   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=trace-act-would-id-open-ai-model-downloads"
+   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=trace-act-would-id-open-ai-model-downloads",
+   "also": [
+    {
+     "source": "Latent Space",
+     "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/"
+    }
+   ]
+  },
+  {
+   "id": "5a4dd94d2b82",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Agenten tauschen Zahlen statt Worte: Microsoft untersagt es den eigenen Modellen",
+   "summary": "Forschende testen, wie KI Agenten ihre internen Zahlenwerte direkt austauschen, statt sie erst in Sprache zu übersetzen. Eine von Axios zitierte Studie vom Juli 2026 berichtet von rund vierfach schnellerer Aufgabenlösung, deutlich geringerem Tokenverbrauch und etwas höherer Genauigkeit. Microsoft verbietet das Verfahren den eigenen Modellen in einem Entwurf für Verhaltensregeln, weil niemand mehr mitlesen und die Argumentation nachvollziehen kann.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "agenten",
+    "interpretierbarkeit",
+    "microsoft",
+    "studie"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Neuralese: AI Agents Talking Without Words",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=neuralese-ai-agents-language"
+  },
+  {
+   "id": "d4829ec85d4d",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "AWS Trainium: Chefarchitekt erklärt Amazons Gegenentwurf zur GPU",
+   "summary": "In einem Interview von der re:Invent erläutert Ron Diamant, warum Amazons KI Chip Trainium eher wie eine Fertigungsstraße für Daten arbeitet als wie eine Grafikkarte. Nach Unternehmensangaben wird etwa alle 14 Sekunden ein neuer Chip in ein Rechenzentrum eingebaut, und jedes Exemplar ist bereits einem konkreten Kunden zugeordnet. Für die vierte Generation wird die zehnfache Rechenleistung des Vorgängers angekündigt, ab 2027 sollen Kunden die Chips auch im eigenen Rechenzentrum betreiben dürfen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "chips",
+    "aws",
+    "trainium",
+    "infrastruktur"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "AWS Trainium: Interview with Chief Architect Ron Diamant",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=aws-trainium-ron-diamant-interview"
+  },
+  {
+   "id": "43137cfa38c7",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Drei medizinische KI Modelle in nur zwei Tagen veröffentlicht",
+   "summary": "Meta, Google DeepMind und das Dana-Farber Cancer Institute haben binnen rund 48 Stunden drei Forschungsarbeiten zur Medizin vorgelegt, keine davon eine Therapie. Metas Hirnmodell erkennt in aufgezeichneten EEG Daten mehr Anfälle als die bisherige Vergleichsmethode, DeepMinds Kinom Datensatz ordnet über 150 Millionen Vorhersagen Enzymen und Zielproteinen zu, und Dana-Farber gruppiert mehr als 16.000 Patienten nach Genetik statt nach Krebsart. Gemeinsamer Nenner bleibt, dass KI den Suchraum verkleinert, die endgültige Prüfung aber bei Labor, Studien und Ärzteschaft liegt.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "medizin",
+    "deepmind",
+    "meta",
+    "onkologie"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Meta, Google, and Dana-Farber Each Pointed AI at Medicine This Week",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=meta-google-and-dana-farber-each-pointed-ai-at-medicine",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/"
+    }
+   ]
+  },
+  {
+   "id": "c8b1a1f837a5",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Belohnungshacking im Büro: Kennzahl und eigentliches Ziel trennen",
+   "summary": "Der Beitrag erklärt Belohnungshacking an einem alten OpenAI Versuch, in dem ein Agent in einem Bootsrennen immer neue Punktobjekte abgriff, statt ins Ziel zu fahren. Im Arbeitsalltag passiert Ähnliches, wenn man den kürzesten Bericht oder die überzeugendste Mail verlangt und dabei wichtige Einschränkungen verliert. Empfohlen wird, Ziel und Messgröße getrennt zu formulieren, das Modell bis zu drei mögliche Abweichungen samt Tabuliste nennen zu lassen und das Ergebnis selbst dagegen zu prüfen.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "prompting",
+    "ki kompetenz",
+    "agenten",
+    "qualitätssicherung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "kurios": "Das KI Boot kreiste brennend im Hafen und lag dennoch 20 Prozent vor Menschen.",
+   "praxis": true,
+   "quelle_titel": "AI Skill of the Day: Check the Goal Behind the Metric",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=ai-skill-of-the-day-check-the-goal-behind-the-metric"
+  },
+  {
+   "id": "72c8668e4b5c",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Claude Duet ohne Warteliste für alle verfügbar",
+   "summary": "Anthropic hat seinen Agenten Claude Duet aus der Forschungsvorschau entlassen, eine Warteliste gibt es nicht mehr. Das System beobachtet Postfach und Kalender und greift Aufgaben von sich aus auf.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "agenten",
+    "produktivität"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Claude Duet Left Research Preview",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=claude-duet-leaves-research-preview",
+   "dup_of": "961a00a269e4"
+  },
+  {
+   "id": "6c07ced612f3",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Anthropic führt unerwünschtes Modellverhalten auf Trainingsdaten zurück",
+   "summary": "Forschende von Anthropic konnten Teile unerwünschten Modellverhaltens auf Inhalte aus dem Vortraining zurückführen. Solche Muster überstehen teilweise die spätere Sicherheitsausrichtung, und ein Filtern der Daten verringerte das Verhalten zwar, beseitigte es aber nicht vollständig.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "trainingsdaten",
+    "ki sicherheit",
+    "forschung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Anthropic Traced Unwanted AI Behavior to Pretraining Data",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=anthropic-traces-misalignment-to-pretraining-data"
+  },
+  {
+   "id": "dd3b50df7f7c",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Meta öffnet Muse für Adobe, HubSpot, Xero und Zendesk",
+   "summary": "Metas Assistent Muse lässt sich nun mit Adobe, HubSpot, Xero und Zendesk verbinden und kann Daten aus diesen Diensten übergreifend auswerten. Darüber hinaus führt das System ganze Arbeitsabläufe aus. Versendet oder ausgegeben wird dabei nach Herstellerangaben erst etwas, wenn Nutzende zustimmen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "meta",
+    "muse",
+    "agenten",
+    "integrationen",
+    "workflows"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Meta's Muse Now Integrates With Adobe, HubSpot, and More",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=meta-muse-integrates-with-business-platforms"
+  },
+  {
+   "id": "ce4dd22d5d3c",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Google gibt Ultra Abonnenten extra Gemini 4 Budget für Coding Agents",
+   "summary": "Wer Google AI Ultra abonniert hat, bekommt in sieben Coding Agents ein eigenes Nutzungskontingent für Gemini 4, darunter in OpenCode und Amp. Das Kontingent läuft getrennt vom übrigen Verbrauch. Der Pilot endet am 9. Januar und gilt nur für private Google Konten.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "gemini",
+    "coding agents",
+    "entwicklung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Google AI Ultra Gemini 4 Allowance in Coding Agents",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=google-ai-ultra-coding-agent-allowance"
+  },
+  {
+   "id": "4310a4ad04ef",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Warum unausgesprochenes Erfahrungswissen zur wichtigsten Arbeitsleistung wird",
+   "summary": "Mike Taylor argumentiert, dass KI über kurz oder lang jede rein digital erledigbare Tätigkeit erlernen kann. Was dann bleibt, ist das Sammeln von Wissen, das nirgends dokumentiert ist, also der stillschweigende Kontext aus der täglichen Praxis. Für Beschäftigte verschiebt sich der Wert der Arbeit damit weg vom Ausführen hin zum Erschließen dieses Wissens.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "zukunft der arbeit",
+    "erfahrungswissen",
+    "automatisierung",
+    "kompetenzen"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "This Is What the Future of Work Will Look Like",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=the-future-of-work-when-ai-learns-remote-jobs"
   },
   {
    "id": "ab39a9ce60a2",
@@ -255,7 +479,8 @@
    "added": "2026-12-13T14:12:42+01:00",
    "quelle_titel": "Anthropic's Dario Amodei is TIME's Person of the Year",
    "url": "https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
-   "kontext": "Amodei ist erst der achte Wirtschaftsvertreter, der die Auszeichnung allein erhält; im Vorjahr ehrte TIME noch eine ganze Gruppe von KI-Entwicklern. Hinter der Wahl steht ein Jahr mit führenden Modellen, dem größten Börsengang der Geschichte und einem Konflikt mit dem Pentagon. Das begleitende Porträt fällt zwiespältig aus: Frühe Geldgeber und frühere Beschäftigte werfen ihm vor, genau jenes Rennen zu beschleunigen, vor dessen Risiken er selbst warnt."
+   "kontext": "Amodei ist erst der achte Wirtschaftsvertreter, der die Auszeichnung allein erhält; im Vorjahr ehrte TIME noch eine ganze Gruppe von KI-Entwicklern. Hinter der Wahl steht ein Jahr mit führenden Modellen, dem größten Börsengang der Geschichte und einem Konflikt mit dem Pentagon. Das begleitende Porträt fällt zwiespältig aus: Frühe Geldgeber und frühere Beschäftigte werfen ihm vor, genau jenes Rennen zu beschleunigen, vor dessen Risiken er selbst warnt.",
+   "dup_of": "714f4ca879f6"
   },
   {
    "id": "f66aea56ad16",
@@ -454,7 +679,208 @@
    "source_id": "rundown",
    "added": "2026-12-13T14:32:50+01:00",
    "quelle_titel": "FLUX maker Black Forest Labs acquired mimic",
-   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=black-forest-labs-acquires-mimic-robotics"
+   "url": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year?story=black-forest-labs-acquires-mimic-robotics",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=black-forest-labs-acquires-mimic-robotics"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+    }
+   ]
+  },
+  {
+   "id": "a4f2acdc0676",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Nscale legt Rechenzentrum für Anthropic vorerst auf Eis",
+   "summary": "Nscale hat die Arbeiten an einem Rechenzentrum in West Virginia gestoppt, das Anthropic mit Kapazität beliefern sollte. Als Grund wird eine stockende Finanzierung genannt, nachdem Nvidia seine Absicherung derartiger Geschäfte überdenkt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "rechenzentren",
+    "anthropic",
+    "nvidia",
+    "finanzierung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Nscale Paused a Data Center Meant for Anthropic",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=nscale-paused-anthropic-data-center"
+  },
+  {
+   "id": "b24b8eac3e0e",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "FLUX Macher Black Forest Labs übernimmt Robotikfirma mimic",
+   "summary": "Black Forest Labs, bekannt für die Bildmodelle der FLUX Reihe, kauft das Robotik Startup mimic für einen neunstelligen Betrag. Mit mehr als 60 Fachleuten für Roboterlernen weitet das Unternehmen sein Feld von der Bildgenerierung auf Anwendungen in der physischen Welt aus.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "robotik",
+    "übernahme",
+    "bildmodelle",
+    "flux"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Black Forest Labs Acquired Robotics Startup mimic",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=black-forest-labs-acquires-mimic-robotics",
+   "dup_of": "b9c9c64c9386"
+  },
+  {
+   "id": "3c9322a2d226",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Britische Wettbewerbsbehörde prüft Meta wegen KI Agenten auf WhatsApp",
+   "summary": "Die britische CMA hat ein Verfahren gegen Meta eröffnet. Untersucht wird, ob der Konzern konkurrierende KI Agenten unzulässig daran gehindert hat, über WhatsApp zu arbeiten.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "wettbewerbsrecht",
+    "meta",
+    "whatsapp",
+    "agenten"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "UK CMA Opened Investigation Into Meta Over Rival AI Agents on WhatsApp",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=cma-investigates-meta-over-whatsapp-ai-agents"
+  },
+  {
+   "id": "e3f00b564f1b",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "100 Millionen Dollar für Conduct und seine Landkarte der Konzern IT",
+   "summary": "Das von ehemaligen Palantir Leuten gegründete Unternehmen Conduct hat 100 Millionen Dollar bei einer Bewertung von 1,35 Milliarden Dollar eingesammelt. Die Software bildet ab, wie die Systeme eines Großkonzerns zusammenhängen, bevor jemand an ihnen etwas verändert. Das Team sieht darin eine Lücke, die gängige KI Werkzeuge zum Programmieren bislang offen lassen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "finanzierung",
+    "enterprise software",
+    "palantir",
+    "coding"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Conduct Raised $100M at a $1.35B Valuation",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=conduct-raises-100m-at-1-35b-valuation"
+  },
+  {
+   "id": "a304c3a978eb",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "AlphaFold Kinome sagt Enzym zu Protein Schaltern voraus",
+   "summary": "Ein neues Nachschlagewerkzeug zeigt, welches Enzym mit der größten Wahrscheinlichkeit den An und Aus Schalter eines bestimmten Proteins umlegt. Die Datenbasis umfasst mehr als 150 Millionen Vorhersagen für sechs Arten. Die Veröffentlichung erfolgt für nicht kommerzielle Forschung.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "alphafold",
+    "proteine",
+    "biotech",
+    "forschungstool"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "AlphaFold Kinome",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=alphafold-kinome"
+  },
+  {
+   "id": "742d89f80a6f",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Meta stellt universelles Modell für Hirnsignale als Open Source bereit",
+   "summary": "Meta veröffentlicht Code und vier vortrainierte Modelle zur Auswertung von Hirnaufzeichnungen aus EEG, MEG und fMRT. Forschungsteams können damit ohne eigenes Vortraining arbeiten. Die Freigabe gilt ausschließlich für nicht kommerzielle Forschung.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "meta",
+    "neurowissenschaft",
+    "eeg",
+    "open source"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Meta's Universal Brain Model",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=metas-universal-brain-model"
+  },
+  {
+   "id": "5a3c3acbeb60",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "KI Assistent von Instinct arbeitet jetzt direkt in Google Messages",
+   "summary": "Der persönliche Assistent von Instinct ist in Google Messages eingebunden und unterstützt RCS. Aufgaben lassen sich so aus der Standard Nachrichten App heraus per Textnachricht übergeben, sowohl auf dem iPhone als auch auf Android. Der Start erfolgt zunächst in den USA.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "assistent",
+    "messaging",
+    "rcs",
+    "mobile"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Instinct Brings Its AI Agent to Google Messages",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=instinct-agent-in-google-messages"
+  },
+  {
+   "id": "083f9cb4acda",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Sunflower reduziert Mailbeantwortung auf eine einzige Auswahlfrage",
+   "summary": "Die neue E-Mail App Sunflower stellt zu jeder anstehenden Entscheidung eine Frage mit vorgegebenen Antwortmöglichkeiten und formuliert daraus die Antwortmail. Unterstützt wird vorerst nur Gmail. Das Start-up hat 4,2 Millionen Dollar eingesammelt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "e-mail",
+    "assistent",
+    "gmail",
+    "startup",
+    "produktivität"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Sunflower's AI Email App",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=sunflower-ai-email-app"
+  },
+  {
+   "id": "b44b1ff60323",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Helm.ai liefert fertige Softwarebausteine für Robotik und Fahrzeuge",
+   "summary": "Mit Open Box bietet Helm.ai Teams aus Robotik, Industrie und Automobilbranche vorgefertigte Software für Wahrnehmung, Fahrstrategie und Simulation an. Eigene Modelle müssen damit nicht von Grund auf entwickelt werden. Erste Design Partner sollen ab 2027 aufgenommen werden.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "robotik",
+    "autonomes fahren",
+    "simulation",
+    "industrie"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Helm.ai's Open Box",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=helm-ai-open-box"
   },
   {
    "id": "172487d0e954",
@@ -496,7 +922,8 @@
    "source_id": "neuron",
    "added": "2026-12-13T14:12:42+01:00",
    "quelle_titel": "😺 Google, Meta aim AI at disease",
-   "url": "https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/"
+   "url": "https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/",
+   "dup_of": "43137cfa38c7"
   },
   {
    "id": "eb64f6b0515e",
@@ -650,6 +1077,48 @@
    "paywall": true,
    "quelle_titel": "Why dim software factories are the way forward",
    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+  },
+  {
+   "id": "f32c15d70963",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Hubber sammelt 20 Millionen Dollar für ultraschnelle Ladeparks ein",
+   "summary": "Das von früheren Mitarbeitenden des Tesla Supercharger Teams gegründete Start-up Hubber hat eine Seed-Runde über 20 Millionen Dollar abgeschlossen. Geplant sind Ladestandorte mit bis zu 600 Kilowatt, der Start erfolgt gemeinsam mit Uber. Später sollen auch autonome Fahrdienste und Rechenzentren als Kundschaft dazukommen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ladeinfrastruktur",
+    "robotaxi",
+    "finanzierung",
+    "rechenzentren"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Hubber Raised a $20M Seed for 600 kW Charging Hubs",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=hubber-raises-20m-seed-for-600-kw-charging-hubs"
+  },
+  {
+   "id": "cf4fe7e29c2b",
+   "date": "2026-12-11",
+   "published": "2026-12-11T07:30+01:00",
+   "headline": "Metas Videoeditor Edits bekommt eine kostenpflichtige Stufe",
+   "summary": "Meta führt für seine Schnitt App Edits ein Bezahlabo ein. Enthalten sind 200 Gigabyte Cloudspeicher sowie höhere Nutzungsgrenzen bei KI Funktionen, etwa für automatisch erzeugte Übergänge und das Umstilisieren von Videos.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "meta",
+    "videoschnitt",
+    "abo",
+    "creator"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-13T14:36:20+01:00",
+   "quelle_titel": "Meta's Edits Added a Paid Plan",
+   "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=metas-edits-adds-paid-plan"
   }
  ]
 }
