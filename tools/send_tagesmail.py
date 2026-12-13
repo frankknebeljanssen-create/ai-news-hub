@@ -61,14 +61,15 @@ def fehlermail(grund: str, pw: str) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true", help="nur an den Absender senden")
-    ap.add_argument("--force", action="store_true", help="auch am Wochenende / ohne Aktualitaetspruefung")
+    ap.add_argument("--force", action="store_true", help="auch am Samstag / ohne Aktualitaetspruefung")
+    ap.add_argument("--wochenende", action="store_true", help="Wochenendausgabe erzwingen (Test)")
     args = ap.parse_args()
     now = dt.datetime.now(TZ)
     pw = password()
     if not pw:
         print("Kein App-Passwort im Schluesselbund", file=sys.stderr)
         return 2
-    if not args.force and now.weekday() >= 5:
+    if not args.force and now.weekday() == 5:  # Samstag keine Mail, Sonntag bringt Samstag und Sonntag zusammen
         return 0
     marker = BERICHTE / ".tagesmail-gesendet"
     if not args.force and not args.test and marker.exists() and marker.read_text().strip() == now.strftime("%Y-%m-%d"):
@@ -85,7 +86,7 @@ def main() -> int:
         return 1
     out = Path(tempfile.mkdtemp(prefix="kinews-digest-"))
     gesendet_vorher = "gesendet" in (BERICHTE / "tagesmail-log.md").read_text(encoding="utf-8") if (BERICHTE / "tagesmail-log.md").exists() else False
-    cmd = [sys.executable, str(ROOT / "tools" / "make_digest.py"), "--out", str(out)] + (["--ohne-anschreiben"] if gesendet_vorher else [])
+    cmd = [sys.executable, str(ROOT / "tools" / "make_digest.py"), "--out", str(out)] + (["--ohne-anschreiben"] if gesendet_vorher else []) + (["--wochenende", "--date", now.strftime("%Y-%m-%d")] if now.weekday() == 6 or args.wochenende else [])
     r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT)
     if r.returncode != 0:
         fehlermail("Die Mail konnte nicht erzeugt werden: " + r.stderr.strip()[-300:], pw)

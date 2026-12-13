@@ -132,15 +132,23 @@ def compact_card(grp: list[dict]) -> str:
             + "".join(cells) + '</table></td></tr>')
 
 
-def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, klein: bool = False, top_n: int = 10, anschreiben: bool = True, probe: bool = False) -> dict:
+def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, klein: bool = False, top_n: int = 10, anschreiben: bool = True, probe: bool = False, wochenende: bool = False) -> dict:
     index = json.loads((DATA / "index.json").read_text(encoding="utf-8"))
     day_path = DATA / date[:4] / date[5:7] / f"{date}.json"
     day = json.loads(day_path.read_text(encoding="utf-8")) if day_path.exists() else {"overview": [], "items": []}
     byid = {x["id"]: x for x in index["items"]}
-    items = [x for x in index["items"] if x["date"] == date and not x.get("dup_of")]
-    items.sort(key=lambda x: (-x["relevanz"], x["published"]))
-    top = [(o["text"], byid[o["id"]]) for o in day.get("overview", []) if o["id"] in byid and not byid[o["id"]].get("dup_of")]
     dt0 = datetime.fromisoformat(date)
+    # Sonntagsmail: Samstag und Sonntag zusammen
+    dates = [(dt0 - timedelta(days=1)).strftime("%Y-%m-%d"), date] if wochenende else [date]
+    items = [x for x in index["items"] if x["date"] in dates and not x.get("dup_of")]
+    items.sort(key=lambda x: (-x["relevanz"], x["published"]))
+    top = []
+    for d_ in reversed(dates):
+        p_ = DATA / d_[:4] / d_[5:7] / f"{d_}.json"
+        ov = json.loads(p_.read_text(encoding="utf-8")).get("overview", []) if p_.exists() else []
+        top += [(o["text"], byid[o["id"]]) for o in ov if o["id"] in byid and not byid[o["id"]].get("dup_of")]
+    if wochenende:
+        top.sort(key=lambda t: -t[1]["relevanz"])
     top = top[:top_n]
     seen = {it["id"] for _, it in top}
     for it in items:  # auf top_n auffuellen, falls die Redaktion weniger gewaehlt hat (wichtigste zuerst, je Quelle hoechstens 2)
@@ -175,13 +183,14 @@ def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, 
     # Reihenfolge wie in der App: Top, Für AITI, Aus Deutschland, Kurios & krass, dann die Themenblöcke
     section("aiti", "Für AITI", "Weiterbildung, KI-Kompetenz, Bildungsmarkt", [x for x in items if "AITI" in (x.get("tags") or [])], limit=(8 if probe else 999), tiles_max=5)
     section("de", "Aus Deutschland", "", [x for x in items if x["region"] == "de"], limit=(5 if probe else 6))
-    kur = sorted([x for x in index["items"] if x.get("kurios") and not x.get("dup_of") and x["date"] == date], key=lambda x: -x["relevanz"])
+    kur = sorted([x for x in index["items"] if x.get("kurios") and not x.get("dup_of") and x["date"] in dates], key=lambda x: -x["relevanz"])
     if len(kur) < 3:  # mindestens 3: fehlende aus den letzten 7 Tagen auffuellen
         since = (dt0 - timedelta(days=7)).strftime("%Y-%m-%d")
-        more = sorted([x for x in index["items"] if x.get("kurios") and not x.get("dup_of") and since <= x["date"] < date], key=lambda x: (x["date"], x["relevanz"]), reverse=True)
+        more = sorted([x for x in index["items"] if x.get("kurios") and not x.get("dup_of") and since <= x["date"] < min(dates)], key=lambda x: (x["date"], x["relevanz"]), reverse=True)
         kur += more[:3 - len(kur)]
     section("kur", "Kurios & krass", "", kur, hook=True, limit=(3 if probe else 999))
 
+    suffix_heute = "" if wochenende else " heute"
     if not kompakt:
         # Themenblöcke aus der App, jeweils gekürzt (Schlagzeile, ein Satz, Quelle); mindestens 3 je Block, notfalls auch bereits gezeigte
         TH_FARBE = {"Modelle und Produkte": "#2B4FA8", "Business": "#1F6B4F", "Unternehmen DE": "#1D6275", "Sicherheit und Ethik": "#9A3B33",
@@ -196,15 +205,19 @@ def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, 
                 grp += [x for x in allgrp if x not in grp][:3 - len(grp)]
             col = TH_FARBE[th]
             rows.append(spacer(34) + f'<tr><td bgcolor="{col}" style="background:{col};border-radius:12px;padding:16px 20px;{F}"><div style="font-size:20px;line-height:1.2;font-weight:800;color:#FFFFFF;">{esc(th)}</div>'
-                        f'<div style="font-size:12px;color:#FFFFFF;opacity:.85;margin-top:3px;">{len(allgrp)} Meldungen heute</div></td></tr>' + spacer(10))
+                        f'<div style="font-size:12px;color:#FFFFFF;opacity:.85;margin-top:3px;">{len(allgrp)} Meldungen{suffix_heute}</div></td></tr>' + spacer(10))
             rows.append(compact_card(grp))
             used.update(x["id"] for x in grp)
 
     url = app_url() if app_link else ""  # Link zur App nur auf Wunsch (das Team hat die App nicht)
+    zeitraum = "dem Wochenende" if wochenende else "heute"
     long_d = long_date(date)
+    if wochenende:
+        rest = long_date(date).split(", ", 1)[-1]
+        long_d = "Wochenende, " + str(int(dates[0][8:10])) + ". und " + rest
     dt = datetime.fromisoformat(date)
     pre = (top[0][0] if top else "Die wichtigsten KI-Meldungen des Tages")[:140]
-    subject = f"KI News, {TAGE[dt.weekday()][:2]}. {dt.day}.{dt.month}.: " + (top[0][1]["headline"] if top else "Das Update des Tages")
+    subject = (f"KI News, Wochenende {int(dates[0][8:10])}./{dt.day}.{dt.month}.: " if wochenende else f"KI News, {TAGE[dt.weekday()][:2]}. {dt.day}.{dt.month}.: ") + (top[0][1]["headline"] if top else "Das Update des Tages")
     btn = (f'<tr><td align="center" style="padding:10px 0 0 0;"><a href="{esc(url)}" style="display:inline-block;background:{LIME};color:#0E1A1C;{F}font-size:16px;font-weight:700;text-decoration:none;'
            f'padding:14px 30px;border-radius:999px;">Alle Meldungen in der App lesen</a></td></tr>') if url else ""
     intro_html = ""
@@ -222,7 +235,7 @@ def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, 
 {intro_html}<tr><td bgcolor="{DEEP2}" style="background:{DEEP2};border-radius:14px;padding:26px 22px 22px 22px;{F}">
 <div style="font-size:30px;line-height:1.1;font-weight:800;color:{TXT};">KI News</div>
 <div style="font-size:17px;color:{LIME};margin-top:8px;font-weight:700;">{esc(long_d)}</div>
-<div style="font-size:14px;line-height:1.45;color:#C9DEE3;margin-top:6px;">Auszug aus heute insgesamt {len(items)} Meldungen von {total_src} Quellen, kuratiert und auf Deutsch zusammengefasst. Alle Meldungen sind in der App nachlesbar.</div></td></tr>
+<div style="font-size:14px;line-height:1.45;color:#C9DEE3;margin-top:6px;">Auszug aus {zeitraum} insgesamt {len(items)} Meldungen von {total_src} Quellen, kuratiert und auf Deutsch zusammengefasst. Alle Meldungen sind in der App nachlesbar.</div></td></tr>
 {spacer(8)}
 {chr(10).join(rows)}
 {btn}
@@ -231,7 +244,7 @@ def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, 
 <b style="color:{INK};">Eigene Kurzfassungen mit Link zur Quelle, keine Volltexte.</b><br>{LOCK} = Quelle hinter einer Bezahlschranke.<br>Die Zusammenfassungen entstehen automatisch und können Fehler enthalten, bitte wichtige Angaben am Original prüfen.</td></tr>
 </table></td></tr></table></body></html>"""
 
-    txt = (ANSCHREIBEN[:-1] + [ANSCHREIBEN[-1], ""] if anschreiben else []) + [f"KI NEWS | {long_d}", f"Auszug aus heute insgesamt {len(items)} Meldungen von {total_src} Quellen. Alle Meldungen sind in der App nachlesbar.", "", "DAS WICHTIGSTE"]
+    txt = (ANSCHREIBEN[:-1] + [ANSCHREIBEN[-1], ""] if anschreiben else []) + [f"KI NEWS | {long_d}", f"Auszug aus {zeitraum} insgesamt {len(items)} Meldungen von {total_src} Quellen. Alle Meldungen sind in der App nachlesbar.", "", "DAS WICHTIGSTE"]
     for k, (t, it) in enumerate(top, 1):
         txt += [f"{k}. {it['headline']}", f"   {t}", f"   {it['source']}: {it['url']}", ""]
     for it in [x for x in items if x["id"] not in {y['id'] for _, y in top}][:12]:
@@ -250,6 +263,7 @@ def main() -> int:
     ap.add_argument("--kontext-einklappbar", action="store_true", help="Mehr Kontext einklappbar (nicht in Outlook)")
     ap.add_argument("--top", type=int, default=10, help="Anzahl Top-Meldungen (Standard 10)")
     ap.add_argument("--ohne-anschreiben", action="store_true", help="ohne das kurze Anschreiben oben")
+    ap.add_argument("--wochenende", action="store_true", help="Samstag und Sonntag zusammen (Sonntagsmail)")
     ap.add_argument("--probe", action="store_true", help="gekuerzte Probemail mit allen Bloecken (Mindestzahlen)")
     ap.add_argument("--alle", action="store_true", help="alle Meldungen mit Kurzfassung statt der Auswahl")
     ap.add_argument("--out", default=str(ROOT / "digest"))
@@ -258,7 +272,7 @@ def main() -> int:
     date = a.date or max(x["date"] for x in index["items"])
     global KONTEXT_OFFEN
     KONTEXT_OFFEN = not a.kontext_einklappbar
-    res = build(date, a.alle, a.kompakt or a.klein, a.app_link, a.klein, a.top, not a.ohne_anschreiben, a.probe)
+    res = build(date, a.alle, a.kompakt or a.klein, a.app_link, a.klein, a.top, not a.ohne_anschreiben, a.probe, a.wochenende)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     (out / f"digest-{date}.html").write_text(res["html"], encoding="utf-8")
