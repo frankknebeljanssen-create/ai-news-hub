@@ -34,7 +34,7 @@ def esc(s: str) -> str:
 
 def app_url() -> str:
     try:
-        u = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        u = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True, timeout=120).stdout.strip()
         m = re.search(r"github\.com[:/]([^/]+)/([^/.]+)", u)
         if m:
             return f"https://{m.group(1).lower()}.github.io/{m.group(2)}/"
