@@ -881,3 +881,15 @@ td.na { color: var(--muted); }
 /* Tageswahl: Pfeile als grosse Tippflaeche, ohne Zoom-Verzoegerung */
 .daynav .btn { min-width: 46px; min-height: 44px; touch-action: manipulation; }
 .daynav .daybtn { touch-action: manipulation; }
+
+/* Tagestrenner in Listen ueber mehrere Tage (mitlaufend unter dem Kopf) */
+.day-divider { position: sticky; top: calc(54px + env(safe-area-inset-top, 0px)); z-index: 5; display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  margin: 26px -4px 12px; padding: 10px 14px; border-radius: 12px; background: var(--accent); color: var(--accent-text); font-weight: 800; font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,.18); }
+.day-divider:first-child { margin-top: 8px; }
+.day-divider .dd-count { font-weight: 600; font-size: .8rem; opacity: .85; white-space: nowrap; }
+.day-section { margin-top: 0; }
+/* Zurueck-Knopf oben links, auf allen Unterseiten sichtbar */
+.back-btn { flex: none; margin-left: -6px; color: var(--accent); }
+.back-btn[hidden] { display: none; }
+.back-btn svg { stroke-width: 2.4; }

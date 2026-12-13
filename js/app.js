@@ -79,6 +79,20 @@ function dayLabel(s) {
   return fmtLong(s);
 }
 
+// Deutlicher, mitlaufender Tagestrenner fuer Listen ueber mehrere Tage
+function dayDivider(date, n) {
+  return h('div', { class: 'day-divider' }, h('span', null, dayLabel(date)), n ? h('span', { class: 'dd-count' }, `${n} Meldung${n === 1 ? '' : 'en'}`) : null);
+}
+function withDayDividers(items, make = (i) => card(i)) {
+  const out = [];
+  let last = null;
+  items.forEach((i) => {
+    if (i.date !== last) { last = i.date; out.push(dayDivider(i.date, items.filter((x) => x.date === i.date).length)); }
+    out.push(make(i));
+  });
+  return out;
+}
+
 function dayLabelShort(s) {
   const t = todayStr();
   const d = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(s + 'T12:00:00Z'));
@@ -747,7 +761,7 @@ async function viewArchive(q) {
   const list = h('div', { class: 'groups' });
   ordered.forEach((grp, n) => {
     const body = h('div', { class: 'group-body' });
-    const fill = () => { if (!body.childElementCount) grp.items.forEach((i) => body.append(card(i))); };
+    const fill = () => { if (!body.childElementCount) body.append(...(g !== 'tag' && sort === 'neu' ? withDayDividers(grp.items) : grp.items.map((i) => card(i)))); };
     const det = h('details', { class: 'group', open: n === 0 }, h('summary', null, h('span', { class: 'g-title' }, grp.label), h('span', { class: 'count' }, grp.items.length)), body);
     if (n === 0) fill();
     det.addEventListener('toggle', () => { if (det.open) { fill(); fitCards(body); } });
@@ -848,7 +862,7 @@ function viewFavs(q) {
       h('button', { class: 'btn', type: 'button', disabled: !entries.length, onclick: () => { if (confirm('Alle gemerkten Meldungen entfernen?')) { favMem = {}; favSave(); route(); } } }, 'Leeren'),
       fileInput),
     entries.length > 1 ? h('div', { class: 'filter-grid solo' }, selectField('Thema', [['', 'Alle Themen'], ...THEMEN.filter(([n]) => used.has(n)).map(([n]) => [n, n])], thema, (v) => { go('/merkliste', { thema: v }, true); route(); })) : null,
-    ...(list.length ? list.map((e) => card(e.item)) : [h('p', { class: 'empty' }, entries.length ? 'Keine Einträge für dieses Thema.' : 'Noch nichts gemerkt. Tippe bei einer Meldung auf den Stern, um sie hier zu sammeln.')]));
+    ...(list.length ? withDayDividers(list.map((e) => e.item).sort((x, y) => y.date.localeCompare(x.date) || y.published.localeCompare(x.published))) : [h('p', { class: 'empty' }, entries.length ? 'Keine Einträge für dieses Thema.' : 'Noch nichts gemerkt. Tippe bei einer Meldung auf den Stern, um sie hier zu sammeln.')]));
 }
 
 /* ---------- Ansicht: Glossar ---------- */
@@ -882,8 +896,8 @@ async function viewAiti() {
     h('h1', null, 'AITI'),
     h('p', { class: 'sub' }, `${list.length} Meldungen, die für uns interessant sind: Weiterbildung, KI-Kompetenz, Bildungsmarkt, Qualifizierung und mehr.`),
     !list.length ? h('p', { class: 'empty' }, 'Noch keine Meldungen mit AITI-Bezug.') : null,
-    ...days.map((d) => h('section', { class: 'section', style: '--c:var(--t-aiti, var(--accent))' },
-      h('h2', null, dayLabel(d), h('span', { class: 'count-badge' }, list.filter((i) => i.date === d).length)),
+    ...days.map((d) => h('section', { class: 'section day-section', style: '--c:var(--t-aiti, var(--accent))' },
+      dayDivider(d, list.filter((i) => i.date === d).length),
       list.filter((i) => i.date === d).map((i) => card(i)))));
 }
 
@@ -1395,6 +1409,9 @@ async function route() {
     store.scrollMem[store.hashCur] = window.scrollY;
     if (areaOf(store.hashCur) !== areaOf(curHash)) store.hashPrev = store.hashCur;
   }
+  store.stack = store.stack || [];
+  if (store.stack[store.stack.length - 2] === curHash) store.stack.pop();
+  else if (store.stack[store.stack.length - 1] !== curHash) store.stack.push(curHash);
   const cameBack = !store.linkNav && !!store.hashCur && store.hashCur !== curHash && curHash in store.scrollMem;
   store.hashCur = curHash;
   if (store.briefAbort) { store.briefAbort.abort(); store.briefAbort = null; }
@@ -1403,6 +1420,9 @@ async function route() {
   const area = ['archiv', 'suche', 'merkliste', 'einstellungen', 'glossar', 'briefing', 'woche', 'status', 'aiti', 'modelle'].includes(parts[0]) ? parts[0] : 'heute';
   document.querySelectorAll('[data-nav]').forEach((a) => ((a.dataset.nav === (area === 'woche' ? 'briefing' : area) || ((area === 'briefing' || area === 'woche') && a.closest('.tabbar') && a.dataset.nav === 'heute')) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   $app.classList.toggle('mode-week', area === 'woche');
+  const isHome = area === 'heute' && parts[0] !== 'tag';
+  document.getElementById('topback').hidden = isHome;
+  document.body.classList.toggle('has-back', !isHome);
   document.getElementById('gsearch').hidden = area === 'suche' || area === 'modelle' || area === 'glossar' || area === 'briefing' || area === 'woche';
   const keepScroll = ['archiv', 'suche', 'merkliste', 'einstellungen', 'glossar'].includes(area) && route.last === area;
   route.last = area;
@@ -1428,6 +1448,10 @@ async function route() {
   else if (!keepScroll && !(area === 'glossar' && q.t)) window.scrollTo(0, 0);
   store.linkNav = false; store.restore = false;
 }
+
+document.getElementById('topback').addEventListener('click', () => {
+  if ((store.stack || []).length > 1) history.back(); else location.hash = '#/';
+});
 
 /* Schriftgroesse (Standard 15px) */
 const FS_STEPS = [12, 13, 14, 15, 16, 17, 18, 20];
