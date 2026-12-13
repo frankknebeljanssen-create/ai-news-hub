@@ -13,19 +13,19 @@ import html
 import json
 import re
 import subprocess
+import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from pipeline import THEMEN  # noqa: E402
+
 DATA = ROOT / "data"
 LOCK = "\U0001F512"
 
-DEEP, LIME, SKY, MINT, TEXT, MUTED = "#26595E", "#F5FC9C", "#C9DEE3", "#D1FAE3", "#1B2B2D", "#5B6B6D"
-FONT = "Arial,Helvetica,sans-serif"
-
 TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
-THEMEN = ["KI & Lernen", "Modelle und Produkte", "Forschung", "Business", "Politik und Regulierung", "Unternehmen DE", "Sicherheit und Ethik"]
 
 
 def esc(s: str) -> str:
@@ -195,7 +195,7 @@ def build(date: str, alle: bool, kompakt: bool = False, app_link: bool = False, 
         # Themenblöcke aus der App, jeweils gekürzt (Schlagzeile, ein Satz, Quelle); mindestens 3 je Block, notfalls auch bereits gezeigte
         TH_FARBE = {"Modelle und Produkte": "#2B4FA8", "Business": "#1F6B4F", "Unternehmen DE": "#1D6275", "Sicherheit und Ethik": "#9A3B33",
                     "Forschung": "#5B3FA0", "Politik und Regulierung": "#8A5A12"}
-        for th in ["Modelle und Produkte", "Business", "Unternehmen DE", "Sicherheit und Ethik", "Forschung", "Politik und Regulierung"]:
+        for th in [t for t in TH_FARBE if t in THEMEN]:  # Reihenfolge wie in der App, nur gueltige Themen
             allgrp = [x for x in items if x["thema"] == th]
             if not allgrp:
                 continue
