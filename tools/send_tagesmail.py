@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 BERICHTE = Path.home() / "Developer" / "ai-news-hub-berichte"
 ABSENDER = "frankknebeljanssen@gmail.com"
+TESTADRESSE = "frank.knebeljanssen@aiti.ai"
 KEYCHAIN = "kinews-gmail-app-password"
 TZ = ZoneInfo("Europe/Berlin")
 
@@ -49,7 +50,7 @@ def send(msg: EmailMessage, pw: str) -> None:
 
 def fehlermail(grund: str, pw: str) -> None:
     msg = EmailMessage()
-    msg["From"], msg["To"], msg["Subject"] = ABSENDER, ABSENDER, "KI News: Tagesmail NICHT gesendet"
+    msg["From"], msg["To"], msg["Subject"] = ABSENDER, TESTADRESSE, "KI News: Tagesmail NICHT gesendet"
     msg.set_content(f"Die Tagesmail wurde heute nicht verschickt.\n\nGrund: {grund}\n\nSiehe ~/Library/Logs/ai-news-hub.log")
     try:
         send(msg, pw)
@@ -95,7 +96,7 @@ def main() -> int:
     if len(html.encode("utf-8")) > 140000:
         r = subprocess.run(cmd + ["--probe"], capture_output=True, text=True, cwd=ROOT)
         html = next(out.glob("digest-*.html")).read_text(encoding="utf-8")
-    to = [ABSENDER] if args.test else recipients()
+    to = [TESTADRESSE] if args.test else recipients()
     if not to:
         fehlermail("Empfaengerliste leer oder fehlt", pw)
         return 1
