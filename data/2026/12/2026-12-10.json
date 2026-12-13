@@ -33,6 +33,34 @@
  ],
  "items": [
   {
+   "id": "da04b34e7233",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:30+01:00",
+   "headline": "Google macht Gemini zum globalen Büro-Kollegen mit eigenen Minis",
+   "summary": "Google hat seinen Arbeits-Agenten Gemini weltweit freigeschaltet und in Gmail, Docs und weitere Workspace-Apps integriert. Neu angekündigt sind sogenannte Minis, spezialisierte KI-Kollegen mit eigener Firmen-E-Mail-Adresse, die privat oder im Team genutzt werden können und sich über Apps hinweg an gemeinsames Wissen erinnern. Das zugrunde liegende Modell muss dabei nicht von Google stammen, Claude ist bereits wählbar und OpenAI-Modelle sollen folgen, was die Konkurrenz zu Microsofts Copilot verschärft.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "gemini",
+    "google",
+    "workspace",
+    "ki-agenten",
+    "copilot"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-13T21:03:37+01:00",
+   "quelle_titel": "Google's Gemini agent gets coworkers of its own",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=googles-gemini-agent-gets-coworkers-of-its-own",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/google-gemini-minis-workspace-accounts/"
+    }
+   ]
+  },
+  {
    "id": "e011015f169e",
    "date": "2026-12-10",
    "published": "2026-12-10T08:30+01:00",
@@ -52,7 +80,8 @@
    "source_id": "neuron",
    "added": "2026-12-13T14:13:28+01:00",
    "quelle_titel": "Google’s New Gemini Minis Can Have Their Own Work Accounts",
-   "url": "https://www.theneuron.ai/news/google-gemini-minis-workspace-accounts/"
+   "url": "https://www.theneuron.ai/news/google-gemini-minis-workspace-accounts/",
+   "dup_of": "da04b34e7233"
   },
   {
    "id": "cf6fc433510c",
@@ -73,7 +102,8 @@
    "source_id": "neuron",
    "added": "2026-12-13T14:12:42+01:00",
    "quelle_titel": "What the TRACE Act and SAFE AI Act Mean for Open-Weight Models",
-   "url": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/"
+   "url": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/",
+   "dup_of": "505845c5faa5"
   },
   {
    "id": "12e0444afbd4",
@@ -96,6 +126,76 @@
    "praxis": true,
    "quelle_titel": "The Open-Weight AI Outlook for 2027",
    "url": "https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/"
+  },
+  {
+   "id": "d019210f6d8d",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:30+01:00",
+   "headline": "OpenAI kontert Wasserkritik mit eigenen Verbrauchszahlen",
+   "summary": "OpenAI hat eine Studie veröffentlicht, laut der eine typische ChatGPT oder Codex Anfrage nur so viel Energie wie ein 15 Sekunden laufender Fernseher und etwa ein Sesamkorn an Wasser verbraucht, deutlich weniger als Googles Angaben für Gemini. Durch Softwareverbesserungen sank der Verbrauch im Juli gegenüber März um rund 25 Prozent beim Strom und 50 Prozent beim Wasser. Die Studie deckt aber nur etwa ein Viertel der Inferenzkapazität ab und klammert das Training aus, weshalb Kritiker sie als unvollständige Momentaufnahme werten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "energieverbrauch",
+    "wasserverbrauch",
+    "rechenzentren",
+    "openai",
+    "nachhaltigkeit"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-13T21:03:37+01:00",
+   "kurios": "Eine vielzitierte Kritiker-Studie hatte den Wasserverbrauch wegen eines Einheitenfehlers um das 1000-fache überschätzt.",
+   "quelle_titel": "OpenAI enters AI's water fight with its own numbers",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=openai-enters-ai-water-fight-with-its-own-numbers",
+   "dup_of": "f34af1f34ed1"
+  },
+  {
+   "id": "e2fd84144266",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:30+01:00",
+   "headline": "Warum Microsofts Copilot bei Firmen oft die einzige Wahl ist",
+   "summary": "Ein Meinungsbeitrag argumentiert, dass sich KI-Modelle zunehmend angleichen und stattdessen die Einbindung in den Arbeitskontext entscheidend wird. Microsoft punktet hier mit tiefem Zugriff auf Mails, Termine und Dateien sowie neuen Funktionen wie Copilot Projects und Work IQ, die Nutzerkontext firmenweit nutzbar machen. Auch die direkte Integration in PowerPoint verschafft Copilot gegenüber Claude oder ChatGPT einen praktischen Vorteil.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "copilot",
+    "microsoft",
+    "ki-strategie",
+    "kontextintegration"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-13T21:03:37+01:00",
+   "praxis": true,
+   "quelle_titel": "Nate's Notebook: Which AI? Start with your context",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=natess-notebook-which-ai-start-with-your-context"
+  },
+  {
+   "id": "af01e2db8ee8",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:30+01:00",
+   "headline": "Kurznachrichten: KI findet Zwergplaneten, Milliardenrunden und Moratoriumsvorstoß",
+   "summary": "Die Video-Firma Perfect sammelte 70 Millionen Dollar Seed-Kapital nur 61 Tage nach Gründung für personalisierte Live-Videos. Ein Doktorand der University of Toronto entdeckte mithilfe von Claude Fable 5.2 beim Durchsuchen öffentlicher Teleskoparchive einen möglichen Zwergplaneten von etwa einem Drittel der Breite Plutos. Außerdem brachte ElevenLabs mit ElevenAI ein Diktier und Notiztool heraus, JPMorgan baut mit ehemaligen Hochfrequenzhändlern eigene KI-Modelle zur Marktprognose auf, Senator Josh Hawley schlug ein einjähriges Moratorium für neue Rechenzentren vor, und Anthropic startete mit Explore eine Entdeckungsseite für Claude-Artefakte.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "finanzierung",
+    "ki-agenten",
+    "forschung",
+    "regulierung",
+    "rechenzentren"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-13T21:03:37+01:00",
+   "kurios": "Ein Doktorand fand per KI-Analyse in nur fünf Stunden einen möglichen neuen Zwergplaneten.",
+   "quelle_titel": "Everything else in AI today",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=everything-else-in-ai-today"
   },
   {
    "id": "875f87b1749b",
@@ -136,7 +236,8 @@
    "source_id": "rundown",
    "added": "2026-12-13T14:13:28+01:00",
    "quelle_titel": "OpenAI tries to settle the AI water debate",
-   "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate"
+   "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate",
+   "dup_of": "f34af1f34ed1"
   },
   {
    "id": "6bf0d0df1c17",
@@ -201,7 +302,31 @@
    "source_id": "neuron",
    "added": "2026-12-13T14:12:42+01:00",
    "quelle_titel": "Black Forest Labs Buys mimic Robotics to Bring FLUX to the Factory Floor",
-   "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+   "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+   "dup_of": "b24b8eac3e0e"
+  },
+  {
+   "id": "b152b73be4c6",
+   "date": "2026-12-10",
+   "published": "2026-12-10T07:30+01:00",
+   "headline": "Diktieren statt Tippen: So sprichst du effizient mit KI-Chatbots",
+   "summary": "Der Beitrag zeigt, wie sich Spracheingabe bei ChatGPT, Claude und Gemini nutzen lässt, um etwa dreimal schneller als beim Tippen auf dem Smartphone zu arbeiten. Empfohlen wird, Anfragen inklusive Kontext wie Zielgruppe, Fristen und Rahmenbedingungen vollständig einzusprechen und die Transkription vor dem Absenden zu prüfen. Ein Tipp ist, sich am Ende der Diktatur nach fehlenden Informationen fragen zu lassen, um Lücken sichtbar zu machen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "AITI",
+    "sprachsteuerung",
+    "chatgpt",
+    "claude",
+    "gemini"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-13T21:03:37+01:00",
+   "praxis": true,
+   "quelle_titel": "Talk to your AI instead of typing",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=talk-to-your-ai-instead-of-typing"
   }
  ]
 }
