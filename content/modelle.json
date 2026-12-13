@@ -1,70 +1,105 @@
 {
- "stand": "2026-10-28",
+ "stand": "2026-12-13",
  "quellen": [
   {
    "name": "Artificial Analysis Leaderboard",
    "url": "https://artificialanalysis.ai/leaderboards/models",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Arena Text Leaderboard",
    "url": "https://arena.ai/leaderboard/text",
-   "abgerufen": "2026-10-06"
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "AA Humanity's Last Exam",
    "url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-   "abgerufen": "2026-10-06"
+   "abgerufen": "2026-12-13"
   },
   {
-   "name": "Vectara Hallucination Leaderboard (Stand 2026-09-22, keine Frontier-Modelle in Top 5: Finix S1 32B 1.8, GPT-5.4-nano 3.1, Gemini 2.5 Flash Lite 3.3)",
+   "name": "Vectara Hallucination Leaderboard (Datenstand 2026-11-30)",
    "url": "https://github.com/vectara/hallucination-leaderboard",
-   "abgerufen": "2026-10-06"
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Anthropic Preise",
    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Anthropic Modell-Abkündigungen",
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Anthropic: Claude Fable und Mythos 5.2",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "OpenAI Modelle",
    "url": "https://developers.openai.com/api/docs/models",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "OpenAI: Einführung GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Google Gemini API Preise",
    "url": "https://ai.google.dev/gemini-api/docs/pricing",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Google Gemini Modell-Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "DeepSeek Preise",
    "url": "https://api-docs.deepseek.com/quick_start/pricing",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
   },
   {
-   "name": "xAI Modelle",
-   "url": "https://docs.x.ai/docs/models",
-   "abgerufen": "2026-10-12"
+   "name": "xAI/Grok Modelle",
+   "url": "https://docs.grok.com/docs/models",
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Meta: Einführung Muse Wonder",
+   "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Mistral Preise",
-   "url": "https://mistral.ai/pricing",
-   "abgerufen": "2026-10-12"
+   "url": "https://docs.mistral.ai/inference/pricing",
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Mistral: Ankündigung Mistral Large 4",
+   "url": "https://mistral.ai/news/mistral-large-4/",
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Z.ai Preise",
    "url": "https://docs.z.ai/guides/overview/pricing",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
   },
   {
    "name": "Kimi API Preise",
    "url": "https://platform.kimi.ai/docs/pricing/chat",
-   "abgerufen": "2026-10-12"
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Reflection AI: Beam verfügbar",
+   "url": "https://reflection.ai/blog/beam-is-available",
+   "abgerufen": "2026-12-13"
+  },
+  {
+   "name": "Amazon Ergo Ankündigung (The Register)",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/",
+   "abgerufen": "2026-12-13"
   }
  ],
  "modelle": [
@@ -101,11 +136,15 @@
     "Günstig",
     "Hohes Volumen"
    ],
-   "hinweis": "Älteres Modell der Familie; laut Anthropic frühestens ab 15. Oktober 2026 kündbar. Wissensstand ist der verlässliche Stichtag, Trainingsdaten reichen bis 2025-07.",
+   "hinweis": "Weiterhin aktiv, keine Abkündigung bekannt, obwohl die ursprünglich genannte früheste Kündigungsfrist (15. Oktober 2026) bereits verstrichen ist. Wissensstand ist der verlässliche Stichtag, Trainingsdaten reichen bis 2025-07.",
    "quellen": [
-    "https://platform.claude.com/docs/en/models/haiku-4-5/overview"
+    "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+    "https://platform.claude.com/docs/en/about-claude/model-deprecations"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "halluzination_prozent": 9.8
+   }
   },
   {
    "id": "claude-fable-5-1",
@@ -140,18 +179,61 @@
     "Langlaufende Agenten",
     "Recherche und Dokumentenarbeit"
    ],
-   "hinweis": "Teuerstes Claude-Modell; Cache-Lesen kostet nur ein Viertel des vorherigen Preises. Der HLE-Wert gilt mit Werkzeugen, die übrigen Standardbenchmarks nennt Anthropic nicht.",
+   "hinweis": "Nicht mehr Anthropics Top-Empfehlung, seit 9. November 2026 von Claude Fable 5.2 als Flaggschiff abgelöst; weiterhin aktiv und unverändert im Preis. Der HLE-Wert gilt mit Werkzeugen.",
    "quellen": [
     "https://platform.claude.com/docs/en/models/fable-5-1/overview",
     "https://platform.claude.com/docs/en/models/overview",
     "https://www.anthropic.com/claude-fable-and-mythos-5-1"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
     "ai_index": 53,
     "tokens_pro_sekunde": 61,
-    "arena_elo": 1501,
+    "arena_elo": 1512,
     "hle": 59.1
+   }
+  },
+  {
+   "id": "claude-fable-5-2",
+   "name": "Claude Fable 5.2",
+   "anbieter": "Anthropic",
+   "familie": "Claude Fable",
+   "release": "2026-11",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1000000,
+   "max_output": 128000,
+   "preis_in": 8,
+   "preis_out": 40,
+   "preis_cache_read": 0.2,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": true,
+   "wissensstand": "2026-06",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": 74.2,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Anbieterangabe (HLE mit Tools): https://www.anthropic.com/claude-fable-and-mythos-5-2; weitere Firmenbenchmarks (FrontierCode, OSWorld, AutomationBench u. a.) folgen keiner der hier erfassten Standardkategorien",
+   "staerken": [
+    "Schwierigstes Reasoning",
+    "Langlaufende Agenten",
+    "Günstiger als der Vorgänger"
+   ],
+   "hinweis": "Neues Flaggschiff vom 9. November 2026, löst Fable 5.1 als Top-Empfehlung für anspruchsvolles Reasoning ab und kostet dabei weniger. Parallel gibt es eine separat lizenzierte Mythos-5.2-Variante mit reduzierten Cyber-/Bio-Schutzmaßnahmen, nur für von Anthropic verifizierte Organisationen zugänglich (gleiches Basismodell, gleiche Preise). Der HLE-Wert gilt mit Werkzeugen.",
+   "quellen": [
+    "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+    "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 65
    }
   },
   {
@@ -187,17 +269,18 @@
     "Wissensarbeit",
     "Langlaufende Aufgaben"
    ],
-   "hinweis": "Von Anthropic als Standardempfehlung für die meisten Workloads genannt. Der HLE-Wert gilt mit Werkzeugen; er ist nicht mit den Fable-Werten anderer Quellen vergleichbar.",
+   "hinweis": "Von Anthropic weiterhin als Standardempfehlung für die meisten Workloads genannt. Der HLE-Wert gilt mit Werkzeugen; der Artificial-Analysis-Index schwankt je nach Reasoning-Effort-Stufe zwischen 35 (low) und 59 (max), hier wird der max-Wert übernommen.",
    "quellen": [
     "https://platform.claude.com/docs/en/models/opus-5-5/overview",
     "https://www.anthropic.com/claude-opus-5-5"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 58,
+    "ai_index": 59,
     "tokens_pro_sekunde": 97,
     "hle": 61.4,
-    "arena_elo": 1504
+    "arena_elo": 1507,
+    "halluzination_prozent": 9.9
    }
   },
   {
@@ -238,9 +321,9 @@
     "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
     "https://www.anthropic.com/claude-sonnet-5-5"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 56,
+    "ai_index": 55,
     "tokens_pro_sekunde": 128
    }
   },
@@ -278,14 +361,17 @@
     "Klassifikation und Extraktion",
     "Subagenten"
    ],
-   "hinweis": "Der Preis gilt bis 100.000 Prompt-Tokens, darüber kosten Input 0,50 $, Output 2,50 $ und Cache-Read 0,05 $ je Mio Token, und der neue Tokenizer erzeugt für denselben Text etwa 30 % mehr Tokens als bei Haiku 4.5.",
+   "hinweis": "Der Preis gilt bis 100.000 Prompt-Tokens, darüber kosten Input 0,50 $, Output 2,50 $ und Cache-Read 0,05 $ je Mio Token. Der neue Tokenizer erzeugt für denselben Text etwa 30 % mehr Tokens als bei Haiku 4.5.",
    "quellen": [
     "https://www.anthropic.com/claude-haiku-5-5",
     "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
-    "https://platform.claude.com/docs/en/about-claude/models/overview",
     "https://platform.claude.com/docs/en/about-claude/pricing"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 37,
+    "tokens_pro_sekunde": 237
+   }
   },
   {
    "id": "gpt-oss-120b",
@@ -320,12 +406,12 @@
     "Lokal betreibbar",
     "Einstellbarer Reasoning-Aufwand"
    ],
-   "hinweis": "Läuft auf einer einzelnen H100-GPU (117 Mrd. Parameter, 5,1 Mrd. aktiv). Kein einheitlicher API-Preis, da je nach Hoster verschieden. Kleinere Variante gpt-oss-20b existiert.",
+   "hinweis": "Läuft auf einer einzelnen H100-GPU (117 Mrd. Parameter, 5,1 Mrd. aktiv). Kein einheitlicher API-Preis, da je nach Hoster verschieden. Kleinere Variante gpt-oss-20b existiert. Nicht abgekündigt.",
    "quellen": [
     "https://developers.openai.com/api/docs/models/gpt-oss-120b",
     "https://www.theregister.com/2025/08/05/openai_open_gpt/"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13"
   },
   {
    "id": "gpt-5-5",
@@ -354,18 +440,21 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine geprüften Werte; Sekundärquellen nennen umstrittene Benchmarks: https://www.implicator.ai/openai-gpt-5-5-by-the-numbers-higher-prices-disputed-benchmarks.md",
+   "benchmark_quelle": "Keine geprüften Standardwerte; Sekundärquellen nennen umstrittene Benchmarks: https://www.implicator.ai/openai-gpt-5-5-by-the-numbers-higher-prices-disputed-benchmarks.md",
    "staerken": [
     "Agentisches Coding",
     "Computer Use",
     "Wissensarbeit"
    ],
-   "hinweis": "Von der GPT-6-Reihe abgelöst. Alle Angaben stammen aus Sekundärquellen, nicht aus der OpenAI-Doku; Cache-Preis nicht belegt.",
+   "hinweis": "Von der GPT-6-Reihe als Flaggschiff abgelöst, laut offizieller OpenAI-Modell-Doku aber weiterhin aktiv und nicht deprecated.",
    "quellen": [
-    "https://anotherwrapper.com/llm-pricing/gpt-5.5",
-    "https://www.llmreference.com/model-family/gpt-5.5"
+    "https://developers.openai.com/api/docs/models/gpt-5.5",
+    "https://anotherwrapper.com/llm-pricing/gpt-5.5"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "halluzination_prozent": 9.3
+   }
   },
   {
    "id": "gpt-6-astra",
@@ -388,28 +477,27 @@
    "wissensstand": "2026-04",
    "benchmarks": {
     "swe_bench_verified": null,
-    "gpqa_diamond": null,
+    "gpqa_diamond": 96.0,
     "mmlu_pro": null,
     "hle": null,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine eigenen Primärwerte übernommen; Sekundärquellen widersprechen sich: https://www.vellum.ai/md/blog/gpt-6-astra-benchmarks-explained",
+   "benchmark_quelle": "Herstellerangabe nur über Sekundärbericht gesehen, nicht direkt auf openai.com bestätigt: https://miraflow.ai/blog/gpt-6-astra-explained-openai-critical-cybersecurity-benchmarks-2026",
    "staerken": [
     "Komplexes Reasoning",
     "Coding",
     "Computer Use"
    ],
-   "hinweis": "Basispreis bis 272.000 Eingabetokens, darüber doppelter Eingabepreis und 1,5-facher Ausgabepreis. Release-Datum stammt aus Sekundärquellen (3. September 2026), die Doku nennt widersprüchliche Angaben; Benchmarks bewusst leer.",
+   "hinweis": "Basispreis bis 272.000 Eingabetokens, darüber doppelter Eingabepreis und 1,5-facher Ausgabepreis; zusätzlich fällt beim Cache-Schreiben ein separater Aufschlag von 12,50 USD je Mio. Token an. Nicht mehr aktuelles Flaggschiff (abgelöst von GPT-6.2 Astra und GPT-6.3 Astra), aber laut Doku weiterhin aktiv und nicht deprecated. Release-Datum stammt weiterhin aus Sekundärquellen (3. September 2026).",
    "quellen": [
     "https://developers.openai.com/api/docs/models/gpt-6-astra",
     "https://developers.openai.com/api/docs/models",
-    "https://computingforgeeks.com/gpt-6-astra-released-features-benchmarks/"
+    "https://overchat.ai/ai-hub/gpt-6-astra"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 53,
-    "tokens_pro_sekunde": 63
+    "halluzination_prozent": 8.7
    }
   },
   {
@@ -445,12 +533,15 @@
     "Hohes Volumen",
     "Strukturierte Ausgaben"
    ],
-   "hinweis": "Effizientestes GPT-6-Modell. Release (22. September 2026) stammt aus Sekundärquellen, die Doku nennt widersprüchliche Angaben.",
+   "hinweis": "Effizientestes GPT-6-Modell. Für Free- und Go-Nutzer rollte der Zugang laut Sekundärquellen erst am 8. Oktober 2026 breiter aus, Release (laut Doku/Berichten September 2026) ist uneinheitlich dokumentiert.",
    "quellen": [
     "https://developers.openai.com/api/docs/models/gpt-6-luna",
-    "https://felo.ai/vi/tools/gpt-6-luna"
+    "https://tecadmin.net/november-2026-ai-model-releases/"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 28
+   }
   },
   {
    "id": "gpt-6-1-sol",
@@ -485,16 +576,13 @@
     "Coding",
     "Mehrere Reasoning-Stufen"
    ],
-   "hinweis": "Laut OpenAI nahe an Astra bei deutlich geringeren Kosten. Release laut Sekundärquellen Ende September 2026, nicht in der Doku bestätigt.",
+   "hinweis": "In seiner Preisklasse inzwischen von GPT-6.2 Sol (17. November 2026) als 'Latest' abgelöst, laut Doku aber weiterhin aktiv, nicht deprecated. Release laut Sekundärquellen 29. September 2026, nicht in der Doku bestätigt.",
    "quellen": [
     "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
-    "https://developers.openai.com/api/docs/models"
+    "https://developers.openai.com/api/docs/models",
+    "https://codersera.com/blog/gpt-6-1-sol-complete-guide-2026/amp/"
    ],
-   "stand": "2026-10-06",
-   "unabhaengig": {
-    "ai_index": 52,
-    "tokens_pro_sekunde": 58
-   }
+   "stand": "2026-12-13"
   },
   {
    "id": "gpt-6-1-terra",
@@ -529,12 +617,59 @@
     "Langer Kontext",
     "Mehrere Reasoning-Stufen"
    ],
-   "hinweis": "Mittelklasse der GPT-6.1-Reihe. Laut Doku Eingabe bis 922.000 Token, Ausgabe nur Text, Reasoning-Stufen von none bis max. Cache-Schreiben kostet 1,25 US-Dollar je Million Token (30 Minuten). Release laut Sekundärquellen 26. Oktober 2026, in der Doku nicht datiert. Preise für sehr lange Eingaben weichen ab und stammen nur aus Sekundärquellen.",
+   "hinweis": "Mittelklasse der GPT-6.1-Reihe. Laut Doku Eingabe bis 922.000 Token, Ausgabe nur Text, Reasoning-Stufen von none bis max. Cache-Schreiben kostet 1,25 USD je Mio. Token (30 Minuten). Release laut Sekundärquellen 26. Oktober 2026, in der Doku nicht datiert.",
    "quellen": [
     "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
-    "https://developers.openai.com/api/docs/models"
+    "https://developers.openai.com/api/docs/models",
+    "https://www.lindy.ai/blog/gpt-6-1-terra"
    ],
-   "stand": "2026-10-28"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 51
+   }
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "anbieter": "OpenAI",
+   "familie": "GPT-6",
+   "release": "2026-12",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1050000,
+   "max_output": 128000,
+   "preis_in": 8,
+   "preis_out": 40,
+   "preis_cache_read": 0.4,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": "optional",
+   "wissensstand": "2026-05",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "OpenAI nennt für dieses Modell eine eigene Benchmark-Suite (DeepSWE, CWE-bench u. a.), keine der hier erfassten Standardwerte: https://openai.com/index/introducing-gpt-6-3-astra/",
+   "staerken": [
+    "Agentisches Coding",
+    "Native Audio- und Videowahrnehmung",
+    "Lange eigenständige Arbeitsabläufe"
+   ],
+   "hinweis": "Aktuelles Flaggschiff von OpenAI (11. Dezember 2026), löst GPT-6.2 Astra bei unverändertem Preis ab. Neu laut Anbieter: native Audio-/Video-Wahrnehmung und ein 'Persistent Mode' für bis zu 24 Stunden eigenständige Bearbeitung einer Aufgabe. Die Zwischenstufen GPT-6.2 Astra und GPT-6.2 Sol (17. November 2026) wurden wegen der schnellen Abfolge nicht als eigene Einträge aufgenommen.",
+   "quellen": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 64
+   }
   },
   {
    "id": "gemini-3-5-flash-lite",
@@ -571,24 +706,24 @@
     "Subagenten",
     "Dokumentverarbeitung"
    ],
-   "hinweis": "Release-Monat nicht belegt (Doku: letzte Aktualisierung Juli 2026); Cache-Preis nicht geprüft; Ausgabe nur Text.",
+   "hinweis": "Release-Monat weiterhin nicht belegt; Cache-Preis nicht erneut geprüft; Ausgabe nur Text.",
    "quellen": [
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13"
   },
   {
    "id": "gemini-3-7-flash",
    "name": "Gemini 3.7 Flash",
    "anbieter": "Google",
    "familie": "Gemini 3",
-   "release": null,
+   "release": "2026-08",
    "typ": "proprietär",
    "lizenz": null,
-   "kontext": null,
-   "max_output": null,
-   "preis_in": null,
-   "preis_out": null,
+   "kontext": 1048576,
+   "max_output": 65536,
+   "preis_in": 0.75,
+   "preis_out": 3.75,
    "preis_cache_read": null,
    "modalitaeten": [
     "text",
@@ -611,11 +746,16 @@
     "Geschwindigkeit",
     "Effizienz"
    ],
-   "hinweis": "Im Google-Preisbericht vom 12.10.2026 nicht gelistet, daher keine Preise übernommen; Kontext, Output, Release und Cache-Preis nicht geprüft.",
+   "hinweis": "Laut Sekundärquellen seit 8. Oktober 2026 deprecated, API-Aufrufe werden automatisch auf Gemini 3.8 Flash umgeleitet und das Modell ist in AI Studio nicht mehr auswählbar; eine offizielle Bestätigung dieses Datums durch Google wurde nicht gefunden. Preis galt ursprünglich bis 31.12.2026, danach Verdopplung auf 1,50/7,50 USD. Cache-Preis und Reasoning-Status nicht belegt.",
    "quellen": [
-    "https://ai.google.dev/gemini-api/docs/pricing"
+    "https://ai.google.dev/gemini-api/docs/pricing",
+    "https://codersera.com",
+    "https://tecyfy.com"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "arena_elo": 1489
+   }
   },
   {
    "id": "gemini-3-1-pro-preview",
@@ -652,12 +792,12 @@
     "Langer Kontext",
     "Multimodal"
    ],
-   "hinweis": "Preis gilt bis 200.000 Token pro Anfrage, darüber 4 und 18 USD; weiterhin als Preview geführt, ein neueres Pro-Modell fand ich nicht.",
+   "hinweis": "Preis gilt bis 200.000 Token pro Anfrage, darüber 4 und 18 USD; weiterhin als Preview geführt, inzwischen von der neuen Gemini-4-Reihe (Carbon, Neon) als eigentliches Pro-Flaggschiff überholt.",
    "quellen": [
     "https://ai.google.dev/gemini-api/docs/pricing",
     "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13"
   },
   {
    "id": "gemini-3-1-flash-lite",
@@ -693,11 +833,11 @@
     "Sehr günstig",
     "Hohes Tempo"
    ],
-   "hinweis": "Release-Monat, Kontext und Reasoning nicht geprüft; Audioeingabe kostet 0,50 USD.",
+   "hinweis": "Release-Monat, Kontext und Reasoning nicht erneut geprüft; Audioeingabe kostet 0,50 USD.",
    "quellen": [
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13"
   },
   {
    "id": "gemma-4-31b",
@@ -733,12 +873,15 @@
     "Lokal einsetzbar",
     "Freie Lizenz"
    ],
-   "hinweis": "Dichtes Modell mit etwa 30,7 Mrd. Parametern; es gibt auch E2B, E4B und ein 26B-MoE.",
+   "hinweis": "Dichtes Modell mit etwa 30,7 Mrd. Parametern, Kontext 256K bestätigt. Es gibt außerdem E2B, E4B, ein neu gefundenes 12B-Unified-Modell und ein 26B-A4B-MoE.",
    "quellen": [
     "https://thenextweb.com/news/google-gemma-4-open-models-apache-2-launch",
     "https://datanorth.ai/news/google-releases-gemma-4-open-models"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "halluzination_prozent": 7.4
+   }
   },
   {
    "id": "gemini-3-8-flash",
@@ -776,17 +919,17 @@
     "Geschwindigkeit",
     "Multimodale Eingabe"
    ],
-   "hinweis": "Der Preis gilt bis 31.12.2026 und verdoppelt sich ab 1.1.2027 auf 1,50 und 7,50 USD; GPQA wurde nur als AA-Variante gemeldet und daher nicht übernommen.",
+   "hinweis": "Preis gilt bis 31.12.2026, danach Verdopplung auf 1,50/7,50 USD. Der Artificial-Analysis-Index wurde zwischenzeitlich neu skaliert (v4.1.1 zeigte 59, die aktuelle Version v4.3.2 zeigt 41 für dasselbe Modell) - beide Werte sind nicht direkt vergleichbar, hier gilt der aktuelle Wert. Inzwischen von Gemini 4 Hydrogen/Carbon/Neon als Flaggschiff-Generation überholt.",
    "quellen": [
     "https://ai.google.dev/gemini-api/docs/pricing",
     "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
     "https://benchlm.ai/models/gemini-3.8-flash"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
     "ai_index": 41,
     "tokens_pro_sekunde": 242,
-    "arena_elo": 1495
+    "arena_elo": 1498
    }
   },
   {
@@ -796,12 +939,12 @@
    "familie": "Gemini 4",
    "release": "2026-09",
    "typ": "proprietär",
-   "lizenz": "Proprietär (Google, Zugang bisher nur über das Fairwind-Programm)",
+   "lizenz": "Proprietär (Google)",
    "kontext": 1000000,
    "max_output": 1000000,
-   "preis_in": null,
-   "preis_out": null,
-   "preis_cache_read": null,
+   "preis_in": 2,
+   "preis_out": 10,
+   "preis_cache_read": 0.1,
    "modalitaeten": [
     "text",
     "bild"
@@ -814,24 +957,152 @@
     "mmlu_pro": null,
     "hle": null,
     "aime_2025": null,
-    "arena_elo": 1525
+    "arena_elo": null
    },
-   "benchmark_quelle": "Artificial Analysis Intelligence Index 53 (Rang 8 von 224, Stand Oktober 2026); Arena Elo laut Leaderboard-Angabe; Google nennt DeepSWE v1.1 77,9 % und AutomationBench 51,3 % (Herstellerangaben)",
+   "benchmark_quelle": "Google nennt DeepSWE v1.1 77,9 % und AutomationBench 51,3 % (Herstellerangaben), keine der hier erfassten Standardwerte",
    "staerken": [
     "Langzeit-Coding",
     "Wissensarbeit (Recht, Finanzen)",
     "Cybersicherheit"
    ],
-   "hinweis": "Nicht auf der Google-Preisseite gelistet, daher keine Preise übernommen (Einführungspreise laut Drittquelle 2 und 10 USD). Der Zugang ist laut Drittquellen noch eingeschränkt, die Eingabe-Kontextgröße ist von Google nicht offiziell bestätigt.",
+   "hinweis": "Zugang war anfangs auf das 'Fairwind'-Programm beschränkt, inzwischen regulär über API, AI Studio und Google AI Ultra verfügbar. Eingeführter Preis 2/10 USD gilt bis zum regulären Preis von 4/20 USD (Zeitpunkt der Umstellung nicht eindeutig belegt). Wird zum 15. Dezember 2026 deprecated und auf Gemini 4 Carbon umgeleitet. Kontextgröße von Google nicht in jeder Quelle identisch bestätigt (1.000.000 vs. 1.048.576 Token).",
    "quellen": [
-    "https://artificialanalysis.ai/models/gemini-4-argon",
-    "https://www.aipricing.guru/news/google-gemini-4-argon-pricing-access-october-2026/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
     "ai_index": 53,
-    "arena_elo": 1525
+    "arena_elo": 1520,
+    "halluzination_prozent": 12.1
+   }
+  },
+  {
+   "id": "gemini-4-carbon",
+   "name": "Gemini 4 Carbon",
+   "anbieter": "Google",
+   "familie": "Gemini 4",
+   "release": "2026-11",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1048576,
+   "max_output": 65536,
+   "preis_in": 2,
+   "preis_out": 10,
+   "preis_cache_read": 0.2,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": true,
+   "wissensstand": null,
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Google nennt eine eigene Benchmark-Suite (GraphWalks, DeepSWE u. a.) statt der Standardwerte; eine vereinzelt zitierte GPQA-Diamond-Angabe von 96,5 % stammt aus einem Aggregator und wurde nicht übernommen",
+   "staerken": [
+    "Reasoning über sehr lange Kontexte",
+    "Coding",
+    "Multimodalität"
+   ],
+   "hinweis": "Löst Gemini 4 Argon als Mittelklasse-Flaggschiff ab, GA ab 10. November 2026. Einführungspreis gilt laut Drittquellen bis Ende November 2026, danach 4/20 USD; von Google selbst nicht mit exaktem Datum bestätigt. Ein 'Long-Decode-Modus' erweitert die Ausgabe laut Berichten bis auf 1.048.576 Token.",
+   "quellen": [
+    "https://ai.google.dev/gemini-api/docs/pricing",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 60,
+    "arena_elo": 1527
+   }
+  },
+  {
+   "id": "gemini-4-hydrogen",
+   "name": "Gemini 4 Hydrogen",
+   "anbieter": "Google",
+   "familie": "Gemini 4",
+   "release": "2026-11",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1048576,
+   "max_output": null,
+   "preis_in": 1.5,
+   "preis_out": 7.5,
+   "preis_cache_read": 0.075,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": true,
+   "wissensstand": null,
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Keine der Standardbenchmarks gefunden, nur Terminal-Bench 4.1 (57 %, Sekundärquelle)",
+   "staerken": [
+    "Schnell",
+    "Günstig",
+    "Ersatz für die Flash-Reihe"
+   ],
+   "hinweis": "Positioniert als schnelles Alltagsmodell, faktischer Nachfolger der Flash-Linie. Teilweise im kostenlosen Tarif verfügbar laut Preisliste. Kein offizieller Blogpost direkt gefunden, Daten stammen aus der Preisliste und Sekundärberichten.",
+   "quellen": [
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "stand": "2026-12-13"
+  },
+  {
+   "id": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "anbieter": "Google",
+   "familie": "Gemini 4",
+   "release": "2026-11",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1048576,
+   "max_output": null,
+   "preis_in": 3,
+   "preis_out": 15,
+   "preis_cache_read": 0.15,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": true,
+   "wissensstand": null,
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Google nennt eine eigene Benchmark-Suite (Terminal-Bench 4.1 65,2 %, RiemannBench 84,0 % u. a.), keine der hier erfassten Standardwerte: https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+   "staerken": [
+    "Aktuell bestplatziertes Google-Modell",
+    "Coding-Agenten",
+    "Verfügbar in Gemini-App, AI Studio und Antigravity"
+   ],
+   "hinweis": "Laut Artificial Analysis aktuell Googles bestplatziertes Modell, etwa 17 Prozent günstiger pro Aufgabe als Gemini 4 Carbon. GA seit 18. November 2026.",
+   "quellen": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+    "https://artificialanalysis.ai",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 62,
+    "arena_elo": 1512
    }
   },
   {
@@ -839,7 +1110,7 @@
    "name": "Grok 4.3",
    "anbieter": "xAI",
    "familie": "Grok 4",
-   "release": null,
+   "release": "2026-04",
    "typ": "proprietär",
    "lizenz": null,
    "kontext": 1000000,
@@ -865,11 +1136,11 @@
     "Günstiger Preis",
     "1 Mio. Kontext"
    ],
-   "hinweis": "Preis bis 200.000 Token, darüber 2,50 und 5 USD; Release-Monat nicht belegt.",
+   "hinweis": "Preis bis 200.000 Token, darüber 2,50 und 5 USD. Von Grok 4.7 (September 2026) als Flaggschiff abgelöst; die offizielle Doku ist von docs.x.ai auf docs.grok.com umgezogen und führt das Modell nicht mehr prominent, eine formelle Abkündigung ist aber nicht eindeutig belegt.",
    "quellen": [
-    "https://docs.x.ai/docs/models"
+    "https://docs.grok.com/docs/models"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13"
   },
   {
    "id": "grok-4-7",
@@ -898,22 +1169,21 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "xAI nennt eigene Tests (u. a. Terminal-Bench, DeepSWE), keine der gesuchten Kennzahlen: https://braindetox.kr/en/posts/grok_4_7_release_2026.html",
+   "benchmark_quelle": "xAI nennt eigene Tests (u. a. Terminal-Bench, DeepSWE), keine der gesuchten Kennzahlen",
    "staerken": [
     "Coding",
     "Agentenaufgaben",
     "Wissensarbeit"
    ],
-   "hinweis": "Preis bis 200.000 Token, darüber 4 und 12 USD; Wissensstand nur aus Sekundärquelle, Ausgabe nur Text, kein Batch.",
+   "hinweis": "Preis bis 200.000 Token, darüber 4 und 12 USD. Wissensstand jetzt offiziell über docs.grok.com bestätigt (vorher nur Sekundärquelle). Weiterhin xAIs aktuelles Flaggschiff; laut xAI-Finanzierungsankündigung wird an Grok 5 gearbeitet, kein Releasetermin bekannt. Der Artificial-Analysis-Index wurde zwischenzeitlich neu skaliert (vorheriger Wert 46 unter Indexversion 4.x, aktuell 35 unter Version 5) - beide nicht direkt vergleichbar.",
    "quellen": [
-    "https://docs.x.ai/docs/models",
-    "https://docs.x.ai/docs/models/grok-4.7",
-    "https://braindetox.kr/en/posts/grok_4_7_release_2026.html"
+    "https://docs.grok.com/docs/models",
+    "https://apidog.com/blog/grok-4-7-benchmarks/"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 46,
-    "tokens_pro_sekunde": 92
+    "ai_index": 35,
+    "tokens_pro_sekunde": 98
    }
   },
   {
@@ -939,29 +1209,70 @@
    "wissensstand": null,
    "benchmarks": {
     "swe_bench_verified": null,
+    "gpqa_diamond": 93.5,
+    "mmlu_pro": null,
+    "hle": 33.7,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Unabhängige Messung Artificial Analysis (nicht Meta selbst): https://artificialanalysis.ai/models/muse-spark-1-3",
+   "staerken": [
+    "Günstige API",
+    "Multimodal",
+    "Langer Kontext"
+   ],
+   "hinweis": "Die frühere Einordnung 'beendete die Llama-Open-Weights-Linie' war zu stark vereinfacht: Metas Frontier-Entwicklung läuft inzwischen zwar über die geschlossene Muse-Linie (Spark, seit Oktober 2026 auch Wonder), Meta veröffentlichte im Juni 2026 aber noch Llama 4.5 als offenen Zwischenrefresh und bringt weiterhin punktuell offene Gewichte heraus (z. B. Muse Glimmer). Eingestellt wurde nur die eigene gehostete Llama-API (6. Juli 2026). Seit Oktober 2026 ist Muse Wonder das eigentliche Frontier-Modell, Spark 1.3 bleibt die günstigere Variante. Unabhängige Indexwerte sind wegen einer Neuskalierung des Artificial-Analysis-Index nicht direkt mit älteren Messungen vergleichbar.",
+   "quellen": [
+    "https://codersera.com/blog/muse-spark-complete-guide-2026/",
+    "https://the-agent-report.com/2026/06/meta-llama-4-5-open-weight-refresh/",
+    "https://www.digitaltoday.co.kr/en/view/52444/meta-open-source-llama-effectively-abandoned-what-are-developers-alternatives"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 37,
+    "tokens_pro_sekunde": 127,
+    "arena_elo": 1498
+   }
+  },
+  {
+   "id": "muse-wonder",
+   "name": "Muse Wonder",
+   "anbieter": "Meta",
+   "familie": "Muse",
+   "release": "2026-10",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": null,
+   "max_output": null,
+   "preis_in": 4,
+   "preis_out": 20,
+   "preis_cache_read": null,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": null,
+   "wissensstand": null,
+   "benchmarks": {
+    "swe_bench_verified": null,
     "gpqa_diamond": null,
     "mmlu_pro": null,
     "hle": null,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Artificial Analysis Index 48,09, keine der gesuchten Kennzahlen: https://codersera.com/blog/muse-spark-complete-guide-2026",
+   "benchmark_quelle": "Keine der Standardbenchmarks mit Primärquelle gefunden: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
    "staerken": [
-    "Günstige API",
-    "Multimodal",
-    "Langer Kontext"
+    "Erstes echtes Frontier-Modell von Meta",
+    "Coding",
+    "Geschlossenes proprietäres Modell"
    ],
-   "hinweis": "Meta führte Muse Spark im April 2026 als erstes geschlossenes Modell ein und beendete damit die Llama-Open-Weights-Linie; Daten nur aus Sekundärquelle, Audio noch unvollständig, Reasoning nicht abschaltbar.",
+   "hinweis": "Erstes Modell, mit dem Meta im eigentlichen Sinn in die Frontier-Riege proprietärer Spitzenmodelle vorstößt. Es gibt zusätzlich eine stärkere Variante 'Muse Wonder Full', die laut Meta nur über das Muse-Code-Abo läuft und nicht per API verfügbar ist. Kontextfenster, Modalitäten und Benchmarks hat Meta nicht in einer vollständigen Tabelle veröffentlicht, daher bleiben viele Felder leer.",
    "quellen": [
-    "https://codersera.com/blog/muse-spark-complete-guide-2026",
-    "https://getdeploying.com/llms/muse-spark-1.1"
+    "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+    "https://venturebeat.com/technology/metas-new-muse-wonder-and-muse-wonder-full-models-achieve-frontier-performance-but-only-the-weaker-one-is-available-via-api"
    ],
-   "stand": "2026-10-06",
-   "unabhaengig": {
-    "ai_index": 48,
-    "tokens_pro_sekunde": 188,
-    "arena_elo": 1494
-   }
+   "stand": "2026-12-13"
   },
   {
    "id": "mistral-large-3",
@@ -991,19 +1302,19 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine belegten Werte in den geprüften Quellen: https://getdeploying.com/llms/mistral-large-3",
+   "benchmark_quelle": "Keine belegten Werte in den geprüften Quellen",
    "staerken": [
     "Apache-2.0",
     "günstig",
     "Multimodal",
     "Mehrsprachigkeit"
    ],
-   "hinweis": "Preis 0,50 / 1,50 USD laut Mistral-Preisseite bestätigt; Kontext und Max-Output sind dort nicht gelistet. Reasoning-Wert nach Modellbeschreibung als allgemeines Instruct-Modell angenommen.",
+   "hinweis": "Seit 31. Oktober 2026 von Mistral abgekündigt (deprecated), Abschaltung spätestens 30. April 2027; empfohlener Nachfolger ist Mistral Large 4. Nicht mehr auf der offiziellen Preisliste gelistet.",
    "quellen": [
     "https://docs.mistral.ai/getting-started/models/models_overview/",
-    "https://getdeploying.com/llms/mistral-large-3"
+    "https://mistral.ai/news/mistral-large-4/"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13"
   },
   {
    "id": "mistral-medium-3-5",
@@ -1040,15 +1351,56 @@
     "Multimodal",
     "EU-Anbieter"
    ],
-   "hinweis": "Preis nicht auf der Mistral-Preisseite gefunden, daher nicht übernommen. Modalitäten genau und Reasoning-Status nicht belegt; ein gefundener GPQA-Wert von 34,9 Prozent wirkt unplausibel und wurde nicht übernommen.",
+   "hinweis": "Seit 31. Oktober 2026 von Mistral abgekündigt (deprecated), Abschaltung spätestens 30. April 2027; empfohlener Nachfolger ist Mistral Large 4. Preis war schon zuvor nicht auf der Mistral-Preisseite gefunden.",
    "quellen": [
     "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
-    "https://docs.mistral.ai/getting-started/models/models_overview/"
+    "https://mistral.ai/news/mistral-large-4/"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13"
+  },
+  {
+   "id": "mistral-large-4",
+   "name": "Mistral Large 4",
+   "anbieter": "Mistral",
+   "familie": "Mistral Large",
+   "release": "2026-10",
+   "typ": "open weights",
+   "lizenz": "Mistral Ecosystem Open-Weight",
+   "kontext": 1000000,
+   "max_output": null,
+   "preis_in": 0.7,
+   "preis_out": 2.1,
+   "preis_cache_read": 0.07,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": null,
+   "wissensstand": null,
+   "params": "1 Billion gesamt, 52 Mrd. aktiv (MoE); eine Quelle nennt abweichend 49 Mrd. aktiv",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Mistral nennt eine eigene Benchmark-Suite (DeepSWE v1.1 61,7 %, Terminal-Bench 4.0 28,3 %, Cybench 93 % u. a.), keine der hier erfassten Standardwerte: https://mistral.ai/news/mistral-large-4/",
+   "staerken": [
+    "Sehr großer Kontext (1 Mio. Token)",
+    "Offene Gewichte",
+    "Agentische Sicherheitsaufgaben"
+   ],
+   "hinweis": "Löst Mistral Large 3 und Mistral Medium 3.5 ab, beide seit 31. Oktober 2026 abgekündigt. Die unabhängige Artificial-Analysis-Einstufung fällt für die Gewichtsklasse eher schwach aus; der Indexwert schwankte je nach Methodik-Update zwischen 23 und 38 Punkten, hier wird der aktuellste Wert übernommen. Max-Output ist von Mistral nicht offiziell dokumentiert.",
+   "quellen": [
+    "https://mistral.ai/news/mistral-large-4/",
+    "https://docs.mistral.ai/inference/pricing"
+   ],
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 14,
-    "tokens_pro_sekunde": 168
+    "ai_index": 26,
+    "tokens_pro_sekunde": 81
    }
   },
   {
@@ -1072,32 +1424,37 @@
    "params": "1,6 Billionen gesamt, 49 Mrd. aktiv (Angabe zur Preview vom April 2026)",
    "benchmarks": {
     "swe_bench_verified": null,
-    "gpqa_diamond": null,
+    "gpqa_diamond": 92.8,
     "mmlu_pro": null,
-    "hle": 42.7,
+    "hle": 41.0,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangaben laut Vergleichsseite: https://www.requesty.ai/models/compare/deepseek--deepseek-v4-flash-0731/deepseek--deepseek-v4-pro-0813 (Sekundärquelle, nicht gegengeprüft)",
+   "benchmark_quelle": "Unabhängige Messung Artificial Analysis: https://artificialanalysis.ai/models/deepseek-v4-pro",
    "staerken": [
     "Coding",
     "1 Mio. Kontext",
     "Wissensfragen",
     "günstig"
    ],
-   "hinweis": "Preise gelten zur Spitzenzeit, außerhalb davon gilt der halbe Preis; Parameterangabe stammt von der V4-Vorschau, der Stand 0813 kann abweichen.",
+   "hinweis": "Preise gelten zur Spitzenzeit (01:00-04:00 und 06:00-10:00 UTC, Mo-Fr, außer chinesische Feiertage), außerhalb davon gilt der halbe Preis. Parameterangabe stammt weiterhin von der V4-Vorschau und ist nicht primärquellenbestätigt. Kein neues Flaggschiff seit August 2026, DeepSeek hat ein unmittelbares V4.2/V5-Release zuletzt dementiert.",
    "quellen": [
     "https://api-docs.deepseek.com/quick_start/pricing",
-    "https://deepseek.com/en/news/v4-preview/"
+    "https://artificialanalysis.ai/models/deepseek-v4-pro"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 23,
+    "tokens_pro_sekunde": 94,
+    "halluzination_prozent": 8.6
+   }
   },
   {
    "id": "deepseek-v4-1-flash",
-   "name": "DeepSeek V4.1 Flash",
+   "name": "DeepSeek V4.1 Flash (1017)",
    "anbieter": "DeepSeek",
    "familie": "DeepSeek V4",
-   "release": "2026-09",
+   "release": "2026-10",
    "typ": "open weights",
    "lizenz": "MIT",
    "kontext": 1000000,
@@ -1116,26 +1473,27 @@
     "swe_bench_verified": null,
     "gpqa_diamond": null,
     "mmlu_pro": null,
-    "hle": 36.8,
+    "hle": 43.3,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangaben laut Vergleichsseite: https://benchlm.ai/md/compare/deepseek-v4-1-flash-vs-deepseek-v4-pro-0813.md (Sekundärquelle)",
+   "benchmark_quelle": "Unabhängige Messung Artificial Analysis: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
    "staerken": [
     "Agentisches Coding",
     "sehr günstig",
     "Bildeingabe",
     "1 Mio. Kontext"
    ],
-   "hinweis": "Spitzenzeitpreis angegeben, außerhalb der Spitzenzeiten halb so teuer; bei Agentik-Tests laut Anbieter teils besser als V4 Pro, bei Wissen schwächer.",
+   "hinweis": "Die API-ID lautet jetzt schlicht 'deepseek-flash' und zeigt auf diese Version (Release 17. Oktober 2026); ältere IDs werden laut Doku weiter akzeptiert. Spitzenzeitpreis angegeben, außerhalb der Spitzenzeiten halb so teuer.",
    "quellen": [
     "https://api-docs.deepseek.com/quick_start/pricing",
-    "https://www.yottalabs.ai/post/deepseek-v4-1-flash-pricing-specs-v4-pro-routing-2026"
+    "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 39,
-    "tokens_pro_sekunde": 222
+    "ai_index": 32,
+    "tokens_pro_sekunde": 203,
+    "halluzination_prozent": 4.2
    }
   },
   {
@@ -1146,7 +1504,7 @@
    "release": "2026-08",
    "typ": "proprietär",
    "lizenz": "API proprietär; Open-Weights-Checkpoint unter eigener Qwen3.8-Max-Lizenz (Lizenzpflicht ab 50 Mio. USD Jahresumsatz mit KI-Diensten)",
-   "kontext": 983616,
+   "kontext": 1000000,
    "max_output": 131072,
    "preis_in": 2.0,
    "preis_out": 6.0,
@@ -1167,21 +1525,67 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangabe laut Berichterstattung: https://ai-tldr.dev/releases/alibaba-qwen-3-8-max-official/",
+   "benchmark_quelle": "Herstellerangabe aus Alibabas Launch-Benchmark-Tabelle, nur über Sekundärberichterstattung gesehen: https://ai-tldr.dev/releases/alibaba-qwen-3-8-max-official/",
    "staerken": [
     "Langzeit-Agenten",
     "Multimodal",
     "großer Kontext"
    ],
-   "hinweis": "Der offene Checkpoint ist laut Sekundärquellen nur Text und ohne nativen 1-Mio.-Kontext; Reasoning-Status nicht eindeutig belegt.",
+   "hinweis": "Von Alibaba selbst nicht offiziell deprecated, aber seit 16. November 2026 von Qwen4-Max als Flaggschiff abgelöst; Artificial Analysis führt den Snapshot inzwischen unabhängig als veraltet.",
    "quellen": [
     "https://ai-tldr.dev/releases/alibaba-qwen-3-8-max-official/",
-    "https://sqmagazine.co.uk/qwen3-8-open-weights-two-licenses/"
+    "https://help.aliyun.com/en/model-studio/qwen3-8-max"
    ],
-   "stand": "2026-10-06",
+   "stand": "2026-12-13",
    "unabhaengig": {
     "ai_index": 45,
     "tokens_pro_sekunde": 38
+   }
+  },
+  {
+   "id": "qwen4-max",
+   "name": "Qwen4-Max",
+   "anbieter": "Alibaba",
+   "familie": "Qwen4",
+   "release": "2026-11",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1000000,
+   "max_output": null,
+   "preis_in": 1.5,
+   "preis_out": 4.5,
+   "preis_cache_read": 0.075,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": null,
+   "wissensstand": null,
+   "params": "2,4 Billionen gesamt, 71 Mrd. aktiv (Herstellerangabe über Dritte, nicht direkt auf Alibabas eigener Seite gegengeprüft)",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Keine der Standardbenchmarks eindeutig primärquellenbestätigt; Alibaba nennt in der Launch-Tabelle u. a. DeepSWE v1.1 75,7 % und Terminal-Bench 4.0 48,5 %: https://marktechpost.com",
+   "staerken": [
+    "Nachfolger von Qwen3.8-Max",
+    "Günstiger als der Vorgänger",
+    "Langzeit-Agenten"
+   ],
+   "hinweis": "Rein proprietär, anders als der Vorgänger Qwen3.8-Max ohne separaten Open-Weights-Checkpoint. Etwa 25 Prozent günstiger als Qwen3.8-Max laut Berichterstattung über den Launch.",
+   "quellen": [
+    "https://marktechpost.com",
+    "https://artificialanalysis.ai/models/qwen4-max"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 43,
+    "tokens_pro_sekunde": 92,
+    "hle": 44.9
    }
   },
   {
@@ -1212,23 +1616,62 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangaben nur zu FrontierSWE und Terminal-Bench, keine der geforderten Kennzahlen belegt: https://rits.shanghai.nyu.edu/ai/kimi-k3-open-weights-ship-2-8t-parameters-1-4-tb-to-run/",
+   "benchmark_quelle": "Anbieterangaben nur zu FrontierSWE und Terminal-Bench, keine der geforderten Kennzahlen belegt",
    "staerken": [
     "Coding",
     "Agenten",
     "Bildverständnis",
     "offene Gewichte"
    ],
-   "hinweis": "Laut Anbieter hinter Claude Fable 5 und GPT-5.6 Sol, aber vor anderen getesteten Modellen; Reasoning-Status aus Beschreibung abgeleitet.",
+   "hinweis": "Seit 23. Oktober 2026 von Kimi K3.1 Pro als Flaggschiff abgelöst, laut Moonshot-Preisdoku aber weiterhin in der K3-Serie gelistet.",
+   "quellen": [
+    "https://platform.kimi.ai/docs/pricing/chat"
+   ],
+   "stand": "2026-12-13"
+  },
+  {
+   "id": "kimi-k3-1-pro",
+   "name": "Kimi K3.1 Pro",
+   "anbieter": "Moonshot",
+   "familie": "Kimi K",
+   "release": "2026-10",
+   "typ": "open weights",
+   "lizenz": "Kimi K3.1 Pro-Lizenz (eigene Lizenz, kommerzielle Nutzung mit Einschränkungen erlaubt)",
+   "kontext": 1048576,
+   "max_output": null,
+   "preis_in": 2.0,
+   "preis_out": 10.0,
+   "preis_cache_read": 0.2,
+   "modalitaeten": [
+    "text",
+    "bild"
+   ],
+   "reasoning": true,
+   "wissensstand": null,
+   "params": "2,8 Billionen gesamt, 104 Mrd. aktiv",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": 94.2,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Herstellerangabe (Launch-Benchmarks), nur über Sekundärberichte gesehen, nicht direkt auf platform.kimi.ai ausgelesen",
+   "staerken": [
+    "Bestplatziertes Open-Weights-Modell bei Artificial Analysis",
+    "Agentenaufgaben",
+    "Browsing und Recherche"
+   ],
+   "hinweis": "Löst Kimi K3 als Flaggschiff ab. Laut Artificial Analysis Platz 4 im Gesamt-Leaderboard und bestplatziertes Open-Weights-Modell, aber mit niedriger Ausgabegeschwindigkeit (rund 29 Token/Sekunde). Preiszahlen stammen nur aus Drittanbieter-Quellen, nicht direkt von Moonshots eigener Preisseite abgelesen.",
    "quellen": [
     "https://platform.kimi.ai/docs/pricing/chat",
-    "https://roo.beehiiv.com/p/kimi-k3-open-weights-license-benchmarks"
+    "https://artificialanalysis.ai"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
-    "ai_index": 44,
-    "tokens_pro_sekunde": 49,
-    "arena_elo": 1488
+    "ai_index": 47,
+    "tokens_pro_sekunde": 29
    }
   },
   {
@@ -1236,11 +1679,11 @@
    "name": "GLM-5.3-FlashX",
    "anbieter": "Zhipu",
    "familie": "GLM-5",
-   "release": null,
-   "typ": null,
-   "lizenz": null,
-   "kontext": null,
-   "max_output": null,
+   "release": "2026-09",
+   "typ": "open weights",
+   "lizenz": "MIT (laut mehreren Aggregatoren, nicht direkt auf docs.z.ai gegengeprüft)",
+   "kontext": 1048576,
+   "max_output": 128000,
    "preis_in": 0.37,
    "preis_out": 1.25,
    "preis_cache_read": 0.075,
@@ -1258,16 +1701,16 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine Benchmarks belegt: https://docs.z.ai/guides/overview/pricing",
+   "benchmark_quelle": "Keine Benchmarks belegt",
    "staerken": [
     "günstig",
     "Mittelklasse zwischen Flash und GLM-5.3"
    ],
-   "hinweis": "Nur Preise auf der Z.ai-Preisseite belegt; Release, Kontext und Lizenz nicht geprüft. Cache-Speicherung derzeit zeitlich begrenzt kostenlos.",
+   "hinweis": "Preise über docs.z.ai bestätigt, unverändert. Cache-Speicherung derzeit zeitlich begrenzt kostenlos.",
    "quellen": [
     "https://docs.z.ai/guides/overview/pricing"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13"
   },
   {
    "id": "glm-5-3",
@@ -1296,22 +1739,22 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangaben nur zu Terminal-Bench, DeepSWE, CyberGym: https://docs.z.ai/guides/llm/glm-5.3",
+   "benchmark_quelle": "Anbieterangaben nur zu Terminal-Bench, DeepSWE, CyberGym",
    "staerken": [
     "Software-Engineering",
     "Cybersicherheit",
     "1 Mio. Kontext"
    ],
-   "hinweis": "Reasoning ist immer aktiv (Stufen low, high, max); Gewichte erschienen zwei Wochen nach dem API-Start.",
+   "hinweis": "Reasoning ist immer aktiv (Stufen low, high, max). Seit Anfang Dezember 2026 von GLM-5.4 als Flaggschiff abgelöst, bleibt aber aktiv und unverändert im Preis.",
    "quellen": [
     "https://docs.z.ai/guides/overview/pricing",
-    "https://docs.z.ai/guides/llm/glm-5.3",
-    "https://datanorth.ai/news/z-ai-releases-glm-5-3"
+    "https://docs.z.ai/guides/llm/glm-5.3"
    ],
-   "stand": "2026-10-12",
+   "stand": "2026-12-13",
    "unabhaengig": {
     "ai_index": 45,
-    "tokens_pro_sekunde": 75
+    "tokens_pro_sekunde": 75,
+    "arena_elo": 1480
    }
   },
   {
@@ -1322,8 +1765,8 @@
    "release": "2026-08",
    "typ": "open weights",
    "lizenz": "MIT",
-   "kontext": null,
-   "max_output": null,
+   "kontext": 1048576,
+   "max_output": 128000,
    "preis_in": 0.15,
    "preis_out": 0.5,
    "preis_cache_read": 0.03,
@@ -1341,18 +1784,63 @@
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine Benchmarks gefunden: https://docs.z.ai/guides/overview/pricing",
+   "benchmark_quelle": "Keine Benchmarks gefunden",
    "staerken": [
     "sehr günstig",
     "MIT-Lizenz",
     "schnell"
    ],
-   "hinweis": "Kontextlänge, Reasoning-Status und genaues Releasedatum nicht belegt, daher leer; Parameter aus Sekundärquelle.",
+   "hinweis": "Kontext jetzt mit 1.048.576 Token bestätigt; Max-Output schwankt je nach Quelle zwischen 128.000 und 131.072 Token, nicht eindeutig geklärt. Kombiniert laut Sekundärquellen Sparse- und Linear-Attention.",
    "quellen": [
     "https://docs.z.ai/guides/overview/pricing",
     "https://datanorth.ai/news/z-ai-releases-glm-5-3"
    ],
-   "stand": "2026-10-12"
+   "stand": "2026-12-13"
+  },
+  {
+   "id": "glm-5-4",
+   "name": "GLM-5.4",
+   "anbieter": "Zhipu",
+   "familie": "GLM-5",
+   "release": "2026-12",
+   "typ": "proprietär",
+   "lizenz": null,
+   "kontext": 1048576,
+   "max_output": 131072,
+   "preis_in": 1.4,
+   "preis_out": 4.4,
+   "preis_cache_read": 0.26,
+   "modalitaeten": [
+    "text"
+   ],
+   "reasoning": true,
+   "wissensstand": null,
+   "params": null,
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Keine Benchmarktabelle für das Flaggschiff selbst veröffentlicht; eine Ablationsstudie an einem kleineren 30B-Testmodell zeigt AIME25 19,17 auf 30,42 und GPQA Diamond 47,58 auf 56,26 durch die neue Loop-Transformer-Architektur, diese Werte gelten aber nicht für GLM-5.4 selbst",
+   "staerken": [
+    "Neue Loop-Transformer-Architektur (mehr Reasoning-Tiefe ohne mehr Parameter)",
+    "1 Mio. Kontext",
+    "günstig"
+   ],
+   "hinweis": "Löst GLM-5.3 als Flaggschiff ab. Die Gewichte sind noch nicht veröffentlicht, Zhipu nennt kein Datum; bis dahin nur über die Z.ai-API und Hoster verfügbar. Max-Output schwankt je nach Quelle zwischen 131.072 und 943.718 Token, hier wird der häufiger genannte Wert übernommen. Parameterzahl von Zhipu nicht offengelegt.",
+   "quellen": [
+    "https://docs.z.ai/guides/overview/pricing",
+    "https://artificialanalysis.ai"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 42,
+    "tokens_pro_sekunde": 100,
+    "hle": 36.9
+   }
   },
   {
    "id": "reflection-beam",
@@ -1361,7 +1849,7 @@
    "familie": "Beam",
    "release": "2026-10",
    "typ": "open weights",
-   "lizenz": "Apache 2.0 (Gewichte erscheinen später im Oktober 2026)",
+   "lizenz": "Apache 2.0",
    "kontext": 1000000,
    "max_output": null,
    "preis_in": null,
@@ -1377,23 +1865,26 @@
     "swe_bench_verified": 80.9,
     "gpqa_diamond": 90.5,
     "mmlu_pro": null,
-    "hle": null,
+    "hle": 51.2,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Anbieterangabe: https://reflection.ai/blog/introducing-beam",
+   "benchmark_quelle": "Anbieterangabe (HLE mit Tools 51,2 %, ohne Tools 36,2 %): https://reflection.ai/blog/introducing-beam",
    "staerken": [
     "Rechenaufwand gering",
     "Reasoning",
     "Coding",
     "Apache-2.0"
    ],
-   "hinweis": "Gewichte noch nicht veröffentlicht, Preise nicht bekannt; AIME-Wert gilt für 2026, nicht 2025, und ist daher nicht eingetragen.",
+   "hinweis": "Gewichte sind seit 16. Oktober 2026 auf Hugging Face verfügbar. Reflection selbst nennt weiterhin keine eigene API-Preisliste; über Drittanbieter (Nebius, CoreWeave, Baseten) liegen die Preise bei etwa 0,25 bis 0,40 USD Eingabe und 1,00 bis 1,20 USD Ausgabe je Mio. Token. Der AIME-Wert gilt für 2026, nicht 2025, und ist daher nicht eingetragen. Ein Nachfolger Beam 2.0 (839 Mrd. Parameter gesamt, 39 Mrd. aktiv) ist laut Anbieter seit 8. Dezember 2026 im Pretraining fertig, noch ohne Veröffentlichungstermin.",
    "quellen": [
     "https://reflection.ai/blog/introducing-beam",
-    "https://techcrunch.com/2026/10/05/reflection-debuts-beam-a-open-weight-ai-model-to-rival-chinese-models-at-lower-compute-cost/"
+    "https://reflection.ai/blog/beam-is-available"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 18
+   }
   },
   {
    "id": "cohere-command-a-plus",
@@ -1417,24 +1908,108 @@
    "params": "218 Mrd. gesamt, 25 Mrd. aktiv",
    "benchmarks": {
     "swe_bench_verified": null,
-    "gpqa_diamond": null,
+    "gpqa_diamond": 76.1,
     "mmlu_pro": null,
     "hle": null,
     "aime_2025": null,
     "arena_elo": null
    },
-   "benchmark_quelle": "Keine Benchmarks gefunden: https://getdeploying.com/llms/command-a-plus-05-2026",
+   "benchmark_quelle": "Unabhängige Messung Artificial Analysis: https://artificialanalysis.ai/models/command-a-plus",
    "staerken": [
     "Agenten",
     "Mehrsprachigkeit (48 Sprachen)",
     "Bild plus Text",
     "Apache-2.0"
    ],
-   "hinweis": "Preis ist der günstigste Hoster (Azure), die eigene Cohere-API-Preisangabe wurde nicht gefunden; eine Quelle nennt 256k Kontext für Command A, hier gilt 128k.",
+   "hinweis": "Preis ist weiterhin der günstigste Hoster (Azure), eine eigene Cohere-API-Preisangabe wurde erneut nicht gefunden; über Drittanbieter sind die offenen Gewichte auch für 0,30 Eingabe/1,50 Ausgabe USD je Mio. Token verfügbar. Der Artificial-Analysis-Intelligence-Index schwankt zwischen verschiedenen Abrufen sehr stark (6 bis 37 Punkte) und wird deshalb nicht übernommen.",
    "quellen": [
-    "https://getdeploying.com/llms/command-a-plus-05-2026"
+    "https://models.dev/models/cohere/command-a-plus-05-2026/",
+    "https://artificialanalysis.ai/models/command-a-plus"
    ],
-   "stand": "2026-10-06"
+   "stand": "2026-12-13"
+  },
+  {
+   "id": "amazon-ergo",
+   "name": "Amazon Ergo",
+   "anbieter": "Amazon",
+   "familie": "Ergo",
+   "release": "2026-12",
+   "typ": "open weights",
+   "lizenz": null,
+   "kontext": null,
+   "max_output": null,
+   "preis_in": 1,
+   "preis_out": 3,
+   "preis_cache_read": null,
+   "modalitaeten": [
+    "text"
+   ],
+   "reasoning": null,
+   "wissensstand": null,
+   "params": "1,1 Billionen gesamt, 55 Mrd. aktiv (MoE)",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Keine der Standardbenchmarks gefunden",
+   "staerken": [
+    "Strategiewechsel von proprietär zu offenen Gewichten",
+    "Bestplatziertes US-Open-Weights-Modell bei Artificial Analysis",
+    "Hohe Ausgabegeschwindigkeit (laut Anbieter über 400 Token/Sekunde)"
+   ],
+   "hinweis": "Erstes offenes Gewichtsmodell von Amazon, löst die proprietäre Nova-Reihe als Flaggschiff ab. Vorgestellt auf der AWS-Konferenz re:Invent am 1. Dezember 2026. Laut Artificial Analysis aktuell das bestplatzierte US-amerikanische Open-Weights-Modell. Lizenzname, Kontextfenster und Max-Output nicht abschließend geprüft.",
+   "quellen": [
+    "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/",
+    "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+    "https://artificialanalysis.ai"
+   ],
+   "stand": "2026-12-13",
+   "unabhaengig": {
+    "ai_index": 38
+   }
+  },
+  {
+   "id": "minimax-m4",
+   "name": "MiniMax M4",
+   "anbieter": "MiniMax",
+   "familie": "MiniMax M",
+   "release": "2026-12",
+   "typ": null,
+   "lizenz": null,
+   "kontext": 1000000,
+   "max_output": null,
+   "preis_in": 0.8,
+   "preis_out": 3.1,
+   "preis_cache_read": null,
+   "modalitaeten": [
+    "text"
+   ],
+   "reasoning": null,
+   "wissensstand": null,
+   "params": "2,74 Billionen gesamt, 66 Mrd. aktiv",
+   "benchmarks": {
+    "swe_bench_verified": null,
+    "gpqa_diamond": null,
+    "mmlu_pro": null,
+    "hle": null,
+    "aime_2025": null,
+    "arena_elo": null
+   },
+   "benchmark_quelle": "Keine der Standardbenchmarks primärquellenbestätigt; MiniMax räumt laut Berichterstattung selbst ein, hinter den führenden internationalen Modellen zurückzuliegen",
+   "staerken": [
+    "Günstig",
+    "1 Mio. Kontext",
+    "Starke Platzierung im AA-Agent-Arena-Index und WebDev-Arena (Rang 12)"
+   ],
+   "hinweis": "Chinesischer Anbieter außerhalb der bisher erfassten Liste (DeepSeek, Alibaba, Moonshot, Zhipu). Nach Veröffentlichung stieg die in Hongkong notierte Aktie von MiniMax zeitweise um bis zu 48 Prozent. Lizenzmodell, Typ (offen/proprietär) und Modalitäten nicht abschließend geprüft, daher als unsicher gekennzeichnet.",
+   "quellen": [
+    "https://www.caixinglobal.com/2026-12-04/chinese-ai-firm-minimax-surges-48-after-launching-flagship-model-102511748.html"
+   ],
+   "stand": "2026-12-13"
   }
  ]
 }
