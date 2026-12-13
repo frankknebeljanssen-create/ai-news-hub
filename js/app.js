@@ -1020,6 +1020,7 @@ async function viewSearch(q) {
   const query = (q.q || '').trim();
   const region = q.region || '';
   const quelle = q.quelle || '';
+  const sort = q.sort === 'relevanz' ? 'relevanz' : 'neu';   // Standard: neueste zuerst, nach Tagen getrennt
   const results = h('div');
   const status = h('p', { class: 'sub', role: 'status' });
 
@@ -1027,11 +1028,24 @@ async function viewSearch(q) {
     results.replaceChildren();
     const index = store.index;
     const base = text.length >= 2 ? getFuse().search(text).map((r) => r.item) : (quelle ? index.items.slice() : []);
-    const hits = base.filter((i) => (!region || i.region === region) && (!quelle || i.source === quelle)).slice(0, 80);
+    let hits = base.filter((i) => (!region || i.region === region) && (!quelle || i.source === quelle));
+    // Gibt es woertliche Treffer, nur diese zeigen (die unscharfe Suche bleibt fuer Tippfehler)
+    if (text.length >= 2) {
+      const norm = (v) => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const needle = norm(text);
+      const exact = hits.filter((i) => [i.headline, i.summary, i.source, i.quelle_titel, ...(i.tags || [])].some((v) => norm(v).includes(needle)));
+      if (exact.length) hits = exact;
+    }
+    hits = hits.slice(0, 80);
     const scope = store.full ? `${index.items.length} Meldungen` : `${index.items.length} Meldungen der letzten Tage (Archiv wird geladen …)`;
     status.textContent = text.length < 2 && !quelle ? `Suche in ${scope} (Titel, Text, Tags, Quelle).` : `${hits.length} Treffer${store.full ? '' : ' in den letzten Tagen, Archiv wird geladen …'}`;
     if ((text.length >= 2 || quelle) && !hits.length && store.full) results.append(h('p', { class: 'empty' }, 'Keine Treffer.'));
-    hits.forEach((i) => results.append(card(i, text)));
+    if (sort === 'neu') {
+      hits.sort((x, y) => y.date.localeCompare(x.date) || (y.published || '').localeCompare(x.published || ''));
+      results.append(...withDayDividers(hits, (i) => card(i, text)));
+    } else {
+      hits.forEach((i) => { const c = card(i, text); c.querySelector('.card-top')?.prepend(h('span', { class: 'badge date-badge' }, dayLabelShort(i.date))); results.append(c); });
+    }
     fitCards(results);
   };
 
@@ -1039,13 +1053,14 @@ async function viewSearch(q) {
   let timer;
   input.addEventListener('input', () => {
     clearTimeout(timer);
-    timer = setTimeout(() => { go('/suche', { q: input.value.trim(), region, quelle }, true); showResults(input.value.trim()); }, 160);
+    timer = setTimeout(() => { go('/suche', { q: input.value.trim(), region, quelle, sort: sort === 'neu' ? '' : sort }, true); showResults(input.value.trim()); }, 160);
   });
 
   render(
     h('h1', null, 'Suche'),
-    h('div', { class: 'filters' }, h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); clearTimeout(timer); input.blur(); go('/suche', { q: input.value.trim(), region, quelle }, true); showResults(input.value.trim()); } }, input, h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}︎')), chipRow(REGIONEN, region, (v) => { go('/suche', { q: input.value.trim(), region: v, quelle }, true); route(); }, 'Bereich'),
-      h('div', { class: 'row' }, sourceSelect(quelle, (v) => { go('/suche', { q: input.value.trim(), region, quelle: v }, true); route(); }))),
+    h('div', { class: 'filters' }, h('form', { class: 'searchbar', role: 'search', onsubmit: (e) => { e.preventDefault(); clearTimeout(timer); input.blur(); go('/suche', { q: input.value.trim(), region, quelle, sort: sort === 'neu' ? '' : sort }, true); showResults(input.value.trim()); } }, input, h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Suchen' }, '\u{1F50D}︎')), chipRow(REGIONEN, region, (v) => { go('/suche', { q: input.value.trim(), region: v, quelle, sort: sort === 'neu' ? '' : sort }, true); route(); }, 'Bereich'),
+      chipRow([['', 'Neueste zuerst'], ['relevanz', 'Beste Treffer']], sort === 'neu' ? '' : sort, (v) => { go('/suche', { q: input.value.trim(), region, quelle, sort: v }, true); route(); }, 'Sortierung'),
+      h('div', { class: 'row' }, sourceSelect(quelle, (v) => { go('/suche', { q: input.value.trim(), region, quelle: v, sort: sort === 'neu' ? '' : sort }, true); route(); }))),
     h('p', { class: 'sub gl-hint' }, 'Begriff unklar? ', h('a', { href: '#/glossar' }, 'Im Glossar nachschlagen')),
     status, results);
   showResults(query);
