@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 INDEX = DATA / "index.json"
 STATE = DATA / "state.json"
+ARCHIVE = DATA / "archive"
 LOG_FILE = Path.home() / "Library" / "Logs" / "ai-news-hub.log"
 TZ = ZoneInfo("Europe/Berlin")
 UA = "Mozilla/5.0 (compatible; ai-news-hub/1.0; +https://github.com)"
@@ -123,21 +124,61 @@ def save_index(index: dict) -> None:
         write_app_indexes(index)
 
 
+def _gleich_ohne(path: Path, obj: dict, keys: tuple) -> bool:
+    """True, wenn die Datei bis auf die genannten Felder (z. B. updated) schon diesen Inhalt hat."""
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError, UnicodeDecodeError):
+        return False
+    strip = lambda o: {k: v for k, v in o.items() if k not in keys} if isinstance(o, dict) else o  # noqa: E731
+    return strip(old) == strip(obj)
+
+
+def _write_shard(path: Path, items: list[dict]) -> bool:
+    """Monatsdatei {"items": [...]}, eine Meldung pro Zeile (kleine Diffs); nur bei geaendertem Inhalt neu geschrieben."""
+    body = ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in items)
+    return atomic_write_text(path, '{"items":[\n' + body + "\n]}\n" if items else '{"items":[]}\n')
+
+
 def write_app_indexes(index: dict) -> None:
-    """Fuer die App: recent.json (letzte Tage, schnell) und archive.json (aelter, wird bei Bedarf geladen)."""
+    """Fuer die App: recent.json (letzte Tage, schnell) und das Archiv in Monatsdateien (werden bei Bedarf geladen).
+
+    data/archive/JJJJ-MM.json enthaelt die Meldungen des Monats, die aelter als das recent-Fenster sind,
+    data/archive/months.json listet die Monate (neueste zuerst) mit Anzahl. index.json bleibt die lokale Gesamtdatei.
+    Unveraenderte Monate werden nicht neu geschrieben, damit sie in git unveraendert bleiben."""
     items = index["items"]
     last = max(x["date"] for x in items)
     cut = (datetime.fromisoformat(last) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
     recent = [x for x in items if x["date"] > cut]
     old = [x for x in items if x["date"] <= cut]
-    meta = {"updated": index.get("updated")}
+    updated = index.get("updated")
     days = {}
     for x in items:
         if not x.get("dup_of"):
             days[x["date"]] = days.get(x["date"], 0) + 1
     days = dict(sorted(days.items(), reverse=True))  # Tage mit Anzahl, damit die Tageswahl auch aeltere Tage kennt
-    _write_plain(DATA / "recent.json", {**meta, "count": len(recent), "archive_count": len(old), "days": days, "items": recent}, indent=None)
-    _write_plain(DATA / "archive.json", {**meta, "count": len(old), "items": old}, indent=None)
+    rec = {"updated": updated, "count": len(recent), "archive_count": len(old), "days": days, "items": recent}
+    if not _gleich_ohne(DATA / "recent.json", rec, ("updated",)):
+        _write_plain(DATA / "recent.json", rec, indent=None)
+
+    by_month: dict[str, list[dict]] = {}
+    for x in old:
+        by_month.setdefault(x["date"][:7], []).append(x)
+    ARCHIVE.mkdir(parents=True, exist_ok=True)
+    for m, lst in by_month.items():
+        if _write_shard(ARCHIVE / f"{m}.json", lst):
+            log.info("Archiv %s geschrieben (%d Meldungen)", m, len(lst))
+    for f in ARCHIVE.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json"):
+        if f.stem not in by_month:
+            f.unlink()
+            log.info("Archiv %s entfernt (keine aelteren Meldungen mehr)", f.stem)
+    months = {"updated": updated, "months": [{"month": m, "count": len(by_month[m])} for m in sorted(by_month, reverse=True)]}
+    if not _gleich_ohne(ARCHIVE / "months.json", months, ("updated",)):
+        _write_plain(ARCHIVE / "months.json", months, indent=1)
+    legacy = DATA / "archive.json"  # frueher ein einziges Archiv, ersetzt durch die Monatsdateien
+    if legacy.exists():
+        legacy.unlink()
+        log.info("data/archive.json entfernt (ersetzt durch data/archive/)")
 
 
 def read_json(path: Path, default):
@@ -798,9 +839,17 @@ def _push() -> str | None:
     return "Push nicht moeglich"
 
 
+def _nur_lokal() -> None:
+    """index.json ist die lokale Gesamtdatei und wird nicht mehr veroeffentlicht (die App liest sie nie)."""
+    if git("ls-files", "--error-unmatch", "data/index.json").returncode == 0:
+        r = git("rm", "--cached", "-q", "data/index.json")
+        log.info("Git: data/index.json aus dem Repository genommen, bleibt lokal%s", "" if r.returncode == 0 else f" (Fehler: {r.stderr.strip()[:200]})")
+
+
 def publish(msg: str) -> str | None:
     """Daten committen und pushen (unter der Datensperre aufrufen). Liefert None bei Erfolg, sonst eine kurze Fehlerbeschreibung."""
     _git_aufraeumen()
+    _nur_lokal()
     git("add", "-A", "--", "data")
     staged = _staged()
     if staged == ["data/state.json"] and _state_nur_zeitstempel():
