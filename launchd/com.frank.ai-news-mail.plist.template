@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.frank.ai-news-mail</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__REPO__/.venv/bin/python</string>
+    <string>__REPO__/tools/send_tagesmail.py</string>
+  </array>
+  <key>WorkingDirectory</key><string>__REPO__</string>
+  <!-- Alle 20 Minuten pruefen; das Skript sendet hoechstens einmal pro Tag (nicht samstags) zwischen 12 und 18 Uhr, sobald die Daten aktuell sind -->
+  <key>StartInterval</key><integer>1200</integer>
+  <key>RunAtLoad</key><false/>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/ai-news-mail.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/ai-news-mail.log</string>
+</dict>
+</plist>

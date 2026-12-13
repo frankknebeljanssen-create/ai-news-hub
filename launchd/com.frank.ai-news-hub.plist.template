@@ -9,7 +9,7 @@
     <string>__REPO__/run.sh</string>
   </array>
   <key>WorkingDirectory</key><string>__REPO__</string>
-  <!-- Taeglich 07:00 (Systemzeitzone Europe/Berlin), beim Anmelden und stuendlich.
+  <!-- Taeglich 07:00 (Systemzeitzone Europe/Berlin), beim Anmelden und stuendlich; Tageslaeufe ab 6 und ab 12 Uhr.
        Das Skript beendet sich sofort, wenn fuer heute schon ein Lauf existiert. -->
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>0</integer></dict>

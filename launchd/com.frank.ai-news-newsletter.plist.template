@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.frank.ai-news-newsletter</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__REPO__/tools/with_token.sh</string>
+    <string>__REPO__/.venv/bin/python</string>
+    <string>__REPO__/tools/fetch_newsletters.py</string>
+  </array>
+  <!-- Taeglich 14:00 und 21:00; verpasste Termine holt launchd nach dem Aufwachen nach -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/ai-news-newsletter.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/ai-news-newsletter.log</string>
+</dict>
+</plist>

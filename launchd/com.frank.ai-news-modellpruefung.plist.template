@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.frank.ai-news-modellpruefung</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__REPO__/tools/with_token.sh</string>
+    <string>__REPO__/tools/run_pruefung.sh</string>
+    <string>modellpruefung</string>
+  </array>
+  <!-- Woechentlich (Weekday 1 = Montag, 9:06 Uhr); verpasste Termine holt launchd nach dem Aufwachen nach -->
+  <key>StartCalendarInterval</key>
+  <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>06</integer></dict>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/ai-news-pruefung.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/ai-news-pruefung.log</string>
+</dict>
+</plist>
