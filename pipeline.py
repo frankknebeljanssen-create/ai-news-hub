@@ -256,7 +256,8 @@ def select_new(src: dict, items: list[dict], known_urls: set[str], known_titles:
 def claude_env() -> dict:
     """Umgebung ohne API-Key, damit `claude -p` nur ueber das Abo (OAuth) laeuft."""
     drop = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL", "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX")
-    return {k: v for k, v in os.environ.items() if k not in drop and not k.startswith(("CLAUDE_CODE_", "CLAUDECODE"))}
+    keep = ("CLAUDE_CODE_OAUTH_TOKEN",)  # langlebiger Token aus dem Schluesselbund (run.sh, with_token.sh)
+    return {k: v for k, v in os.environ.items() if k in keep or (k not in drop and not k.startswith(("CLAUDE_CODE_", "CLAUDECODE")))}
 
 
 def _run_claude(prompt: str):

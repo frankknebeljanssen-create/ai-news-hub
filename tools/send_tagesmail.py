@@ -48,9 +48,9 @@ def send(msg: EmailMessage, pw: str) -> None:
         s.send_message(msg)
 
 
-def fehlermail(grund: str, pw: str) -> None:
+def fehlermail(grund: str, pw: str, betreff: str = "KI News: Tagesmail NICHT gesendet") -> None:
     msg = EmailMessage()
-    msg["From"], msg["To"], msg["Subject"] = ABSENDER, TESTADRESSE, "KI News: Tagesmail NICHT gesendet"
+    msg["From"], msg["To"], msg["Subject"] = ABSENDER, TESTADRESSE, betreff
     msg.set_content(f"Die Tagesmail wurde heute nicht verschickt.\n\nGrund: {grund}\n\nSiehe ~/Library/Logs/ai-news-hub.log")
     try:
         send(msg, pw)
