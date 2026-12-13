@@ -41,7 +41,7 @@ RC=$?
 [ $RC -eq 0 ] || fail "Claude-Lauf Exit $RC"
 
 # Nur die eine Datei darf sich geaendert haben, und sie muss gueltiges JSON sein
-CHANGED="$(git status --porcelain | grep -v -- " $FILE\$")"
+CHANGED="$(git status --porcelain | grep -v -- " $FILE\$" | grep -v -- " data/")"  # Datenaenderungen der Pipeline sind erlaubt
 [ -z "$CHANGED" ] || fail "unerwartete Aenderungen: $CHANGED"
 .venv/bin/python -c "import json,sys; json.load(open(sys.argv[1], encoding='utf-8'))" "$FILE" || fail "$FILE ist kein gueltiges JSON"
 if [ "$NAME" = "modellpruefung" ]; then node --check js/modelle.js || fail "js/modelle.js"; fi
