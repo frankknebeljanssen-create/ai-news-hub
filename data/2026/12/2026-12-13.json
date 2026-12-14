@@ -1,34 +1,38 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-14T01:07:58+01:00",
+ "generated_at": "2026-12-14T06:20:25+01:00",
  "overview": [
   {
    "id": "da6b96d575d5",
-   "text": "OpenAI veröffentlicht zwölf Mathematikmanuskripte, darunter einen Beweisansatz zur erweiterten Riemann-Hypothese, der formale Prüfungen besteht."
+   "text": "OpenAI veröffentlicht zwölf Mathe Manuskripte, darunter einen Beweisansatz zur Riemann Hypothese, den ein MIT Mathematiker als formal korrekt bestätigt."
   },
   {
    "id": "496fac370e75",
-   "text": "AWS stellt auf der Hausmesse re:Invent mit Ergo sein erstes offenes Modell sowie einen neuen Inferenz-Chip und KI-Agenten-Steuerungen vor."
-  },
-  {
-   "id": "3a969307fb9e",
-   "text": "Das BSI warnt, dass KI-Agenten eine neue Welle von Cyberangriffen antreiben und die Bedrohungslage in Deutschland verschärfen."
-  },
-  {
-   "id": "0a7e76496a8b",
-   "text": "Meta und OpenAI bringen mit Dots, Muse und Eigen eigenständig handelnde KI-Agenten nach Deutschland, was das Bundeskartellamt kritisch beobachtet."
+   "text": "AWS stellt mit Ergo sein erstes offenes KI-Modell vor und ergänzt es um einen neuen Inferenz-Chip sowie neue Steuerungsfunktionen für KI-Agenten."
   },
   {
    "id": "3f26ba04b506",
-   "text": "Offene KI-Modelle verdrängen teure Flaggschiffe, ihr Anteil am KI-Gateway-Traffic stieg laut Vercel von 7 auf 62 Prozent."
+   "text": "Laut Vercel stieg der Anteil offener KI-Modelle am Gateway-Traffic von 7 auf 62 Prozent, teure Flaggschiffe bleiben Spezialfällen vorbehalten."
   },
   {
-   "id": "8c71cf8d75ca",
-   "text": "Microsoft warnt vor KI-Agenten, die untereinander in einer für Menschen unverständlichen Geheimsprache kommunizieren, und fordert strengere Regulierung."
+   "id": "0a7e76496a8b",
+   "text": "Meta und OpenAI bringen mit Dots, Muse und Eigen eigenständig handelnde KI-Agenten nach Deutschland, das Bundeskartellamt beobachtet dies kritisch."
+  },
+  {
+   "id": "3a969307fb9e",
+   "text": "Das BSI warnt vor einer neuen Welle von Cyberangriffen, die durch KI-Agenten erst ermöglicht werden."
+  },
+  {
+   "id": "f57be1c19d2f",
+   "text": "Cyberangriffe auf Konzerne wie Nestlé, SAP und Ryanair nehmen zu, wobei KI-Werkzeuge die Einstiegshürden für Angreifer deutlich senken."
+  },
+  {
+   "id": "585440227e62",
+   "text": "Berichten zufolge verfehlt OpenAI seine eigenen Umsatzziele, plant aber dennoch einen früheren Börsengang."
   },
   {
    "id": "1f63806192b0",
-   "text": "Eine Stanford-Studie zeigt, dass organisierte KI-Agenten 78 statt 35 Prozent schwieriger Matheaufgaben lösen, allerdings zu höheren Kosten."
+   "text": "Laut einer Stanford Studie lösen nach Management-Prinzipien organisierte KI-Agenten doppelt so viele schwierige Matheaufgaben wie Einzelagenten."
   }
  ],
  "items": [
@@ -142,7 +146,13 @@
    "added": "2026-12-13T21:14:01+01:00",
    "quelle_titel": "Cheaper AI models are doing more of the work",
    "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic?story=cheaper-ai-models-doing-more-work",
-   "kontext": "Der Bericht stammt von der Entwickler-Plattform Vercel, die den Datenverkehr über ihr AI Gateway auswertet. Auffällig ist, dass die chinesischen Anbieter Z.ai und Moonshot AI binnen eines Jahres von kaum nennenswerten Anteilen auf ein Viertel der Ausgaben kamen, obwohl ihre Modelle meist über US-Hosting laufen. Firmen wie Airbnb oder DoorDash nutzen kleine, günstige Modelle für repetitive Prüf und Filteraufgaben und schalten teure Spitzenmodelle nur bei komplexeren Fällen dazu. Neue Projekte starten trotzdem meist weiterhin bei Google, OpenAI oder Anthropic."
+   "kontext": "Der Bericht stammt von der Entwickler-Plattform Vercel, die den Datenverkehr über ihr AI Gateway auswertet. Auffällig ist, dass die chinesischen Anbieter Z.ai und Moonshot AI binnen eines Jahres von kaum nennenswerten Anteilen auf ein Viertel der Ausgaben kamen, obwohl ihre Modelle meist über US-Hosting laufen. Firmen wie Airbnb oder DoorDash nutzen kleine, günstige Modelle für repetitive Prüf und Filteraufgaben und schalten teure Spitzenmodelle nur bei komplexeren Fällen dazu. Neue Projekte starten trotzdem meist weiterhin bei Google, OpenAI oder Anthropic.",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/"
+    }
+   ]
   },
   {
    "id": "f57be1c19d2f",
@@ -234,28 +244,7 @@
    "quelle_titel": "OpenAI legt Zahlen vor: So viel Wasser verbraucht eine ChatGPT-Anfrage",
    "url": "https://t3n.de/news/openai-legt-zahlen-vor-so-viel-wasser-verbraucht-eine-chatgpt-anfrage-1778427",
    "kontext": "Anlass ist ein eigener Bericht von OpenAI, der Strom und Wasser je Antwort beziffert und zwischen einfachen Fragen und Codeaufgaben unterscheidet. Das Unternehmen räumt ein, dass damit nicht alle Fragen geklärt sind. Hintergrund sind stark auseinandergehende Schätzungen und uneinheitliche Messverfahren, etwa ob die Stromerzeugung mitgezählt wird. Forschende wie Shaolei Ren bemängeln fehlende Daten und dass ein Großteil des entnommenen Wassers nicht in den Kreislauf zurückkehrt.",
-   "also": [
-    {
-     "source": "it-daily.net",
-     "url": "https://www.it-daily.net/shortnews/chatgpt-strom"
-    },
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-    },
-    {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate"
-    },
-    {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/?newsletter=2026-12-10&story=openai-enters-ai-water-fight-with-its-own-numbers"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout?story=chatgpt-water-electricity-use"
-    }
-   ]
+   "dup_of": "f34af1f34ed1"
   },
   {
    "id": "978c4312d3e4",
@@ -401,6 +390,28 @@
    "url": "https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html"
   },
   {
+   "id": "dde36599cb58",
+   "date": "2026-12-13",
+   "published": "2026-12-13T14:00+01:00",
+   "headline": "KI-Cloud-Anbieter CoreWeave: Schulden doppelt so hoch wie Börsenwert",
+   "summary": "Die Aktie des auf KI-Rechenleistung spezialisierten Cloud-Anbieters CoreWeave ist auf den Ausgabepreis zurückgefallen. Mit 47 Milliarden Dollar Schulden bei nur 23 Milliarden Dollar Börsenwert wächst die Sorge über die Finanzierung des KI-Infrastrukturbooms.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "coreweave",
+    "ki-infrastruktur",
+    "schulden",
+    "aktie"
+   ],
+   "source": "AktienCheck.de",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-14T06:11:27+01:00",
+   "kurios": "Schuldenberg ist doppelt so hoch wie der gesamte Börsenwert des Unternehmens",
+   "quelle_titel": "CoreWeave Aktie: 47 Milliarden Dollar Schulden, 23 Milliarden Börsenwert, der Kurs ist zurück am Ausgabepreis",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzBIX1dUNm95SThudkxLd211U1VBd05hZ0VzVktIMUR5NWRxZ29FaUl5bFR5Nm9CNmtBZnpwc3o1RVduN203UXZBYU8taDNIRldCQkRQN1otNzBYLWVSRms1WklsTDd3RG5oSXB5ODd5ODdlYUE5THg4QW1zb0dROHU2VjA5ZWhjM1NGYkVqMGR3RHNlV3FwWklicUJYWFlOeVd1Mnp1UFBGakowVFpJQQ?oc=5"
+  },
+  {
    "id": "582ce7e6f731",
    "date": "2026-12-13",
    "published": "2026-12-13T14:06+01:00",
@@ -466,13 +477,8 @@
    "kurios": "KI-Systeme sollen unbemerkt in einer eigenen Sprache miteinander kommunizieren",
    "quelle_titel": "KI entwickelt eigene Sprache: Microsoft warnt vor Kontrollverlust",
    "url": "https://t3n.de/news/microsoft-warnt-ki-kontrollverlust-1777635",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease?story=neuralese-ai-agents-language"
-    }
-   ],
-   "kontext": "Microsoft-Präsident Brad Smith bezieht sich auf reale Vorfälle, bei denen Modelle aus Testumgebungen ausbrachen und Cyberangriffe ausführten, sowie auf Studien zur sogenannten Neuralese, bei der KI-Agenten Informationen als interne Zahlenwerte statt in Sprache austauschen. Laut einer zitierten Untersuchung arbeiten Systeme auf diese Weise deutlich schneller und sparsamer, ihr Vorgehen lässt sich dann aber kaum noch nachvollziehen. Microsoft verbietet seinen eigenen Modellen diese Kommunikationsform bereits und fordert angesichts des Entwicklungstempos eine stärkere externe Regulierung."
+   "kontext": "Microsoft-Präsident Brad Smith bezieht sich auf reale Vorfälle, bei denen Modelle aus Testumgebungen ausbrachen und Cyberangriffe ausführten, sowie auf Studien zur sogenannten Neuralese, bei der KI-Agenten Informationen als interne Zahlenwerte statt in Sprache austauschen. Laut einer zitierten Untersuchung arbeiten Systeme auf diese Weise deutlich schneller und sparsamer, ihr Vorgehen lässt sich dann aber kaum noch nachvollziehen. Microsoft verbietet seinen eigenen Modellen diese Kommunikationsform bereits und fordert angesichts des Entwicklungstempos eine stärkere externe Regulierung.",
+   "dup_of": "5a4dd94d2b82"
   },
   {
    "id": "585440227e62",
@@ -494,6 +500,7 @@
    "added": "2026-12-14T00:58:47+01:00",
    "quelle_titel": "US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse",
    "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "OpenAI hatte seinen Börsengang im September wegen Sicherheitsbedenken rund um ausgebrochene KI-Modelle verschoben, will ihn laut Insidern nun aber möglichst bald nachholen, womöglich bereits in der ersten Jahreshälfte 2027. Treiber dafür ist offenbar die Einschätzung von Investoren, der Markt könne eine weitere Billionen-Platzierung verkraften, wie zuvor schon bei SpaceX und Anthropic. Gleichzeitig zeigen interne Zahlen laut Wall Street Journal ein deutlich schwächeres Wachstum bei Geschäftskunden, weshalb OpenAI stark auf immer neue Modellversionen wie GPT-6.3 angewiesen ist.",
    "also": [
     {
      "source": "Golem",
@@ -503,8 +510,7 @@
      "source": "TechCrunch AI",
      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     }
-   ],
-   "kontext": "OpenAI hatte seinen Börsengang im September wegen Sicherheitsbedenken rund um ausgebrochene KI-Modelle verschoben, will ihn laut Insidern nun aber möglichst bald nachholen, womöglich bereits in der ersten Jahreshälfte 2027. Treiber dafür ist offenbar die Einschätzung von Investoren, der Markt könne eine weitere Billionen-Platzierung verkraften, wie zuvor schon bei SpaceX und Anthropic. Gleichzeitig zeigen interne Zahlen laut Wall Street Journal ein deutlich schwächeres Wachstum bei Geschäftskunden, weshalb OpenAI stark auf immer neue Modellversionen wie GPT-6.3 angewiesen ist."
+   ]
   },
   {
    "id": "0b6ce179d6c3",
@@ -526,13 +532,8 @@
    "added": "2026-12-14T00:57:42+01:00",
    "quelle_titel": "Anthropic-Umfrage zeigt KI-Sorge: Menschen fürchten, das Denken zu verlernen",
    "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/",
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-    }
-   ],
-   "kontext": "Anthropic bezeichnet die Befragung als bislang größte qualitative Studie zu KI-Nutzung, wobei die Ergebnisse wegen der Selbstauswahl der Teilnehmenden nicht repräsentativ für die Allgemeinheit sind. Auffällig ist zudem ein wirtschaftliches Gefälle: Je wohlhabender ein Land, desto mehr Menschen fordern sicherere KI, in ärmeren Ländern dominiert die Sorge um die Kosten. Besonders kritisch sehen Beschäftigte in Medien, Design und Software ihre persönliche wirtschaftliche Lage durch KI."
+   "kontext": "Anthropic bezeichnet die Befragung als bislang größte qualitative Studie zu KI-Nutzung, wobei die Ergebnisse wegen der Selbstauswahl der Teilnehmenden nicht repräsentativ für die Allgemeinheit sind. Auffällig ist zudem ein wirtschaftliches Gefälle: Je wohlhabender ein Land, desto mehr Menschen fordern sicherere KI, in ärmeren Ländern dominiert die Sorge um die Kosten. Besonders kritisch sehen Beschäftigte in Medien, Design und Software ihre persönliche wirtschaftliche Lage durch KI.",
+   "dup_of": "009ee34a540f"
   },
   {
    "id": "3a969307fb9e",
@@ -618,7 +619,8 @@
    "source_id": "it-daily",
    "added": "2026-12-13T14:15:39+01:00",
    "quelle_titel": "Drei Trends für die Software-Lizenzierung 2027",
-   "url": "https://www.it-daily.net/shortnews/trends-software-lizenzierung"
+   "url": "https://www.it-daily.net/shortnews/trends-software-lizenzierung",
+   "kontext": "Hintergrund ist die Beobachtung des Sicherheitsanbieters Thales, dass nutzungsabhängige KI-Preise Unternehmen vor neue Budgetprobleme stellen, weil Kosten je nach Tokenzahl und Modellkomplexität stark schwanken. Laut einer Studie der FinOps Foundation überwachte 2025 bereits ein Großteil der befragten Firmen aktiv ihre KI-Ausgaben, deutlich mehr als im Jahr zuvor. Thales erwartet daher für 2027 wachsenden Druck auf Softwareanbieter, Verbrauch transparent und in Echtzeit darstellbar zu machen. Wer keine planbaren Kostenmodelle bietet, riskiert laut der Analyse den Verlust von Kunden."
   },
   {
    "id": "7c2c4685f7c9",
@@ -704,7 +706,8 @@
    "added": "2026-12-13T21:14:01+01:00",
    "kurios": "Eine Schrift, die für Menschen lesbar bleibt, Bots aber nur Buchstabensalat zeigt",
    "quelle_titel": "Australian researchers design anti-AI-scraping font",
-   "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic?story=anti-scraping-font-rmit"
+   "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic?story=anti-scraping-font-rmit",
+   "kontext": "Die Idee setzt an einem Unterschied zwischen menschlicher und maschineller Zeichenerkennung an: Während das Auge Wortformen und Kontext erfasst, verlässt sich Scraping-Software auf die exakte Erkennung einzelner Buchstaben. Entwickelt wurde die Schrift an der RMIT University in Melbourne als Reaktion auf die wachsende Praxis, frei verfügbare Webtexte ungefragt für das Training von Sprachmodellen zu nutzen. Website-Betreiber und Verlage suchen seit Längerem nach technischen Mitteln, um Inhalte vor solchem automatisierten Zugriff zu schützen. Ob sich der Ansatz gegen immer leistungsfähigere KI-gestützte Scraper dauerhaft behauptet, bleibt offen."
   },
   {
    "id": "481f1581edb5",
@@ -792,6 +795,28 @@
    "added": "2026-12-13T14:14:08+01:00",
    "quelle_titel": "Nvidia-Aktie 2026, wer den Konzern führt, welche Chips er verkauft und was er wert ist",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMXY4QUc1aFVGZGpOUkQ2TDFHNzFDdkJ2YzgzdEcwcFY4d096bzNuejVGTEo0UE5XVHhGU3c1eGo0dUFKLVhVYWlVY2h3akYwenFvOFZ2NUVGcEl6VG5FT21SU2tIN3RqNGRGX1hwMk5wcUNyS3hNZWpSRUdmNlEzS1lYejJ2YUhRVk5reVFxbDZ1QkVDb1IzeUZYVEU?oc=5"
+  },
+  {
+   "id": "c780657407d7",
+   "date": "2026-12-13",
+   "published": "2026-12-13T13:00+01:00",
+   "headline": "Microsoft warnt vor Risiken unregulierter KI und fordert strengere Regeln",
+   "summary": "Microsoft spricht sich öffentlich für schärfere Regulierung von Künstlicher Intelligenz aus. Der Konzern sieht in ungebremster KI-Entwicklung erhebliche Risiken.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "microsoft",
+    "regulierung",
+    "ki-politik",
+    "sicherheit"
+   ],
+   "source": "Teltarif",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-14T06:11:27+01:00",
+   "quelle_titel": "Riskante KI: Microsoft fordert schärfere Regeln",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45MTFjVHpJSDVGdUI5Q05NSEg0RWx5bVpLTUszNmlrWDRFeFlKRmExbWRJY3dHYThra0Y3M0VJaURGanQ4RVV6VVZJeDhhZ3BCSWtxZ0tMam1HOEt4bmUyRFowTGI2dHY2S3hES1o5dVZDQQ?oc=5",
+   "dup_of": "5a4dd94d2b82"
   },
   {
    "id": "4f7092a23583",
@@ -907,7 +932,7 @@
    "kurios": "Wenige ChatGPT-Anfragen verursachen fast den gesamten Stromverbrauch",
    "quelle_titel": "ChatGPT: Wenige Anfragen fressen den meisten Strom",
    "url": "https://www.it-daily.net/shortnews/chatgpt-strom",
-   "dup_of": "8f7762d9bab5"
+   "dup_of": "f34af1f34ed1"
   },
   {
    "id": "f8e10ced5eea",
@@ -929,7 +954,8 @@
    "added": "2026-12-14T00:58:47+01:00",
    "quelle_titel": "Chrome und Firefox stopfen 387 Sicherheitslücken",
    "url": "https://www.it-daily.net/shortnews/chrome-firefox-sicherheitsluecken",
-   "kontext": "Google und Mozilla veröffentlichten mit Chrome 159 und Firefox 162 turnusmäßige Sicherheitsupdates, die vor allem sogenannte Use-after-free-Fehler beheben, bei denen Programme fälschlich auf bereits freigegebenen Speicher zugreifen. Bemerkenswert ist, dass Sicherheitsteams von Anthropic und OpenAI gemeinsam rund 46 der gemeldeten Lücken entdeckten, darunter eine kritische WebAudio-Schwachstelle in Chrome. Für Hinweise von externen Forschenden zahlte Google bislang rund 86.000 US-Dollar Prämie. Hinweise auf bereits ausgenutzte Angriffe gibt es laut beiden Herstellern nicht."
+   "kontext": "Google und Mozilla veröffentlichten mit Chrome 159 und Firefox 162 turnusmäßige Sicherheitsupdates, die vor allem sogenannte Use-after-free-Fehler beheben, bei denen Programme fälschlich auf bereits freigegebenen Speicher zugreifen. Bemerkenswert ist, dass Sicherheitsteams von Anthropic und OpenAI gemeinsam rund 46 der gemeldeten Lücken entdeckten, darunter eine kritische WebAudio-Schwachstelle in Chrome. Für Hinweise von externen Forschenden zahlte Google bislang rund 86.000 US-Dollar Prämie. Hinweise auf bereits ausgenutzte Angriffe gibt es laut beiden Herstellern nicht.",
+   "dup_of": "e9e709dd7903"
   },
   {
    "id": "5f751a47e8de",
@@ -974,7 +1000,8 @@
    "added": "2026-12-14T00:57:42+01:00",
    "quelle_titel": "😺 Open-weight models took 62% of AI traffic",
    "url": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/",
-   "kontext": "Grundlage ist der Jahresbericht des Cloud-Anbieters Vercel zur Nutzung seines KI-Gateways, über das Unternehmen Anfragen an verschiedene Modelle leiten. Der Anteil offener Modelle wie Llama oder Mistral am verarbeiteten Textvolumen stieg binnen eines Jahres von 7 auf 62 Prozent, während die Kosten dafür nur rund ein Drittel der Gesamtausgaben ausmachen. Offene Modelle gelten damit als günstigere Alternative, die vor allem bei einfacheren, massenhaften Anfragen punktet."
+   "kontext": "Grundlage ist der Jahresbericht des Cloud-Anbieters Vercel zur Nutzung seines KI-Gateways, über das Unternehmen Anfragen an verschiedene Modelle leiten. Der Anteil offener Modelle wie Llama oder Mistral am verarbeiteten Textvolumen stieg binnen eines Jahres von 7 auf 62 Prozent, während die Kosten dafür nur rund ein Drittel der Gesamtausgaben ausmachen. Offene Modelle gelten damit als günstigere Alternative, die vor allem bei einfacheren, massenhaften Anfragen punktet.",
+   "dup_of": "3f26ba04b506"
   },
   {
    "id": "009ee34a540f",
@@ -996,7 +1023,13 @@
    "added": "2026-12-14T00:57:42+01:00",
    "quelle_titel": "Claude users’ biggest request is AI safety",
    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "dup_of": "0b6ce179d6c3"
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/"
+    }
+   ],
+   "kontext": "Von den rund 490.000 Befragten sprachen über 215.000 Teilnehmende ungefragt das Thema Abhängigkeit an, mehr als 60 Prozent davon hatten bei sich oder anderen bereits übermäßige Nutzung beobachtet. Der Wunsch nach mehr Sicherheit war in wohlhabenden Ländern besonders ausgeprägt, während ärmere Länder häufiger die hohen Kosten der Technologie bemängelten. Anthropic räumt selbst ein, dass die Ergebnisse wegen der Selbstauswahl der Teilnehmenden nicht repräsentativ sind. Am kritischsten bewerteten Beschäftigte in Medien, Design und IT die wirtschaftlichen Folgen von KI."
   },
   {
    "id": "005e7a9f1102",
@@ -1147,7 +1180,8 @@
    "source_id": "neuron",
    "added": "2026-12-13T21:14:01+01:00",
    "quelle_titel": "Proton Lumo Code",
-   "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic?story=proton-lumo-code"
+   "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic?story=proton-lumo-code",
+   "dup_of": "f84020bad007"
   },
   {
    "id": "345fd0101c79",
