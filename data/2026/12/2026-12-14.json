@@ -57,13 +57,7 @@
    "paywall": true,
    "quelle_titel": "Nach einer Hacking-Welle will Australien die KI-Konzerne in die Pflicht nehmen",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHdXbXBEZmZJNHNwcmU4MDBUU3BHc1hDUU42LV95U0VtbVRIcmNPM21LNDB3c0pJVnJkamMzQ3Uwci1STERMY3NoOVNpNHhvYmJKODNUZHhsUWowUXJka2dLZWppQ0wydTUxU0dCUUxXVWlvbTlVUENGczNxR1pxTVdMcjllTWd1T1pEUFo4QlpRZ1ZTTm1hbnJrTU5ITUU1Sy0tZUxiai1makVWTGRIZDhNcGJBQmZYVFg0Qg?oc=5",
-   "also": [
-    {
-     "source": "ZEIT Digital",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/cyberangriffe-australien-anthony-albanese-openai-anthropic-alphabet",
-     "paywall": true
-    }
-   ]
+   "dup_of": "bdd61d7460b5"
   },
   {
    "id": "fb0e9490d0df",
@@ -85,7 +79,13 @@
    "added": "2026-12-14T12:36:48+01:00",
    "paywall": true,
    "quelle_titel": "KI: Anthropic-Chef hält kein Modell für zu gefährlich für den Markt",
-   "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html"
+   "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ai-brake-dario-amodei-60-minutes"
+    }
+   ]
   },
   {
    "id": "70ac0fef5c42",
@@ -107,28 +107,7 @@
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
    "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "also": [
-    {
-     "source": "CIO",
-     "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462"
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html"
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html"
-    }
-   ]
+   "dup_of": "1c9da5c02552"
   },
   {
    "id": "b4cccfda0aa1",
@@ -150,7 +129,34 @@
    "added": "2026-12-14T14:00:36+01:00",
    "quelle_titel": "GPT-6.3 Astra wins back the crowd",
    "url": "https://www.therundown.ai/?newsletter=2026-12-14&story=gpt-63-astra-wins-back-the-crowd",
-   "dup_of": "2959f208af0b"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/"
+    }
+   ]
+  },
+  {
+   "id": "c4ef5dd6d1b1",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Amodei schlägt staatliche Bremse für Tempo der KI-Entwicklung vor",
+   "summary": "Anthropic-Chef Dario Amodei brachte im US-Fernsehen die Idee einer Regierungsbehörde ins Spiel, die das Entwicklungstempo von KI-Labors kontrollieren und notfalls bremsen soll. Damit positioniert er sich erneut für eine stärkere staatliche Regulierung der Branche.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "regulierung",
+    "ai-politik",
+    "amodei"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "Dario Amodei proposed a brake on AI development",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ai-brake-dario-amodei-60-minutes",
+   "dup_of": "fb0e9490d0df"
   },
   {
    "id": "b68ca8edd895",
@@ -217,12 +223,7 @@
    "added": "2026-12-14T12:34:13+01:00",
    "quelle_titel": "OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?",
    "url": "https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/",
-   "also": [
-    {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/?newsletter=2026-12-14&story=gpt-63-astra-wins-back-the-crowd"
-    }
-   ]
+   "dup_of": "b4cccfda0aa1"
   },
   {
    "id": "73c37c915078",
@@ -334,7 +335,13 @@
    "paywall": true,
    "quelle_titel": "Cyberangriffe in Australien: Australiens Premier Albanese fordert menschliche Kontrolle über KI",
    "url": "https://www.zeit.de/politik/ausland/2026-12/cyberangriffe-australien-anthony-albanese-openai-anthropic-alphabet",
-   "dup_of": "ebae586b2365"
+   "also": [
+    {
+     "source": "NZZ",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHdXbXBEZmZJNHNwcmU4MDBUU3BHc1hDUU42LV95U0VtbVRIcmNPM21LNDB3c0pJVnJkamMzQ3Uwci1STERMY3NoOVNpNHhvYmJKODNUZHhsUWowUXJka2dLZWppQ0wydTUxU0dCUUxXVWlvbTlVUENGczNxR1pxTVdMcjllTWd1T1pEUFo4QlpRZ1ZTTm1hbnJrTU5ITUU1Sy0tZUxiai1makVWTGRIZDhNcGJBQmZYVFg0Qg?oc=5",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "952801975c7f",
@@ -379,7 +386,7 @@
    "added": "2026-12-14T06:10:49+01:00",
    "quelle_titel": "Mobilfunk: Telekom startet KI-Assistenten für Handytelefonate",
    "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "1c9da5c02552"
   },
   {
    "id": "48ad1a5bd2ed",
@@ -424,7 +431,7 @@
    "added": "2026-12-14T06:10:49+01:00",
    "quelle_titel": "Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate",
    "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "1c9da5c02552"
   },
   {
    "id": "393773679290",
@@ -543,6 +550,72 @@
    "url": "https://www.therundown.ai/?newsletter=2026-12-14&story=metas-brain-ai-pulls-movie-clips-from-mri-scans"
   },
   {
+   "id": "ce059018d12c",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Anthropic-Nutzer fordern vor allem mehr Sicherheit bei KI-Entwicklung",
+   "summary": "Anthropic hat rund 490.000 Gespräche mit Claude-Nutzern in 180 Ländern ausgewertet. Der häufigste Wunsch war eine sicherere Entwicklung von KI, erst danach folgten besserer Zugang und niedrigere Preise. In reichen Ländern stand Sicherheit im Vordergrund, in ärmeren Regionen dominierte die Forderung nach günstigerem Zugang.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "ki-sicherheit",
+    "umfrage",
+    "nutzer"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "Claude users' top ask for Anthropic is safer AI",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=claude-users-top-ask-safer-ai",
+   "dup_of": "009ee34a540f"
+  },
+  {
+   "id": "335f9f2ef30c",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Köderspiele bremsen KI-gestützte Angriffe in Sicherheitstests",
+   "summary": "Die Sicherheitsfirma Tracebit hat in Testumgebungen gezielt unlösbare Köderaufgaben platziert, um KI-gesteuerte Angreifer abzulenken. Dadurch sank die Zahl erfolgreich erreichter Angriffsziele um 21 Prozent.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "cybersecurity",
+    "ki-sicherheit",
+    "honeypot",
+    "tracebit"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "Decoy games slowed AI attackers in Tracebit tests",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=tracebit-decoy-games-slow-ai-attackers",
+   "dup_of": "24ba350e4efe"
+  },
+  {
+   "id": "8eabed8679ce",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Google Cloud deckt Schwächen bei Selbsttests von Coding-Agenten auf",
+   "summary": "In einer Untersuchung von Google Cloud bestanden 37 Durchläufe von Coding-Agenten ihre eigenen, selbst geschriebenen Tests, 27 davon scheiterten aber an einer unabhängigen Musterlösung. Das zeigt, wie unzuverlässig Selbsttests in mehrstufigen KI-Coding-Workflows sein können.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "coding-agenten",
+    "qualitaetssicherung",
+    "google-cloud",
+    "ki-agenten"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "kurios": "27 von 37 KI-Coding-Läufen bestanden eigene Tests, scheiterten aber an echter Lösung",
+   "quelle_titel": "Google Cloud caught agents passing flawed code",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=google-cloud-agents-pass-flawed-code"
+  },
+  {
    "id": "c5729047071a",
    "date": "2026-12-14",
    "published": "2026-12-14T07:34+01:00",
@@ -562,7 +635,7 @@
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "Telekom startet KI-Assistent im Handynetz: Das kann der Magenta AI Assistent",
    "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "1c9da5c02552"
   },
   {
    "id": "dd4c05e38402",
@@ -585,7 +658,7 @@
    "quelle_titel": "Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live - auch auf alten Handys",
    "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html",
    "kontext": "Der Magenta AI Assistant basiert auf einer Kooperation der Telekom mit ElevenLabs und OpenAI, wobei die Sprachdaten laut Anbieter in der EU verarbeitet und nicht gespeichert werden. Mit dem Angebot will die Telekom die schwächelnde Sprachtelefonie beleben, deren Nutzung laut Bundesnetzagentur seit 2021 um fast ein Fünftel gesunken ist. International gibt es eine vergleichbare Funktion bislang nur bei SK Telecom in Südkorea, hierzulande arbeitet immerhin Vodafone an etwas Ähnlichem. Ab Juni 2027 wird der Dienst kostenpflichtig.",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "1c9da5c02552"
   },
   {
    "id": "435cae2ff3f2",
@@ -695,7 +768,8 @@
    "source_id": "heise-ki",
    "added": "2026-12-14T12:35:06+01:00",
    "quelle_titel": "Kommentar: Agentensturm auf Europa",
-   "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+   "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "dup_of": "0a7e76496a8b"
   },
   {
    "id": "c036d718de76",
@@ -717,7 +791,7 @@
    "added": "2026-12-14T12:34:13+01:00",
    "quelle_titel": "How a Video Game Tricked AI Hackers Into Wasting Time and Money",
    "url": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/",
-   "dup_of": "19c6a327d78a"
+   "dup_of": "24ba350e4efe"
   },
   {
    "id": "7efd36d351eb",
@@ -784,7 +858,28 @@
    "added": "2026-12-14T12:35:06+01:00",
    "quelle_titel": "Telekom kontert WhatsApp: KI-Assistent übersetzt direkt im Netz",
    "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html",
-   "dup_of": "70ac0fef5c42"
+   "also": [
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462"
+    },
+    {
+     "source": "stern Digital",
+     "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html"
+    },
+    {
+     "source": "stern Digital",
+     "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html"
+    }
+   ]
   },
   {
    "id": "d1f7ee0b6428",
@@ -829,7 +924,7 @@
    "kurios": "KI-Hacker werden ausgerechnet mit Tetris und NetHack in digitale Zeitfallen gelockt",
    "quelle_titel": "Sicherheitsforscher locken KI-Hacker mit Tetris und NetHack in digitale Zeitfallen",
    "url": "https://the-decoder.de/sicherheitsforscher-locken-ki-hacker-mit-tetris-und-nethack-in-digitale-zeitfallen/",
-   "dup_of": "19c6a327d78a"
+   "dup_of": "24ba350e4efe"
   },
   {
    "id": "d460f4b298df",
@@ -894,6 +989,221 @@
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "CIO des Jahres Mossanen auf den Hamburger IT-Strategietagen 2027",
    "url": "https://www.cio.de/article/4258624/cio-des-jahres-mossanen-auf-den-hamburger-it-strategietagen-2027.html"
+  },
+  {
+   "id": "fb92b452ab1d",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Senatorin Warren unterstützt Chip-Exportbeschränkungen gegen China",
+   "summary": "Die demokratische Senatorin Elizabeth Warren befürwortet schärfere Exportkontrollen für Chips und zusätzliche KI-Sicherheitsvorkehrungen gegenüber China. Innerhalb der Demokraten gibt es jedoch Kritik an der Darstellung eines KI-Wettrüstens mit China.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "chip-export",
+    "china",
+    "us-politik",
+    "exportkontrolle"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "Sen. Elizabeth Warren backed chip limits and safeguards toward China",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=warren-backs-china-ai-chip-limits"
+  },
+  {
+   "id": "d429a5ad0fa0",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "KI-Agenten nähern sich menschlichem Niveau bei Täuschungsspielen",
+   "summary": "Die Forschungsorganisation METR hat KI-Agenten in sozialen Täuschungsspielen gegen menschliche Gegner antreten lassen. Erste Tests zeigen, dass die Agenten dabei bereits an das Niveau menschlicher Anfänger heranreichen.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-agenten",
+    "metr",
+    "forschung",
+    "taeuschung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "METR pitted AI agents against humans",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=metr-agents-vs-adversaries"
+  },
+  {
+   "id": "fc5369bf9d1f",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "No Slop UI soll klobige Oberflächen von Coding-Agenten aufhübschen",
+   "summary": "Das kostenlose Open-Source-Tool verleiht Claude Code und Codex eine zusätzliche Design-Fähigkeit, um unansehnliche Benutzeroberflächen zu verbessern, ohne funktionierende Teile zu verändern.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "coding-agent",
+    "ui-design",
+    "open-source",
+    "tool"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "No Slop UI polishes screens your coding agent builds",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=no-slop-ui-coding-agent-design-skill"
+  },
+  {
+   "id": "772b5ff30865",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "ArtifactKit macht KI-generierte Seiten teilbar und weiter bearbeitbar",
+   "summary": "Das Tool wandelt von KI erstellte Webseiten in einen teilbaren Link um, den auch ein anderer Agent weiterbearbeiten kann. Die ersten drei Artefakte sind kostenlos nutzbar.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-tool",
+    "artifacts",
+    "sharing",
+    "coding-agent"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "ArtifactKit turns AI-made pages into editable shareable links",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=artifactkit-shareable-ai-artifact-links"
+  },
+  {
+   "id": "f913b1fe534d",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "DocsAlot-Widget beantwortet Website-Besuchern Fragen aus der Hilfe-Doku",
+   "summary": "Das Widget lässt sich in Websites einbinden und beantwortet Besucherfragen direkt auf Basis der eigenen Hilfedokumentation, inklusive Quellenangaben.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "chatbot",
+    "support",
+    "helpdesk",
+    "ki-tool"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "DocsAlot Support Widget answers visitors from your help docs",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=docsalot-support-widget"
+  },
+  {
+   "id": "4ace247cd429",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Kostenloses Browser-Tool übernimmt das Mastering von Musikaufnahmen",
+   "summary": "Das Tool bearbeitet Songaudio direkt im Browser, ohne dass ein Upload nötig ist. Es ist bis zu zwei Downloads täglich kostenlos nutzbar, danach kostet es 5 US-Dollar im Monat.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "audio",
+    "mastering",
+    "musik",
+    "ki-tool"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "Free AI Mastering polishes song audio in-browser",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=free-ai-mastering"
+  },
+  {
+   "id": "217fe05ffd03",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Neues offenes Mini-Modell macht Trainingsverlauf von KI sichtbar",
+   "summary": "Bienenelfe-Mini ist ein kleines, kostenlos nutzbares Englisch-Deutsch-Sprachmodell, das speziell für die Forschung an Veränderungen während des Trainingsprozesses gedacht ist. Es ist nicht für den produktiven Einsatz gedacht, sondern soll helfen zu verstehen, wie sich Modelle im Laufe des Trainings entwickeln.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "open source",
+    "sprachmodell",
+    "forschung",
+    "training"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "Bienenelfe-Mini lets you study a small model's training changes",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=bienenelfe-mini-small-model-training-study"
+  },
+  {
+   "id": "64ddabc0ab7e",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "KI-Tool Weaver macht aus E-Mail-Fluten konkrete Aufgaben",
+   "summary": "Weaver durchsucht volle E-Mail-Postfächer, erkennt offene Aufgaben und formuliert passende Antwortentwürfe, die Nutzer vor dem Versand noch freigeben müssen. Das Tool befindet sich aktuell in der Beta-Phase und ist kostenlos nutzbar.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "produktivität",
+    "e-mail",
+    "ki-assistent",
+    "beta"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "Weaver turns buried email threads into to-dos and drafts",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=weaver-email-to-dos-and-drafts"
+  },
+  {
+   "id": "01c60a7bc901",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "Tabifai verwandelt Websuchen automatisch in fertige Datentabellen",
+   "summary": "Mit Tabifai lassen sich Suchanfragen wie Wohnungen unter einem bestimmten Preis in einer Stadt direkt in eine befüllte Tabelle mit Webdaten umwandeln. Das Tool korrigiert sich selbst, wenn sich Quellwebsites ändern, und ist nach einer kostenlosen Testphase für 49 Dollar im Monat erhältlich.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "datenrecherche",
+    "automatisierung",
+    "websuche",
+    "tool"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "praxis": true,
+   "quelle_titel": "Tabifai turns web search requests into filled data tables",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=tabifai-web-data-to-table"
+  },
+  {
+   "id": "6d1eab046b1c",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:30+01:00",
+   "headline": "ACE Music v1 Flash erstellt fertige Songs aus Text und Stilvorgabe",
+   "summary": "Das Tool generiert direkt im Browser Songs aus vorgegebenem Musikstil und Liedtext, bis zu zehnmal täglich kostenlos nutzbar. Es reiht sich in die wachsende Zahl KI-gestützter Musikgeneratoren ein.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "musikgenerierung",
+    "ki-tool",
+    "kreativtools"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-14T14:04:04+01:00",
+   "quelle_titel": "ACE Music v1 Flash turns lyrics and style into a song",
+   "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ace-music-v1-flash"
   },
   {
    "id": "a0166fb00b8d",
@@ -1065,7 +1375,7 @@
    "added": "2026-12-14T12:34:13+01:00",
    "quelle_titel": "😺 Claude users want safer AI",
    "url": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/",
-   "dup_of": "0b6ce179d6c3"
+   "dup_of": "009ee34a540f"
   },
   {
    "id": "b82f14a69574",

@@ -453,6 +453,10 @@
     {
      "source": "Lebensmittel Zeitung",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTRaUTlZMlNvSmduSkdCRFhLWkNjOTdrMy1yODZNYmNtZVlNelFvcjdJbDdmYUxudnRUVkJJalpMV1hZXzdBTGxZWHVFbk9sVmM3OU5LUjM4dG9HeFJmSFJYbHJDOENyYnFRVGI4QzNqeUFVN0JMbWt5ZU9XY3dld2U0LXNsTk5vR19LNTRobEpORi1xQ1g5QlN6aGNWWFBBY19WbHlKUGdJRXpWclRzY08teHVJUDZ2dGFobWYzajJlUQ?oc=5"
+    },
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     }
    ]
   },
@@ -542,16 +546,7 @@
    "quelle_titel": "Anthropic-Umfrage zeigt KI-Sorge: Menschen fürchten, das Denken zu verlernen",
    "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/",
    "kontext": "Anthropic bezeichnet die Befragung als bislang größte qualitative Studie zu KI-Nutzung, wobei die Ergebnisse wegen der Selbstauswahl der Teilnehmenden nicht repräsentativ für die Allgemeinheit sind. Auffällig ist zudem ein wirtschaftliches Gefälle: Je wohlhabender ein Land, desto mehr Menschen fordern sicherere KI, in ärmeren Ländern dominiert die Sorge um die Kosten. Besonders kritisch sehen Beschäftigte in Medien, Design und Software ihre persönliche wirtschaftliche Lage durch KI.",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/"
-    },
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-    }
-   ]
+   "dup_of": "009ee34a540f"
   },
   {
    "id": "3a969307fb9e",
@@ -791,7 +786,24 @@
    "kurios": "KI-Agenten lassen sich mit einer Runde Tetris vom Hackerangriff abbringen.",
    "quelle_titel": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
    "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html",
-   "dup_of": "19c6a327d78a"
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/sicherheitsforscher-locken-ki-hacker-mit-tetris-und-nethack-in-digitale-zeitfallen/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=tracebit-decoy-games-slow-ai-attackers"
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+   ]
   },
   {
    "id": "a414151c792e",
@@ -1046,7 +1058,20 @@
    "quelle_titel": "Claude users’ biggest request is AI safety",
    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
    "kontext": "Von den rund 490.000 Befragten sprachen über 215.000 Teilnehmende ungefragt das Thema Abhängigkeit an, mehr als 60 Prozent davon hatten bei sich oder anderen bereits übermäßige Nutzung beobachtet. Der Wunsch nach mehr Sicherheit war in wohlhabenden Ländern besonders ausgeprägt, während ärmere Länder häufiger die hohen Kosten der Technologie bemängelten. Anthropic räumt selbst ein, dass die Ergebnisse wegen der Selbstauswahl der Teilnehmenden nicht repräsentativ sind. Am kritischsten bewerteten Beschäftigte in Medien, Design und IT die wirtschaftlichen Folgen von KI.",
-   "dup_of": "0b6ce179d6c3"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=claude-users-top-ask-safer-ai"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/"
+    },
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/"
+    }
+   ]
   },
   {
    "id": "005e7a9f1102",
@@ -1433,20 +1458,7 @@
    "kurios": "Ausgerechnet Tetris-Mechaniken sollen KI-Cyberangriffe ausbremsen",
    "quelle_titel": "Researchers found that video games like Tetris can hinder AI cyberattacks",
    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/sicherheitsforscher-locken-ki-hacker-mit-tetris-und-nethack-in-digitale-zeitfallen/"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html"
-    }
-   ]
+   "dup_of": "24ba350e4efe"
   },
   {
    "id": "20e7485230e4",
