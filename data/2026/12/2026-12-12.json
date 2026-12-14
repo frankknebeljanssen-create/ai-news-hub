@@ -1,38 +1,34 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-13T14:25:28+01:00",
+ "generated_at": "2026-12-14T01:07:14+01:00",
  "overview": [
   {
-   "id": "8be1df6395dc",
-   "text": "OpenAI veröffentlicht GPT-6.3 Astra, das Audio und Video deutlich zuverlässiger erfasst und für technische Aufgaben länger intern nachdenkt."
-  },
-  {
    "id": "34f7565b11b8",
-   "text": "Im persistenten Modus arbeitet Codex mehrstufige Projekte eigenständig ab und ruht zwischendurch ohne Tokenverbrauch."
-  },
-  {
-   "id": "ee664cb86545",
-   "text": "Laut einem Bericht verfehlte OpenAI im November die meisten internen Umsatzziele, was Zweifel an den teuren Rechenkapazitäten nährt."
-  },
-  {
-   "id": "77fc56c4ac3c",
-   "text": "Frühere Sicherheitsfachleute von OpenAI und Anthropic fordern Gesetze, weil der Wettbewerbsdruck interne Schutzmaßnahmen ausgehöhlt habe."
-  },
-  {
-   "id": "cd5f4dafa325",
-   "text": "Das britische AI Security Institute legt erstmals technische Leitlinien zu Monitoring, Transparenz und Risikodokumentation für Spitzenmodelle vor."
-  },
-  {
-   "id": "5a939f74e12d",
-   "text": "Die Ukraine meldet den ersten Abschuss einer russischen Jetdrohne durch eine KI-gesteuerte Abfangdrohne und befeuert so die Debatte um Waffenautonomie."
+   "text": "OpenAI stellt den persistenten Modus von Codex mit GPT-6.3 Astra vor, der selbstständig an langen Projekten wie App-Migrationen arbeitet."
   },
   {
    "id": "527028f86d25",
-   "text": "Googles gemeinsam mit Samsung entwickelte KI-Brille überzeugt in ersten Tests und wird für Meta zur ernsten Konkurrenz, Datenschutzfragen bleiben offen."
+   "text": "Erste Tests bescheinigen Googles mit Samsung entwickelter KI-Brille starke Konkurrenzfähigkeit gegenüber Meta, Datenschutzfragen bleiben offen."
   },
   {
-   "id": "8763212658b1",
-   "text": "In Ho-Chi-Minh-Stadt werden mehr als 700 Dozenten der Erwachsenenbildung für den Einsatz von KI-Anwendungen qualifiziert."
+   "id": "5a939f74e12d",
+   "text": "Die Ukraine meldet den ersten Abschuss einer russischen Jetdrohne durch eine KI-gesteuerte Abwehrdrohne und wirft damit Fragen zur Autonomie auf."
+  },
+  {
+   "id": "093b2a1bbde4",
+   "text": "Ex-CISA-Chefin Jen Easterly warnt, dass sich das Zeitfenster zur Eindämmung von KI-Sicherheitsrisiken zunehmend schließt."
+  },
+  {
+   "id": "77fc56c4ac3c",
+   "text": "Ehemalige Sicherheitsmitarbeiter von OpenAI und Anthropic fordern gesetzliche Regeln, weil Wettbewerbsdruck interne Sicherheitsbemühungen untergrabe."
+  },
+  {
+   "id": "d4c4215717e7",
+   "text": "Deepmind stellt einen AlphaFold-Nachfolger vor, der erstmals auch Wechselwirkungen zwischen Proteinen in Zellen systematisch kartiert."
+  },
+  {
+   "id": "6811fe6a46f4",
+   "text": "Ein deutscher Erfahrungsbericht aus 20 Projekten zeigt, dass Agentic Coding Zeit beim Schreiben spart, aber beim Review wieder verliert."
   }
  ],
  "items": [
@@ -59,7 +55,7 @@
    "quelle_titel": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
    "kontext": "Nach dem schwach aufgenommenen Vorgänger stand OpenAI unter Zugzwang, zumal Konkurrenzmodelle zuletzt Marktanteile gewannen. Der Start fiel symbolträchtig auf den elften Geburtstag des Unternehmens, verbunden mit einer öffentlichen Entschuldigung für die vorige Version. Der Dauerbetrieb ersetzt die bisherigen Stufen für den Rechenaufwand und lässt das Modell bis zu einen Tag an einer einzigen Aufgabe arbeiten. In OpenAIs Kernel-Benchmark hob das die Trefferquote spürbar, was die Frage nach sinnvollen Laufzeiten praktisch beantwortet.",
-   "dup_of": "0f636e497880"
+   "dup_of": "a0beaac744c1"
   },
   {
    "id": "8be1df6395dc",
@@ -82,7 +78,7 @@
    "added": "2026-12-13T14:16:46+01:00",
    "quelle_titel": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
    "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
-   "dup_of": "0f636e497880"
+   "dup_of": "a0beaac744c1"
   },
   {
    "id": "34f7565b11b8",
@@ -126,7 +122,8 @@
    "added": "2026-12-13T14:17:34+01:00",
    "quelle_titel": "[AINews] TRACE Act tracks Open Weights Downloads",
    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-   "kontext": "Eingebracht haben den Entwurf die Abgeordneten Gottheimer und Moolenaar parteiübergreifend; Plattformen wie Hugging Face und GitHub müssten Identitäten prüfen, auch beim Abruf über die Kommandozeile. Im Visier stehen vor allem chinesische Modelle, dazu alles oberhalb einer vom Handelsministerium festgelegten Größenschwelle, flankiert von Bußgeldern für Anbieter und Nutzer. Ein zweiter Entwurf, der SAFE AI Act, ginge weiter und würde auch Quantisierungen und Feinabstimmungen einbeziehen. Gesetz ist bislang keines von beidem."
+   "kontext": "Eingebracht haben den Entwurf die Abgeordneten Gottheimer und Moolenaar parteiübergreifend; Plattformen wie Hugging Face und GitHub müssten Identitäten prüfen, auch beim Abruf über die Kommandozeile. Im Visier stehen vor allem chinesische Modelle, dazu alles oberhalb einer vom Handelsministerium festgelegten Größenschwelle, flankiert von Bußgeldern für Anbieter und Nutzer. Ein zweiter Entwurf, der SAFE AI Act, ginge weiter und würde auch Quantisierungen und Feinabstimmungen einbeziehen. Gesetz ist bislang keines von beidem.",
+   "dup_of": "505845c5faa5"
   },
   {
    "id": "962f675742e7",
@@ -149,7 +146,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html",
-   "dup_of": "0f636e497880"
+   "dup_of": "a0beaac744c1"
   },
   {
    "id": "5a939f74e12d",
@@ -218,26 +215,7 @@
    "quelle_titel": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
    "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "kontext": "Terminal-Bench schickt Agenten mit einigen Dutzend Aufgaben in eine Kommandozeilen-Umgebung; als gelöst zählt nur, was alle Prüfungen besteht. An den Listenpreisen ändert OpenAI nichts, der Vorteil soll allein daraus entstehen, dass Astra je Aufgabe weniger Token verbraucht. Beim Punktestand liegt das Modell nur knapp vor Anthropic, und Googles Gemini kostet pro Aufgabe kaum mehr. Zugleich verdreifacht OpenAI die Nutzungslimits in den Bezahltarifen.",
-   "also": [
-    {
-     "source": "Latent Space",
-     "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html"
-    },
-    {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren-16400427.html",
-     "paywall": true
-    }
-   ]
+   "dup_of": "a0beaac744c1"
   },
   {
    "id": "6abf35e9d2b5",
@@ -372,7 +350,8 @@
    "added": "2026-12-13T14:16:21+01:00",
    "quelle_titel": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "kontext": "Grundlage sind Recherchen des Wall Street Journal, wonach vor allem das Geschäft mit Unternehmenskunden weit hinter den Vorgaben blieb, während auch Abos und Werbeerlöse enttäuschten. Bei wichtigen Partnern gingen die Ausgaben spürbar zurück. Als Gründe gelten Preissenkungen und ein schwach aufgenommener Modellstart, den auch Firmenchef Sam Altman selbstkritisch einordnete. Die Hoffnung ruht nun auf der frisch veröffentlichten Nachfolgeversion."
+   "kontext": "Grundlage sind Recherchen des Wall Street Journal, wonach vor allem das Geschäft mit Unternehmenskunden weit hinter den Vorgaben blieb, während auch Abos und Werbeerlöse enttäuschten. Bei wichtigen Partnern gingen die Ausgaben spürbar zurück. Als Gründe gelten Preissenkungen und ein schwach aufgenommener Modellstart, den auch Firmenchef Sam Altman selbstkritisch einordnete. Die Hoffnung ruht nun auf der frisch veröffentlichten Nachfolgeversion.",
+   "dup_of": "585440227e62"
   },
   {
    "id": "77fc56c4ac3c",
@@ -396,6 +375,28 @@
    "quelle_titel": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "kontext": "Hinter dem Vorstoß stehen zwei Aussteiger, die zur Organisation Encode gewechselt sind, die bereits an Sicherheitsgesetzen in Kalifornien und New York mitgewirkt hat. Ihr nächstes Ziel ist ein kalifornischer Entwurf, der dem Staat Mittel zur Verlangsamung geben soll, etwa Grenzen für Rechenleistung oder Wartefristen, bevor ein neues Modell die Forschung weitertreibt. Auslöser ist die rasch wachsende Rolle der Systeme bei ihrer eigenen Weiterentwicklung."
+  },
+  {
+   "id": "d4c4215717e7",
+   "date": "2026-12-12",
+   "published": "2026-12-12T20:07+01:00",
+   "headline": "Googles Alphafold-Nachfolger kartiert Signalwege in Zellen",
+   "summary": "Deepmind hat ein neues KI-Modell vorgestellt, das aufbauend auf AlphaFold nicht nur die Struktur von Proteinen, sondern auch deren Wechselwirkungen im Gewebe erfasst. Damit lässt sich erstmals systematisch abbilden, welche Moleküle bestimmte Schaltstellen in Zellen aktivieren oder bremsen, ein Zusammenhang, der bislang an den meisten bekannten Schaltstellen unbekannt war.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "deepmind",
+    "alphafold",
+    "proteine",
+    "biologie"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2026-12-14T00:59:47+01:00",
+   "quelle_titel": "Neues KI-Modell von Deepmind: Wie Googles Alphafold die Kommunikation in unseren Zellen kartiert",
+   "url": "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414",
+   "kontext": "Hinter dem System steckt eine Zusammenarbeit von Google Deepmind mit dem Europäischen Laboratorium für Molekularbiologie in Heidelberg, veröffentlicht am 10. Dezember. Alphafold Kinome baut auf Alphafold 3 auf, ergänzt um trainierbare Zusatzmodule, weil das Ausgangsmodell bei dieser Zuordnung allein zu schwach abschnitt. Im Fokus stehen Kinasen, Enzyme, die durch Phosphat Markierungen Signale wie Zellwachstum oder DNA Reparatur steuern. Gerät dieser Mechanismus aus dem Takt, begünstigt das Krankheiten wie Krebs, Immunstörungen oder neurodegenerative Leiden."
   },
   {
    "id": "15f1b804cfa5",
@@ -423,6 +424,10 @@
     {
      "source": "Golem",
      "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html"
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
     }
    ]
   },
@@ -513,6 +518,71 @@
    "url": "https://www.heise.de/news/Developer-Haeppchen-Android-18-Observability-KI-Modell-fuer-Agenten-von-Grafana-11556018.html"
   },
   {
+   "id": "6811fe6a46f4",
+   "date": "2026-12-12",
+   "published": "2026-12-12T10:00+01:00",
+   "headline": "Agentic Coding: Nach dem Hype folgt die Rechnung beim Review",
+   "summary": "Ein Erfahrungsbericht aus 20 Kundenprojekten zeigt, dass KI-Agenten in der Softwareentwicklung das Schreiben von Code zwar beschleunigen, die eingesparte Zeit aber beim Prüfen und Testen wieder draufgeht. Der Artikel zieht Bilanz, was von der anfänglichen Begeisterung für Agentic Coding im Alltag übrig bleibt.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "agentic coding",
+    "softwareentwicklung",
+    "ki-agenten",
+    "erfahrungsbericht"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-14T00:59:47+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
+   "url": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html"
+  },
+  {
+   "id": "f89da6650a56",
+   "date": "2026-12-12",
+   "published": "2026-12-12T12:51+01:00",
+   "headline": "OpenAI, Google und Anthropic hängen an denselben Datenlieferanten",
+   "summary": "Eine Studie zeigt, dass große KI-Entwickler ihre Trainingsdaten überraschend oft von denselben wenigen Zulieferern wie Scale AI beziehen. Fällt einer dieser Zulieferer aus oder werden Daten manipuliert, könnte das mehrere konkurrierende Anbieter gleichzeitig treffen. Zudem spaltet sich das Liefernetzwerk entlang nationaler Grenzen zwischen den USA und China.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "trainingsdaten",
+    "lieferketten",
+    "scale ai",
+    "studie"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-14T00:59:47+01:00",
+   "quelle_titel": "Studie zeigt: OpenAI, Google und Anthropic teilen sich dieselben Datenzulieferer",
+   "url": "https://the-decoder.de/studie-zeigt-openai-google-und-anthropic-teilen-sich-dieselben-datenzulieferer/"
+  },
+  {
+   "id": "3a83c692780b",
+   "date": "2026-12-12",
+   "published": "2026-12-12T13:23+01:00",
+   "headline": "Offenes Bildmodell Molmo 3 schlägt Gemini und GPT bei Tiefenschätzung",
+   "summary": "Das Allen Institute for AI hat mit Molmo 3 ein offen zugängliches Bildmodell veröffentlicht, das räumliche Szenen einschließlich Entfernungen und Oberflächenausrichtung versteht. Trotz deutlich kleinerer Parameterzahl übertrifft es bei der Tiefenschätzung größere Modelle wie Gemini 4 Argon und GPT-6 Astra und zeigt auch als Grundlage für Robotersteuerungen Vorteile.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "molmo",
+    "ai2",
+    "open source",
+    "robotik"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-14T00:59:47+01:00",
+   "quelle_titel": "Ai2 Molmo 3 erklärt Geräte direkt im Foto und schätzt Entfernungen besser als große Frontier-Modelle",
+   "url": "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/"
+  },
+  {
    "id": "f34af1f34ed1",
    "date": "2026-12-12",
    "published": "2026-12-12T18:24+01:00",
@@ -534,12 +604,7 @@
    "kurios": "Umweltbilanz wird in Sesamkörnern und Sekunden Fernsehen ausgedrückt.",
    "quelle_titel": "OpenAI’s new water and power numbers are missing the big picture",
    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "also": [
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/openai-legt-zahlen-vor-so-viel-wasser-verbraucht-eine-chatgpt-anfrage-1778427"
-    }
-   ]
+   "dup_of": "8f7762d9bab5"
   },
   {
    "id": "534a152f98bc",
