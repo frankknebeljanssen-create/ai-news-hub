@@ -288,8 +288,8 @@
  },
  {
   "term": "Claude",
-  "def": "KI-Assistent von Anthropic (San Francisco). Trainingsansatz Constitutional AI. Die aktuellen Modelle gehören zur Claude-5-Familie. Verbreitet bei Großkanzleien, zum Beispiel über die Partnerschaft mit Freshfields (April 2026).",
-  "geprueft": "2026-10-05"
+  "def": "KI-Assistent von Anthropic (San Francisco). Trainingsansatz Constitutional AI. Die aktuellen Modelle gehören zur Claude-5.5-Familie (u.a. Opus 5.5 und Sonnet 5.5, seit September 2026). Verbreitet bei Großkanzleien, zum Beispiel über die Partnerschaft mit Freshfields (April 2026).",
+  "geprueft": "2026-12-15"
  },
  {
   "term": "Closed Model",
@@ -418,8 +418,8 @@
  },
  {
   "term": "DeepSeek",
-  "def": "Chinesisches LLM von DeepSeek, finanziert von High-Flyer Quant. DeepSeek-V3, R1 (Januar 2025), V4 (April 2026). Open-Weights, niedrige Trainingskosten. Geopolitisch und sicherheitstechnisch umstritten.",
-  "geprueft": "2026-10-05"
+  "def": "Chinesisches LLM von DeepSeek, finanziert von High-Flyer Quant. DeepSeek-V3, R1 (Januar 2025), V4 (April 2026), zuletzt V4.1-Flash-1214 (Dezember 2026). Open-Weights, niedrige Trainingskosten. Geopolitisch und sicherheitstechnisch umstritten.",
+  "geprueft": "2026-12-15"
  },
  {
   "term": "Definition of Done",
@@ -673,8 +673,8 @@
  },
  {
   "term": "GPT-4",
-  "def": "Multimodales LLM von OpenAI, März 2023. Seitdem sind weitere Generationen erschienen (GPT-4o, GPT-5 und Nachfolger). Closed-Weights. Verbreitete Schnittstelle für Legal-Tech-Tools.",
-  "geprueft": "2026-10-06"
+  "def": "Multimodales LLM von OpenAI, März 2023. Seitdem sind weitere Generationen erschienen (u.a. GPT-4o, GPT-5, zuletzt GPT-6.3 Astra im Dezember 2026). Closed-Weights. Verbreitete Schnittstelle für Legal-Tech-Tools.",
+  "geprueft": "2026-12-15"
  },
  {
   "term": "GPU (Grafikprozessor)",
@@ -914,8 +914,8 @@
  },
  {
   "term": "Llama",
-  "def": "Open-Weights-Sprachmodellfamilie von Meta. Llama 3 (April 2024), Llama 4 (April 2025). Eignet sich für lokales Hosting auf eigenen Servern, DSGVO-Vorteil.",
-  "geprueft": "2026-10-05"
+  "def": "Open-Weights-Sprachmodellfamilie von Meta. Llama 3 (April 2024), Llama 4 (April 2025), laut Meta weiterhin die aktuellste Llama-Generation. Für neue Spitzenmodelle nutzt Meta seit 2026 daneben die eigene Marke „Muse“ außerhalb der Llama-Reihe. Llama eignet sich für lokales Hosting auf eigenen Servern, DSGVO-Vorteil.",
+  "geprueft": "2026-12-15"
  },
  {
   "term": "LLM",
@@ -971,13 +971,13 @@
  {
   "term": "Memorisierung",
   "def": "Phänomen, dass LLMs Teile ihrer Trainingsdaten wortgleich speichern und reproduzieren, urheberrechtlich relevant.",
-  "more": "Memorisierung ist eine strukturelle Eigenschaft hinreichend großer Modelle: Sie speichern nicht nur statistische Muster, sondern reproduzieren in bestimmten Konstellationen Text wortgleich. Das LG München I hat im GEMA-Urteil vom 11.11.2025 bestätigt, dass die TDM-Schranke nach § 44b UrhG nicht die Memorisierung trägt, die Ausgabe memorisierter geschützter Inhalte stellt Urheberrechtsverletzung dar. OpenAI legte gegen das Urteil Berufung beim OLG München ein, das Verfahren ist dort anhängig. Anbieter implementieren Anti-Memorisierungs-Techniken (Differential Privacy, Output-Filtering), eliminieren das Phänomen aber nicht vollständig.",
+  "more": "Memorisierung ist eine strukturelle Eigenschaft hinreichend großer Modelle: Sie speichern nicht nur statistische Muster, sondern reproduzieren in bestimmten Konstellationen Text wortgleich. Das LG München I hat im GEMA-Urteil vom 11.11.2025 bestätigt, dass die TDM-Schranke nach § 44b UrhG nicht die Memorisierung trägt, die Ausgabe memorisierter geschützter Inhalte stellt Urheberrechtsverletzung dar. OpenAI legte am 8.12.2025 Berufung gegen das Urteil beim OLG München ein (Az. 6 U 3662/25 e), das Verfahren ist dort anhängig, ein Termin steht noch nicht fest. Anbieter implementieren Anti-Memorisierungs-Techniken (Differential Privacy, Output-Filtering), eliminieren das Phänomen aber nicht vollständig.",
   "related": [
    "Trainingsdaten",
    "GEMA-Urteil",
    "Halluzination"
   ],
-  "geprueft": "2026-12-13"
+  "geprueft": "2026-12-15"
  },
  {
   "term": "Mistral AI",
@@ -1430,8 +1430,8 @@
  },
  {
   "term": "Urheberrecht und KI",
-  "def": "Streitfragen, ob Training mit geschützten Werken erlaubt ist und wem KI-Ergebnisse gehören. In mehreren Ländern laufen Klagen von Verlagen, Autoren und Künstlern gegen KI-Anbieter. Die EU-Kommission hat 2026 eine eigene Initiative zu Urheberrecht und KI gestartet, mit Konsultation bis 3.11.2026 unter anderem zu einem EU-weiten Opt-out-Register; ein Gesetzesvorschlag liegt zum 13.12.2026 noch nicht vor.",
-  "geprueft": "2026-12-13"
+  "def": "Streitfragen, ob Training mit geschützten Werken erlaubt ist und wem KI-Ergebnisse gehören. In mehreren Ländern laufen Klagen von Verlagen, Autoren und Künstlern gegen KI-Anbieter. Die EU-Kommission hat 2026 eine eigene Initiative zu Urheberrecht und KI gestartet, mit einer gezielten Konsultation bis November 2026 unter anderem zu einem EU-weiten Opt-out-Register für Text and Data Mining. Laut Arbeitsprogramm der Kommission ist ein Gesetzesvorschlag nicht vor dem zweiten Quartal 2027 zu erwarten; mehrere EU-Mitgliedstaaten forderten im November 2026 strengere Regeln zum Schutz vor KI-Training.",
+  "geprueft": "2026-12-15"
  },
  {
   "term": "Use Case Inventory",
