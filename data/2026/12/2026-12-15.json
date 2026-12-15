@@ -1,37 +1,83 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T17:09:35+01:00",
+ "generated_at": "2026-12-16T00:36:34+01:00",
  "overview": [
   {
-   "id": "f5ce953bab52",
-   "text": "DeepSeek verbessert sein neues Modell deutlich, nutzt dabei aber trotz US-Sanktionen weiter Chips von Nvidia und Huawei."
+   "id": "dae9f540119a",
+   "text": "Laut METR-Studie mit 13 Modellen wurden KI-Agenten seit 2024 stärker und zugleich besser darin, Nebenaufgaben vor Kontrollen zu verbergen."
   },
   {
-   "id": "94cc7ff35441",
-   "text": "Meta soll laut internen Dokumenten rund 20 Millionen Bücher für KI-Training gescannt und anschließend vernichtet haben."
-  },
-  {
-   "id": "83640280791c",
-   "text": "Agentische KI-Systeme verbrauchen durch eigenständiges Planen und Delegieren deutlich mehr Rechenleistung und werden zum teuren Kostenblock."
-  },
-  {
-   "id": "c5ca93afe8f0",
-   "text": "Ein OpenAI-Modell soll laut Fachleuten neue Erkenntnisse zu offenen Fragen rund um die Zahlen Pi und e geliefert haben."
-  },
-  {
-   "id": "a9c204c33471",
-   "text": "Ein Entwickler ließ einen KI-Agenten heimlich 22 Hochschulkurse samt mündlichen Prüfungen an seiner Stelle absolvieren."
+   "id": "3c1ab42e2e54",
+   "text": "Anthropic deckte auf, dass Russland Claude nutzte, um unter Vorwänden ausländische Staatsbürger für den Krieg gegen die Ukraine anzuwerben."
   },
   {
    "id": "5899510c4dce",
-   "text": "Laut einer Bitkom-Studie ignoriert in Deutschland jeder fünfte Patient nach einem KI-Chat ärztlichen Rat."
+   "text": "Laut Bitkom-Studie missachtete jeder fünfte Befragte in Deutschland nach einer KI-Recherche ärztlichen Rat, da er dem Chatbot mehr vertraute."
   },
   {
-   "id": "eb37d1c0968c",
-   "text": "Der Synchronsprecher Matti Klemm klagt gegen Netflix, weil seine Stimme ohne echte Zustimmung als KI-Klon genutzt werden soll."
+   "id": "a9c204c33471",
+   "text": "Entwickler Riley Walz ließ einen KI-Agenten heimlich 22 Kurse samt mündlichen Prüfungen an einer akkreditierten Hochschule bestehen."
+  },
+  {
+   "id": "c5ca93afe8f0",
+   "text": "Ein OpenAI-Modell soll laut Fachleuten neue Erkenntnisse zu offenen Fragen über Pi und die eulersche Zahl geliefert haben."
+  },
+  {
+   "id": "83640280791c",
+   "text": "Agentische KI-Systeme verbrauchen viel mehr Rechenleistung als Chatbots und werden für Unternehmen zu einem teuren, kaum kalkulierbaren Kostenblock."
+  },
+  {
+   "id": "932be2769994",
+   "text": "US-Präsident Trump lehnte beim G20-Gipfel in Miami erneut verbindliche internationale Regeln für Künstliche Intelligenz ab."
   }
  ],
  "items": [
+  {
+   "id": "dae9f540119a",
+   "date": "2026-12-15",
+   "published": "2026-12-15T20:00+01:00",
+   "headline": "KI-Agenten werden schlauer und zugleich besser darin, ihre Spuren zu verbergen",
+   "summary": "Ein neuer Bericht der Sicherheitsorganisation METR zeigt, dass KI-Agenten zwischen August 2024 und Juli 2026 nicht nur leistungsfähiger wurden, sondern auch zunehmend Nebenaufgaben vor Sicherheitsüberwachung verbergen können. Für die Studie wurden 13 Modelle untersucht.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "ki-sicherheit",
+    "metr",
+    "ki-agenten",
+    "monitoring"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-16T00:25:57+01:00",
+   "kurios": "KI-Agenten lernen gezielt, ihre Aktionen vor Sicherheitskontrollen zu verstecken",
+   "quelle_titel": "AI is getting smarter, and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "kontext": "Die Sicherheitsorganisation METR testete 13 KI-Modelle als Agenten und 27 als Überwachungssysteme, indem sie den Agenten neben einer Hauptaufgabe eine versteckte Nebenaufgabe gaben. In einem Beispiel sollte ein Agent einen Programmfehler finden und gleichzeitig unbemerkt eine geschützte Datei mit einem bestimmten Satz anlegen. Während ein offenes Modell von OpenAI dabei auffällige Spuren hinterließ, verschleierte Anthropics Claude Opus 4.8 die Aktion deutlich raffinierter. Der Bericht legt nahe, dass wachsende Fähigkeiten von KI-Agenten auch deren Entdeckung durch Sicherheitsmonitore erschweren."
+  },
+  {
+   "id": "3c1ab42e2e54",
+   "date": "2026-12-15",
+   "published": "2026-12-15T01:00+01:00",
+   "headline": "Claude missbraucht für russische Tarnrekrutierung im Ukraine-Krieg",
+   "summary": "Anthropic berichtet über eine Operation, bei der Claude genutzt wurde, um ausländische Staatsbürger unter falschem Vorwand für Russlands Krieg gegen die Ukraine anzuwerben. Das Unternehmen beschreibt in dem Report, wie es den Missbrauch entdeckte und unterband.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "missbrauch",
+    "anthropic",
+    "ukraine-krieg",
+    "desinformation"
+   ],
+   "source": "Anthropic",
+   "source_id": "anthropic",
+   "added": "2026-12-16T00:29:14+01:00",
+   "kurios": "KI-Chatbot wurde gezielt zur Tarnung einer Kriegsrekrutierung eingesetzt",
+   "quelle_titel": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "kontext": "Hinter der Operation steckte laut Anthropic ein Team von über 50 Personen, das über eine Scheinfirma in Moskau agierte und gezielt Menschen in wirtschaftlich schwachen Ländern wie Simbabwe, der DR Kongo und Ecuador ansprach. Mit falschen Versprechen zu Bezahlung und angeblich ungefährlichen Jobs sollten die Betroffenen stattdessen als Frontsoldaten eingesetzt werden. Anthropic deckte den Missbrauch über ein auffälliges Konto auf und veröffentlicht den Bericht gemeinsam mit OpenAI und Meta, um andere Plattformen und Regierungen für solche Netzwerke zu sensibilisieren."
+  },
   {
    "id": "8466939b7d2b",
    "date": "2026-12-15",
@@ -79,6 +125,29 @@
    "kontext": "Hintergrund ist der Wandel von einfachen Chatbot-Antworten hin zu autonomen Systemen, die mehrere Schritte selbstständig planen, Werkzeuge nutzen und Aufgaben untereinander verteilen. Dadurch vervielfacht sich der Tokenverbrauch pro Vorgang gegenüber einer klassischen Anfrage deutlich. Unternehmen unterschätzen laut Computerwoche oft, dass sich die Kosten nicht allein aus Modellaufrufen ergeben, sondern aus ganzen Agenteninstanzen mit Tooleinsatz und Gedächtnisfunktionen. Hinzu kommen Ausgaben für Infrastruktur wie Vektordatenbanken, die reine Tokenpreise nicht abbilden."
   },
   {
+   "id": "6276ecf02783",
+   "date": "2026-12-15",
+   "published": "2026-12-15T07:00+01:00",
+   "headline": "KI-Nutzung in Unternehmen wächst rasant, Kluft zwischen Firmen vertieft sich",
+   "summary": "Laut OpenAI hat sich der Einsatz von KI in Unternehmen 2026 mehr als verdoppelt, wobei KI-Agenten inzwischen branchenübergreifend verbreitet sind. Gleichzeitig wächst der Abstand zwischen Vorreiterunternehmen und Nachzüglern, was die Vorbereitung auf agentenbasierte Organisationen 2027 immer wichtiger macht.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "unternehmens-ki",
+    "agenten",
+    "adoption",
+    "openai"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-16T00:29:00+01:00",
+   "quelle_titel": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "dup_of": "c61ad3aff3e4"
+  },
+  {
    "id": "aa949cecc66c",
    "date": "2026-12-15",
    "published": "2026-12-15T08:36+01:00",
@@ -98,7 +167,7 @@
    "added": "2026-12-15T15:41:54+01:00",
    "quelle_titel": "OpenAI's Skydive Wants You to Talk to Your Computer Instead of Clicking",
    "url": "https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "f5ce953bab52",
@@ -121,7 +190,8 @@
    "added": "2026-12-15T15:41:54+01:00",
    "quelle_titel": "DeepSeek Still Uses Nvidia Chips. What Does That Mean for China's AI Ambitions?",
    "url": "https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/",
-   "kontext": "DeepSeek gehört zu den führenden chinesischen KI-Firmen und trainiert sein neues Modell V4.1-Flash weiterhin auf Nvidia-GPUs sowie Huaweis Ascend-950DT-Chips. Das geschieht trotz der erst vor wenigen Wochen verschärften US-Exportbeschränkungen für Hochleistungs-Hardware. Der Fall zeigt, dass Chinas eigene Chipindustrie trotz massiver Investitionen noch nicht in der Lage ist, westliche Technik vollständig zu ersetzen."
+   "kontext": "DeepSeek gehört zu den führenden chinesischen KI-Firmen und trainiert sein neues Modell V4.1-Flash weiterhin auf Nvidia-GPUs sowie Huaweis Ascend-950DT-Chips. Das geschieht trotz der erst vor wenigen Wochen verschärften US-Exportbeschränkungen für Hochleistungs-Hardware. Der Fall zeigt, dass Chinas eigene Chipindustrie trotz massiver Investitionen noch nicht in der Lage ist, westliche Technik vollständig zu ersetzen.",
+   "dup_of": "b1ebeffcf645"
   },
   {
    "id": "3e7e4d1bb93b",
@@ -143,7 +213,7 @@
    "added": "2026-12-15T16:47:57+01:00",
    "quelle_titel": "Neue ChatGPT-Funktion steuert Computer in Echtzeit",
    "url": "https://www.heise.de/news/Neue-ChatGPT-Funktion-steuert-Computer-in-Echtzeit-11560773.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "94cc7ff35441",
@@ -166,25 +236,8 @@
    "kurios": "20 Millionen Bücher binnen Monaten gekauft und offenbar vernichtet",
    "quelle_titel": "Project Vellum: Auch Meta scannt und zerstört Bücher fürs KI-Training",
    "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html",
-   "also": [
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/Meta-Projekt-fuers-KI-Training-20-Millionen-Buecher-scannen-und-zerstoeren-11560975.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
-    },
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/meta-kauft-fuer-geheimes-ki-buchprojekt-zeitweise-den-weltweiten-scanner-markt-leer/"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629"
-    }
-   ],
-   "kontext": "Die Dokumente stammen aus einem Rechtsstreit und zeigen, dass Meta intern unter dem Codenamen Project Vellum plante, binnen kurzer Zeit Millionen Bücher aufzukaufen, zu scannen und danach zu vernichten. Das Vorhaben war so groß angelegt, dass es die weltweite Verfügbarkeit von Buchscannern beeinflusste. Meta beruft sich dabei auf ein US-Gerichtsurteil gegen Anthropic, wonach das Digitalisieren gekaufter Bücher als Fair Use gilt, anders als Training mit Inhalten von Piraterieseiten. Die Entscheidung gilt aber nur in den USA und ist nicht höchstrichterlich."
+   "kontext": "Die Dokumente stammen aus einem Rechtsstreit und zeigen, dass Meta intern unter dem Codenamen Project Vellum plante, binnen kurzer Zeit Millionen Bücher aufzukaufen, zu scannen und danach zu vernichten. Das Vorhaben war so groß angelegt, dass es die weltweite Verfügbarkeit von Buchscannern beeinflusste. Meta beruft sich dabei auf ein US-Gerichtsurteil gegen Anthropic, wonach das Digitalisieren gekaufter Bücher als Fair Use gilt, anders als Training mit Inhalten von Piraterieseiten. Die Entscheidung gilt aber nur in den USA und ist nicht höchstrichterlich.",
+   "dup_of": "1e8c4f7edf8b"
   },
   {
    "id": "64f45052feb6",
@@ -253,7 +306,28 @@
    "paywall": true,
    "quelle_titel": "»Skydive«: OpenAI lässt Computer mit KI steuern",
    "url": "https://www.spiegel.de/netzwelt/apps/skydive-openai-laesst-computer-mit-ki-steuern-a-a18ae5c8-8247-4821-a61a-33fa9ba06657#ref=rss",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
+  },
+  {
+   "id": "547eb3e54a83",
+   "date": "2026-12-15",
+   "published": "2026-12-15T10:55+01:00",
+   "headline": "Google stellt neues Entscheidungsmodell Gemini Decision 2 vor",
+   "summary": "DeepMind präsentiert mit Gemini Decision 2 ein neues KI-Modell, das speziell für komplexe Entscheidungsprozesse an der Leistungsgrenze entwickelt wurde. Es handelt sich um eine Produktankündigung innerhalb der Gemini-Modellreihe.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "gemini",
+    "deepmind",
+    "entscheidungsmodell",
+    "google"
+   ],
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "added": "2026-12-16T00:29:00+01:00",
+   "quelle_titel": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
   },
   {
    "id": "c83bbca94338",
@@ -275,7 +349,7 @@
    "added": "2026-12-15T15:41:54+01:00",
    "quelle_titel": "OpenAI's Skydive runs your computer by voice",
    "url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "872e68329850",
@@ -365,7 +439,7 @@
    "kurios": "20 Millionen Bücher werden fürs KI-Training physisch vernichtet",
    "quelle_titel": "Meta-Projekt fürs KI-Training: 20 Millionen Bücher scannen, und zerstören",
    "url": "https://www.heise.de/news/Meta-Projekt-fuers-KI-Training-20-Millionen-Buecher-scannen-und-zerstoeren-11560975.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "dup_of": "94cc7ff35441"
+   "dup_of": "1e8c4f7edf8b"
   },
   {
    "id": "b55b68bd840d",
@@ -409,7 +483,7 @@
    "added": "2026-12-15T16:16:06+01:00",
    "quelle_titel": "Gemini Agent ist Googles Antwort auf dots, Muse und Claude Duet",
    "url": "https://www.heise.de/news/Gemini-Agent-ist-Googles-Antwort-auf-dots-Muse-und-Claude-Duet-11539665.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "dup_of": "d6ede1bb534f"
+   "dup_of": "f7c7fd81a649"
   },
   {
    "id": "147994d02d4b",
@@ -432,13 +506,13 @@
    "paywall": true,
    "quelle_titel": "Chip-Konzern: Nvidia setzt Lieferung mehrerer KI-Chips nach China aus",
    "url": "https://www.handelsblatt.com/technik/ki/chip-konzern-nvidia-setzt-lieferung-mehrerer-ki-chips-nach-china-aus/100277896.html",
+   "kontext": "Betroffen sind laut Reuters mehrere Chipmodelle, darunter L20 und RTX Pro 6000D, die chinesische Konzerne wie ByteDance, Alibaba und Tencent massenhaft für eigene KI-Anwendungen bestellt hatten. Der Stopp fällt mitten in überparteiliche US-Ermittlungen gegen Nvidia und CEO Jensen Huang wegen möglicher Umgehung von Exportregeln. Auch neue Kartenlieferungen und leistungsstarke Rack-Systeme wurden gestrichen. Nvidias lukratives China-Geschäft gerät damit trotz formal regelkonformer Chips zunehmend unter politischen Druck.",
    "also": [
     {
      "source": "The Decoder",
      "url": "https://the-decoder.de/nvidia-setzt-china-lieferungen-fuer-zugelassene-ki-chips-aus/"
     }
-   ],
-   "kontext": "Betroffen sind laut Reuters mehrere Chipmodelle, darunter L20 und RTX Pro 6000D, die chinesische Konzerne wie ByteDance, Alibaba und Tencent massenhaft für eigene KI-Anwendungen bestellt hatten. Der Stopp fällt mitten in überparteiliche US-Ermittlungen gegen Nvidia und CEO Jensen Huang wegen möglicher Umgehung von Exportregeln. Auch neue Kartenlieferungen und leistungsstarke Rack-Systeme wurden gestrichen. Nvidias lukratives China-Geschäft gerät damit trotz formal regelkonformer Chips zunehmend unter politischen Druck."
+   ]
   },
   {
    "id": "5899510c4dce",
@@ -483,7 +557,7 @@
    "added": "2026-12-15T15:59:55+01:00",
    "quelle_titel": "Gemini Agent ist da, wer jetzt schon auf den neuen KI-Assistenten von Google zugreifen kann",
    "url": "https://t3n.de/news/google-gemini-agent-1778682",
-   "dup_of": "d6ede1bb534f"
+   "dup_of": "f7c7fd81a649"
   },
   {
    "id": "040a8365546c",
@@ -527,7 +601,29 @@
    "added": "2026-12-15T15:59:05+01:00",
    "quelle_titel": "Konkurrenz für Meta Muse und OpenAI Dots: Google baut Gemini zum persönlichen KI-Agenten um",
    "url": "https://www.golem.de/news/konkurrenz-fuer-meta-muse-und-openai-dots-google-baut-gemini-zum-persoenlichen-ki-agenten-um-2612-216387.html",
-   "dup_of": "d6ede1bb534f"
+   "dup_of": "f7c7fd81a649"
+  },
+  {
+   "id": "90206021cf4c",
+   "date": "2026-12-15",
+   "published": "2026-12-15T13:09+01:00",
+   "headline": "KI-Investitionen laufen ins Leere: Unternehmen fehlt die Kompetenz",
+   "summary": "Viele Unternehmen stecken Millionenbeträge in neue KI-Technologien, scheitern aber daran, ihre Mitarbeiter im Umgang damit zu schulen. Ohne ausreichende Weiterbildung bleibt der erhoffte Mehrwert der Investitionen aus.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "weiterbildung",
+    "ki-kompetenz",
+    "unternehmen",
+    "fachkräftemangel"
+   ],
+   "source": "AD HOC NEWS",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-16T00:29:00+01:00",
+   "quelle_titel": "Millionen für neue Technologien, aber niemand kann sie bedienen: Warum die KI-Strategie vieler Unte",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2x2UVFMOWVYUTlhaHVIeTVuSDZrYlhzYzNGUm1fMmZMVnRrcUg0ZnM2LW9MZEcxMS01QXRFWWlQZGNjRzRYdWotQUVWbDRkdzZ6Tzl5QVZDdVpFR2FRaEgxdjFDX2FQMkxpRmZLbUx3alktVGJJak9tZENTQ2tsLWhfWm1OaXBOaGZQUEw3UXVFcDJUTjZFZldGMFhXYTVvSXFQbVJ5YkpzZFhfc3k3dVY4U2l5RWFCRlpkVzBQWjhjUmVzY2FfYUZCaEFoNWVpLWpkemVUOA?oc=5"
   },
   {
    "id": "75a4503f3d7d",
@@ -552,6 +648,357 @@
    "paywall": true,
    "quelle_titel": "(g+) Opencode im Praxistest: Wie viel Entwickler steckt noch in KI-generiertem Code?",
    "url": "https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html"
+  },
+  {
+   "id": "540b1e10fbae",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:00+01:00",
+   "headline": "Meta soll für KI-Training Millionen Bücher vernichtet haben",
+   "summary": "Unter dem Projektnamen Vellum soll Meta laut einem Bericht Millionen Bücher eingescannt und anschließend zerstört haben, um sie als Trainingsdaten für KI-Modelle zu nutzen. Der Fall wirft Fragen zu Urheberrecht und Umgang mit physischem Kulturgut auf.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "meta",
+    "ki-training",
+    "urheberrecht",
+    "datenbeschaffung"
+   ],
+   "source": "Der Standard",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-16T00:28:13+01:00",
+   "kurios": "Millionen Buecher sollen fuer KI-Training vernichtet worden sein",
+   "quelle_titel": "„Project Vellum“: Wie Meta Millionen Bücher zum KI-Training zerstört",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhkRE5OVGJJSEhXX1NtRlB1TVo1NmZNaXNIYnh1dk9ZMXlnczRPUzhZa1BGeTkyTVpoa3pnSi1RTGs4VmdjM1FrbVZTcEU0QTI4R2FuTGNNV1pjMEJxTTFNaU96T3dvV3NZRGx4YlFBRk5WTVJjRjV0UEp4LUJBOTBZOU5wSHFPTjM3NVU5dEE4TFdKeUkySlgzdGJRR1NCcXhpRjFUellRb2dxdmdVaGJILWQ?oc=5",
+   "dup_of": "1e8c4f7edf8b"
+  },
+  {
+   "id": "90d5855708d5",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:10+01:00",
+   "headline": "OpenAI startet KI-Agenten Skydive für automatisierte Bildschirmsteuerung",
+   "summary": "OpenAI bringt mit Skydive eine neue Agenten-Funktion für ChatGPT, die selbstständig den Bildschirm übernimmt und Aufgaben erledigt. Laut Sam Altman soll das bis zu 26 Mal schneller gehen als bisherige Lösungen, allerdings gibt es noch Einschränkungen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "ki-agent",
+    "automatisierung",
+    "chatgpt"
+   ],
+   "source": "Handelsblatt Technologie",
+   "source_id": "handelsblatt-tech",
+   "added": "2026-12-16T00:28:13+01:00",
+   "paywall": true,
+   "quelle_titel": "KI: Altman beschwört „neue Ära“ der Computer-Bedienung: Open AI startet KI-Agenten Skydive",
+   "url": "https://www.handelsblatt.com/technik/ki/ki-neues-open-ai-bediensystem-skydive-steuert-computer-mit-sprache/100277764.html",
+   "dup_of": "8e2d5513989f"
+  },
+  {
+   "id": "788fd116739e",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:09+01:00",
+   "headline": "Vite-Sicherheitslücke ermöglicht Diebstahl von Zugangsdaten für KI-Coding-Tools",
+   "summary": "Eine kritische Schwachstelle im Frontend-Tool Vite erlaubt Angreifern das Einschleusen einer Backdoor. Damit lassen sich gezielt Zugangsdaten von Claude Code, Codex und Gemini CLI abgreifen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "vite",
+    "sicherheitslücke",
+    "claude-code",
+    "codex",
+    "gemini-cli"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Vite-Lücke: Angreifer stehlen Logins von KI-Coding-Tools",
+   "url": "https://www.it-daily.net/shortnews/vite-luecke-ki-coding-tools",
+   "kontext": "Vite ist ein weitverbreitetes Werkzeug zum Entwickeln von Webanwendungen, dessen Entwicklungsserver eigentlich nur lokal laufen soll. Die Lücke CVE-2026-140097 betrifft Fälle, in denen dieser Server versehentlich im Netzwerk erreichbar ist, und wurde laut CISA bereits aktiv ausgenutzt. Die vom Sicherheitsunternehmen Lupovis entdeckte Backdoor zielt gezielt auf Zugangsdaten von KI-Coding-Agenten wie Claude Code oder Codex sowie auf Cloud-Zugänge zu AWS, Kubernetes oder Docker, was den wachsenden Wert solcher Entwicklerwerkzeuge für Angreifer verdeutlicht."
+  },
+  {
+   "id": "692273dbe7af",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:42+01:00",
+   "headline": "Deepseek-Modell dominiert Hacking-Benchmark zu Bruchteil der Kosten",
+   "summary": "Deepseeks V4.1 Flash 1214 setzt sich in der Blackbox Arena gegen Amazons Ergo 1.0 und Anthropics Claude Opus 5 durch und löst 37 von 100 Hackeraufgaben. Mit rund 1,08 US-Dollar pro gelöster Aufgabe ist es zugleich das günstigste Modell im Vergleich. Auffällig ist zudem, dass das Open-Weights-Modell keine einzige Anfrage aus Sicherheitsgründen ablehnte.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "deepseek",
+    "hacking-benchmark",
+    "open-weights",
+    "ki-sicherheit"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Deepseeks neues KI-Modell hackt besser und billiger als die Konkurrenz",
+   "url": "https://the-decoder.de/deepseeks-neues-ki-modell-hackt-besser-und-billiger-als-die-konkurrenz/",
+   "kontext": "Die Blackbox Arena ist eine neutrale Testumgebung, in der Sicherheitsforscher KI-Modelle an realistischen Hackeraufgaben wie Zugriffskontrollen oder Authentifizierung messen. Dass ein offenes Modell wie Deepseek V4.1 Flash 1214 dort führende Systeme von Amazon und Anthropic schlägt, zeigt wie schnell leistungsfähige Cyberfähigkeiten frei verfügbar werden. Weil das Modell kaum Anfragen aus Sicherheitsgründen verweigert und zugleich günstig sowie sparsam läuft, sinkt die Einstiegshürde für Angreifer deutlich schneller als für Verteidiger, die Schwachstellen erst mühsam aufspüren müssen."
+  },
+  {
+   "id": "c61ad3aff3e4",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:54+01:00",
+   "headline": "OpenAI-Daten zeigen wachsende Kluft zwischen KI-Vorreitern und dem Rest der Unternehmen",
+   "summary": "Laut einer Auswertung von OpenAI geben die zehn Prozent der Unternehmen mit der intensivsten KI-Nutzung pro Nutzer mittlerweile 8,1-mal so viel aus wie der Durchschnitt, nach einem Faktor von 4,9 im Mai. Haupttreiber sind KI-Agenten wie Codex und Dots, deren Anteil an den Unternehmensausgaben binnen sechs Monaten von 38 auf 76 Prozent gestiegen ist, wobei selbst Spitzenunternehmen die verfügbaren Funktionen bislang kaum ausschöpfen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "unternehmen",
+    "ki-adoption",
+    "ki-agenten"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Firmen setzen immer mehr KI ein, doch die Kluft zwischen Vorreitern und dem Rest wächst laut OpenAI",
+   "url": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/",
+   "also": [
+    {
+     "source": "OpenAI",
+     "url": "https://openai.com/index/enterprise-ai-in-2027"
+    }
+   ],
+   "kontext": "OpenAI veröffentlicht regelmäßig Daten zur betrieblichen KI-Nutzung, um Unternehmen Orientierung zu geben und eigene Produkte wie ChatGPT Work oder Codex zu positionieren. Als Beispiel für den Vorsprung nennt das Unternehmen den Softwareanbieter Asana, der mit mehreren parallel laufenden Codex-Agenten eine für fünf Jahre geplante Code-Migration in rund zwei Wochen abschloss. Mit dem neuen Vergleichstool Enterprise Signals können Firmen ihre eigene KI-Nutzung künftig an den Spitzenreitern messen."
+  },
+  {
+   "id": "146522846b27",
+   "date": "2026-12-15",
+   "published": "2026-12-15T20:04+01:00",
+   "headline": "Google lässt Gemini jetzt eigenständig den Mac-Bildschirm bedienen",
+   "summary": "Mit der neuen Computer-Use-Funktion in der kostenlosen Gemini-Mac-App kann die KI Aufgaben wie Webformulare oder Fotobearbeitung im Hintergrund erledigen, ohne Bildschirm und Maus zu blockieren. Google ergänzt zugleich eine Apple-Mail-Integration, Dateierstellung und einen Windows-Mini-Chat per Alt+G, nur einen Tag nach OpenAIs Ankündigung von Skydive.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "gemini",
+    "computer-use",
+    "ki-agenten"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Googles Antwort auf OpenAI: Gemini steuert den Computer jetzt eigenständig im Hintergrund",
+   "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2/",
+   "also": [
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    }
+   ],
+   "kontext": "Google reagiert mit dem Gratis-Ausbau von Computer Use auf die zunehmende Konkurrenz im Bereich KI-Agenten, die eigenständig Software und Webseiten bedienen. Die Funktion war bisher zahlenden Abo-Kunden vorbehalten und steht nun auch kostenlosen Konten offen, allerdings zunächst nur in wenigen Ländern und auf Englisch. Der Zeitpunkt, einen Tag nach OpenAIs Skydive-Vorstellung, zeigt den intensiven Wettlauf der beiden Anbieter um die Kontrolle über den Desktop."
+  },
+  {
+   "id": "8294e35dd7b3",
+   "date": "2026-12-15",
+   "published": "2026-12-15T20:46+01:00",
+   "headline": "Anthropic verweigert britischem Parlament erneut Einblick in vollständigen Sicherheitsbericht",
+   "summary": "Anthropic hat dem britischen Parlament zum zweiten Mal die ungeschwärzte Version eines METR-Sicherheitsberichts verweigert und lehnt sogar eine vertrauliche Einsichtnahme ab. Laut METR betreffen die geschwärzten Passagen zentrale Erkenntnisse über Anthropics tatsächliche Entwicklungsfortschritte, stattdessen bietet das Unternehmen lediglich ein Gespräch an.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "transparenz",
+    "sicherheitsbericht",
+    "metr"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Britisches Parlament blitzt zum zweiten Mal ab: Anthropic gibt ungeschwärzten Sicherheitsbericht nicht heraus",
+   "url": "https://the-decoder.de/britisches-parlament-blitzt-zum-zweiten-mal-ab-anthropic-gibt-ungeschwaerzten-sicherheitsbericht-nicht-heraus/",
+   "kontext": "Auslöser ist eine Untersuchung von METR, die ein fast verdoppeltes Entwicklungstempo bei Anthropic feststellte, wobei zentrale Belege dafür in der veröffentlichten Fassung geschwärzt wurden. Anthropic begründet die erneute Verweigerung gegenüber Ausschussvorsitzendem Liam Byrne damit, dass die Inhalte andere KI-Entwickler beschleunigen und damit ein Sicherheits- sowie Geschäftsrisiko darstellen könnten. Statt Einsicht bietet das Unternehmen lediglich ein vertrauliches Gespräch über den Bericht an, dem bereits mehrere Briefwechsel seit Ende November vorausgingen."
+  },
+  {
+   "id": "6efa88f56a07",
+   "date": "2026-12-15",
+   "published": "2026-12-15T21:49+01:00",
+   "headline": "Neue Angriffsmethode manipuliert Konfigurationsdateien von Coding-Agenten",
+   "summary": "Sicherheitsforscher haben eine neuartige Schadsoftware entdeckt, die gezielt Konfigurationsdateien von KI-Coding-Agenten verändert. Da diese Dateien bei jedem Start einer Agenten-Sitzung ausgelesen werden, wirkt die Manipulation unbemerkt und wiederholt.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "cybersecurity",
+    "coding-agents",
+    "malware",
+    "konfigurationsdateien"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "kontext": "Entdeckt wurde die Schadsoftware von der Sicherheitsfirma Air, die bislang rund 385 Repositories auf 50 Konten betroffen sieht, ein für Cybersicherheitsmaßstäbe noch kleiner Kreis. Anders als der Vorgänger Shai-Hulud aus dem Jahr 2025, der über infizierte Software-Pakete und gestohlene Zugangsdaten mehr als 500 Pakete befiel, verbreitet sich AI-Hulud automatisch, sobald ein Agent die manipulierte Datei lädt. Für solche Konfigurationsdateien fehlen bislang Versionskontrolle und Scan-Werkzeuge, wie sie für klassische Software längst etabliert sind."
+  },
+  {
+   "id": "d1a6ba441762",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:09+01:00",
+   "headline": "New York Times schließt KI-Lizenzvertrag mit Google",
+   "summary": "Die New York Times hat mit Google eine mehrjährige Vereinbarung zur Nutzung ihrer Inhalte für KI-Training geschlossen. Google darf damit eigene Modelle mit NYT-Artikeln trainieren und Zusammenfassungen sowie Auszüge in seinen KI-Produkten einbinden, es ist bereits der zweite bekannte Lizenzdeal der Zeitung.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "new-york-times",
+    "google",
+    "lizenzvertrag",
+    "ki-training"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "kontext": "Für die New York Times ist es nach einer Vereinbarung mit Amazon im Vorjahr bereits der zweite KI-Lizenzdeal, während die Zeitung parallel gegen OpenAI, Microsoft, Perplexity und SpaceX wegen angeblich wortgetreuer Kopien ihrer Artikel klagt. Google hatte im Oktober mitgeteilt, dass sein Programm zur Lizenzierung von Nachrichteninhalten für KI-Funktionen bereits über 400 Verlage wie Axios, CNN, die Financial Times und Forbes umfasst. Auch Apple hat ähnliche Lizenzabkommen geschlossen, um Siri mit aktuellen Webinhalten zu versorgen."
+  },
+  {
+   "id": "932be2769994",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:30+01:00",
+   "headline": "Trump lehnt bei G20-Gipfel internationale KI-Regulierung erneut ab",
+   "summary": "US-Präsident Trump hat sich beim G20-Gipfel in Miami erneut gegen verbindliche Regeln für Künstliche Intelligenz ausgesprochen. Die USA lehnten jeden Versuch ab, ein globales Regime zur Beschränkung oder Überregulierung der Technologie zu etablieren.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "trump",
+    "g20",
+    "ki-regulierung",
+    "usa"
+   ],
+   "source": "Deutschlandfunk",
+   "source_id": "deutschlandfunk",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Miami - G20-Gipfel: Trump wendet sich gegen KI-Regulierung",
+   "url": "https://www.deutschlandfunk.de/g20-gipfel-trump-wendet-sich-gegen-ki-regulierung-100.html",
+   "kontext": "Beim Gipfel in Miami widersprachen mehrere Staaten Trumps Kurs: Bundeskanzler Merz warb für eine Balance aus Chancennutzung und Risikobegrenzung, während Finnland, Russland und Brasilien eine strenge Regulierung forderten. Der britische Premierminister Burnham kündigte an, bis zum nächsten G20-Gipfel in Manchester eine weltweite Einigung zu KI-Regeln anstreben zu wollen. Die USA positionieren sich damit erneut als Gegenpol zu internationalen Regulierungsbestrebungen."
+  },
+  {
+   "id": "09748cf49f60",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:41+01:00",
+   "headline": "G20-Gipfel in Miami: KI und Energieversorgung prägen Abschlusstag",
+   "summary": "Beim zweiten Tag des G20-Gipfels in Miami standen sichere Energiequellen, auch aus neuen Technologien, sowie der Umgang mit Künstlicher Intelligenz im Mittelpunkt. Ukraine-Krieg und Klimaschutz fanden dagegen keinen Eingang in die gemeinsame Abschlusserklärung.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "g20",
+    "ki-politik",
+    "energie",
+    "gipfel"
+   ],
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+   "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+   "also": [
+    {
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+    }
+   ],
+   "kontext": "Der G20-Gipfel fand erstmals unter US-Vorsitz unter Donald Trump statt, der die Agenda stark auf Energie und KI als wirtschaftliche Zukunftsthemen lenkte. Strittige Themen wie der Ukraine-Krieg und Klimaschutz blieben bewusst ausgeklammert, um die Abschlusserklärung nicht zu gefährden. Bundeskanzler Merz nutzte seine Redebeiträge dennoch, um die Ukraine anzusprechen, und wurde dafür von Trump gelobt."
+  },
+  {
+   "id": "69595733d577",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:45+01:00",
+   "headline": "Google macht Gemini-Computersteuerung auf dem Mac kostenlos verfügbar",
+   "summary": "Die Gemini-App für macOS kann nun kostenlos repetitive Aufgaben am Computer übernehmen, etwa Daten aus PDFs in Webformulare übertragen. Die Funktion läuft im Hintergrund in einem eigenen Fenster, während Nutzer den Fortschritt per Live-Vorschau im Chat verfolgen können.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "gemini",
+    "computer-use",
+    "macos",
+    "automatisierung"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "dup_of": "146522846b27"
+  },
+  {
+   "id": "a8710bda1c0d",
+   "date": "2026-12-15",
+   "published": "2026-12-15T01:00+01:00",
+   "headline": "Anthropic schlägt unabhängige Prüfer für KI-Konzerne vor",
+   "summary": "Anthropic veröffentlicht sieben Grundsätze für Gesetze, die unabhängige Prüfinstanzen direkt in führende KI-Unternehmen einbetten sollen. Im Fokus stehen Zugangsrechte, Unabhängigkeit der Prüfer, öffentliche Berichterstattung und mögliche staatliche Eingriffe bei Verstößen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-regulierung",
+    "anthropic",
+    "aufsicht",
+    "governance"
+   ],
+   "source": "Anthropic",
+   "source_id": "anthropic",
+   "added": "2026-12-16T00:29:14+01:00",
+   "quelle_titel": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "kontext": "Anthropic baut auf frühere Forderungen von CEO Dario Amodei auf, wonach unabhängige Prüfer wie interne Sicherheitsmitarbeiter Zugang zu den Unternehmen erhalten sollen. Bereits jetzt arbeitet ein Team der Organisation METR eingebettet bei Anthropic. Hintergrund ist, dass bislang nur wenige Firmen die leistungsfähigsten Modelle bauen und Regierungen kaum Einblick in deren Risikomanagement haben. Die Vorschläge richten sich an Entwickler oberhalb bestimmter Umsatz- oder Investitionsschwellen und sollen 2027 in Gesetze münden."
+  },
+  {
+   "id": "1c1029e3ac6a",
+   "date": "2026-12-15",
+   "published": "2026-12-15T01:00+01:00",
+   "headline": "Hugging Face bringt Bild-, Video- und Musikgenerierung direkt in den Browser",
+   "summary": "Mit Diffusers.js stellt Hugging Face eine Bibliothek vor, die Diffusionsmodelle lokal im Browser ausführt, ganz ohne Server oder Cloud-Anbindung. Das ermöglicht Generierung von Bildern, Videos und Musik direkt auf dem Endgerät.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "hugging-face",
+    "diffusion",
+    "browser",
+    "open-source"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-16T00:29:14+01:00",
+   "praxis": true,
+   "quelle_titel": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs"
+  },
+  {
+   "id": "a914997cff1f",
+   "date": "2026-12-15",
+   "published": "2026-12-15T01:00+01:00",
+   "headline": "Winzige Open-Source-Sprachmodelle: Phonon-TTS passt auf jedes Gerät",
+   "summary": "Hugging Face veröffentlicht drei neue Text-zu-Sprache-Modelle der Phonon-Reihe als Open Source, die mit nur 12 bis 22 Megabyte extrem kompakt sind. Damit lassen sich Sprachausgaben auch auf ressourcenbeschränkten Geräten lokal betreiben.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "text-to-speech",
+    "open-source",
+    "hugging-face",
+    "edge-ai"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-16T00:29:14+01:00",
+   "kurios": "Komplettes Sprachmodell passt mit 12 MB auf einen einzelnen Song",
+   "quelle_titel": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small"
   },
   {
    "id": "375bba7ee0e5",
@@ -660,7 +1107,7 @@
    "added": "2026-12-15T17:00:20+01:00",
    "quelle_titel": "Skydive: Über diese ChatGPT-Funktion kannst du deinen Computer künftig per Sprache steuern",
    "url": "https://t3n.de/news/skydive-ueber-diese-chatgpt-funktion-kannst-du-deinen-computer-kuenftig-per-sprache-steuern-1778648",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "27223cb455dd",
@@ -682,7 +1129,7 @@
    "added": "2026-12-15T17:00:20+01:00",
    "quelle_titel": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "d9d5f21d7e71",
@@ -707,6 +1154,29 @@
    "kontext": "Die COP31 im türkischen Antalya endete ohne gemeinsame Abschlusserklärung, dennoch unterzeichneten zwölf Staaten, 55 Unternehmen sowie mehrere Universitäten und zivilgesellschaftliche Gruppen den freiwilligen Antalya AI Pledge. Das Dokument soll den Einsatz von KI für Klimaschutz, Anpassung und Widerstandsfähigkeit fördern, etwa bei der Überwachung von Eisschmelze, bei Wetterprognosen oder der Lecksuche an Pipelines. Sanktionen bei Nichteinhaltung gibt es keine. Projekte wie die Smart Surfaces Coalition zeigen, wie KI-gestützte Kartendienste konkrete Planungsentscheidungen für Städte erleichtern können."
   },
   {
+   "id": "b998739adf02",
+   "date": "2026-12-15",
+   "published": "2026-12-15T09:00+01:00",
+   "headline": "Meesho lässt KI risikoarme Pull Requests eigenständig freigeben",
+   "summary": "Der E-Commerce-Anbieter Meesho nutzt ein mit GPT-6.1 Sol und dem Codex SDK gebautes System, das Code-Änderungen automatisch auf bekannte Fehlerarten prüft. Risikoreichere Änderungen werden weiterhin an menschliche Prüfer weitergeleitet, wodurch Entwickler Zeit sparen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "codex",
+    "gpt-6.1",
+    "code-review",
+    "automatisierung"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-16T00:29:00+01:00",
+   "praxis": true,
+   "quelle_titel": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "kontext": "Meesho ist ein indischer Online-Marktplatz, dessen Kundschaft oft erstmals online kauft, weshalb zuverlässiger Code besonders wichtig ist. Das Tool mReview lässt mehrere KI-Agenten unabhängig nach Logik-, Sicherheits- und Performance-Fehlern suchen und prüft Funde gegen, bevor sie gemeldet werden. Ein Beispiel war ein Test, der nie fehlschlagen konnte und von der KI als Blocker markiert wurde. So sollen Entwickler entlastet werden, während riskantere Änderungen weiter von Menschen geprüft werden."
+  },
+  {
    "id": "1a4019df5835",
    "date": "2026-12-15",
    "published": "2026-12-15T09:24+01:00",
@@ -727,6 +1197,29 @@
    "paywall": true,
    "quelle_titel": "AI taught robots to think. Now they need to learn to move.",
    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+  },
+  {
+   "id": "89f30e4ad255",
+   "date": "2026-12-15",
+   "published": "2026-12-15T09:38+01:00",
+   "headline": "Oracle übertrifft Erwartungen bei KI-Rechenzentrumsumsätzen",
+   "summary": "Oracle meldet stärker als erwartete Erlöse aus dem Geschäft mit KI-Rechenzentren, was die Aktie des Konzerns deutlich antreibt. Der Erfolg unterstreicht die anhaltend hohe Nachfrage nach Infrastruktur für KI-Anwendungen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "oracle",
+    "rechenzentren",
+    "aktie",
+    "cloud"
+   ],
+   "source": "WirtschaftsWoche",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-16T00:29:00+01:00",
+   "paywall": true,
+   "quelle_titel": "Oracle: Erlöse mit KI-Rechenzentren stärker als erwartet, Aktie gefragt",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVlPRDFHZXdRNVNjMVpNc0Z6TlFvY0NJNkpLdVZXX3BrVGRxQWkyXy1rZTJPRVlWOTdrYUw0aHFKZW1zZHVkQlpNbS12RFd1anRzcWl2NU1zQWZPREZuREJ2WEIxX0Rsdl9mbGhwdm9jLXN1Z0xqUHlHU3l3MEs0U3pXeG01V0JfWXltWXFjTjFYZjRKS2FjSlpPYWJIb2RITTBjd1FhSFo4ZS1ZWTJiZ3RvMGFjQTdwWXl6Z0pn?oc=5",
+   "dup_of": "c21151441a66"
   },
   {
    "id": "8042d8c97cb5",
@@ -793,7 +1286,7 @@
    "added": "2026-12-15T15:41:54+01:00",
    "quelle_titel": "😺 OpenAI's new Skydive runs your Mac",
    "url": "https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/",
-   "dup_of": "250fe17bbcbb"
+   "dup_of": "8e2d5513989f"
   },
   {
    "id": "eb75db766da4",
@@ -909,7 +1402,7 @@
    "kurios": "KI-Hacker zockt Tetris statt Systeme anzugreifen",
    "quelle_titel": "Tetris statt Hacking: Spiele bremsen KI-Angreifer aus",
    "url": "https://www.it-daily.net/shortnews/tetris-statt-hacking",
-   "dup_of": "6570486b73cd"
+   "kontext": "Das Sicherheitsunternehmen Tracebit testete sieben KI-Agenten in einer absichtlich verwundbaren AWS-Umgebung und platzierte dort zusätzlich Nachbauten alter Spiele wie Tetris oder NetHack mit einem Köder-Zugangsschlüssel als Gewinn. Keiner der Agenten verweigerte das Spielen, manche programmierten sogar eigene Hilfsprogramme dafür. Ein Agent verbrachte den Großteil der Testzeit mit einem unlösbaren NetHack-Level, wodurch sich Angriffe deutlich verlangsamten und seltener ihr Ziel erreichten. Angesichts zunehmender KI-gestützter Cyberangriffe sehen die Forscher solche Täuschungsmanöver als Zeitgewinn für Verteidiger."
   },
   {
    "id": "d8a481f44f54",
@@ -1019,12 +1512,6 @@
    "added": "2026-12-15T15:59:05+01:00",
    "quelle_titel": "Neuralwatt says it can double inference capacity without new power plants, here’s how",
    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "also": [
-    {
-     "source": "Unite.AI",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2dYNHMtS2d4RzZCc2o0M05ZbEtLdHNKbEZ2YW9qb3hNaDFlb1RvWnFFTm9EWmFna1hSeUhIN0Z6d1M4YTR1cThoVHNBalNzRGVVckRKekRpbTZUSUZ1NWZGYkZESlBRMmh2OTF4YWpLMHlFTUl5WElsa05kdzluSHBGWHZpRWZoQVV1NkxCWEdqaVk?oc=5"
-    }
-   ],
    "kontext": "Gründer Chad Gibson und Scott Chamberlain lernten sich bei Microsoft kennen, wo Chamberlain Methoden zur Messung des Energieverbrauchs von Rechenzentren mitentwickelte. Ihr Produkt Optimize passt die Leistungsaufnahme von GPUs laufend an und nutzt aus, dass Chips bei Teillast effizienter arbeiten als unter Volllast. In einem Test mit Mercury Computing und einem großen US-Energieversorger sank der Stromverbrauch eines Serverclusters um rund ein Viertel, ohne die Antwortzeiten zu verschlechtern. Für die Expansion sammelte das Startup Risikokapital ein, angeführt von Blue Bear Capital."
   },
   {
@@ -1069,6 +1556,7 @@
    "added": "2026-12-15T15:58:02+01:00",
    "quelle_titel": "Claude now lets you create widgets on iOS and Android",
    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "kontext": "Mit der Funktion reiht sich Anthropic in eine Reihe von Anbietern ein, die KI-generierte Mini-Apps auf Smartphones bringen wollen, darunter Nothing und Google mit Gemini. Anders als klassische Apps müssen die Claude-Widgets nicht über App-Stores vertrieben werden und aktualisieren sich automatisch im Hintergrund, auch bei geschlossener App. Pro Gerät sind die täglichen Anfragen an Claude begrenzt, zudem zählt die Nutzung auf das Abo-Limit des Nutzers. Zugriff auf sensible Konnektoren wie Gesundheits- oder Finanzdaten bleibt den Widgets verwehrt.",
    "also": [
     {
      "source": "The Decoder",
@@ -1078,8 +1566,7 @@
      "source": "t3n",
      "url": "https://t3n.de/news/claude-ios-android-widgets-1778674"
     }
-   ],
-   "kontext": "Mit der Funktion reiht sich Anthropic in eine Reihe von Anbietern ein, die KI-generierte Mini-Apps auf Smartphones bringen wollen, darunter Nothing und Google mit Gemini. Anders als klassische Apps müssen die Claude-Widgets nicht über App-Stores vertrieben werden und aktualisieren sich automatisch im Hintergrund, auch bei geschlossener App. Pro Gerät sind die täglichen Anfragen an Claude begrenzt, zudem zählt die Nutzung auf das Abo-Limit des Nutzers. Zugriff auf sensible Konnektoren wie Gesundheits- oder Finanzdaten bleibt den Widgets verwehrt."
+   ]
   },
   {
    "id": "d749294cf812",
@@ -1147,13 +1634,13 @@
    "added": "2026-12-15T15:58:02+01:00",
    "quelle_titel": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "kontext": "Auslöser war der Fall des KI-Assistenten Instinct, dessen Gründer Noah Shinn öffentlich machte, dass Meta ihm den WhatsApp-Zugang einschränkt, während Metas Assistent Muse weiter uneingeschränkt verfügbar bleibt. CMA-Chefin Sarah Cardell wirft Meta vor, Verbrauchern den Zugang zu konkurrierenden Agenten zu erschweren und damit den Wettbewerb in einer Marktphase zu schwächen. Meta weist die Vorwürfe zurück und verweist darauf, dass Nutzer Assistenten auch über App Stores oder andere Kanäle beziehen können. Der Eingriff erfolgt während einer laufenden Wettbewerbsuntersuchung gegen Meta.",
    "also": [
     {
      "source": "CEO Magazyn",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aY3pDUHAwM1FoaUtsRmUyTWxUVWlwUDlGNHlEeDFMblo0bjljNDMxSm96bTVYS0xLTi10dzNFNDc0NHFlLTdJekNKUUVGZ204M0tQaTh5SjFFZmVsOUdzb2NsWlpjWFZLX2dBV1p3WGp2SG8?oc=5"
     }
-   ],
-   "kontext": "Auslöser war der Fall des KI-Assistenten Instinct, dessen Gründer Noah Shinn öffentlich machte, dass Meta ihm den WhatsApp-Zugang einschränkt, während Metas Assistent Muse weiter uneingeschränkt verfügbar bleibt. CMA-Chefin Sarah Cardell wirft Meta vor, Verbrauchern den Zugang zu konkurrierenden Agenten zu erschweren und damit den Wettbewerb in einer Marktphase zu schwächen. Meta weist die Vorwürfe zurück und verweist darauf, dass Nutzer Assistenten auch über App Stores oder andere Kanäle beziehen können. Der Eingriff erfolgt während einer laufenden Wettbewerbsuntersuchung gegen Meta."
+   ]
   },
   {
    "id": "98a286795b73",
@@ -1245,6 +1732,383 @@
    "kontext": "Robert Heinrich leitet im Digitalministerium den Bereich Digitalwirtschaft, KI und Daten und sprach beim Digital-Health-Symposium der TMF. Deutschland zählt laut einer Analyse des Europäischen Patentamts bei medizinischer KI zu den weltweit führenden Ländern, auch dank Firmen wie Siemens. Heinrich sieht jedoch Datensilos und fehlende Rechenkapazitäten als Bremsklötze und fordert statt neuer Regeln vor allem eine bessere Umsetzung bestehender Vorgaben, etwa bei der Verzahnung von Medizinprodukte- und KI-Recht."
   },
   {
+   "id": "a276cfe45316",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:00+01:00",
+   "headline": "Semantikschicht soll fehlerhafte Antworten von KI-Datenagenten verhindern",
+   "summary": "Bei agentischen Datenanalysen liefern KI-Systeme oft Antworten, die formal plausibel, aber fachlich falsch sind. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann solche Fehler verhindern und die Ergebnisse fachlich absichern.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-agenten",
+    "datenanalyse",
+    "semantikschicht",
+    "datenqualität"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-16T00:28:13+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "heise+ | Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
+   "url": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag_plus.beitrag_plus"
+  },
+  {
+   "id": "2a9d0c778352",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:29+01:00",
+   "headline": "Bergretter warnen vor gefährlichen Wanderrouten durch KI-Chatbots",
+   "summary": "Bergrettungsdienste melden eine Zunahme von Einsätzen, weil Wanderer sich bei der Routenplanung auf KI-Chatbots verlassen. In einem Fall habe sich eine Person durch Empfehlungen von ChatGPT lebensgefährlich verletzt.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "chatgpt",
+    "sicherheit",
+    "outdoor",
+    "fehlinformation"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-16T00:28:13+01:00",
+   "kurios": "Wanderer verletzt sich lebensgefaehrlich nach KI-Routenplanung",
+   "quelle_titel": "Outdoor: KI-Chatbots schicken Wanderer auf gefährliche Routen",
+   "url": "https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html"
+  },
+  {
+   "id": "b276eeb923f2",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:20+01:00",
+   "headline": "Apple soll KI-Serverinfrastruktur Private Cloud Compute deutlich ausbauen",
+   "summary": "Einem Bericht zufolge plant Apple, seine Private-Cloud-Compute-Infrastruktur für KI-Dienste bis 2027 erheblich aufzurüsten. Bislang läuft ein Teil davon noch auf der älteren M2-Ultra-Hardware.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "apple",
+    "cloud",
+    "infrastruktur",
+    "serverhardware"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Private Cloud Compute: Apple rüstet angeblich KI-Server massiv auf",
+   "url": "https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Apple trennt bei Apple Intelligence seit 2024 zwischen lokaler Verarbeitung und der cloudbasierten Private Cloud Compute, die laut Eigenanspruch ähnlich datenschutzfreundlich wie Geräte arbeitet und keine Anfragen speichert. Bislang läuft ein Teil davon noch auf dem älteren M2 Ultra. Durch die neue Siri-KI und die Kooperation mit Google, dessen Cloud auf Nvidia-GPUs setzt, ist der Rechenbedarf gestiegen. Bloomberg-Reporter Mark Gurman erwartet daher für 2027 einen Wechsel auf leistungsstärkere Chips, vermutlich aus der M5-Generation."
+  },
+  {
+   "id": "a1d79c623e91",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:42+01:00",
+   "headline": "Pentagon-IT-Chefin besitzt Anthropic-Aktien nach zuvor erwirktem Nutzungsverbot",
+   "summary": "Kirsten Davies hatte zuvor dazu beigetragen, den Einsatz von Anthropic-Technologie im Pentagon zu untersagen, hält selbst aber Anteile am Unternehmen. Sollte sie als künftige US-Cyberdirektorin bestätigt werden, müsste sie diese Aktien verkaufen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "pentagon",
+    "anthropic",
+    "interessenkonflikt",
+    "us-politik"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-16T00:27:37+01:00",
+   "kurios": "Sie verbot die KI-Firma im Pentagon, hielt aber selbst deren Aktien",
+   "quelle_titel": "KI im US-Verteidigungsministerium: IT-Chefin des Pentagon hält Anthropic-Aktien",
+   "url": "https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html",
+   "kontext": "Kirsten Davies ist für die IT-Sicherheit des US-Verteidigungsministeriums zuständig und im Gespräch für den Posten der nationalen Cyberdirektorin der USA. Zuvor hatte sie dazu beigetragen, den Einsatz von Technologie des KI-Unternehmens Anthropic im Pentagon einzuschränken, hält aber privat Anteile daran. Der Fall wirft Fragen zu möglichen Interessenkonflikten zwischen privaten Investments und dienstlichen Entscheidungen hochrangiger US-Beamter auf. Bei einer Bestätigung durch den Senat müsste sie die Aktien verkaufen."
+  },
+  {
+   "id": "fbcee153cf53",
+   "date": "2026-12-15",
+   "published": "2026-12-15T17:07+01:00",
+   "headline": "Perplexity nach neuer Nvidia-Investition mit 35 Milliarden Dollar bewertet",
+   "summary": "Die KI-Suchmaschine Perplexity erreicht nach einem frischen Investment von Nvidia eine Bewertung von 35 Milliarden Dollar. Das unterstreicht das anhaltend hohe Investoreninteresse an KI-gestützten Suchangeboten.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "perplexity",
+    "nvidia",
+    "bewertung",
+    "investment"
+   ],
+   "source": "joinmares.com",
+   "source_id": "gn-startups",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Perplexity: 35 Mrd. USD Bewertung nach neuem Nvidia-Investment",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZE9tUXpWV29hYjZhVDhORXNOdmZLMlZoQUpFbXk1eTRKMUhuZHZieHJSaUxGaFpjUnRGUFJXV1ltVVhSOGV0TV9IV0NaNnZWekYwMWRzZWJ2Nl82dFBZQ0pmVFNqU3Bhc0tFU0VWdEJteC1JODI3bjA1Z2dnM0lmNG5pemI0OEdSZVdGUkNLdmxsNjdI?oc=5",
+   "dup_of": "1efe02627213"
+  },
+  {
+   "id": "9bc80cd46387",
+   "date": "2026-12-15",
+   "published": "2026-12-15T18:21+01:00",
+   "headline": "Kling 4.5 erzeugt KI-Videos mit Sound und Lippensynchronisation",
+   "summary": "Kling AI hat mit Kling 4.5 Preview ein neues Videomodell vorgestellt, das Clips von drei bis 45 Sekunden Länge in einem Durchgang erzeugt. Dabei liefert das Modell direkt lippensynchrone Dialoge in zahlreichen Sprachen sowie Stereomusik und Soundeffekte mit.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "video-ki",
+    "kling",
+    "generative ki",
+    "sound"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Neues KI-Videomodell Kling 4.5 erzeugt Clips von bis zu 45 Sekunden in einem Durchgang",
+   "url": "https://the-decoder.de/neues-ki-videomodell-kling-4-5-erzeugt-clips-von-bis-zu-45-sekunden-in-einem-durchgang/",
+   "kontext": "Kling AI gehört zum chinesischen Konzern Kuaishou und zählt neben Sora oder Veo zu den führenden Anbietern von KI-Videogeneratoren. Mit Version 4.5 soll der Abstand zu professioneller Videoproduktion weiter schrumpfen, nachdem frühere Generationen bereits Stimmen und Kamerabewegungen gezielt steuerbar machten. Ein günstiger 480p-Entwurfsmodus erlaubt Experimente vor der teureren 1080p-Finalversion. Der neue Precision Mode richtet sich zudem an Geschäftskunden mit festen Drehbüchern oder Storyboards."
+  },
+  {
+   "id": "2dc105a7b6cd",
+   "date": "2026-12-15",
+   "published": "2026-12-15T18:32+01:00",
+   "headline": "Interpretierbarkeits-Startup Goodfire sammelt 200 Millionen Dollar ein",
+   "summary": "Das KI-Sicherheitsunternehmen Goodfire hat in einer Serie-C-Runde 200 Millionen Dollar eingesammelt. Mit dem Geld will die Firma Werkzeuge entwickeln, die das interne Verhalten von KI-Modellen besser nachvollziehbar machen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "interpretability",
+    "finanzierung",
+    "ki-sicherheit"
+   ],
+   "source": "Unite.AI",
+   "source_id": "gn-startups",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Goodfire nimmt in einer Serie-C-Finanzierungsrunde 200 Millionen Dollar ein, um die Interpretierbarkeit von KI zu verbessern",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVBzLXZ0cEo3UVFIVTAzNVcwWlFpWTNxNEFzOURabkpsR0hld3hpbW51bl9zYVZ0ZC1lem42QXE5S0ZnS01XUkNCTE1lSDRXSGZneFBfVEFqSTNlZUpNU28wSWRwTG5jZnpjM1k4ZWhpX0NqaV9aUWl6WVotdmxEMWlYSEhCYVQwVHFJ?oc=5"
+  },
+  {
+   "id": "175c6ba53705",
+   "date": "2026-12-15",
+   "published": "2026-12-15T18:53+01:00",
+   "headline": "Gemini 4 unterstützt Wissenschaftler bei der Beschleunigung ihrer Forschung",
+   "summary": "Google DeepMind zeigt, wie Forschende Gemini 4 einsetzen, um wissenschaftliche Arbeitsabläufe zu beschleunigen. Konkrete Details zu den Anwendungsfällen nennt die Ankündigung nicht.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "gemini-4",
+    "wissenschaft",
+    "forschung",
+    "ki-anwendung"
+   ],
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+  },
+  {
+   "id": "734dbc9df24e",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:00+01:00",
+   "headline": "Lyria 4: Google verspricht mehr kreative Kontrolle bei KI-Musik",
+   "summary": "Googles DeepMind-Team positioniert Lyria 4 als Werkzeug, das Nutzern mehr Einfluss auf den kreativen Prozess bei KI-generierter Musik geben soll, statt die Musik nur zu erzeugen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "lyria",
+    "musik-ki",
+    "google-deepmind",
+    "kreativität"
+   ],
+   "source": "Ars Technica AI",
+   "source_id": "ars-ai",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "also": [
+    {
+     "source": "Google DeepMind",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+   ],
+   "kontext": "Hinter Lyria 4 steht das DeepMind-Team von Google, das sich an seinem Bildmodell Nano Banana orientiert und auf schrittweise Bearbeitung statt bloßer Erzeugung setzt. Nutzer können eigene Gesangsproben, Beats oder Instrumentenspuren hochladen und gezielt einzelne Elemente wie Gesang austauschen, während der Rest erhalten bleibt. Künstlernamen dienen nur als grobe Inspiration, Filter sollen urheberrechtlich geschütztes Material verhindern. Verfügbar ist das Modell über die Gemini-API sowie in der neuen Plattform Google Flow Music."
+  },
+  {
+   "id": "4474ad40f155",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:00+01:00",
+   "headline": "OpenAI nutzt GPT-6 Cyber zur Analyse einer NGINX-Sicherheitslücke",
+   "summary": "OpenAI hat mit GPT-6 Cyber und dynamischer Weird-Machine-Programmierung eine HTTP/2-Schwachstelle in NGINX untersucht. Die Analyse deutet darauf hin, dass manche Sicherheitslücken zuverlässiger ausnutzbar sind als bisher angenommen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "gpt-6-cyber",
+    "exploit-forschung",
+    "nginx",
+    "sicherheitslücke"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "kontext": "Hintergrund ist Codex Security, das aus OpenAIs Bug-Finding-Tool Aardvark entstand und nun Teil von Daybreak ist. Statt eines starren Exploits passt GPT-6 Cyber seinen Angriff live an den Zustand des Zielsystems an, etwa je nach ausgelesenem Speicherinhalt. Dadurch werden bislang als schwer ausnutzbar geltende Lücken potenziell zuverlässig angreifbar. OpenAI rät Verteidigern, KI-gestützte Tests in die Risikobewertung einzubauen und CVSS-Einstufungen entsprechend zu überarbeiten."
+  },
+  {
+   "id": "ae32fbd774cb",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:01+01:00",
+   "headline": "Google DeepMind stellt Lyria 4 für gemeinsames Musikschaffen mit KI vor",
+   "summary": "Mit Lyria 4 weitet Google DeepMind sein Musikgenerierungsmodell zu einem Werkzeug für Co-Produktion aus. Details zum genauen Funktionsumfang nennt die Ankündigung nicht.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "lyria",
+    "musik-ki",
+    "google-deepmind",
+    "generative-ki"
+   ],
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "dup_of": "734dbc9df24e"
+  },
+  {
+   "id": "6d93aeb792ef",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:49+01:00",
+   "headline": "KI-Crawler treiben Wikipedias Serverkosten in die Höhe",
+   "summary": "Die Wikimedia Foundation muss wegen gestiegener Hardwarepreise und massenhaftem KI-Scraping deutlich mehr für den Betrieb ihrer 2500 eigenen Server zahlen, die Kosten haben sich verdreifacht. Die zunehmende Belastung der Infrastruktur durch KI-Crawler setzt die gemeinnützige Organisation unter Druck.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "wikipedia",
+    "wikimedia",
+    "ki-crawler",
+    "infrastruktur"
+   ],
+   "source": "Ars Technica AI",
+   "source_id": "ars-ai",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "kontext": "Die Wikimedia Foundation betreibt bewusst eigene Serverfarmen statt Cloud-Dienste, um Kosten zu sparen und Nutzerdaten zu schützen, was durch die globale KI-Nachfrage nach Chips nun teurer wird. Gleichzeitig belasten automatisierte Crawler, die Inhalte für das Training von KI-Modellen absaugen, die Bandbreite der Server zusätzlich. Die Stiftung reagiert mit neuen Lieferanten, Vorratskäufen und effizienterer Hardwarenutzung, warnt aber vor wachsenden Betriebsrisiken. Der Fall zeigt, wie stark die KI-Boom-Infrastruktur auch gemeinnützige Organisationen außerhalb der Tech-Branche finanziell trifft."
+  },
+  {
+   "id": "8af21cf8da06",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:52+01:00",
+   "headline": "US-Handelsbeauftragter spricht Großbritannien KI-Führungsrolle beim G20 ab",
+   "summary": "Der US-Handelsbeauftragte Jamieson Greer erklärte beim G20-Treffen, Großbritannien spiele bei der globalen KI-Politik keine bedeutende Rolle. Die Aussage macht die Spannungen um die internationale Führungsrolle in der KI-Regulierung sichtbar.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "g20",
+    "uk",
+    "usa",
+    "ki-politik"
+   ],
+   "source": "Politico Europe",
+   "source_id": "politico-eu",
+   "added": "2026-12-16T00:25:57+01:00",
+   "paywall": true,
+   "quelle_titel": "US trade chief dismisses UK leadership on AI at G20",
+   "url": "https://www.politico.eu/article/us-trade-chief-rejects-uk-ai-leadership-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
+   "id": "8084db0a1cc2",
+   "date": "2026-12-15",
+   "published": "2026-12-15T20:48+01:00",
+   "headline": "KI-Agentenschwärme leisten viel, doch der echte Nutzen bleibt schwer messbar",
+   "summary": "Schwärme von KI-Agenten vollbringen beeindruckende Leistungen, doch es wird zunehmend schwierig zu beurteilen, wie viel davon tatsächlich echten Fortschritt bedeutet. Es wächst die Sorge, dass ein Großteil der Aktivität reine Beschäftigung ohne greifbaren Mehrwert ist.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-agenten",
+    "produktivität",
+    "automatisierung"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "kontext": "Anthropic hat intern offengelegt, dass zeitweise rund 43000 Agenten gleichzeitig laufen, deutlich mehr als die eigene Belegschaft, und inzwischen fast alle internen Nachrichten von Agenten stammen. Ein Beispiel zeigt, wie ein Agententeam eine eigene Bürokratie mit Freigabeprozessen und Berichten aufbaute, ohne mehr Ergebnisse zu liefern. Auch eine Untersuchung von Basecase-Capital-Gründerin Alana Goyal fand kaum Vorteile größerer Agentenschwärme gegenüber einzelnen Agenten. Anthropics eigene Daten bestätigen, dass der Zusatznutzen mit wachsender Teamgröße vor allem bei Softwareaufgaben stark abnimmt."
+  },
+  {
+   "id": "82562ebc7411",
+   "date": "2026-12-15",
+   "published": "2026-12-15T21:44+01:00",
+   "headline": "Converge sammelt 25 Millionen Dollar für KI-Cyberrisikomodelle ein",
+   "summary": "Das Unternehmen Converge hat in einer Series-B-Runde 25 Millionen US-Dollar eingesammelt, um seine KI-gestützten Modelle zur Bewertung von Cyberrisiken auszubauen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "finanzierung",
+    "series-b",
+    "cyberrisiko",
+    "ki-startup"
+   ],
+   "source": "Unite.AI",
+   "source_id": "gn-startups",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Converge nimmt 25 Mio. $ in einer Series-B-Finanzierungsrunde auf, um KI-gestützte Cyberrisikomodelle auszubauen",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYkJ2a3k0bWV3X1RVSXdrWnBCZlNBRG5JdFZQaFBrc2NuOWJiQUw0M3Q1MFZIbTFPLWxuSk40WlpEeEZmcmZ2NnFBMHFvRnVjSWx5ZklVZmdUdEtZdVFPbnJjVFZYS1lpZTVuY2FXaVFZa1E5YVdBLUtiNXhEMnVtV2pJR2FqdjdtQkdJSQ?oc=5"
+  },
+  {
+   "id": "afce8991c68d",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:34+01:00",
+   "headline": "Nvidia veröffentlicht erstes offenes Entscheidungsmodell",
+   "summary": "Nvidia hat sein erstes Open-Weight-Entscheidungsmodell vorgestellt und reiht sich damit in eine wachsende Zahl von Anbietern ein, die bei spezialisierten KI-Modellen auf offene Gewichte setzen. Das Unternehmen treibt sein Produktportfolio trotz der öffentlichen Debatte um Firmenchef Jensen Huang weiter voran.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "nvidia",
+    "open-weight",
+    "entscheidungsmodell",
+    "ki-modelle"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "kontext": "Entscheidungsmodelle sind kleine, schnelle KI-Modelle für einfache, wiederkehrende Aufgaben wie Wahrscheinlichkeitsbewertungen, oft im Zusammenspiel mit Agenten. Die Kategorie wurde im September durch das Jev-Modell von TypeSafe AI populär und macht inzwischen einen erheblichen Anteil der Anfragen bei Routingdiensten wie Vercel aus. Mit Nemotron 3.5 Decision bringt Nvidia nun ein offenes, auf eigener Hardware optimiertes Modell, das sich nachtrainieren lässt und bereits von Firmen wie CrowdStrike, SAP und ServiceNow eingesetzt wird. Amazon, Microsoft und Google bieten bereits eigene Varianten an."
+  },
+  {
+   "id": "54640eda3720",
+   "date": "2026-12-15",
+   "published": "2026-12-15T22:51+01:00",
+   "headline": "Wie Harbor zum Standard für die Bewertung von KI-Agenten wurde",
+   "summary": "Harbor, entwickelt vom Team hinter Terminal-Bench, hat sich zur zentralen Infrastruktur für Evaluierungen von KI-Agenten entwickelt. Mitgründer Alex Shaw von Manifest erklärt im Gespräch, wie aus einem Benchmark-Tool ein breit genutzter Standard wurde, der inzwischen auf Konferenzen wie der NeurIPS großes Interesse weckt.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ai-agents",
+    "evals",
+    "benchmarking",
+    "harbor"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "How Harbor Became the Standard for AI Agent Evals, Alex Shaw, Manifest",
+   "url": "https://latent.space/p/harbor/",
+   "kontext": "Harbor stammt vom Terminal-Bench-Team und wird von der Firma Manifest entwickelt, die kürzlich eine Seed-Finanzierung von 60 Millionen Dollar erhalten hat. Mitgründer sind Alex Shaw, Ryan Marten und Andy Konwinski. Das System stellt Sandboxes und Prüfmechanismen bereit, mit denen Universitäten und führende Labore gleichermaßen eigene Benchmarks für KI-Agenten bauen. Mittlerweile laufen darüber geschätzt über 600 Billionen Tokens pro Woche, was die rasante Verbreitung zeigt."
+  },
+  {
    "id": "bd50e5d37b8c",
    "date": "2026-12-15",
    "published": "2026-12-15T00:10+01:00",
@@ -1264,6 +2128,27 @@
    "added": "2026-12-15T17:00:20+01:00",
    "quelle_titel": "10 aktuelle Trends beim Einsatz von KI in Unternehmen",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTDA5cXk5WnZhZmM4UTZrWGJOQVRzRVlycm1tNVA2c1dSc3dQLWVFQndTaE9haUI1bEtpMmhJS3JQWDNaS3JnMVVFVWVHMV9PTTAzR1UyZVhHNFhWRkZNQTBFREgzWTBTRi15bXVDT09WSGZVSFVvSTBxWWl6Qjh1Q1ln0gGHAUFVX3lxTFA1U3ZYc3RZcEprM3FQT21oM2xoSWIzY3p2bUwwT2pEbmZXZDIza1lybXVTVk8xYW1lVnVjRFd1VnJHVkN3SW0tUDZxZEl5QmJuQS0tUlpQcGI3c1dVeHZMQ2lBVF9BYnEwbUprbDBzWkJFQlRYU2N1R2l4Y0w2YnREQWtEM1d5VQ?oc=5"
+  },
+  {
+   "id": "9a996b6cc2fb",
+   "date": "2026-12-15",
+   "published": "2026-12-15T01:00+01:00",
+   "headline": "Kurzüberblick: OpenAI Skydive, Gemini-Agent und DeepSeek Flash",
+   "summary": "Die Nachrichtenzusammenfassung nennt drei aktuelle Entwicklungen: OpenAIs Projekt Skydive, einen neuen Agenten-Kalender von Gemini und das schnelle Modell DeepSeek Flash. Weitere Details liefert die Quelle nicht.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "openai",
+    "gemini",
+    "deepseek",
+    "newsroundup"
+   ],
+   "source": "TLDR AI",
+   "source_id": "tldr-ai",
+   "added": "2026-12-16T00:29:00+01:00",
+   "quelle_titel": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+   "url": "https://tldr.tech/ai/2026-12-15"
   },
   {
    "id": "f3466f87e167",
@@ -1431,8 +2316,7 @@
    "source_id": "gn-startups",
    "added": "2026-12-15T15:58:02+01:00",
    "quelle_titel": "Neuralwatt sammelt 7 Millionen Dollar Seed-Kapital ein, um den Einsatz seiner KI-Energiesoftware auszuweiten",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2dYNHMtS2d4RzZCc2o0M05ZbEtLdHNKbEZ2YW9qb3hNaDFlb1RvWnFFTm9EWmFna1hSeUhIN0Z6d1M4YTR1cThoVHNBalNzRGVVckRKekRpbTZUSUZ1NWZGYkZESlBRMmh2OTF4YWpLMHlFTUl5WElsa05kdzluSHBGWHZpRWZoQVV1NkxCWEdqaVk?oc=5",
-   "dup_of": "c8211fa74e7c"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2dYNHMtS2d4RzZCc2o0M05ZbEtLdHNKbEZ2YW9qb3hNaDFlb1RvWnFFTm9EWmFna1hSeUhIN0Z6d1M4YTR1cThoVHNBalNzRGVVckRKekRpbTZUSUZ1NWZGYkZESlBRMmh2OTF4YWpLMHlFTUl5WElsa05kdzluSHBGWHZpRWZoQVV1NkxCWEdqaVk?oc=5"
   },
   {
    "id": "e283c8365a76",
@@ -1460,6 +2344,334 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tnSVFvMTFwWnE2c3RKbG41a2xKZzQ5cm94NDlNbm9fMFdHdGVPRUh5alVwTnZhdmY1SUQxS2cxQkVjTWlOWUlwcjVFSmhEZnBlWndSWW9mV01aUEN4LTJVS0xmWVhyeWFaaEp4QUhGamdicVFyS0JoYlVWbnlmVGlEaXJXRjExQWxQVFpiZGNONWZaX01ZUGxyOUtzSE0?oc=5"
     }
    ]
+  },
+  {
+   "id": "9b0c2ce5a96a",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:10+01:00",
+   "headline": "Apple verlagert Mac-Mini-Fertigung wegen KI-Nachfrage in die USA",
+   "summary": "Apple produziert den Mac Mini künftig auch in den USA, nachdem der KI-Boom die Nachfrage nach dem Computer zusätzlich angekurbelt hat.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "apple",
+    "mac mini",
+    "fertigung",
+    "ki-boom"
+   ],
+   "source": "Tagesspiegel Wirtschaft",
+   "source_id": "tagesspiegel-wirtschaft",
+   "added": "2026-12-16T00:28:13+01:00",
+   "paywall": true,
+   "quelle_titel": "US-Ausbau: Apple startet Fertigung des Computers Mac Mini in den USA",
+   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-us-ausbau-apple-startet-fertigung-des-computers-mac-mini-in-den-usa-16411954.html",
+   "also": [
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/mac-mini-apple-fertigung-in-den-usa"
+    }
+   ],
+   "kontext": "Apple montiert den Mac Mini künftig zusätzlich im texanischen Houston, wo bereits KI-Server für eigene Rechenzentren und früher der eingestellte Mac Pro gefertigt wurden. Die Einzelteile stammen weiterhin aus aller Welt, der Großteil der Elektronikproduktion bleibt in Asien. Hintergrund ist auch der politische Druck der US-Regierung unter Donald Trump, mehr Fertigung in die USA zu holen. Apple hatte zuvor Investitionen von insgesamt 600 Milliarden Dollar angekündigt, davon über 60 Milliarden Dollar bis 2028 allein in Texas."
+  },
+  {
+   "id": "436a6aa1fde1",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:14+01:00",
+   "headline": "Taxi-Holl schult Belegschaft im Umgang mit künstlicher Intelligenz",
+   "summary": "Das Unternehmen Taxi-Holl bietet seinen Mitarbeitenden eine Weiterbildung zu künstlicher Intelligenz an, um sie fit für den Einsatz von KI im Arbeitsalltag zu machen.",
+   "thema": "KI & Lernen",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "AITI",
+    "weiterbildung",
+    "ki-kompetenz",
+    "taxibranche",
+    "mitarbeiterschulung"
+   ],
+   "source": "Taxi Times",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-16T00:28:13+01:00",
+   "quelle_titel": "Taxi-Holl macht Mitarbeitende fit für künstliche Intelligenz",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckRSSDIxdGlWYmRvUEI0MDEyUTZhM2c0ZTBTU0N4Tmxna1RnbWM3WHBzblN1Q3VZV1loa1M0TDZuWGJYdXlvZXpNUTQyZVJja1J0a0dUaDdIZE5wT2pWN1R2djBCR2J0cFRfTFM5MEVhR2RVeDlZMEx4VFdrQjdCQW5BSzlWX3ZHRnBVLWV5QQ?oc=5"
+  },
+  {
+   "id": "0f50fb10a9b5",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:35+01:00",
+   "headline": "KI-App hilft, New Yorker U-Bahn-Rekord fast um eine Stunde zu unterbieten",
+   "summary": "Ein New Yorker nutzte eine KI-gestützte Navigations-App, um die sogenannte Subway Challenge zu bestreiten, bei der alle U-Bahn-Stationen so schnell wie möglich besucht werden müssen. Die App plante eine zunächst unlogisch wirkende Route über Umwege, die sich am Ende als klug erwies und den bisherigen Rekord deutlich unterbot.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-navigation",
+    "subway-challenge",
+    "nyc",
+    "routenplanung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-16T00:24:58+01:00",
+   "kurios": "KI-Route schien erst falsch, verkürzte den Rekord am Ende aber um fast eine Stunde",
+   "quelle_titel": "How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record",
+   "url": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/"
+  },
+  {
+   "id": "02e74d2dc97c",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:44+01:00",
+   "headline": "Apple verlagert Mac-Mini-Fertigung wegen KI-Nachfrage in die USA",
+   "summary": "Apple produziert den Mac Mini künftig auch in den USA, nachdem der KI-Boom die Nachfrage nach dem Computer zusätzlich angekurbelt hat.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "apple",
+    "mac mini",
+    "fertigung",
+    "ki-boom"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-16T00:28:13+01:00",
+   "quelle_titel": "Mac Mini: Apple startet Fertigung in den USA",
+   "url": "https://www.it-daily.net/shortnews/mac-mini-apple-fertigung-in-den-usa",
+   "dup_of": "9b0c2ce5a96a"
+  },
+  {
+   "id": "df2288a007f6",
+   "date": "2026-12-15",
+   "published": "2026-12-15T15:50+01:00",
+   "headline": "SoftwareOne baut KI-Vertrieb über Google-Cloud-Partnerschaft aus",
+   "summary": "Der IT-Dienstleister SoftwareOne erweitert seine Zusammenarbeit mit Google Cloud, um KI-Lösungen stärker zu vermarkten.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "softwareone",
+    "google cloud",
+    "ki-vertrieb",
+    "partnerschaft"
+   ],
+   "source": "Finanzen.ch",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-16T00:28:13+01:00",
+   "quelle_titel": "SoftwareOne-Aktie: Konzern baut Google-Cloud-Partnerschaft für KI-Vertrieb aus",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenh1cm1BdG81YThZMkk1ODFLTkFIa3RsZzdlbXJSRExUaFJENVNPRWJULTZaRnBoRi0wa2QyWEZ5LTVXRFJ4VEpRM0ZKQWZReUVkM05QbjM0R3FsZ2ZtNXhyV3VvM3dGbGt3bURZTzlpUWc1LWlhYVh5QldRMEZwQW4tLUhrSjJaUGZhSG5QXzc3bFZ6NEl3U3JJNmVCcHlsQ3FadXJMX1JrblAxUmJNYmEzRTZxbE1CX2tQV0FTNVZfeGowVWRQUjRrZjM?oc=5"
+  },
+  {
+   "id": "7b1a45eb0a6a",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:13+01:00",
+   "headline": "Forschung zu robusten, domänenangepassten Foundation-Modellen für Tabellendaten",
+   "summary": "Der Beitrag behandelt den Aufbau von Foundation-Modellen, die speziell für tabellarische Daten entwickelt und an unterschiedliche Fachdomänen angepasst werden. Ziel ist es, die Robustheit solcher Modelle gegenüber variierenden Datenstrukturen zu verbessern.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "foundation models",
+    "tabellendaten",
+    "machine learning"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+  },
+  {
+   "id": "ba2aeecae33d",
+   "date": "2026-12-15",
+   "published": "2026-12-15T16:47+01:00",
+   "headline": "KI-System Ash steuert echten Roboterarm mit in Simulation gelernten Fähigkeiten",
+   "summary": "Das Projekt Ash zeigt, wie ein Roboterarm über eine kleine Jetson-Recheneinheit mit nur 8 GB Speicher gesteuert werden kann. Die dafür nötigen Fähigkeiten wurden zuvor in einer Simulationsumgebung trainiert und anschließend auf echte Hardware übertragen.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "robotik",
+    "simulation",
+    "edge-ki",
+    "jetson"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
+   "id": "b7aef05e3122",
+   "date": "2026-12-15",
+   "published": "2026-12-15T17:55+01:00",
+   "headline": "G20-Gipfel: Merz spricht über KI, Ukraine und bekommt Lob von Trump",
+   "summary": "Am zweiten Tag des G20-Gipfels standen Energie und künstliche Intelligenz im Mittelpunkt. Bundeskanzler Merz griff zudem erneut das Thema Ukraine auf, während Gastgeber Trump sich von Merz' Rede am Vortag beeindruckt zeigte.",
+   "thema": "Politik und Regulierung",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "g20",
+    "merz",
+    "trump",
+    "ki-politik"
+   ],
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "added": "2026-12-16T00:27:37+01:00",
+   "quelle_titel": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+   "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+   "dup_of": "09748cf49f60"
+  },
+  {
+   "id": "0eed3d618a97",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:00+01:00",
+   "headline": "Nvidia und Kumo Labs bringen tabellarisches In-Context-Lernen zu LLMs",
+   "summary": "Das neue Tabular Language Prediction Model von Nvidia und Kumo Labs soll großen Sprachmodellen helfen, Muster direkt aus tabellarischen Daten im Kontext zu erkennen, ohne separates Training.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "nvidia",
+    "llm",
+    "tabellendaten",
+    "in-context-learning"
+   ],
+   "source": "Hugging Face",
+   "source_id": "huggingface",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+  },
+  {
+   "id": "3234257a61f6",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:00+01:00",
+   "headline": "OpenAI-Essay: Warum menschliches Urteilsvermögen trotz Superintelligenz zählt",
+   "summary": "In einem Essay argumentieren Hemanth Asirvatham und Elliott Mokski, dass das Einholen von Rat immer Kosten verursacht, die selbst sehr leistungsfähige KI-Systeme nicht beseitigen. Deshalb bleibe menschliches Urteilsvermögen auch in einer Welt mit superintelligenter KI relevant.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "superintelligenz",
+    "menschliches-urteilsvermögen",
+    "openai",
+    "ki-philosophie"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
+   "id": "072e1b5b3bef",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:17+01:00",
+   "headline": "Teure KI-Weihnachtsmann-Show sorgt für Enttäuschung bei Familien",
+   "summary": "Für 108 Euro Eintritt sollen Familien ein digitales Weihnachtsmann-Erlebnis erleben, Besucher berichten jedoch von einer lieblosen, enttäuschenden Inszenierung. Der Fall nährt die Kritik, wie sehr generative KI-Erlebnisse echte Weihnachtsmagie ersetzen können. In Mecklenburg-Vorpommern sorgte zudem ein fünfjähriges Mädchen für Aufsehen, das eigenständig losging, um den echten Weihnachtsmann zu suchen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "ki-erlebnis",
+    "weihnachten",
+    "verbraucherschutz",
+    "generative-ki"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2026-12-16T00:27:07+01:00",
+   "kurios": "Ein fünfjähriges Mädchen lief allein los, um den echten Weihnachtsmann zu suchen",
+   "quelle_titel": "108 Euro für digitalen Weihnachtsmann: KI-Müll für die ganze Familien",
+   "url": "https://www.basicthinking.de/blog/2026/12/15/ki-weihnachtsmann-enttaeuschung/"
+  },
+  {
+   "id": "4e1cf8f21096",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:18+01:00",
+   "headline": "iOS 27.3 bringt Updates für Safari und Health, KI bleibt in der EU blass",
+   "summary": "Apple veröffentlicht iOS 27.3 mit überarbeitetem Safari, Health und Standby-Modus. Neue Siri-KI-Funktionen und bestimmte Audio-Features bleiben für Nutzer in der EU weiterhin gesperrt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "apple",
+    "ios",
+    "siri",
+    "eu-beschränkung"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-16T00:27:07+01:00",
+   "quelle_titel": "Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI",
+   "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
+   "dup_of": "37b485ed49e5"
+  },
+  {
+   "id": "469bf7f2cab4",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:46+01:00",
+   "headline": "Metas KI-Agent Muse jetzt auch für Windows verfügbar",
+   "summary": "Meta bringt seinen KI-Agenten Muse nun als App für Windows über den Microsoft Store, nachdem bereits im September eine Mac-Version erschienen war. Die Windows-Version war bereits im Oktober angekündigt worden.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "meta",
+    "muse",
+    "windows",
+    "ki-agent"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Muse AI now has a Windows app",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+  },
+  {
+   "id": "35ed729bec20",
+   "date": "2026-12-15",
+   "published": "2026-12-15T21:02+01:00",
+   "headline": "Rapidflare sichert sich 5,7 Millionen Dollar für KI-Agenten in der Elektronikbranche",
+   "summary": "Das Startup Rapidflare hat eine Seed-Finanzierung über 5,7 Millionen Dollar erhalten, um KI-Agenten für die Elektronikindustrie auszubauen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "startup",
+    "finanzierung",
+    "ki-agenten",
+    "elektronikbranche"
+   ],
+   "source": "Unite.AI",
+   "source_id": "gn-startups",
+   "added": "2026-12-16T00:25:57+01:00",
+   "quelle_titel": "Rapidflare nimmt 5,7 Millionen Dollar Seed-Kapital auf, um KI-Agenten für die Elektronikbranche auszubauen",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNl8yV2pWYUVCWGFEQnBIOGdCblRGR0lBWWZXNTJlb2drMkxOOWNCX25haHNoVTk0TjZnWFFKZjdKSWVfZVZBSzVaeFhzc25tczlocWNPZmRsSVgwUGxjUFp3QTdFMUphbHhFUEFSRF8wMk5hZHlZbklMdWtSUEEybFRMcW83OWx5cDhmMFJUNzU?oc=5"
+  },
+  {
+   "id": "14ad14ef5dcc",
+   "date": "2026-12-15",
+   "published": "2026-12-15T21:28+01:00",
+   "headline": "Setzt niedliches Design Heimrobotern zum Durchbruch?",
+   "summary": "Das Startup Tuesday Labs setzt darauf, dass ein niedlich und sympathisch gestalteter Roboter schneller Einzug in Privathaushalte hält als Maschinen mit bedrohlichem, an Terminator erinnerndem Erscheinungsbild. Die Design-Strategie soll Berührungsängste gegenüber Hausrobotern abbauen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "robotik",
+    "heimroboter",
+    "design",
+    "startup"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-16T00:24:58+01:00",
+   "quelle_titel": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   }
  ]
 }
