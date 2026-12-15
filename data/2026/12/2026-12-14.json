@@ -1,34 +1,34 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-15T00:14:32+01:00",
+ "generated_at": "2026-12-15T06:39:04+01:00",
  "overview": [
   {
-   "id": "f7c7fd81a649",
-   "text": "Google stellt einen eigenständig handelnden Gemini-Agenten vor und rollt Gemini Live mit Gemini 4 weltweit in über 70 Sprachen aus."
+   "id": "c70af02e61ca",
+   "text": "Bundeskanzler Merz warnt gemeinsam mit anderen Regierungschefs vor einer KI-Eskalation binnen weniger Wochen und zieht einen Vergleich zu Pearl Harbor."
   },
   {
-   "id": "c70af02e61ca",
-   "text": "Merz und weitere Regierungschefs warnen vor einer möglichen KI-Katastrophe binnen weniger Wochen und vergleichen die Lage mit Pearl Harbor."
+   "id": "f7c7fd81a649",
+   "text": "Google bringt einen eigenständig handelnden Gemini Agenten, der Alltagsaufgaben plant und sich morgens selbst meldet, zunächst in vier Ländern."
+  },
+  {
+   "id": "fccc96d1600a",
+   "text": "Der Bundesgerichtshof verhandelt im LAION-Fall, ob KI-Training mit urheberrechtlich geschützten Daten ohne Zustimmung zulässig ist."
   },
   {
    "id": "b68ca8edd895",
-   "text": "Das chinesische KI-Startup DeepSeek plant einen Börsengang in Shanghai mit einer angepeilten Rekordbewertung von rund 250 Milliarden Dollar."
-  },
-  {
-   "id": "70ac0fef5c42",
-   "text": "Die Telekom bietet Kunden einen KI-Assistenten für Echtzeitübersetzung von Telefonaten an, der bis Juni 2027 kostenlos nutzbar ist."
+   "text": "Das chinesische Startup DeepSeek bereitet einen Börsengang in Shanghai mit einer angepeilten Rekordbewertung von 250 Milliarden Dollar vor."
   },
   {
    "id": "9f100b9745ec",
-   "text": "Milliardeninvestitionen treiben deutsche Robotik-Startups an, da KI den entscheidenden Schub für Industrie, Logistik und Landwirtschaft liefert."
-  },
-  {
-   "id": "ce7e83200c98",
-   "text": "Microsoft zeigt, wie Hacker mit einem KI-Pentest-Tool binnen 13 Minuten Zugriff auf Kundendaten eines Internetanbieters erlangten."
+   "text": "Milliardeninvestitionen befeuern deutsche Robotik Startups, da KI humanoiden und industriellen Robotern zum Durchbruch verhilft."
   },
   {
    "id": "34c93231efdc",
-   "text": "OpenAI stellt das neue Modell GPT-6.3 Astra vor, das laut Sam Altman Aufgaben eigenständig lösen und deutlich besser programmieren kann."
+   "text": "OpenAI präsentiert GPT-6.3 Astra, ein neues Modell mit starken Video und Programmierfähigkeiten laut CEO Sam Altman."
+  },
+  {
+   "id": "ce7e83200c98",
+   "text": "Laut Microsoft nutzten Hacker ein KI gestütztes Pentest Tool, um einen Internetanbieter in nur 13 Minuten zu kompromittieren."
   }
  ],
  "items": [
@@ -52,6 +52,7 @@
    "added": "2026-12-15T00:06:23+01:00",
    "quelle_titel": "Google startet neuen Gemini-Agenten und rüstet Gemini Live weltweit mit Gemini 4 Live auf",
    "url": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/",
+   "kontext": "Google versucht sich nach dem gescheiterten früheren Agenten Spark erneut an einem eigenständig handelnden Assistenten. Der neue Agent greift über Personal Intelligence auf Gmail, Kalender, Drive und Fotos zu und kann mit Erlaubnis sogar Zugangsdaten und Google Pay nutzen. Hintergrundaufgaben laufen in isolierten virtuellen Maschinen der Agent Compute Engine, kritische Schritte wie Käufe erfordern eine Bestätigung. Google reagiert damit auf ähnliche Vorstöße von OpenAI und Meta in diesem Jahr.",
    "also": [
     {
      "source": "Wired AI",
@@ -61,9 +62,16 @@
     {
      "source": "Ars Technica AI",
      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    },
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     }
-   ],
-   "kontext": "Google versucht sich nach dem gescheiterten früheren Agenten Spark erneut an einem eigenständig handelnden Assistenten. Der neue Agent greift über Personal Intelligence auf Gmail, Kalender, Drive und Fotos zu und kann mit Erlaubnis sogar Zugangsdaten und Google Pay nutzen. Hintergrundaufgaben laufen in isolierten virtuellen Maschinen der Agent Compute Engine, kritische Schritte wie Käufe erfordern eine Bestätigung. Google reagiert damit auf ähnliche Vorstöße von OpenAI und Meta in diesem Jahr."
+   ]
   },
   {
    "id": "c70af02e61ca",
@@ -138,7 +146,17 @@
    "paywall": true,
    "quelle_titel": "KI: Anthropic-Chef hält kein Modell für zu gefährlich für den Markt",
    "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
-   "dup_of": "2e00bf051e13"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ai-brake-dario-amodei-60-minutes"
+    }
+   ],
+   "kontext": "Amodei äußerte sich im Rahmen eines ausführlichen 60-Minutes-Interviews, nachdem er von TIME zur Person des Jahres 2026 gekürt wurde und Anthropic das Training seines nächsten Spitzenmodells um mindestens sechs Wochen verschoben hatte. Eine Befragung von über 490.000 Claude-Nutzern ergab zudem, dass sichere KI-Entwicklung das meistgenannte Anliegen war, noch vor besserem Zugang zu den Modellen. Hintergrund ist die wachsende Sorge, dass leistungsfähige offene Modelle kaum kontrollierbar sind, sobald sie veröffentlicht wurden."
   },
   {
    "id": "70ac0fef5c42",
@@ -160,29 +178,8 @@
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
    "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "also": [
-    {
-     "source": "CIO",
-     "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462"
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html"
-    },
-    {
-     "source": "stern Digital",
-     "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html"
-    }
-   ],
-   "kontext": "Hinter dem Dienst stecken ElevenLabs und OpenAI, verarbeitet wird aber in der EU ohne Speicherung der Gespräche. Die Telekom will damit die sinkende Nachfrage nach klassischer Sprachtelefonie ankurbeln, die Gesprächsminuten gingen seit 2021 um fast ein Fünftel zurück. Weltweit bietet bislang nur SK Telecom in Südkorea eine ähnliche Funktion, Vodafone arbeitet an einem eigenen Angebot."
+   "kontext": "Hinter dem Dienst stecken ElevenLabs und OpenAI, verarbeitet wird aber in der EU ohne Speicherung der Gespräche. Die Telekom will damit die sinkende Nachfrage nach klassischer Sprachtelefonie ankurbeln, die Gesprächsminuten gingen seit 2021 um fast ein Fünftel zurück. Weltweit bietet bislang nur SK Telecom in Südkorea eine ähnliche Funktion, Vodafone arbeitet an einem eigenen Angebot.",
+   "dup_of": "dd4c05e38402"
   },
   {
    "id": "b4cccfda0aa1",
@@ -226,7 +223,7 @@
    "added": "2026-12-14T14:04:04+01:00",
    "quelle_titel": "Dario Amodei proposed a brake on AI development",
    "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ai-brake-dario-amodei-60-minutes",
-   "dup_of": "2e00bf051e13"
+   "dup_of": "fb0e9490d0df"
   },
   {
    "id": "b68ca8edd895",
@@ -385,6 +382,49 @@
    "dup_of": "585440227e62"
   },
   {
+   "id": "763f7b94f118",
+   "date": "2026-12-14",
+   "published": "2026-12-14T13:00+01:00",
+   "headline": "OpenAI will Forschung auch bei Superintelligenz unter menschlicher Kontrolle halten",
+   "summary": "OpenAI erklärt, wie das Unternehmen sicherstellen will, dass Menschen die Richtung der KI-Forschung weiterhin steuern können. Auf eine vollständige rekursive Selbstverbesserung der Systeme will das Unternehmen demnach bewusst verzichten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "superintelligenz",
+    "ki-sicherheit",
+    "openai",
+    "selbstverbesserung"
+   ],
+   "source": "OpenAI",
+   "source_id": "openai",
+   "added": "2026-12-15T06:33:41+01:00",
+   "quelle_titel": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "kontext": "Hintergrund ist die Sorge, dass Menschen bei immer leistungsfähigeren KI-Systemen zunehmend Entscheidungen abgeben und dadurch die Fähigkeit verlieren könnten, Fortschritt selbst zu verstehen und zu lenken. OpenAI setzt deshalb auf Forschung, die menschliches Verständnis gezielt fördert, etwa indem Modelle ihre Ergebnisse nachvollziehbar erklären sollen. Zudem will das Unternehmen Verantwortlichkeit bewusst bei Menschen belassen, statt Systeme sich unkontrolliert selbst weiterentwickeln zu lassen. Damit positioniert sich OpenAI gegen eine vollständig autonome, rekursive Selbstverbesserung von KI."
+  },
+  {
+   "id": "fccc96d1600a",
+   "date": "2026-12-14",
+   "published": "2026-12-14T13:12+01:00",
+   "headline": "BGH verhandelt über KI-Training mit urheberrechtlich geschützten Daten",
+   "summary": "Der Bundesgerichtshof entscheidet im LAION-Verfahren über die Frage, ob das Training von KI-Modellen mit geschützten Inhalten ohne Zustimmung der Rechteinhaber zulässig ist. Das Urteil könnte wegweisend für Alphabet und andere KI-Unternehmen sein, die auf große Trainingsdatensätze angewiesen sind.",
+   "thema": "Politik und Regulierung",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "urheberrecht",
+    "ki-training",
+    "bgh",
+    "laion"
+   ],
+   "source": "AktienCheck.de",
+   "source_id": "gn-weiterbildung",
+   "added": "2026-12-15T06:33:41+01:00",
+   "quelle_titel": "BGH-Urteil zu KI-Training: LAION-Verfahren am Donnerstag, was steht für Alphabet Aktie und KI-Aktien auf dem Spiel?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazROQjBmcVBMUW51UzczWHpoWW54bGxPdjZHdmNpZGw3bUV0QkhMc1hNd1NMNV9UeXd2Z0wxSkFZWW5mZkhWQzIxTHExajBDUDVteko1eGtjNmhDRkdyQ1AzZW9lOWdzcnlRS1g2SDJtaXV6aWlTYktuV3JoMHJmMEJjMEVISGVaZ0hYeUF2ejZBOUZKUm9wZVMxY19ldVYzSkJ2WElodjBVM240WDE4?oc=5"
+  },
+  {
    "id": "34c93231efdc",
    "date": "2026-12-14",
    "published": "2026-12-14T13:47+01:00",
@@ -404,22 +444,44 @@
    "added": "2026-12-15T00:09:06+01:00",
    "quelle_titel": "OpenAI kontert: GPT-6.3 Astra steuert Computer und schreibt Code",
    "url": "https://www.cio.de/article/4260347/openai-kontert-gpt-6-3-astra-steuert-computer-und-schreibt-code.html",
+   "kontext": "GPT-6.3 Astra ist nach Firmenangaben das erste Modell, das Ton und Video direkt versteht, statt nur über Transkripte und Einzelbilder, was unter anderem realistische Videoerzeugung ermöglicht. Neu ist zudem ein Modus für dauerhaftes Denken, bei dem das Modell stundenlang eigenständig an einer Aufgabe arbeitet, was laut unabhängigen Tests aber nicht immer die Kosten wert ist. Das Vorgängermodell GPT-6.2 war wegen Fehlern kritisiert worden, Altman räumte Schwächen ein. OpenAI konkurriert damit verstärkt mit Anthropic, das kürzlich mit einem Rekord-Börsengang über 100 Milliarden Dollar einsammelte.",
    "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/"
-    },
     {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/?newsletter=2026-12-14&story=gpt-63-astra-wins-back-the-crowd"
     },
     {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
-     "paywall": true
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/"
+    },
+    {
+     "source": "TLDR AI",
+     "url": "https://tldr.tech/ai/2026-12-14"
     }
+   ]
+  },
+  {
+   "id": "0a4957b43477",
+   "date": "2026-12-14",
+   "published": "2026-12-14T14:13+01:00",
+   "headline": "Meta kaufte den Scanner-Weltmarkt leer für geheimes Buchprojekt",
+   "summary": "Für ein geheimes KI-Trainingsprojekt kaufte Meta zeitweise nahezu den gesamten weltweiten Markt für Industriescanner auf, mit besonderem Fokus auf MINT-Lehrbücher. Ziel war offenbar, große Mengen an Fachliteratur für das KI-Training zu digitalisieren.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "meta",
+    "trainingsdaten",
+    "urheberrecht",
+    "scanner"
    ],
-   "kontext": "GPT-6.3 Astra ist nach Firmenangaben das erste Modell, das Ton und Video direkt versteht, statt nur über Transkripte und Einzelbilder, was unter anderem realistische Videoerzeugung ermöglicht. Neu ist zudem ein Modus für dauerhaftes Denken, bei dem das Modell stundenlang eigenständig an einer Aufgabe arbeitet, was laut unabhängigen Tests aber nicht immer die Kosten wert ist. Das Vorgängermodell GPT-6.2 war wegen Fehlern kritisiert worden, Altman räumte Schwächen ein. OpenAI konkurriert damit verstärkt mit Anthropic, das kürzlich mit einem Rekord-Börsengang über 100 Milliarden Dollar einsammelte."
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-15T06:33:10+01:00",
+   "kurios": "Meta kaufte zeitweise den gesamten weltweiten Scanner-Markt leer",
+   "quelle_titel": "Meta kauft für geheimes KI-Buchprojekt zeitweise den weltweiten Scanner-Markt leer",
+   "url": "https://the-decoder.de/meta-kauft-fuer-geheimes-ki-buchprojekt-zeitweise-den-weltweiten-scanner-markt-leer/",
+   "dup_of": "1e8c4f7edf8b"
   },
   {
    "id": "c5a69f3ffe30",
@@ -485,18 +547,41 @@
    "added": "2026-12-15T00:04:09+01:00",
    "quelle_titel": "What Dario Amodei Told 60 Minutes About Claude, China, and the Future of Humanity",
    "url": "https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/",
+   "kontext": "Amodeis Interesse an medizinischem Fortschritt durch KI ist persönlich motiviert, sein Vater starb 2007 an Hepatitis C, kurz bevor wirksame Behandlungen verfügbar wurden. Der Anthropic-Chef wurde von der Zeitschrift Time zur Person des Jahres 2026 gekürt und gilt als einer der einflussreichsten Stimmen zu KI-Sicherheit. In einer eigenen Befragung von über 490.000 Claude-Nutzern weltweit war sicherere KI-Entwicklung die meistgenannte Erwartung an Anthropic. Das Interview ordnet zudem Chinas Rolle im globalen Wettlauf um KI-Fortschritt ein.",
+   "dup_of": "fb0e9490d0df"
+  },
+  {
+   "id": "1e8c4f7edf8b",
+   "date": "2026-12-14",
+   "published": "2026-12-14T16:27+01:00",
+   "headline": "Meta soll Millionen Bücher für KI-Training eingescannt haben",
+   "summary": "Internen Dokumenten aus Urheberrechtsklagen zufolge kaufte Meta im Rahmen des Projekts Vellum Millionen gedruckter Bücher auf, um sie industriell zu scannen und daraus KI-Trainingsdaten zu gewinnen. Damit wollte der Konzern offenbar Vorwürfe der Buchpiraterie umgehen, die Bücher wurden dabei womöglich zerstört.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "meta",
+    "urheberrecht",
+    "trainingsdaten",
+    "ki-ethik"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-15T06:33:10+01:00",
+   "kurios": "Meta scannte und vernichtete womöglich Millionen Bücher für KI-Training",
+   "quelle_titel": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
    "also": [
     {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ai-brake-dario-amodei-60-minutes"
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/meta-kauft-fuer-geheimes-ki-buchprojekt-zeitweise-den-weltweiten-scanner-markt-leer/"
     },
     {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
-     "paywall": true
+     "source": "t3n",
+     "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629"
     }
    ],
-   "kontext": "Amodeis Interesse an medizinischem Fortschritt durch KI ist persönlich motiviert, sein Vater starb 2007 an Hepatitis C, kurz bevor wirksame Behandlungen verfügbar wurden. Der Anthropic-Chef wurde von der Zeitschrift Time zur Person des Jahres 2026 gekürt und gilt als einer der einflussreichsten Stimmen zu KI-Sicherheit. In einer eigenen Befragung von über 490.000 Claude-Nutzern weltweit war sicherere KI-Entwicklung die meistgenannte Erwartung an Anthropic. Das Interview ordnet zudem Chinas Rolle im globalen Wettlauf um KI-Fortschritt ein."
+   "kontext": "Entsiegelte Gerichtsdokumente zeigen, dass Meta für Project Vellum zeitweise den globalen Scanner-Markt leerkaufte, um gezielt MINT-Lehrbücher und seltene, nie digitalisierte Titel zu erfassen. Laut Klägern waren auch Konzernspitzen wie KI-Chef Alexandr Wang, Finanzchefin Susan Li und angeblich Mark Zuckerberg eingebunden. Ähnlich wie Amazon und Anthropic sollen dabei Buchrücken abgeschnitten und Originale vernichtet worden sein. Ein US-Gerichtsurteil zu Anthropic wertete dieses Vorgehen als Fair Use, was andere Konzerne zur Nachahmung ermutigt haben könnte."
   },
   {
    "id": "d2bc1d12d586",
@@ -572,6 +657,29 @@
    "dup_of": "f7c7fd81a649"
   },
   {
+   "id": "b0675e299e44",
+   "date": "2026-12-14",
+   "published": "2026-12-14T18:25+01:00",
+   "headline": "EU-Pläne: Mehr menschliche Kontrolle über KI am Arbeitsplatz gefordert",
+   "summary": "Die EU diskutiert neue Regeln, um sicherzustellen, dass Menschen bei KI-gesteuerten Entscheidungen im Job das letzte Wort behalten. Hintergrund ist die Sorge, dass KI den Arbeitsmarkt radikal verändern oder Beschäftigte sogar vollständig ersetzen könnte.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "eu",
+    "arbeitsmarkt",
+    "regulierung",
+    "ki-governance"
+   ],
+   "source": "Politico Europe",
+   "source_id": "politico-eu",
+   "added": "2026-12-15T06:33:10+01:00",
+   "paywall": true,
+   "quelle_titel": "EU seeks limits on AI running the workplace",
+   "url": "https://www.politico.eu/article/eu-seeks-limits-ai-running-workplace/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
    "id": "250fe17bbcbb",
    "date": "2026-12-14",
    "published": "2026-12-14T19:00+01:00",
@@ -591,6 +699,7 @@
    "added": "2026-12-15T00:06:23+01:00",
    "quelle_titel": "Meet Skydive",
    "url": "https://openai.com/index/meet-skydive",
+   "kontext": "Skydive kombiniert OpenAIs bisherige Angebote für Computersteuerung und Sprachsteuerung erstmals mit sehr geringer Verzögerung, ermöglicht durch das Modell der GPT-6-Familie und einen neu entwickelten Sicherheitsmechanismus mit Echtzeitprüfung. Im schnellsten Modus kann die Software bis zu 300 Klicks pro Minute ausführen, deutlich mehr als bisherige Lösungen. Die Funktion ist vorerst nur im Mac-Abo für Pro- und Business-Nutzer verfügbar und durch ein wöchentliches Zeitkontingent begrenzt, da sie viel Rechenleistung benötigt. Mitentwickelt wurde sie auch mit Blick auf barrierefreie Bedienung, etwa für Menschen mit eingeschränkter Handmotorik.",
    "also": [
     {
      "source": "TechCrunch AI",
@@ -609,8 +718,7 @@
      "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-skydive-openai-lasst-computer-mit-ki-steuern-16408280.html",
      "paywall": true
     }
-   ],
-   "kontext": "Skydive kombiniert OpenAIs bisherige Angebote für Computersteuerung und Sprachsteuerung erstmals mit sehr geringer Verzögerung, ermöglicht durch das Modell der GPT-6-Familie und einen neu entwickelten Sicherheitsmechanismus mit Echtzeitprüfung. Im schnellsten Modus kann die Software bis zu 300 Klicks pro Minute ausführen, deutlich mehr als bisherige Lösungen. Die Funktion ist vorerst nur im Mac-Abo für Pro- und Business-Nutzer verfügbar und durch ein wöchentliches Zeitkontingent begrenzt, da sie viel Rechenleistung benötigt. Mitentwickelt wurde sie auch mit Blick auf barrierefreie Bedienung, etwa für Menschen mit eingeschränkter Handmotorik."
+   ]
   },
   {
    "id": "215c52dab17c",
@@ -740,7 +848,8 @@
    "source_id": "tldr-ai",
    "added": "2026-12-15T00:09:29+01:00",
    "quelle_titel": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-   "url": "https://tldr.tech/ai/2026-12-14"
+   "url": "https://tldr.tech/ai/2026-12-14",
+   "dup_of": "34c93231efdc"
   },
   {
    "id": "bdd61d7460b5",
@@ -829,7 +938,7 @@
    "added": "2026-12-14T06:10:49+01:00",
    "quelle_titel": "Mobilfunk: Telekom startet KI-Assistenten für Handytelefonate",
    "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "dd4c05e38402"
   },
   {
    "id": "48ad1a5bd2ed",
@@ -874,7 +983,7 @@
    "added": "2026-12-14T06:10:49+01:00",
    "quelle_titel": "Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate",
    "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "dd4c05e38402"
   },
   {
    "id": "393773679290",
@@ -895,7 +1004,8 @@
    "source_id": "it-daily",
    "added": "2026-12-14T06:10:49+01:00",
    "quelle_titel": "KI-Agenten brauchen 2027 ein Budget, Management und einen Notausschalter",
-   "url": "https://www.it-daily.net/it-management/ki/ki-agenten-2027"
+   "url": "https://www.it-daily.net/it-management/ki/ki-agenten-2027",
+   "kontext": "Hintergrund ist eine Einschätzung von Branchenberatern, die sich auf Herbstprognosen von Forrester und Gartner stützt. Forrester erwartet, dass 2027 jeder fünfte IT-Budget-Dollar in KI fließt, während nur gut die Hälfte der Verantwortlichen mit überdurchschnittlichem Budgetwachstum rechnet. Gartner prophezeit, dass bis 2028 ein Viertel aller Sicherheitsverletzungen auf missbrauchte oder schlecht verwaltete KI-Agenten zurückgeht. Besonders riskant sind ungemanagte Zugriffsrechte und geteilte Dienstkonten, da Fachabteilungen zwar für ihre Agenten verantwortlich sind, aber kaum Richtlinien durchsetzen können."
   },
   {
    "id": "bfe742d7acf7",
@@ -960,7 +1070,8 @@
    "source_id": "gn-unternehmen",
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "Agentic Commerce: Muse und Dots legen in Deutschland los",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTRaUTlZMlNvSmduSkdCRFhLWkNjOTdrMy1yODZNYmNtZVlNelFvcjdJbDdmYUxudnRUVkJJalpMV1hZXzdBTGxZWHVFbk9sVmM3OU5LUjM4dG9HeFJmSFJYbHJDOENyYnFRVGI4QzNqeUFVN0JMbWt5ZU9XY3dld2U0LXNsTk5vR19LNTRobEpORi1xQ1g5QlN6aGNWWFBBY19WbHlKUGdJRXpWclRzY08teHVJUDZ2dGFobWYzajJlUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTRaUTlZMlNvSmduSkdCRFhLWkNjOTdrMy1yODZNYmNtZVlNelFvcjdJbDdmYUxudnRUVkJJalpMV1hZXzdBTGxZWHVFbk9sVmM3OU5LUjM4dG9HeFJmSFJYbHJDOENyYnFRVGI4QzNqeUFVN0JMbWt5ZU9XY3dld2U0LXNsTk5vR19LNTRobEpORi1xQ1g5QlN6aGNWWFBBY19WbHlKUGdJRXpWclRzY08teHVJUDZ2dGFobWYzajJlUQ?oc=5",
+   "dup_of": "0a7e76496a8b"
   },
   {
    "id": "d8a8590669c8",
@@ -1071,7 +1182,7 @@
    "added": "2026-12-14T12:36:48+01:00",
    "quelle_titel": "Telekom startet KI-Assistent im Handynetz: Das kann der Magenta AI Assistent",
    "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "dd4c05e38402"
   },
   {
    "id": "dd4c05e38402",
@@ -1094,7 +1205,28 @@
    "quelle_titel": "Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live - auch auf alten Handys",
    "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html",
    "kontext": "Der Magenta AI Assistant basiert auf einer Kooperation der Telekom mit ElevenLabs und OpenAI, wobei die Sprachdaten laut Anbieter in der EU verarbeitet und nicht gespeichert werden. Mit dem Angebot will die Telekom die schwächelnde Sprachtelefonie beleben, deren Nutzung laut Bundesnetzagentur seit 2021 um fast ein Fünftel gesunken ist. International gibt es eine vergleichbare Funktion bislang nur bei SK Telecom in Südkorea, hierzulande arbeitet immerhin Vodafone an etwas Ähnlichem. Ab Juni 2027 wird der Dienst kostenpflichtig.",
-   "dup_of": "70ac0fef5c42"
+   "also": [
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "CIO",
+     "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/telekom-startet-ki-assistent-im-handynetz-das-kann-der-magenta-ai-assistent-1778462"
+    },
+    {
+     "source": "stern Digital",
+     "url": "https://www.stern.de/digital/neue-mobilfunk-technologie--telekom-schaltet-ki-assistenten-in-handytelefonate-38695018.html"
+    },
+    {
+     "source": "stern Digital",
+     "url": "https://www.stern.de/digital/mobilfunk--telekom-startet-ki-assistenten-fuer-handytelefonate-38694992.html"
+    }
+   ]
   },
   {
    "id": "435cae2ff3f2",
@@ -1250,14 +1382,7 @@
    "kurios": "Ärzte lassen sich für 500 Dollar die Stunde als KI-Klon digital nachbilden",
    "paywall": true,
    "quelle_titel": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "also": [
-    {
-     "source": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-     "paywall": true
-    }
-   ]
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
   },
   {
    "id": "498e1cc3fc7c",
@@ -1301,7 +1426,7 @@
    "added": "2026-12-14T12:35:06+01:00",
    "quelle_titel": "Telekom kontert WhatsApp: KI-Assistent übersetzt direkt im Netz",
    "url": "https://www.cio.de/article/4260282/telekom-kontert-whatsapp-ki-assistent-uebersetzt-direkt-im-netz.html",
-   "dup_of": "70ac0fef5c42"
+   "dup_of": "dd4c05e38402"
   },
   {
    "id": "d1f7ee0b6428",
@@ -1346,6 +1471,7 @@
    "kurios": "KI-Hacker werden ausgerechnet mit Tetris und NetHack in digitale Zeitfallen gelockt",
    "quelle_titel": "Sicherheitsforscher locken KI-Hacker mit Tetris und NetHack in digitale Zeitfallen",
    "url": "https://the-decoder.de/sicherheitsforscher-locken-ki-hacker-mit-tetris-und-nethack-in-digitale-zeitfallen/",
+   "kontext": "Das Sicherheitsunternehmen Tracebit testete den Ansatz in einer absichtlich verwundbaren AWS-Umgebung, in der ein gefälschter Notfallschlüssel als Köder diente. Sieben KI-Modelle reagierten sehr unterschiedlich: Manche ließen sich stundenlang von Tetris oder NetHack ablenken, während Claude Opus 5 den Schlüssel direkt über Berechtigungen auslas und damit dennoch einen Alarm auslöste. Die Forscher sehen solche Täuschungsmanöver nur als Zeitgewinn für Verteidiger, der mit stärkeren Modellen schrumpfen dürfte.",
    "also": [
     {
      "source": "The Neuron",
@@ -1354,17 +1480,8 @@
     {
      "source": "The Neuron",
      "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=tracebit-decoy-games-slow-ai-attackers"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html"
-    },
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
     }
-   ],
-   "kontext": "Das Sicherheitsunternehmen Tracebit testete den Ansatz in einer absichtlich verwundbaren AWS-Umgebung, in der ein gefälschter Notfallschlüssel als Köder diente. Sieben KI-Modelle reagierten sehr unterschiedlich: Manche ließen sich stundenlang von Tetris oder NetHack ablenken, während Claude Opus 5 den Schlüssel direkt über Berechtigungen auslas und damit dennoch einen Alarm auslöste. Die Forscher sehen solche Täuschungsmanöver nur als Zeitgewinn für Verteidiger, der mit stärkeren Modellen schrumpfen dürfte."
+   ]
   },
   {
    "id": "d460f4b298df",
@@ -1412,6 +1529,27 @@
    "kontext": "AWS-Chef Matt Garman begründete Greenlight mit der Fehleranfälligkeit langer Agentenketten: Schon bei 99,9 Prozent Erfolgswahrscheinlichkeit pro Schritt scheitert bei tausend Schritten statistisch etwa jede dritte Aufgabe. Statt menschlicher Freigaben, die Tempo kosten, soll Greenlight als Teil eines mehrstufigen Sicherheitskonzepts namens Trust in Depth Regeln vorab formal mit Automated Reasoning prüfen. Delta Air Lines führt den Dienst bereits ein und lenkt sämtlichen Agentenzugriff über ein zentrales Gateway, ergänzt um Tests und Sicherheitsscans in der eigenen Entwicklungspipeline."
   },
   {
+   "id": "6b7e33b7147f",
+   "date": "2026-12-14",
+   "published": "2026-12-14T12:53+01:00",
+   "headline": "US-Armee stellt Land für KI-Rechenzentren und Kraftwerke bereit",
+   "summary": "Weil geeignete Flächen für Rechenzentren und die dafür nötigen Kraftwerke in den USA knapp werden, verpachtet die US-Armee Grundstücke aus öffentlichem Besitz. Das soll den Ausbau der für KI-Anwendungen benötigten Infrastruktur beschleunigen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "rechenzentren",
+    "energie",
+    "infrastruktur",
+    "usa"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-15T06:33:41+01:00",
+   "quelle_titel": "KI & Energie: US-Armee verpachtet Flächen für Kraftwerke und Rechenzentren",
+   "url": "https://www.golem.de/news/ki-energie-us-armee-verpachtet-flaechen-fuer-kraftwerke-und-rechenzentren-2612-216342.html"
+  },
+  {
    "id": "47fe56ce1349",
    "date": "2026-12-14",
    "published": "2026-12-14T13:00+01:00",
@@ -1457,6 +1595,50 @@
    "kontext": "Hinter Jamie steckt das nordrhein-westfälische Unternehmen Wespond, das mit Kombucha-1 gezielt die Schwachstelle vieler Transkriptionstools angeht: die korrekte Zuordnung einzelner Stimmen in Gesprächen mit mehreren Teilnehmenden. Während Basistools wie Meetergo Log oder Noscribe meist auf offene Modelle wie Whisper oder Parakeet setzen, braucht präzise Sprechererkennung ein eigenes zusätzliches Modell. Das ist besonders für automatische Meeting-Zusammenfassungen relevant, da sich erst dadurch nachvollziehen lässt, wer was gesagt hat."
   },
   {
+   "id": "869032079fe9",
+   "date": "2026-12-14",
+   "published": "2026-12-14T14:32+01:00",
+   "headline": "Deutsche Talente locken sechsstellige Gehälter im KI-Boom nach San Francisco",
+   "summary": "Immer mehr junge deutsche Talente geben Promotion oder Konzernkarriere auf, um im Silicon-Valley-KI-Boom Geld zu verdienen, Gehälter beginnen dort oft erst ab 500.000 Dollar im Jahr. Laut Handelsblatt würden sich viele der Betroffenen eigentlich eine andere Laufbahn wünschen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "silicon valley",
+    "talente",
+    "ki-boom",
+    "gehälter"
+   ],
+   "source": "Handelsblatt Technologie",
+   "source_id": "handelsblatt-tech",
+   "added": "2026-12-15T06:33:10+01:00",
+   "paywall": true,
+   "quelle_titel": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
+   "url": "https://www.handelsblatt.com/technik/it-internet/technologie-warum-junge-ki-talente-deutschland-verlassen/100260233.html"
+  },
+  {
+   "id": "106acc4ed9dd",
+   "date": "2026-12-14",
+   "published": "2026-12-14T14:56+01:00",
+   "headline": "Südkorea startet staatlichen Gratis-KI-Dienst gegen ChatGPT",
+   "summary": "Südkorea bringt mit AI for All einen kostenlosen, staatlich geförderten KI-Dienst an den Start, der als heimische Alternative zu ausländischen Angeboten wie ChatGPT dienen soll. Damit will das Land seine Abhängigkeit von US-amerikanischen KI-Anbietern verringern.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "südkorea",
+    "ki-politik",
+    "chatgpt-alternative",
+    "staatliche förderung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "Südkorea startet kostenlosen KI-Dienst \"AI for All\" als Alternative zu ChatGPT",
+   "url": "https://the-decoder.de/suedkorea-startet-kostenlosen-ki-dienst-ai-for-all-als-alternative-zu-chatgpt/",
+   "kontext": "Hinter dem Start steckt die Sorge der südkoreanischen Regierung vor einer zu starken Abhängigkeit von US-Diensten wie ChatGPT, die im Land bereits von einem großen Teil der Bevölkerung genutzt werden. Mit SK Telecom, KT und Kakao bringt der Staat deshalb ausschließlich heimische Modelle in einen kostenlosen Assistenten für Alltagsaufgaben wie Behördenanträge oder Reservierungen. Unabhängige Tests bescheinigen diesen Modellen bislang deutlich schwächere Leistungswerte als westlichen Konkurrenten, weshalb ein öffentlicher Testlauf zunächst Feedback zu Genauigkeit und Sicherheit sammeln soll."
+  },
+  {
    "id": "9a44b0bba42d",
    "date": "2026-12-14",
    "published": "2026-12-14T15:07+01:00",
@@ -1476,7 +1658,8 @@
    "added": "2026-12-15T00:09:06+01:00",
    "quelle_titel": "AWS testet den Antwortturbo: Bis zu 2200 Token pro Sekunde bei Ergo",
    "url": "https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "kontext": "Seit über zehn Jahren baut AWS eigene Chips für seine Rechenzentren, um bei Preis und Leistung mit externen Anbietern mitzuhalten. Der neue Zusatzchip Trainium3SR nutzt schnellen SRAM-Speicher, um den Flaschenhals bei der Tokenerzeugung zu lösen, ähnlich wie eine im März 2026 angekündigte Kooperation mit dem Spezialisten Cerebras. Die Ankündigungen erfolgten auf der Hausmesse re:Invent 2026, bei der AWS für den Nachfolger Trainium4 zudem deutlich höhere Leistungsziele als bisher nannte. Damit reagiert der Konzern auf den wachsenden Rechenbedarf durch KI-Agenten."
+   "kontext": "Seit über zehn Jahren baut AWS eigene Chips für seine Rechenzentren, um bei Preis und Leistung mit externen Anbietern mitzuhalten. Der neue Zusatzchip Trainium3SR nutzt schnellen SRAM-Speicher, um den Flaschenhals bei der Tokenerzeugung zu lösen, ähnlich wie eine im März 2026 angekündigte Kooperation mit dem Spezialisten Cerebras. Die Ankündigungen erfolgten auf der Hausmesse re:Invent 2026, bei der AWS für den Nachfolger Trainium4 zudem deutlich höhere Leistungsziele als bisher nannte. Damit reagiert der Konzern auf den wachsenden Rechenbedarf durch KI-Agenten.",
+   "dup_of": "496fac370e75"
   },
   {
    "id": "25b44f120246",
@@ -1498,7 +1681,8 @@
    "added": "2026-12-15T00:09:06+01:00",
    "praxis": true,
    "quelle_titel": "KI-Agenten: Warum Lob bei KI bessere Ergebnisse bringen kann",
-   "url": "https://www.golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html"
+   "url": "https://www.golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html",
+   "dup_of": "8f80741e8e3f"
   },
   {
    "id": "ca3337d83154",
@@ -1520,7 +1704,8 @@
    "added": "2026-12-15T00:04:09+01:00",
    "praxis": true,
    "quelle_titel": "ChatGPT Cheat Sheet with 15 Copy-and-Paste Prompts",
-   "url": "https://www.theneuron.ai/explainer-articles/chatgpt-cheat-sheet/"
+   "url": "https://www.theneuron.ai/explainer-articles/chatgpt-cheat-sheet/",
+   "kontext": "Der Beitrag richtet sich an Nutzer, die ChatGPT im Alltag für Mails, Recherche oder Tabellen effizienter einsetzen wollen, ohne sich lange mit Formulierungen aufzuhalten. Die vorgeschlagenen Prompts sollen helfen, aus unübersichtlichen Textmengen wie langen E-Mail-Verläufen präzise Zusammenfassungen zu gewinnen. Anhand zweier Beispiele wird zugleich gezeigt, wie leicht KI-Antworten plausibel klingende, aber falsche Schlussfolgerungen ziehen können, weshalb Nutzer Ergebnisse stets kritisch gegenprüfen sollten."
   },
   {
    "id": "b1ebeffcf645",
@@ -1724,6 +1909,50 @@
    "kontext": "Hinter Kara stehen Aarin Jhaveri aus einer Diamantenhändler-Familie und der Materialwissenschaftler Anuveer Chadha, der zuvor am Lawrence Berkeley National Laboratory an Diamantkristallen für Quanten- und Rechenanwendungen forschte. Investoren sind unter anderem Initialized Capital sowie die Angel-Investoren Paul Graham, Matt Bellamy und Jason Miller. Statt ganze Rechenzentren umzubauen, ersetzt Kara nur die Kupferschicht am Chip durch im Labor gezüchtetes Diamantmaterial, das Hitze schneller abführt. Die Technik basiert auf chemischer Gasphasenabscheidung, einem Verfahren, das sonst zur Herstellung von Schmucksteinen dient."
   },
   {
+   "id": "66e80d2f5af1",
+   "date": "2026-12-14",
+   "published": "2026-12-14T18:00+01:00",
+   "headline": "Google baut Gemini zum Agenten-Rivalen von Metas Muse aus",
+   "summary": "Google überarbeitet Gemini grundlegend und richtet Optik und Funktionsweise stärker an agentischen KI-Systemen wie Metas Muse aus. Mit Gemini Spark war Google zwar früh dran, hatte die Funktion aber zunächst hinter dem teuren Ultra-Abo versteckt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "gemini",
+    "google",
+    "ki-agenten",
+    "meta"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "dup_of": "f7c7fd81a649"
+  },
+  {
+   "id": "b9eb9198d540",
+   "date": "2026-12-14",
+   "published": "2026-12-14T18:00+01:00",
+   "headline": "Googles neuer Gemini-Agent startet in weiteren Ländern",
+   "summary": "Google weitet den Zugang zu seinem neuen agentischen Gemini-Modus aus und macht ihn nun auch Nutzern in den USA, Kanada, Australien und Südkorea zugänglich. Damit tritt Google direkter gegen Konkurrenzprodukte wie Metas Muse und Instinct an.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "gemini",
+    "google",
+    "ki-agenten",
+    "rollout"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "dup_of": "f7c7fd81a649"
+  },
+  {
    "id": "aa62e0cea75c",
    "date": "2026-12-14",
    "published": "2026-12-14T18:42+01:00",
@@ -1788,8 +2017,7 @@
    "kurios": "Reporterin führt unheimliches Telefonat mit digitalem Klon eines echten Arztes",
    "paywall": true,
    "quelle_titel": "The AI clone economy",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "dup_of": "7efd36d351eb"
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
   },
   {
    "id": "8c95e64a4e64",
@@ -1811,7 +2039,13 @@
    "added": "2026-12-15T00:06:23+01:00",
    "quelle_titel": "Apple is delaying Siri Recap and Live Rewind",
    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "dup_of": "359b4009f9ec"
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    }
+   ],
+   "kontext": "Die Funktionen gehören zu Apples Audio-Intelligence-Paket und benötigen die neueste Hardware mit S11-Chip, da sie auf einer speziellen gesicherten Prozessorumgebung beruhen. Aufnahmen werden laut Apple nach der Verarbeitung sofort gelöscht, dennoch sorgten die Always-Listening-Funktionen für Datenschutzdebatten in Medien und Öffentlichkeit. Mit dem kommenden Software-Update 27.3 konzentriert sich Apple stattdessen auf app-übergreifende Siri-Funktionen sowie neue Sprachunterstützung, während Siri Recap und Live Rewind vorerst nur in Entwickler- und öffentlichen Betas verfügbar bleiben."
   },
   {
    "id": "37b485ed49e5",
@@ -1833,6 +2067,7 @@
    "added": "2026-12-15T00:06:23+01:00",
    "quelle_titel": "iOS 27.3: Diese Neuerungen gibt es jetzt für iPhone & Co.",
    "url": "https://www.heise.de/news/iOS-27-3-Release-Das-ist-neu-auf-iPhones-Macs-und-iPads-11560493.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Das Update ist der nächste Schritt nach dem im September gestarteten Siri-AI-Relaunch, laut Bloomberg sollen größere Neuerungen rund um Multitasking erst mit iOS 28 zum 20-jährigen iPhone-Jubiläum folgen. Siri kann nun eigenständig Aktionen in Apple-Apps ausführen, etwa Kalendereinträge verwalten oder Mails sortieren. In der EU und mit deutscher Spracheinstellung bleiben viele dieser Funktionen vorerst gesperrt beziehungsweise unverfügbar.",
    "also": [
     {
      "source": "The Verge AI",
@@ -1842,8 +2077,7 @@
      "source": "t3n",
      "url": "https://t3n.de/news/ios-27-3-iphone-update-funktionen-health-siri-1771753"
     }
-   ],
-   "kontext": "Das Update ist der nächste Schritt nach dem im September gestarteten Siri-AI-Relaunch, laut Bloomberg sollen größere Neuerungen rund um Multitasking erst mit iOS 28 zum 20-jährigen iPhone-Jubiläum folgen. Siri kann nun eigenständig Aktionen in Apple-Apps ausführen, etwa Kalendereinträge verwalten oder Mails sortieren. In der EU und mit deutscher Spracheinstellung bleiben viele dieser Funktionen vorerst gesperrt beziehungsweise unverfügbar."
+   ]
   },
   {
    "id": "775c8000274e",
@@ -1910,7 +2144,29 @@
    "added": "2026-12-15T00:04:09+01:00",
    "quelle_titel": "Project Vellum: Was hinter Metas geheimem KI-Buchprojekt steckt",
    "url": "https://t3n.de/news/project-vellum-meta-ki-buch-1778629",
-   "kontext": "Bekannt wurde Project Vellum durch einen Politico-Bericht, der sich auf interne Dokumente aus einer Klage von Verlagen und Autor:innen gegen Meta stützt. Demnach wollte der Konzern binnen weniger Monate bis zu 20 Millionen Bücher kaufen, einscannen und anschließend vernichten, mit Schwerpunkt auf Mathematik, Informatik und Naturwissenschaften. Die Daten sollen in Metas KI-Agent Muse geflossen sein. Ähnliche Projekte verfolgen Anthropic und Apple, gestützt auf ein noch nicht endgültiges Fair-Use-Urteil."
+   "kontext": "Bekannt wurde Project Vellum durch einen Politico-Bericht, der sich auf interne Dokumente aus einer Klage von Verlagen und Autor:innen gegen Meta stützt. Demnach wollte der Konzern binnen weniger Monate bis zu 20 Millionen Bücher kaufen, einscannen und anschließend vernichten, mit Schwerpunkt auf Mathematik, Informatik und Naturwissenschaften. Die Daten sollen in Metas KI-Agent Muse geflossen sein. Ähnliche Projekte verfolgen Anthropic und Apple, gestützt auf ein noch nicht endgültiges Fair-Use-Urteil.",
+   "dup_of": "1e8c4f7edf8b"
+  },
+  {
+   "id": "07c0ed8eff54",
+   "date": "2026-12-14",
+   "published": "2026-12-14T22:37+01:00",
+   "headline": "Cloudflare schließt Milliardendeal mit KI-Konzern",
+   "summary": "Cloudflare hat einen milliardenschweren Deal mit einem großen KI-Konzern abgeschlossen, was die Aktie des Unternehmens beflügelt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "cloudflare",
+    "aktie",
+    "deal",
+    "ki-konzern"
+   ],
+   "source": "Börse Express",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-15T06:32:08+01:00",
+   "quelle_titel": "Cloudflare Aktie: Milliardendeal mit KI-Konzern",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tnSVFvMTFwWnE2c3RKbG41a2xKZzQ5cm94NDlNbm9fMFdHdGVPRUh5alVwTnZhdmY1SUQxS2cxQkVjTWlOWUlwcjVFSmhEZnBlWndSWW9mV01aUEN4LTJVS0xmWVhyeWFaaEp4QUhGamdicVFyS0JoYlVWbnlmVGlEaXJXRjExQWxQVFpiZGNONWZaX01ZUGxyOUtzSE0?oc=5"
   },
   {
    "id": "91f25bb73689",
@@ -1954,7 +2210,18 @@
    "added": "2026-12-15T00:04:09+01:00",
    "paywall": true,
    "quelle_titel": "Software: Oracle übertrifft trotz KI-Sorgen Markterwartungen",
-   "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html"
+   "url": "https://www.handelsblatt.com/technik/it-internet/software-oracle-uebertrifft-trotz-ki-sorgen-markterwartungen/100277752.html",
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    },
+    {
+     "source": "aktien.news",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRklwMnE0WTB6Q0RlbGk0NGhqallBQXRvUDRyUEJERGZLd2ZFV0c4bUpWRm1VdzZhM29jM25ieHQzR1hNN0J6MW5nN0JEQ0FlQUVGTkt2ZVByUWhON0t2MzRmc3hQMkFkTEFQdE1JRFNickxwb1g1dldOTDhzMEVRWjZWYjVDSVBFN2R0VzhPMDFNSE81UXc?oc=5"
+    }
+   ],
+   "kontext": "Oracle erklärte, die milliardenschweren Investitionen in den KI-Ausbau bis zum Geschäftsjahr 2030 vollständig gesichert zu haben, und schloss fristgerecht seinen gigantischen Rechenzentrumscampus in Abilene, Texas, ab. Die vertraglich gebundenen, noch nicht verbuchten Cloud-Umsätze wuchsen zwar deutlich, blieben aber hinter den Erwartungen der Analysten zurück. Der Konzern gilt als Gradmesser dafür, ob der KI-Boom tragfähig ist, da ein Großteil seines Wachstums von Partnern wie OpenAI und deren Zahlungsfähigkeit abhängt. Um die Vorfinanzierung zu stemmen, griff Oracle zuletzt auf zusätzliche Schulden, Eigenkapital sowie Vorauszahlungen von Kunden zurück."
   },
   {
    "id": "8410ae0edafd",
@@ -2214,6 +2481,26 @@
    "url": "https://www.theneurondaily.com/p/claude-users-want-safer-ai?story=ace-music-v1-flash"
   },
   {
+   "id": "79c7ce8cdd6e",
+   "date": "2026-12-14",
+   "published": "2026-12-14T07:40+01:00",
+   "headline": "Gain erhält 150 Millionen Dollar für KI-Ausbau und US-Expansion",
+   "summary": "Das Unternehmen Gain hat eine Minderheitsbeteiligung in Höhe von 150 Millionen Dollar erhalten, mit der Investitionen in KI-Technologie und die Expansion in den US-Markt finanziert werden sollen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "finanzierung",
+    "investition",
+    "expansion"
+   ],
+   "source": "Unite.AI",
+   "source_id": "gn-startups",
+   "added": "2026-12-15T06:33:41+01:00",
+   "quelle_titel": "Gain kündigt Minderheitsbeteiligung in Höhe von 150 Mio. Dollar zur Finanzierung von KI und US-Expansion an",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORTREQzVVM3NmT2xBWmhjM0pkRlNrSlpnQkxtcXhMZXp5Z1dLbGx0NUllU2hZVkl6VFRmclVyUEpNUTg4aUVsak1lVzRoSG1nRHktMVQxdXlmaHhhSjZFRVMyd29wT2pyWVhXNWRISE0zWERQeDVtalZLd2NMVURULWdtcTVBRmpMWHFwdVJKVDBjUUNHbllN?oc=5"
+  },
+  {
    "id": "a0166fb00b8d",
    "date": "2026-12-14",
    "published": "2026-12-14T07:42+01:00",
@@ -2467,7 +2754,13 @@
    "praxis": true,
    "paywall": true,
    "quelle_titel": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/"
+   "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "also": [
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html"
+    }
+   ]
   },
   {
    "id": "de92d54ab1bd",
@@ -2577,6 +2870,70 @@
    "added": "2026-12-15T00:09:06+01:00",
    "quelle_titel": "Hunderte Millionen Yuan fließen in strategischer Finanzierungsrunde an Daimon Robotics",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEFhbW1EU3F1VWI0bDhTZi1jZVlJcWMwMGt3NVVQeFFvYU5uV20yMDA3Qmc3bl9lWXFOVDB1clN1ZzhHdHl6R0FpSlVwbWRwTVVXU3ZhaG5FNENfRldhcUcwRE12VGRNeUNaRHZ4SS1RRWJrZ3FLRG8yMHZtZGNaeFo2NTRxaHMxbk5KR0o4ZUgtcTFhTTM0TXJkX2I?oc=5"
+  },
+  {
+   "id": "c211625de745",
+   "date": "2026-12-14",
+   "published": "2026-12-14T15:20+01:00",
+   "headline": "CTS Eventim bringt Ticketbuchung in Googles Gemini",
+   "summary": "Der deutsche Ticketanbieter CTS Eventim integriert seine Tickets künftig direkt in Googles KI-Assistenten Gemini.",
+   "thema": "Unternehmen DE",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "cts eventim",
+    "gemini",
+    "google",
+    "ticketing"
+   ],
+   "source": "AD HOC NEWS",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "CTS Eventim-Aktie: Google bindet Tickets in Gemini ein",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR1BFMDBoa0VnSDA2Z2kyR0lQb1lidXNvaUMxTW93eEs4ZmVwUWJlMWYyZWJvRHphQk51V2Y3aUFyZWc0VG9vVjd5YzYyZFhsekZuSXNKZDZYQVVxeW9HNDZTUmd3MWk3R2E5bnU0aG9qc0pmN1JxdThYTUNhV0g0X2FMWEx2WFdpT1Q3M05hQ3B1SHpoSVNnWnpzRHAxeGVuT0VlWmtDMTFrc3hiXzNMOFRZYU1oeW8?oc=5"
+  },
+  {
+   "id": "4c7ba7f7d66a",
+   "date": "2026-12-14",
+   "published": "2026-12-14T16:00+01:00",
+   "headline": "Stack-Overflow-Chef widerspricht Totsage der Plattform",
+   "summary": "Im Podcast-Gespräch verteidigt Stack-Overflow-CEO Prashanth Chandrasekar die Zukunft seiner Plattform, deren Nutzung durch KI-Coding-Agenten stark zurückgegangen ist. Er erklärt, wie sich die Rolle der Seite angesichts der Flut an KI-generiertem Code verändern soll.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "stack overflow",
+    "coding",
+    "ki-agenten",
+    "entwickler"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "Stack Overflow’s boss insists it isn’t dying",
+   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+  },
+  {
+   "id": "3901f0d1b5ef",
+   "date": "2026-12-14",
+   "published": "2026-12-14T16:04+01:00",
+   "headline": "Oracle legt Quartalszahlen vor: Entscheidung für die KI-Aktie",
+   "summary": "Oracle veröffentlicht neue Quartalszahlen, die zeigen sollen, ob der KI-Konzern seinen angeschlagenen Aktienkurs stabilisieren kann.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "oracle",
+    "aktie",
+    "quartalszahlen",
+    "ki-konzern"
+   ],
+   "source": "aktien.news",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-15T06:33:10+01:00",
+   "quelle_titel": "Oracle legt Quartalszahlen vor: Kann der KI-Konzern die Aktie retten?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRklwMnE0WTB6Q0RlbGk0NGhqallBQXRvUDRyUEJERGZLd2ZFV0c4bUpWRm1VdzZhM29jM25ieHQzR1hNN0J6MW5nN0JEQ0FlQUVGTkt2ZVByUWhON0t2MzRmc3hQMkFkTEFQdE1JRFNickxwb1g1dldOTDhzMEVRWjZWYjVDSVBFN2R0VzhPMDFNSE81UXc?oc=5",
+   "dup_of": "c21151441a66"
   },
   {
    "id": "f4c27ee16c1a",
@@ -2728,13 +3085,13 @@
    "added": "2026-12-15T00:06:23+01:00",
    "quelle_titel": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "kontext": "Ternus übernahm die CEO-Rolle bei Apple erst in diesem Jahr von Tim Cook und muss seither auf den wahrgenommenen Rückstand des Konzerns bei KI reagieren. Im Podcast-Interview mit OMR betonte er, Apples Ziel sei, Geräte zur besten Plattform für KI-Werkzeuge zu machen, auch für Angebote anderer Anbieter. Damit positioniert er Apple weniger als eigenständigen KI-Entwickler, sondern eher als Infrastruktur für fremde KI-Dienste.",
    "also": [
     {
      "source": "Mac Life",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2w5czNISzNjTkJLY1lUdVdoczdrTGxUOG42Y2tGb1M5WGlYOGFSdkxnREV2a2E3RkxDMW1WVlJRd0swSWRHZ0dmcUI4eG1QVjhzWjR5UkNYVmo4dTRITWg4V2FQNm9JVW9ab2w5M1VyOExMQm53YzVtcExpbExQWWZ6cDV2RXJTOWFIYV8zQWt5RjRnSG1V?oc=5"
     }
-   ],
-   "kontext": "Ternus übernahm die CEO-Rolle bei Apple erst in diesem Jahr von Tim Cook und muss seither auf den wahrgenommenen Rückstand des Konzerns bei KI reagieren. Im Podcast-Interview mit OMR betonte er, Apples Ziel sei, Geräte zur besten Plattform für KI-Werkzeuge zu machen, auch für Angebote anderer Anbieter. Damit positioniert er Apple weniger als eigenständigen KI-Entwickler, sondern eher als Infrastruktur für fremde KI-Dienste."
+   ]
   },
   {
    "id": "279cc5ad63a4",
@@ -2799,13 +3156,8 @@
    "added": "2026-12-15T00:05:14+01:00",
    "quelle_titel": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "also": [
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
-    }
-   ],
-   "kontext": "Die beiden Funktionen gehören zur sogenannten Audio Intelligence und sollen Apple-Watch-Nutzern Gesprächszusammenfassungen sowie eine kurze Rückschau auf das zuletzt Gesagte ermöglichen, ohne die Audiodaten dauerhaft zu speichern. Sie stehen weiterhin in Entwickler- und öffentlichen Betaversionen bereit und setzen aktuelle Hardware mit speziellem Sicherheitschip voraus. Die Features hatten wegen ihres Always-Listening-Charakters bereits Datenschutzdebatten ausgelöst, was die Verzögerung mit erklären dürfte."
+   "kontext": "Die beiden Funktionen gehören zur sogenannten Audio Intelligence und sollen Apple-Watch-Nutzern Gesprächszusammenfassungen sowie eine kurze Rückschau auf das zuletzt Gesagte ermöglichen, ohne die Audiodaten dauerhaft zu speichern. Sie stehen weiterhin in Entwickler- und öffentlichen Betaversionen bereit und setzen aktuelle Hardware mit speziellem Sicherheitschip voraus. Die Features hatten wegen ihres Always-Listening-Charakters bereits Datenschutzdebatten ausgelöst, was die Verzögerung mit erklären dürfte.",
+   "dup_of": "8c95e64a4e64"
   },
   {
    "id": "4a67feb48dbd",
