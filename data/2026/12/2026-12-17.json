@@ -53,27 +53,7 @@
    "added": "2026-12-17T18:16:08+01:00",
    "quelle_titel": "Four states sue AI labs over safety risks",
    "url": "https://www.therundown.ai/?newsletter=2026-12-17&story=four-states-sue-ai-labs-over-safety-risks",
-   "also": [
-    {
-     "source": "Manager Magazin",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVVhoTGpfWWhSMWRMV3VmY01nV0d6Sk5Ebi1mdWRDc1NQLTlPa3FBNzhwY2Vua1NVZTBjc3RsaEtyWDVNLXU0UWQ5Y1JFbXNlMWpNN2psUS05YlJoZ3pNc2FsZmM0ZW01MThQZkFlODZCRm9GaldsZXRJTVZIRGdXcEJxc1BZSDRlb1hwRm9lT0xCOElpcno1UnNoYlBSRFMxc3U0NGFab3h1VVVJSUZDaW5EUmRqSDFxU3ZpdjRfbEFrQ2NmUEtoZXZ2dE03Vk8yMzRmWjZySWNxNkZLRnBTaTRSQVFsNnM4dndn?oc=5",
-     "paywall": true
-    },
-    {
-     "source": "KarloBag.eu",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmpGS2QyQkUtazJCLTNGd2RhWUtfSUtNdDFvNXZZdDlxcHNxcU8yQnBnUGdIcGN1Uk9WRkphUHRwdTd4WDRWbGNVWEQtV1A0aTl1czhRc0NlSkwxSEFDOURib2M1Vkc5cTBWSFMzamZIRXp2Wm8zcDJGdUVSa0R6eWxBVENUM2oyWnVQSUlPOGowcUpmMTZrSzFFa0M2TWNkeEwzS1BnOUlHOW9FbGNQMEFYeldISFB3ZEE?oc=5"
-    },
-    {
-     "source": "Spiegel Netzwelt",
-     "url": "https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-us-bundesstaaten-klagen-gegen-grosse-ki-labore-16418379.html",
-     "paywall": true
-    }
-   ]
+   "dup_of": "36dc2888614f"
   },
   {
    "id": "accd36c63519",
@@ -101,10 +81,6 @@
    "kontext": "Die US-Handelsbehörde FTC warf Google vor, bei der KI-gestützten Schulsuchmaschine Daten von Kindern unter 13 Jahren ohne Zustimmung der Eltern verarbeitet zu haben. Noch kurz zuvor hatte Google argumentiert, die KI-Funktionen seien zu tief integriert, um sie zu entfernen. Kritiker bemängelten zudem, dass leichter Zugang zu KI-Antworten das Lernen untergraben und Chatbots die psychische Gesundheit von Kindern belasten könnten.",
    "also": [
     {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/?newsletter=2026-12-17&story=google-splits-ai-from-search-for-schools"
-    },
-    {
      "source": "Deutschlandfunk",
      "url": "https://www.deutschlandfunk.de/google-stellt-suchmaschine-ohne-ki-fuer-us-schulen-bereit-102.html"
     },
@@ -112,6 +88,10 @@
      "source": "Manager Magazin",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX1pySjFtYk10S0N3eHViZUNHQm5DcUlVZVNjQ2phazNVY003bjdCWXFwZW82UUVoc2hxaDV3ZjN5NTVVc2cyYUVOLU9GY09kUnZmWklRSG9uVWtZR2F6ZHZwaEx5OFBKUlk2b2NXWGZBcE4yNHNOdnJoSXBsMHpuY19lMXJZa0Mzc195YzRDdjY4elRyMVh4YTVwbnB4R0FJeGxQUE5WR1NRVkU1cGZaYzNFUW9GaTczTXprbzVkRG1XRkhwTHo4ZG40Zkdhay1GcTFibVdlNGxMbnd5VmxPV2R1V2hDWFRxR0dlcEFrM25EeGVBUk5fS1VUb2Y?oc=5",
      "paywall": true
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-17&story=google-splits-ai-from-search-for-schools"
     },
     {
      "source": "it-daily.net",
@@ -207,6 +187,52 @@
    "quelle_titel": "Google splits AI from Search for schools in $1B deal",
    "url": "https://www.therundown.ai/?newsletter=2026-12-17&story=google-splits-ai-from-search-for-schools",
    "dup_of": "accd36c63519"
+  },
+  {
+   "id": "c76f9a08b78a",
+   "date": "2026-12-17",
+   "published": "2026-12-17T07:30+01:00",
+   "headline": "Googles Gemini Titanium findet über 100 Zero-Days in 48 Stunden",
+   "summary": "Google hat mit Gemini Titanium sein erstes dediziertes Sicherheits-Modell vorgestellt, das zunächst nur ausgewählten Partnern zugänglich ist und Schwachstellen analysiert, Code repariert und Netzwerke überwacht. Im ExploitBench PLUS Benchmark lag es mit 63,5 Prozent deutlich vor GPT-6.2 Astra und Claude Mythos 5.2, und das Chrome-Sicherheitsteam entdeckte damit fünfmal mehr unbekannte Schwachstellen als mit Konkurrenzmodellen. Fünf externe Forscher fanden mit dem Modell innerhalb von 48 Stunden über 100 bisher unbekannte Zero-Day-Lücken, die nun im Rahmen verantwortungsvoller Offenlegung bearbeitet werden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "gemini",
+    "cybersecurity",
+    "zero-day",
+    "ki-sicherheit"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-18T14:01:16+01:00",
+   "kurios": "Fünf Forscher entdeckten mit dem Modell über 100 Zero-Days in nur 48 Stunden.",
+   "quelle_titel": "Google's Gemini Titanium Uncovers 100+ Zero-Days in 48 Hours",
+   "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours?story=google-gemini-titanium-zero-days",
+   "dup_of": "23695ecd0b83"
+  },
+  {
+   "id": "bf026d68cdb8",
+   "date": "2026-12-17",
+   "published": "2026-12-17T07:30+01:00",
+   "headline": "KI-Branche im Überblick: Klagen, Vergleiche und Milliarden-Finanzierungen",
+   "summary": "Vier US-Bundesstaaten verklagen große KI-Unternehmen und fordern unabhängige Sicherheitsaufsicht sowie eine Pause bei der Entwicklung besonders risikoreicher Modelle. Google einigte sich auf einen Vergleich über eine Milliarde Dollar und erlaubt Schulen künftig, KI-Funktionen in der Suche zu deaktivieren, während Anthropic Berichten zufolge über eine Finanzierung von rund 17 Milliarden Dollar für den Kauf von Nvidia-Chips verhandelt. Zudem soll New Yorks Generalstaatsanwaltschaft prüfen, was Nvidias Vorstand über eine private Beziehung des CEOs wusste, und Cyera sammelte eine Milliarde Dollar bei einer Bewertung von 20 Milliarden Dollar für die Überwachung des Datenzugriffs von KI-Agenten ein.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "klage",
+    "regulierung",
+    "finanzierung",
+    "nvidia",
+    "anthropic"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-18T14:01:16+01:00",
+   "quelle_titel": "Around the Horn: AI Lawsuits, Settlements, and Funding",
+   "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours?story=around-the-horn-dec-17-2026"
   },
   {
    "id": "42b3be8866ca",
@@ -519,6 +545,27 @@
    "url": "https://www.therundown.ai/?newsletter=2026-12-17&story=everything-else-in-ai-today"
   },
   {
+   "id": "11a790723b56",
+   "date": "2026-12-17",
+   "published": "2026-12-17T07:30+01:00",
+   "headline": "Physical Intelligences π₁ meistert mehrstufige Haushaltsaufgaben",
+   "summary": "Physical Intelligence hat mit π₁ ein neues Modell vorgestellt, das komplexe mehrstufige Anweisungen ausführen kann, etwa Einkäufe einräumen oder ganze Gerichte zubereiten. Das Modell bewältigt Aufgaben, die zehnmal so viel menschliche Arbeitszeit erfordern wie das bisherige Bestmodell, und der bewältigte Zeithorizont stieg von 39 Sekunden auf fast sieben Minuten. Für anspruchsvollere Demonstrationen war zusätzliches Training nötig.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "robotik",
+    "physical intelligence",
+    "embodied ai",
+    "multi-step"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-18T14:01:16+01:00",
+   "quelle_titel": "Physical Intelligence's π₁ Model Masters Multi-Step Chores",
+   "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours?story=physical-intelligence-pi1-robot-model"
+  },
+  {
    "id": "7ad2d4baf545",
    "date": "2026-12-17",
    "published": "2026-12-17T01:23+01:00",
@@ -561,6 +608,50 @@
    "added": "2026-12-17T18:16:07+01:00",
    "quelle_titel": "Verbesserung der KI-Anwendungsmöglichkeiten für Pädagogen.",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR1dyeWpTaTFUVFFhbVpMNy05Z0RIVkhONUZzUXExaXVjSEs4Q3l5NmRLd2FYLXVsS2puek9YWklBNmlnN1lGSDBrbTE5ZEV6YVlUWHdCZ2txUFdSUnR6RUVpZWQydGFMNU9pQ3BVd043SUNKclRJT3pUbXNxRXU5RFFn?oc=5"
+  },
+  {
+   "id": "a642cf515d2f",
+   "date": "2026-12-17",
+   "published": "2026-12-17T07:30+01:00",
+   "headline": "Krisp filtert Hintergrundstimmen für Voice-Agents heraus",
+   "summary": "Krisp hat eine Voice Isolation API veröffentlicht, die fremde Stimmen im Hintergrund herausfiltert, bevor Audio an Transkriptions- oder Antwortsysteme weitergeleitet wird. Dadurch sollen Sprachassistenten verhindern, Äußerungen umstehender Personen fälschlich als Nutzereingabe zu interpretieren. Zum Testen wird empfohlen, ein Gespräch mit einer Hintergrundstimme aufzunehmen und die Transkriptionsfehler mit und ohne aktivierte Isolation zu vergleichen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "krisp",
+    "voice ai",
+    "api",
+    "spracherkennung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-18T14:01:16+01:00",
+   "praxis": true,
+   "quelle_titel": "Krisp's Voice Isolation API Filters Out Background Speakers for Voice Agents",
+   "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours?story=krisp-voice-isolation-api"
+  },
+  {
+   "id": "f56fa4af0ea0",
+   "date": "2026-12-17",
+   "published": "2026-12-17T07:30+01:00",
+   "headline": "Produkt-Rundschau: Neue KI-Modelle und Tools im Überblick",
+   "summary": "Ein kurzer Überblick über aktuelle KI-Neuheiten: Gemini Titanium unterstützt Partner beim Schließen von Sicherheitslücken, Perplexitys offenes Modell Hydra 1 Flash ist auf Multi-Agenten-Zusammenarbeit ausgelegt, und Loyal 6GB komprimiert ein 27-Milliarden-Parameter-Modell für private On-Device-Nutzung. Weitere Neuheiten sind Gemini Live Duplex 1 für gleichzeitig hörende und sprechende Voice-Agents, ein öffentliches Beta des Anthropic Rust SDK, die App LocalGPT zur Verbindung eines Smartphones mit einem lokal gehosteten Modell sowie die bereits erwähnte Krisp Voice Isolation API.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "gemini",
+    "perplexity",
+    "sdk",
+    "tools",
+    "rundschau"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-18T14:01:16+01:00",
+   "quelle_titel": "Treats to Try: New Models and Tools",
+   "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours?story=treats-to-try-dec-17-2026"
   }
  ]
 }
