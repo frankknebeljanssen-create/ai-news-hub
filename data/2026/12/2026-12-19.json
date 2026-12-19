@@ -1,18 +1,26 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T01:04:20+01:00",
+ "generated_at": "2026-12-19T06:17:44+01:00",
  "overview": [
   {
    "id": "5c40e8d01c0c",
-   "text": "Alphabet steht laut einem Bericht vor einem ungewöhnlich hohen Vergleich im Rechtsstreit rund um sein KI-Modell Gemini."
+   "text": "Alphabet einigt sich laut Bericht auf einen ungewöhnlich hohen Vergleich im Streit um sein KI-Modell Gemini."
+  },
+  {
+   "id": "d20d06f278a6",
+   "text": "Agentische KI, die eigenständig denkt, recherchiert und Werkzeuge nutzt, treibt Unternehmen verstärkt zu offener Software."
   },
   {
    "id": "9b06f1bdb366",
-   "text": "OpenAI bringt die Sprachsteuerung Skydive nun auch für Windows und öffnet sie zeitweise für günstigere ChatGPT-Abos."
+   "text": "OpenAI bringt die Sprachsteuerung Skydive nun auch auf Windows und öffnet sie testweise für günstigere Abo-Stufen."
   },
   {
    "id": "5d21ce2fab08",
-   "text": "Investor Martin Casado von a16z hält eine KI-Cybersicherheits-Apokalypse für unwahrscheinlich, sorgt sich aber um andere KI-Risiken."
+   "text": "Investor Martin Casado von a16z sieht keine KI-Cybersicherheits-Apokalypse, sorgt sich aber um andere KI-Risiken."
+  },
+  {
+   "id": "0c488e5ea22d",
+   "text": "Ein Jahresrückblick zeigt die zehn skurrilsten KI-Pannen des Jahres, kommentiert von ChatGPT selbstironisch."
   }
  ],
  "items": [
@@ -36,6 +44,7 @@
    "added": "2026-12-19T00:49:39+01:00",
    "quelle_titel": "ChatGPT’s Skydive voice control is now on Windows",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "kontext": "Skydive lässt Nutzer ihren Computer per Sprache steuern, etwa beim Recherchieren, Formulieren von E-Mails oder Öffnen von Programmen, und galt bislang als besonders schnell. Bisher war die Funktion macOS sowie teuren Pro- und Business-Premium-Abos vorbehalten. Nun zieht OpenAI nach und bringt sie auf Windows, zudem dürfen bis zum 2. Januar auch Plus- und Business-Standard-Kunden Skydive eine Stunde pro Woche kostenlos testen.",
    "also": [
     {
      "source": "ZEIT Digital",
@@ -46,8 +55,29 @@
      "source": "Basic Thinking",
      "url": "https://www.basicthinking.de/blog/2026/12/17/krasser-als-chatgpt-openai-skydive/"
     }
+   ]
+  },
+  {
+   "id": "d20d06f278a6",
+   "date": "2026-12-19",
+   "published": "2026-12-19T05:24+01:00",
+   "headline": "Agentische KI treibt Unternehmen zu offener Software",
+   "summary": "KI-Systeme übernehmen zunehmend eigenständig Denkprozesse, Recherche und Werkzeugnutzung in komplexen Workflows. Offene Software gilt dabei als wachsende Grundlage für diese neue agentische KI-Phase in Unternehmen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "agentic ai",
+    "open source",
+    "workflows",
+    "unternehmen"
    ],
-   "kontext": "Skydive lässt Nutzer ihren Computer per Sprache steuern, etwa beim Recherchieren, Formulieren von E-Mails oder Öffnen von Programmen, und galt bislang als besonders schnell. Bisher war die Funktion macOS sowie teuren Pro- und Business-Premium-Abos vorbehalten. Nun zieht OpenAI nach und bringt sie auf Windows, zudem dürfen bis zum 2. Januar auch Plus- und Business-Standard-Kunden Skydive eine Stunde pro Woche kostenlos testen."
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-19T06:07:04+01:00",
+   "quelle_titel": "Offene Software prägt die nächste Phase der KI",
+   "url": "https://www.it-daily.net/it-management/ki/offene-software-naechste-phase-ki",
+   "kontext": "Hintergrund ist der Wunsch von Unternehmen, KI-Anwendungen schneller zu entwickeln und flexibel in Cloud, On-Premises und Edge zu betreiben. Offene Frameworks wie PyTorch und Triton erlauben es Entwicklern, Basismodelle, Retrieval-Systeme und Unternehmensdaten zu komplexen Workflows zu verbinden. Besonders in Deutschland spielen unterschiedliche Infrastrukturreife, Latenzanforderungen und EU-Vorschriften eine Rolle, weshalb es kein einheitliches Betriebsmodell gibt. Offenheit wird damit zu einem echten Wettbewerbsvorteil für Unternehmen."
   },
   {
    "id": "5c40e8d01c0c",
@@ -90,6 +120,28 @@
    "added": "2026-12-19T00:49:39+01:00",
    "quelle_titel": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+  },
+  {
+   "id": "0c488e5ea22d",
+   "date": "2026-12-19",
+   "published": "2026-12-19T06:00+01:00",
+   "headline": "Die skurrilsten KI-Pannen und Geschichten des Jahres",
+   "summary": "Ein Jahresrückblick versammelt zehn besonders kuriose und teils besorgniserregende KI-Geschichten. ChatGPT kommentiert die Fälle selbstironisch aus eigener Perspektive.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-pannen",
+    "jahresrückblick",
+    "kurioses",
+    "chatgpt"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2026-12-19T06:07:04+01:00",
+   "kurios": "Jahresrückblick versammelt nur bizarre und peinliche KI-Fehler",
+   "quelle_titel": "KI völlig von der Rolle: Die kuriosesten Geschichten des Jahres",
+   "url": "https://www.basicthinking.de/blog/2026/12/19/ki-voellig-von-der-rolle-die-kuriosesten-geschichten-des-jahres/"
   }
  ]
 }
