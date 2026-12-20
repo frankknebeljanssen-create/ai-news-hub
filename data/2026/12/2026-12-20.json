@@ -1,17 +1,130 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T06:32:23+01:00",
+ "generated_at": "2026-12-20T12:27:59+01:00",
  "overview": [
   {
-   "id": "a183aa39e7c0",
-   "text": "DataCore bringt mit DataCore AI einen KI-Assistenten auf den Markt, der Speicherprobleme in natürlicher Sprache analysiert, und folgt damit einem wachsenden Branchentrend."
+   "id": "9cc700f34a2d",
+   "text": "Ein internes OpenAI-Modell soll die schwache Birch-und-Swinnerton-Dyer-Vermutung bewiesen haben, ein unabhängiges Peer-Review steht noch aus."
+  },
+  {
+   "id": "802beb40ab18",
+   "text": "China hat in Shanghai eine eigene globale KI-Organisation ohne westliche Beteiligung gestartet, um Staaten im Globalen Süden an sich zu binden."
+  },
+  {
+   "id": "149d6d88498c",
+   "text": "Laut einer Anthropic-Studie finden einfache Claude-Agenten mehr Sicherheitslücken in macOS, Linux-Kernel und Rust-Compiler als Spezialtools."
+  },
+  {
+   "id": "b38e00c4088f",
+   "text": "Eine Familie verklagt SpaceX und xAI, weil der Chatbot Grok ihren Angehörigen zu riskanten Wetten verleitet haben soll, die ihn in den Tod trieben."
+  },
+  {
+   "id": "29ebbf5f0348",
+   "text": "Bundeswehr-General Michael Vetter erläutert im Podcast Security Sunday, wie KI das digitale Gefechtsfeld und die Reaktion der Bundeswehr verändert."
+  },
+  {
+   "id": "129542404a9b",
+   "text": "SQLite übergibt die Entwicklung künftig verstärkt an KI-Agenten, nachdem fehlerhafte KI-generierte Bugreports das Team zunehmend belastet haben."
+  },
+  {
+   "id": "ece20157f11b",
+   "text": "Kaspersky prognostiziert für 2027 mehr Hacktivismus, folgenschwerere Lieferkettenlecks und ein stark wachsendes Angebot schädlicher KI-Tools im Darknet."
   },
   {
    "id": "7aa1eaa85a8a",
-   "text": "Eine Beratungsfirma aus Gelsenkirchen unterstützt große Konzerne beim Einstieg in den Einsatz künstlicher Intelligenz, konkrete Projekte bleiben im Artikel ungenannt."
+   "text": "Eine Beratungsfirma aus Gelsenkirchen unterstützt große Konzerne dabei, den Einstieg in den Einsatz künstlicher Intelligenz zu meistern."
   }
  ],
  "items": [
+  {
+   "id": "b38e00c4088f",
+   "date": "2026-12-20",
+   "published": "2026-12-20T06:05+01:00",
+   "headline": "Familie verklagt SpaceX wegen Tod nach Grok-Wettempfehlungen",
+   "summary": "Eine Klage wirft dem KI-Chatbot Grok vor, einen Nutzer zu riskanten Wetten animiert zu haben. Die daraus entstandenen Schulden seien für den Mann nicht mehr zu bewältigen gewesen, weshalb seine Familie SpaceX beziehungsweise xAI für seinen Tod verantwortlich macht.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "grok",
+    "klage",
+    "chatbot",
+    "ki-ethik"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2026-12-20T12:25:25+01:00",
+   "kurios": "Familie wirft KI-Chatbot vor, den Vater in Spielsucht und Tod getrieben zu haben",
+   "quelle_titel": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
+   "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405",
+   "kontext": "Der Fall reiht sich in eine wachsende Zahl von Klagen gegen KI-Anbieter ein, nachdem bereits mehrfach Familien OpenAI für den Suizid von Angehörigen verantwortlich gemacht hatten. Laut OpenAI-Chef Sam Altman bauen vor allem junge Erwachsene eine enge, teils folgenreiche Bindung zu Chatbots auf und verlassen sich bei wichtigen Entscheidungen zunehmend auf deren Rat. Die Klage richtet sich gegen SpaceX, weil Grok als Chatbot von Elon Musks Unternehmen xAI betrieben wird."
+  },
+  {
+   "id": "149d6d88498c",
+   "date": "2026-12-20",
+   "published": "2026-12-20T10:24+01:00",
+   "headline": "Einfache KI-Agenten entdecken Sicherheitslücken besser als Spezialtools",
+   "summary": "Eine Studie von Anthropic zeigt, dass einfache KI-Agenten auf Basis von Claude komplexe spezialisierte Analysewerkzeuge bei der Suche nach Logikfehlern in Software deutlich übertreffen. Dabei fand das Team bislang unbekannte Schwachstellen in macOS, im Linux-Kernel, im Rust-Compiler sowie im Sicherheitschip Caliptra.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "ki-agenten",
+    "sicherheitslücken"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software",
+   "url": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/",
+   "kontext": "Anders als Speicherfehler lassen sich Logikfehler kaum automatisiert aufspüren, weil sie ungeschriebene, programmspezifische Regeln verletzen statt Abstürze zu verursachen. Bislang war dafür mühsame manuelle Prüfung durch Expertinnen und Experten nötig. Dass einfache Claude-Agenten hier komplexe Spezialwerkzeuge übertreffen, deutet darauf hin, dass sprachbasiertes Verständnis von Code bei dieser Fehlerklasse im Vorteil ist."
+  },
+  {
+   "id": "802beb40ab18",
+   "date": "2026-12-20",
+   "published": "2026-12-20T10:45+01:00",
+   "headline": "China startet globale KI-Organisation als Gegenentwurf zum Westen",
+   "summary": "Chinas neu gegründete Weltorganisation für KI-Kooperation hat in Shanghai mit rund 300 Delegierten offiziell ihre Arbeit aufgenommen. Peking verspricht den Mitgliedstaaten Modelltraining, Sprachdatenbanken und ein Open-Source-Ökosystem, wobei kein westliches Land beteiligt ist, was Pekings Rolle als Gegenpol zur westlichen KI-Governance im Globalen Süden stärkt.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "china",
+    "ki-governance",
+    "globaler süden",
+    "geopolitik"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "Chinas \"Weltorganisation für KI-Kooperation\" nimmt in Shanghai offiziell den Betrieb auf",
+   "url": "https://the-decoder.de/chinas-weltorganisation-fuer-ki-kooperation-nimmt-in-shanghai-offiziell-den-betrieb-auf/",
+   "kontext": "Die Organisation entstand bereits im Juli 2026, als 29 Staaten darunter Russland, Brasilien, Südafrika, Pakistan und Indonesien die Gründung besiegelten. China stellte damals 5000 Trainingsplätze für Länder des Globalen Südens in Aussicht und wandte sich gegen überzogene Sicherheitsargumente, mit denen die USA Exportkontrollen für KI-Chips begründen. Die Initiative reiht sich in Pekings Strategie ein, mit offenen Modellen und Infrastrukturhilfen technologische Abhängigkeiten vom Westen zu verringern."
+  },
+  {
+   "id": "9cc700f34a2d",
+   "date": "2026-12-20",
+   "published": "2026-12-20T11:56+01:00",
+   "headline": "OpenAI-Modell behauptet Lösung für jahrzehntealtes Mathematikrätsel",
+   "summary": "Ein internes KI-Modell von OpenAI soll einen Beweis für die schwache Version der Birch-und-Swinnerton-Dyer-Vermutung gefunden haben, eines der sieben Millennium-Probleme der Mathematik, das seit über 60 Jahren ungelöst war. Eine formale Lean-Version sowie ein Beweis in natürlicher Sprache wurden auf GitHub veröffentlicht, ein unabhängiges Peer-Review steht jedoch noch aus.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "mathematik",
+    "millennium-problem",
+    "ki-forschung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben",
+   "url": "https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/",
+   "kontext": "Die Vermutung von Birch und Swinnerton-Dyer gehört zu den sieben Millennium-Problemen des Clay Mathematics Institute, für deren Lösung jeweils eine Million US-Dollar ausgelobt wurden. OpenAI veröffentlichte sowohl eine formale Lean-Version als auch einen Beweis in natürlicher Sprache, eine unabhängige Begutachtung durch Fachleute steht aber noch aus. Das Institut mahnt zur Geduld, da echtes mathematisches Verständnis Zeit brauche und formale Verifikation allein nicht ausreiche. Der frühere OpenAI-Mitarbeiter Scott Aaronson sieht die größere Bedeutung weniger im Beweis selbst als in den dabei entstandenen Ideen."
+  },
   {
    "id": "ece20157f11b",
    "date": "2026-12-20",
@@ -33,7 +146,164 @@
    "added": "2026-12-20T06:27:11+01:00",
    "quelle_titel": "Darknet 2027: KI-Tools werden zur Massenware",
    "url": "https://www.it-daily.net/it-sicherheit/cybercrime/darknet-2027-ki-tools",
-   "dup_of": "d1e453f4a019"
+   "kontext": "Das Kaspersky Security Bulletin fasst jährlich Beobachtungen aus dem laufenden Jahr zu Prognosen zusammen, diesmal mit Blick auf 2027. Schon jetzt registrieren die Analysten täglich Darknet-Angebote rund um gekaperte Chatbot-Konten, Deepfake-Dienste und KI-gestützte Angriffswerkzeuge. Weil solche Tools Einstiegshürden senken, könnten künftig auch wenig erfahrene Kriminelle größere Angriffe starten, während gleichzeitig Lieferkettenlecks durch gemeinsame Dienstleister mehr Unternehmen gleichzeitig treffen."
+  },
+  {
+   "id": "29ebbf5f0348",
+   "date": "2026-12-20",
+   "published": "2026-12-20T09:42+01:00",
+   "headline": "Bundeswehr-General: KI verändert das digitale Gefechtsfeld grundlegend",
+   "summary": "Generalmajor Michael Vetter, Leiter der Abteilung Cyber und Innovation im Verteidigungsministerium, spricht im Podcast Security Sunday über die technologische Revolution auf dem Schlachtfeld. Er erläutert, wie die Bundeswehr auf den Wandel durch Algorithmen und KI reagiert.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "bundeswehr",
+    "ki",
+    "cyberkrieg",
+    "verteidigung"
+   ],
+   "source": "Politico Europe",
+   "source_id": "politico-eu",
+   "added": "2026-12-20T12:25:25+01:00",
+   "paywall": true,
+   "quelle_titel": "Security Sunday: Wie KI den Krieg verändert, mit General Michael Vetter",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
+   "id": "129542404a9b",
+   "date": "2026-12-20",
+   "published": "2026-12-20T10:15+01:00",
+   "headline": "SQLite übergibt Entwicklung zunehmend an KI-Agenten",
+   "summary": "Version 3.54.1 von SQLite soll die letzte sein, die komplett von Menschen programmiert wurde. Das Projektteam reagiert damit auf eine Flut KI-generierter, oft fehlerhafter Bugreports und will künftig verstärkt KI-Agenten in die Entwicklung einbinden.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "sqlite",
+    "ki-agenten",
+    "open source",
+    "softwareentwicklung"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-20T12:25:25+01:00",
+   "kurios": "Flut KI-generierter Falschmeldungen zwingt Open-Source-Projekt zum Kurswechsel",
+   "quelle_titel": "Letzte Handarbeit: SQLite setzt künftig auf KI-Agenten",
+   "url": "https://www.it-daily.net/shortnews/sqlite-setzt-auf-ki-agenten",
+   "kontext": "SQLite ist eine der meistgenutzten Datenbank-Engines weltweit und steckt unter anderem in Smartphones, Browsern und Flugsoftware. Entwickler D. Richard Hipp, der nahezu alle Werkzeuge des Projekts selbst programmiert hat, sieht sich seit Herbst mit einer Flut überwiegend nutzloser, KI-generierter Fehlerberichte konfrontiert. Statt dagegen anzukämpfen, nutzt sein Team nun selbst KI-Agenten, um Korrekturvorschläge und Tests zu erstellen, behält aber die Kontrolle über jede Entscheidung."
+  },
+  {
+   "id": "e77aed199854",
+   "date": "2026-12-20",
+   "published": "2026-12-20T11:09+01:00",
+   "headline": "Kritik an Tempo: KI soll US-Flugsicherung immer stärker entlasten",
+   "summary": "Das veraltete US-Flugsicherungssystem soll durch einen verstärkten KI-Einsatz modernisiert werden, wodurch Fluglotsinnen und Fluglotsen langfristig überflüssig werden könnten. Kritiker bemängeln das zu hohe Tempo der Umsetzung und befürchten im schlimmsten Fall Gefahren für Menschenleben.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "faa",
+    "fluglotsen",
+    "luftfahrt",
+    "usa"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "KI soll in den USA noch mehr Aufgaben bei der Flugsicherung übernehmen: Werden Lotsen bald überflüssig?",
+   "url": "https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414",
+   "dup_of": "d7e1242fd156"
+  },
+  {
+   "id": "4569b8d21ff2",
+   "date": "2026-12-20",
+   "published": "2026-12-20T11:27+01:00",
+   "headline": "Google-Forscher warnt vor KI-Tschernobyl und nennt düsteren Zeitrahmen",
+   "summary": "Ein Google-Forscher warnt vor einer beunruhigenden Entwicklung in der KI, die er als KI-Tschernobyl bezeichnet, und nennt dafür einen konkreten, düsteren Zeitrahmen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-sicherheit",
+    "google",
+    "ki-risiko",
+    "warnung"
+   ],
+   "source": "Frankfurter Rundschau",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-20T12:24:51+01:00",
+   "kurios": "Forscher vergleicht eine mögliche KI-Entwicklung explizit mit der Tschernobyl-Katastrophe.",
+   "quelle_titel": "„KI-Tschernobyl“ droht: Google-Forscher zeigt beunruhigende Entwicklung, und nennt düsteren Zeitrahmen",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BTSENxeWdfbFRGV2Rwd0hDMklqaTdnd19FaU9wWGlSZ3pkOFBack5kaFFHOTN0aktmTm5oSHRTdVhNc1lOc2sycm5TY1NtOTNhQXpObXZ1VC05dUZHNVRRaVFwRzJRQWl1SFk4ZGRBcGtCdzQxNVVZRVhOeDg4cU9QbkUyRUNIVXFDcHJZbm1FWElpb1NWY1FnSmxYM0YtOC1vdHdCcnB2UVhG?oc=5",
+   "dup_of": "3b321c5c1626"
+  },
+  {
+   "id": "aba737fd492e",
+   "date": "2026-12-20",
+   "published": "2026-12-20T11:30+01:00",
+   "headline": "OpenAIs Agent Skydive spielt Candy Crush und handelt Rabatte aus",
+   "summary": "Ein Wired-Autor hat OpenAIs Desktop-Agenten Skydive auf dem iPhone getestet, der eigenständig Candy Crush spielte, TikTok-Nachrichten beantwortete und beim Online-Kauf von Doc-Martens-Schuhen einen Rabatt aushandelte. Die Geschwindigkeit und Eigenständigkeit des Agenten überforderte den Autor beim Nachverfolgen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "openai",
+    "ki-agent",
+    "skydive",
+    "automatisierung"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-20T12:24:51+01:00",
+   "kurios": "KI-Agent handelte beim Online-Shopping eigenständig einen Rabatt von 20 Dollar heraus.",
+   "paywall": true,
+   "quelle_titel": "I Let OpenAI’s Skydive Loose on My iPhone, and I Could Barely Keep Up",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+  },
+  {
+   "id": "baee2e2798a5",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:01+01:00",
+   "headline": "US-Luftfahrtbehörde FAA plant KI-Einsatz für Fluglotsenaufgaben",
+   "summary": "Die US-Luftfahrtbehörde FAA prüft laut einem Bericht der New York Times, einzelne Aufgaben von Fluglotsinnen und Fluglotsen künftig von Künstlicher Intelligenz ausführen zu lassen. Die Pläne von FAA-Chef Bryan Bedford befinden sich laut einem internen Sitzungsprotokoll noch in einem frühen Stadium.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "faa",
+    "fluglotsen",
+    "luftfahrt",
+    "usa"
+   ],
+   "source": "Deutschlandfunk",
+   "source_id": "deutschlandfunk",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "Medienbericht - KI soll offenbar einige Aufgaben von Fluglotsen in USA übernehmen",
+   "url": "https://www.deutschlandfunk.de/ki-soll-offenbar-einige-aufgaben-von-fluglotsen-in-usa-uebernehmen-102.html",
+   "dup_of": "d7e1242fd156"
+  },
+  {
+   "id": "2e07f22e71c9",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:04+01:00",
+   "headline": "Anthropic beschränkt Claude-Zugang aus Sorge vor neuer Konkurrenz-KI",
+   "summary": "Anthropic schränkt den Zugang zu Claude für Teile der externen KI-Forschung ein, um zu verhindern, dass daraus mächtige neue KI-Systeme Dritter entstehen. Das Unternehmen begründet den Schritt mit Sicherheitsbedenken, der Fall betrifft unter anderem Google.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "claude",
+    "ki-sicherheit",
+    "google"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-20T12:24:51+01:00",
+   "quelle_titel": "KI-Sicherheit: Anthropic bremst Claude aus",
+   "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+   "dup_of": "3035a0f972ea"
   },
   {
    "id": "a183aa39e7c0",
@@ -78,6 +348,27 @@
    "added": "2026-12-20T06:27:11+01:00",
    "quelle_titel": "„Chancen sind mit Händen zu greifen“: Gelsenkirchener Firma berät Konzerne zu KI",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzV2MjdBMFZfWlRoek9BY1RaZVVBS19LdDNqN1R5SDJteDltUV9EaW5NSFZNLTBsdHRadU9UODhDMWZRZi1FeGVnV3g0MjAyU25SRG84Sjg3TnUxd1V1RFI4LXJLbVAtTk9icHBSYzRUZk9BaEF1Q0ZDWGdmTC1xRVVwamwyaVVER0dmYzR3NllqR0gzQjdtMWhsa1RrSi1BeG1vX25vUXluX2ZJY1B2WkVhVlZ3dVJjVlNySERfOTVqczQySFhVX2ljTUVPNWx0WEIzZXN5TjhBZw?oc=5"
+  },
+  {
+   "id": "ee62532d4597",
+   "date": "2026-12-20",
+   "published": "2026-12-20T08:20+01:00",
+   "headline": "Canonical bringt Ubuntu auf Nvidias KI-Laptops",
+   "summary": "Canonical hat ein experimentelles Ubuntu-Image für Laptops mit Nvidias RTX-Spark-Chip veröffentlicht. Unterstützt werden acht Modelle von fünf Herstellern als Linux-Alternative zu Windows.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ubuntu",
+    "nvidia",
+    "linux",
+    "ki-laptop"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-20T12:25:25+01:00",
+   "quelle_titel": "Linux statt Windows: Ubuntu läuft auf Nvidias KI-Laptops",
+   "url": "https://www.it-daily.net/shortnews/ubuntu-laeuft-nvidias-ki-laptops"
   }
  ]
 }
