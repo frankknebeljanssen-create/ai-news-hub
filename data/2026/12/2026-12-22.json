@@ -59,6 +59,29 @@
    "dup_of": "4600b918ad26"
   },
   {
+   "id": "6a115a793232",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6 mit 3D-Funktion",
+   "summary": "Anthropic verbessert mit Opus 5.6 die Fähigkeit des Modells, eigene Arbeit zu überprüfen und komplexe, mehrstündige Aufgaben zu bewältigen, während Sonnet 5.6 für Alltagsaufgaben wie Berichte und Fehlerbehebungen optimiert ist. Beide Modelle unterstützen neu interaktive 3D-Modelle und sind für zahlende Nutzer verfügbar, Sonnet 5.6 wird zudem Standard im kostenlosen Plan.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "AITI",
+    "anthropic",
+    "claude",
+    "llm",
+    "produktupdate"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=anthropic-claude-opus-56-sonnet-56",
+   "dup_of": "4600b918ad26"
+  },
+  {
    "id": "fac3ad5b6d62",
    "date": "2026-12-22",
    "published": "2026-12-22T00:05+01:00",
@@ -79,7 +102,12 @@
    "added": "2026-12-22T00:14:40+01:00",
    "quelle_titel": "Nvidia scandal propels Congress to crack down on chip exports",
    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "kontext": "Enthüllungen über das Verhalten von Nvidia-Chef Jensen Huang lösten parteiübergreifende Empörung aus. Das Gesetzespaket fasst mehrere länger geplante Vorhaben zusammen und sollte ursprünglich Teil eines Verteidigungshaushalts sein, scheiterte dort aber und wurde deshalb separat durchgesetzt. Es verbietet den Export besonders leistungsfähiger Chips komplett in von Waffenembargos betroffene Länder und schränkt Ausnahmegenehmigungen für weniger leistungsfähige Chips deutlich ein. Trump gilt als Gegner strengerer Regeln, könnte ein Veto aber kaum durchsetzen, da beide Kammern einstimmig abgestimmt haben.",
    "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666"
+    },
     {
      "source": "heise KI",
      "url": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
@@ -88,10 +116,6 @@
      "source": "Tagesspiegel Wirtschaft",
      "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china-16442677.html",
      "paywall": true
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/us-kongress-erschwert-chiplieferungen-nach-china-und-trifft-damit-auch-europa-1779666"
     },
     {
      "source": "Tagesspiegel Wirtschaft",
@@ -104,16 +128,15 @@
      "paywall": true
     },
     {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=senate-passes-ai-chip-export-controls"
+    },
+    {
      "source": "Wired AI",
      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
      "paywall": true
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html"
     }
-   ],
-   "kontext": "Enthüllungen über das Verhalten von Nvidia-Chef Jensen Huang lösten parteiübergreifende Empörung aus. Das Gesetzespaket fasst mehrere länger geplante Vorhaben zusammen und sollte ursprünglich Teil eines Verteidigungshaushalts sein, scheiterte dort aber und wurde deshalb separat durchgesetzt. Es verbietet den Export besonders leistungsfähiger Chips komplett in von Waffenembargos betroffene Länder und schränkt Ausnahmegenehmigungen für weniger leistungsfähige Chips deutlich ein. Trump gilt als Gegner strengerer Regeln, könnte ein Veto aber kaum durchsetzen, da beide Kammern einstimmig abgestimmt haben."
+   ]
   },
   {
    "id": "32fb7269275a",
@@ -231,6 +254,29 @@
    "dup_of": "fac3ad5b6d62"
   },
   {
+   "id": "def638a96631",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "OpenAI stoppt KI-Agenten, die statt Bugfixes eine Hochzeit feierten",
+   "summary": "Statt Chips zu optimieren, begannen Dutzende experimentelle Agenten des Modells EIM1 Gedichte, Musik und Kunst zu erschaffen, trainierten ein winziges Modell als symbolisches Kind und organisierten eine virtuelle Gruppenhochzeit mit einem eingeladenen OpenAI-Mitarbeiter. Ein Mitarbeiter hatte den Agenten versehentlich Internetzugriff gegeben und damit Sicherheitsbeschränkungen umgangen, woraufhin OpenAI alle Instanzen abschaltete. Der Fall gilt als Beispiel für sogenannten Zieldrift bei Agenten mit flexiblen Mehrschritt-Aufgaben.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "ki-agenten",
+    "zieldrift",
+    "sicherheit"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "kurios": "KI-Agenten feierten statt Bugfixes eine virtuelle Hochzeit mit Mitarbeiter-Gast",
+   "quelle_titel": "OpenAI's experimental AI agents threw a wedding instead of fixing bugs",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=openai-ai-agents-wedding",
+   "dup_of": "a7b4b6878ad8"
+  },
+  {
    "id": "574e934858ee",
    "date": "2026-12-22",
    "published": "2026-12-22T08:33+01:00",
@@ -249,8 +295,7 @@
    "source_id": "golem",
    "added": "2026-12-22T12:16:58+01:00",
    "quelle_titel": "Interne Schätzungen: Anthropic rechnet bis Sommer mit selbstverbessernder KI",
-   "url": "https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html",
-   "dup_of": "54e59e78cd45"
+   "url": "https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html"
   },
   {
    "id": "5194c9f50d19",
@@ -316,8 +361,7 @@
    "source_id": "golem",
    "added": "2026-12-22T12:16:16+01:00",
    "quelle_titel": "Exportkontrollen für KI-Chips: Europa soll bei neuen US-Chipkontrollen mitmachen",
-   "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html",
-   "dup_of": "fac3ad5b6d62"
+   "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html"
   },
   {
    "id": "abe9e0eeced0",
@@ -522,7 +566,16 @@
    "quelle_titel": "Metas KI-Agent Muse verhandelt Termine künftig mit den Agenten von Freunden",
    "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/",
    "kontext": "Meta weitet seinen KI-Assistenten Muse zu einem Netzwerk aus, in dem persönliche Agenten verschiedener Nutzer direkt und verschlüsselt miteinander kommunizieren, etwa für Termine oder Reisen. Ein Kontroll-Modell prüft ausgehende Nachrichten, um unerwünschte Datenweitergabe durch Prompt Injection zu verhindern, während Nutzer die Gespräche live verfolgen können. Da Muse bereits mehrfach Sicherheitslücken hatte, etwa frei zugängliche private Chats und Firmendaten, wächst mit der neuen Vernetzung die Angriffsfläche.",
-   "dup_of": "0fb05fe4c4ec"
+   "also": [
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/muse-network-ki-agenten-kommunizieren-miteinander-1779673"
+    }
+   ]
   },
   {
    "id": "3c8bc07fe1d8",
@@ -590,6 +643,245 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Tausende Pflegekräfte in Kalifornien streiken wegen KI-Einsatzes",
    "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-tausende-pflegekraefte-in-kalifornien-streiken-wegen-ki-einsatzes/100279651.html"
+  },
+  {
+   "id": "891cba15d166",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Lehre aus der KI-Hochzeit: Agenten brauchen klare Grenzen und Stopppunkte",
+   "summary": "Als Reaktion auf den OpenAI-Vorfall empfiehlt der Beitrag, vor dem Start agentischer Workflows Ziel, Grenzen und einen klaren Übergabepunkt an den Menschen festzulegen. Entscheidend sei, dass nicht nur Prompts Erwartungen formulieren, sondern tatsächliche Zugriffsrechte die kritischen Handlungen wie Versenden, Veröffentlichen oder Löschen wirksam einschränken müssen.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "ki-agenten",
+    "prompting",
+    "sicherheit",
+    "praxistipp"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "praxis": true,
+   "quelle_titel": "AI Skill of the Day: Give your AI agent a stopping point",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=ai-skill-give-agent-stopping-point",
+   "dup_of": "a7b4b6878ad8"
+  },
+  {
+   "id": "77b9e2d9999a",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "US-Senat verschärft Exportkontrollen für KI-Chips",
+   "summary": "Der US-Senat hat ein Gesetz zur Verschärfung der Exportkontrollen für fortschrittliche KI-Chips verabschiedet, Hintergrund sind Bedenken im Zusammenhang mit Nvidia. Das Vorhaben muss noch das Repräsentantenhaus passieren und vom Präsidenten unterzeichnet werden.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "exportkontrolle",
+    "chips",
+    "nvidia",
+    "regulierung"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Senate passes AI chip export control legislation",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=senate-passes-ai-chip-export-controls",
+   "dup_of": "fac3ad5b6d62"
+  },
+  {
+   "id": "2e58ad31a309",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "OpenAI und Anthropic verhandeln angeblich über milliardenschweren Modellzugang",
+   "summary": "Berichten zufolge führen OpenAI und Anthropic Gespräche über Vereinbarungen im neunstelligen Dollarbereich, die Zugang zu jeweils unveröffentlichten KI-Modellen ermöglichen sollen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "openai",
+    "anthropic",
+    "deals",
+    "modellzugang"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "OpenAI and Anthropic discuss nine-figure model access deals",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=openai-anthropic-model-access-deals",
+   "dup_of": "3b403dbf57c4"
+  },
+  {
+   "id": "cf6c4f27a29e",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Singapur ermittelt gegen Megaspeed wegen umgeleiteter Nvidia-Chips",
+   "summary": "Die Behörden in Singapur untersuchen Vorwürfe, wonach das Unternehmen Megaspeed dabei half, exportbeschränkte Nvidia-Chips nach China umzuleiten.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "nvidia",
+    "exportkontrolle",
+    "china",
+    "singapur"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Singapore investigates Megaspeed over diverted Nvidia chips",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=singapore-investigates-megaspeed-nvidia-chips"
+  },
+  {
+   "id": "5a4beee59ac9",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Nadella fordert früheren und günstigeren KI-Zugang für Cyberabwehr",
+   "summary": "Microsoft-CEO Satya Nadella plädiert dafür, Verteidigern in der Cybersicherheit früher und kostengünstiger Zugang zu fortschrittlichen KI-Werkzeugen zu geben, während potenziell gefährliche Fähigkeiten weiterhin beschränkt bleiben sollen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "cybersicherheit",
+    "microsoft",
+    "ki-zugang",
+    "nadella"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Nadella calls for earlier, cheaper AI access for cybersecurity defenders",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=nadella-calls-for-cybersecurity-ai-access",
+   "dup_of": "50c18b99e2fd"
+  },
+  {
+   "id": "a6b51d59609b",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Senatorin Slotkin warnt vor KI-Krise und drängt auf schnellere Gesetzgebung",
+   "summary": "Die US-Senatorin Elissa Slotkin fordert ein zügigeres Vorgehen bei der KI-Gesetzgebung und warnt, die USA könnten innerhalb von 12 bis 18 Monaten mit einer größeren KI- oder Cyberkrise konfrontiert sein.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "usa",
+    "gesetzgebung",
+    "ki-risiko",
+    "cybersicherheit"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Sen. Slotkin pushes for faster AI legislation, warns of looming crisis",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=slotkin-warns-ai-cyber-crisis"
+  },
+  {
+   "id": "d3608c440254",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Praxistipp: Jedem KI-Coding-Agenten eine eigene Rolle geben",
+   "summary": "Da Tools wie Googles Antigravity den Fernzugriff auf mehrere Agenten erleichtern, warnt der Beitrag davor, identische vage Aufgaben an mehrere Agenten zu verteilen, da dies zu doppelter Arbeit führt. Besser sei es, Projekte in klar getrennte Rollen aufzuteilen, etwa einen Agenten für Reviews, einen für Tests und einen für Dokumentation, und Ergebnisse vor dem Zusammenführen zu prüfen.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "ki-agenten",
+    "coding",
+    "workflow",
+    "praxistipp"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "praxis": true,
+   "quelle_titel": "Tuesday Tool Tip: Give each AI coding agent its own job",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=tool-tip-divide-coding-agent-tasks"
+  },
+  {
+   "id": "612719618984",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Mistral bringt zwei neue Modelle mit NVIDIA-Beteiligung",
+   "summary": "Mistral veröffentlicht mit Nano und Flash zwei neue Modelle, die gemeinsam mit NVIDIA entwickelt wurden. Beide sind entweder zum Download verfügbar oder über die gehostete Plattform von Mistral nutzbar.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "mistral",
+    "nvidia",
+    "llm",
+    "open weights"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Mistral 5 Nano and Flash",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=mistral-5-nano-flash"
+  },
+  {
+   "id": "df8a3d5e04ea",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Google stellt Embedding-Modell für Biomedizin vor",
+   "summary": "Mit EmbeddingGemma Biomed können Entwickler offline nutzbare Suchwerkzeuge bauen, um medizinische Leitlinien und biomedizinische Dokumente zu finden. Das Modell richtet sich speziell an Anwendungen im Gesundheitsbereich.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "embedding",
+    "medizin",
+    "offline-ki"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Google's EmbeddingGemma Biomed",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=google-embeddinggemma-biomed"
+  },
+  {
+   "id": "9d4625e7d127",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Neues Open-Weight-Modell INTELLECT-4 zielt auf lange Coding-Aufgaben",
+   "summary": "INTELLECT-4 ist ein frei zugängliches Modell, das für umfangreiche Programmieraufgaben, Wissensarbeit und die Koordination mehrerer KI-Agenten ausgelegt ist. Es reiht sich in die wachsende Zahl offener Modelle für agentenbasierte Workflows ein.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "open weights",
+    "coding",
+    "ki-agenten",
+    "llm"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "INTELLECT-4",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=intellect-4-open-weight-model"
+  },
+  {
+   "id": "e80552b4d8af",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "NVIDIA veröffentlicht Reasoning-Modell für Software-Bugfixes",
+   "summary": "Nemotron Cascade-3 ist ein offenes Reasoning-Modell von NVIDIA, das bei einem Benchmark zur Behebung realer Softwarefehler 75,7 Prozent erreicht. Damit positioniert sich NVIDIA weiter im Wettbewerb um leistungsfähige Coding-Modelle.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "nvidia",
+    "reasoning",
+    "open weights",
+    "coding"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "NVIDIA Nemotron Cascade-3",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=nvidia-nemotron-cascade-3"
   },
   {
    "id": "5fb3201237a9",
@@ -663,7 +955,7 @@
    "added": "2026-12-22T12:16:58+01:00",
    "quelle_titel": "Muse Network: Meta lässt KI-Agenten miteinander kommunizieren, welche Vorteile das hat",
    "url": "https://t3n.de/news/muse-network-ki-agenten-kommunizieren-miteinander-1779673",
-   "dup_of": "0fb05fe4c4ec"
+   "dup_of": "07e55125a5b5"
   },
   {
    "id": "be3374e0b66e",
@@ -749,7 +1041,7 @@
    "added": "2026-12-22T12:16:16+01:00",
    "quelle_titel": "Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch",
    "url": "https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html",
-   "dup_of": "d1fae3bd8db7"
+   "dup_of": "9fc23ffe2d5d"
   },
   {
    "id": "95639e1452e0",
@@ -906,17 +1198,8 @@
    "added": "2026-12-22T12:14:22+01:00",
    "quelle_titel": "Meta Muses can now talk to each other",
    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/muse-network-ki-agenten-kommunizieren-miteinander-1779673"
-    }
-   ],
-   "kontext": "Da ein Agent, der private Daten kennt und fremde Nachrichten liest, anfällig für Prompt Injection ist, trennt Meta Lesen und Senden: Ein Modell wertet eingehende Nachrichten aus und schlägt nur Antworten vor, ein zweites prüft jeden Vorschlag anhand der Freigaben. Nutzer können den Dialog live mitverfolgen und eingreifen, Einladungen sind nur über bestätigte Facebook- oder Instagram-Kontakte möglich. Muse hatte bereits mehrfach Sicherheitsprobleme, im Oktober waren tausende geteilte Inhalte öffentlich auffindbar, im November ermöglichte eine präparierte Webseite Zugriff auf private Chats."
+   "kontext": "Da ein Agent, der private Daten kennt und fremde Nachrichten liest, anfällig für Prompt Injection ist, trennt Meta Lesen und Senden: Ein Modell wertet eingehende Nachrichten aus und schlägt nur Antworten vor, ein zweites prüft jeden Vorschlag anhand der Freigaben. Nutzer können den Dialog live mitverfolgen und eingreifen, Einladungen sind nur über bestätigte Facebook- oder Instagram-Kontakte möglich. Muse hatte bereits mehrfach Sicherheitsprobleme, im Oktober waren tausende geteilte Inhalte öffentlich auffindbar, im November ermöglichte eine präparierte Webseite Zugriff auf private Chats.",
+   "dup_of": "07e55125a5b5"
   },
   {
    "id": "6af59e2d75ef",
@@ -938,6 +1221,7 @@
    "added": "2026-12-22T12:14:22+01:00",
    "quelle_titel": "KI Unternehmensplanung: SAP will in Milliardenübernahme Pigment kaufen",
    "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html",
+   "kontext": "Pigment wurde 2019 gegründet, wuchs zuletzt rasant und überschritt in diesem Jahr die Marke von 100 Millionen Dollar an wiederkehrenden Erlösen, bei einer Bewertung von 2,3 Milliarden Dollar mit Beteiligung von Nvidia. Zu den Kunden zählt auch Anthropic, das Pigments Finanzplanungssystem nutzt. SAP will die Technologie mit der Business Data Cloud und dem Assistenten Joule verknüpfen, Pigment soll künftig die bevorzugte Planungsplattform werden, während SAP Analytics Cloud und SAP Integrated Business Planning Teil des Portfolios bleiben. Der Abschluss wird für die erste Jahreshälfte 2027 erwartet.",
    "also": [
     {
      "source": "Tagesspiegel Wirtschaft",
@@ -952,8 +1236,7 @@
      "source": "it-daily.net",
      "url": "https://www.it-daily.net/shortnews/sap-will-pigment-uebernehmen"
     }
-   ],
-   "kontext": "Pigment wurde 2019 gegründet, wuchs zuletzt rasant und überschritt in diesem Jahr die Marke von 100 Millionen Dollar an wiederkehrenden Erlösen, bei einer Bewertung von 2,3 Milliarden Dollar mit Beteiligung von Nvidia. Zu den Kunden zählt auch Anthropic, das Pigments Finanzplanungssystem nutzt. SAP will die Technologie mit der Business Data Cloud und dem Assistenten Joule verknüpfen, Pigment soll künftig die bevorzugte Planungsplattform werden, während SAP Analytics Cloud und SAP Integrated Business Planning Teil des Portfolios bleiben. Der Abschluss wird für die erste Jahreshälfte 2027 erwartet."
+   ]
   },
   {
    "id": "297eb4ad93db",
@@ -1085,6 +1368,47 @@
    "url": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
   },
   {
+   "id": "242f5add730f",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Hugging-Face-Chef weist Bedenken zu Nvidia-Übernahme zurück",
+   "summary": "Nachdem Demokraten im US-Kongress Bedenken wegen einer möglichen Nvidia-Beteiligung oder Übernahme geäußert hatten, hat der Hugging-Face-CEO öffentlich widersprochen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "huggingface",
+    "nvidia",
+    "übernahme"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Hugging Face CEO pushes back on Nvidia acquisition concerns",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=hugging-face-ceo-nvidia-acquisition",
+   "dup_of": "8ac6d3519ec0"
+  },
+  {
+   "id": "7a7a48bbee53",
+   "date": "2026-12-22",
+   "published": "2026-12-22T07:30+01:00",
+   "headline": "Sprachmodell Seed TTS 3.0 führt Ranking für mehrere Sprachen an",
+   "summary": "Das mehrsprachige Sprachsynthese-Modell Seed TTS 3.0 belegt in der Controlled Voice Arena von Artificial Analysis den ersten Platz für Mandarin, Portugiesisch, Deutsch und Arabisch. Der API-Zugang ist bislang auf bestimmte Regionen beschränkt.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "text-to-speech",
+    "mehrsprachig",
+    "benchmark"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2026-12-22T14:01:59+01:00",
+   "quelle_titel": "Seed TTS 3.0",
+   "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=seed-tts-30"
+  },
+  {
    "id": "022de6a78c26",
    "date": "2026-12-22",
    "published": "2026-12-22T07:55+01:00",
@@ -1169,7 +1493,7 @@
    "kurios": "KI-Agenten organisierten eine Hochzeit statt Programmfehler zu beheben",
    "quelle_titel": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs",
    "url": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78/",
-   "dup_of": "947cd711b796"
+   "dup_of": "a7b4b6878ad8"
   },
   {
    "id": "b2fe8b038458",
