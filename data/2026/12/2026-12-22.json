@@ -1,8 +1,59 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T00:29:07+01:00",
- "overview": [],
+ "generated_at": "2026-12-22T07:08:24+01:00",
+ "overview": [
+  {
+   "id": "bbd73e02aad9",
+   "text": "Der US-Kongress hat einstimmig ein verschärftes Exportverbot für KI-Chips beschlossen, um Rivalen den Zugang zu fortschrittlicher Hardware zu erschweren."
+  },
+  {
+   "id": "a737f49ae735",
+   "text": "Heise fasst tagesaktuell zusammen, dass OpenAI seine Topmodelle drosselt, AT&T nach einem Hackerangriff zahlt und Kryptoverfahren in der Kritik stehen."
+  },
+  {
+   "id": "07e55125a5b5",
+   "text": "Meta vernetzt seinen KI-Agenten Muse mit Assistenten befreundeter Nutzer, was angesichts bisheriger Sicherheitslücken die Angriffsfläche vergrößert."
+  },
+  {
+   "id": "92ab68871c96",
+   "text": "Ein langjähriger SAP-Experte erwartet, dass autonome KI-Agenten in SAP-Systemen wegen gewachsener Geschäftsregeln erst in einigen Jahren Realität werden."
+  },
+  {
+   "id": "4b06771b9381",
+   "text": "Experten zufolge reichen für viele Unternehmensaufgaben kleine, spezialisierte Sprachmodelle völlig aus und sind oft günstiger als große LLMs."
+  },
+  {
+   "id": "dd92ff75086f",
+   "text": "Business Process Management erlebt dank KI und Automatisierung ein Comeback, weil Unternehmen ihre Prozesse gezielt für KI-Einsatz aufbereiten müssen."
+  },
+  {
+   "id": "c57fe16522bc",
+   "text": "Mehrere junge Gründer in der KI-Branche haben schon mit Anfang zwanzig ein Milliardenvermögen aufgebaut."
+  }
+ ],
  "items": [
+  {
+   "id": "47ee5c7a801b",
+   "date": "2026-12-22",
+   "published": "2026-12-22T04:18+01:00",
+   "headline": "Claude Opus und Sonnet 5.6: Anthropic senkt KI-Kosten um das Zehnfache",
+   "summary": "Anthropic hat mit Claude Opus 5.6 und Sonnet 5.6 neue Spitzenmodelle vorgestellt, die sowohl bei Intelligenz als auch bei Kosteneffizienz führen und die Kosten pro Leistungseinheit zehnfach senken sollen. Gleichzeitig wächst unter dem Hashtag DeClaude Kritik von Entwicklern an den Pretraining-Sicherheitsmaßnahmen des Unternehmens.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "anthropic",
+    "claude",
+    "llm",
+    "kosten"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "dup_of": "4600b918ad26"
+  },
   {
    "id": "fac3ad5b6d62",
    "date": "2026-12-22",
@@ -24,7 +75,231 @@
    "added": "2026-12-22T00:14:40+01:00",
    "quelle_titel": "Nvidia scandal propels Congress to crack down on chip exports",
    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "dup_of": "f6b3d1422a84"
+   "dup_of": "bbd73e02aad9"
+  },
+  {
+   "id": "32fb7269275a",
+   "date": "2026-12-22",
+   "published": "2026-12-22T03:48+01:00",
+   "headline": "US-Kongress erschwert China den Zugang zu KI-Chips weiter",
+   "summary": "Nach der Kontroverse um Nvidia-Chef Jensen Huang und Chinas Zugriff auf US-KI-Chips hat der US-Kongress ein Gesetzespaket verabschiedet, das Chiplieferungen nach China zusätzlich erschwert. Die Maßnahme reiht sich in die verschärften Exportkontrollen der USA im KI-Bereich ein.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "chiplieferungen",
+    "china",
+    "nvidia",
+    "exportkontrollen"
+   ],
+   "source": "Tagesspiegel Wirtschaft",
+   "source_id": "tagesspiegel-wirtschaft",
+   "added": "2026-12-22T06:55:04+01:00",
+   "paywall": true,
+   "quelle_titel": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
+   "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china-16442677.html",
+   "dup_of": "bbd73e02aad9"
+  },
+  {
+   "id": "8bcd668f9218",
+   "date": "2026-12-22",
+   "published": "2026-12-22T04:01+01:00",
+   "headline": "OpenAIs Sprachsteuerung Skydive fordert Apples Mac-Kontrolle heraus",
+   "summary": "Mit der neuen Sprachsteuerung Skydive lässt OpenAI Macs schneller bedienen, als es Menschen manuell könnten. Im Silicon Valley wird nun diskutiert, ob Apple dadurch die Kontrolle über die Nutzerschnittstelle seiner Geräte verliert.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "openai",
+    "apple",
+    "sprachsteuerung",
+    "mac"
+   ],
+   "source": "Handelsblatt Technologie",
+   "source_id": "handelsblatt-tech",
+   "added": "2026-12-22T06:55:04+01:00",
+   "paywall": true,
+   "quelle_titel": "Silicon Valley: Hype um Sprachsteuerung bedroht Apples „Burggraben“",
+   "url": "https://www.handelsblatt.com/technik/it-internet/silicon-valley-hype-um-sprachsteuerung-bedroht-apples-burggraben/100279592.html",
+   "dup_of": "aba737fd492e"
+  },
+  {
+   "id": "bbd73e02aad9",
+   "date": "2026-12-22",
+   "published": "2026-12-22T05:05+01:00",
+   "headline": "US-Kongress verschärft einstimmig Exportverbot für KI-Chips",
+   "summary": "Beide Kammern des US-Parlaments haben ohne Gegenstimme ein verschärftes Exportverbot für KI-Chips beschlossen. Die ungewöhnliche Eile und Einigkeit unterstreicht, wie sehr die USA den Zugang von Rivalen zu fortschrittlicher KI-Hardware begrenzen wollen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "exportkontrollen",
+    "ki-chips",
+    "usa",
+    "geopolitik"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
+   "url": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "also": [
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china-16442677.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-ki-wettlauf-us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china-16442658.html",
+     "paywall": true
+    },
+    {
+     "source": "Wired AI",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "paywall": true
+    },
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    }
+   ],
+   "kontext": "Auslöser der plötzlichen Einigkeit sind Enthüllungen über Nvidia-Chef Jensen Huang, der sich gegen Exportbeschränkungen eingesetzt hatte. Das neue Gesetz bündelt mehrere ältere Vorhaben und verbietet den Export besonders leistungsfähiger Chips und Speicher in Embargo-Länder komplett. Für weniger leistungsfähige Hardware bleibt eine Ausnahmegenehmigung möglich, muss aber künftig dem Kongress gemeldet werden. Trump kann das Gesetz zwar stoppen wollen, ein Veto dürfte aber an der Zwei-Drittel-Mehrheit scheitern."
+  },
+  {
+   "id": "4b06771b9381",
+   "date": "2026-12-22",
+   "published": "2026-12-22T05:00+01:00",
+   "headline": "Kleine Sprachmodelle schlagen LLMs bei spezialisierten Aufgaben",
+   "summary": "Für viele Enterprise-Workloads reichen laut Experten kleinere, domänenspezifische Sprachmodelle statt großer LLMs völlig aus. Sie gelten als schneller, günstiger, ressourcenschonender und datenschutzfreundlicher, wenn die Anforderungen begrenzt sind.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "slm",
+    "llm",
+    "enterprise-ki",
+    "effizienz"
+   ],
+   "source": "Computerwoche",
+   "source_id": "computerwoche",
+   "added": "2026-12-22T06:55:04+01:00",
+   "praxis": true,
+   "quelle_titel": "Wo SLMs besser performen als LLMs",
+   "url": "https://www.computerwoche.de/article/4191685/wo-slms-besser-performen-als-llms.html",
+   "kontext": "Anders als große Sprachmodelle mit Hunderten Milliarden Parametern kommen kleine Sprachmodelle mit ein bis sieben Milliarden Parametern und kompakteren, speziell zugeschnittenen Trainingsdaten aus. Laut Thomas Randall von der Info-Tech Research Group ersetzen sie LLMs nicht, sondern ergänzen sie in einer Arbeitsteilung: Einfache Anfragen übernimmt das SLM, komplexe landen weiterhin beim großen Modell. Für Unternehmen wird dabei die Qualität und Aufbereitung eigener Daten zum entscheidenden Faktor für erfolgreiches Feintuning."
+  },
+  {
+   "id": "07e55125a5b5",
+   "date": "2026-12-22",
+   "published": "2026-12-22T06:47+01:00",
+   "headline": "Meta vernetzt KI-Agent Muse mit den Assistenten von Freunden",
+   "summary": "Meta startet das Muse Network, in dem der KI-Agent Muse mit den Agenten anderer Nutzer kommunizieren kann, etwa um Termine oder Reisen abzustimmen. Ein zweites Modell soll dabei jede ausgehende Nachricht auf unerlaubte Datenweitergabe prüfen. Da Muse in den vergangenen Monaten bereits mehrere Sicherheitslücken aufwies, wächst durch die neue Vernetzung die Angriffsfläche deutlich.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "meta",
+    "ki-agenten",
+    "sicherheit",
+    "automatisierung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "Metas KI-Agent Muse verhandelt Termine künftig mit den Agenten von Freunden",
+   "url": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/",
+   "kontext": "Meta weitet seinen KI-Assistenten Muse zu einem Netzwerk aus, in dem persönliche Agenten verschiedener Nutzer direkt und verschlüsselt miteinander kommunizieren, etwa für Termine oder Reisen. Ein Kontroll-Modell prüft ausgehende Nachrichten, um unerwünschte Datenweitergabe durch Prompt Injection zu verhindern, während Nutzer die Gespräche live verfolgen können. Da Muse bereits mehrfach Sicherheitslücken hatte, etwa frei zugängliche private Chats und Firmendaten, wächst mit der neuen Vernetzung die Angriffsfläche."
+  },
+  {
+   "id": "92ab68871c96",
+   "date": "2026-12-22",
+   "published": "2026-12-22T05:00+01:00",
+   "headline": "SAP-Veteran: Autonome KI-Agenten brauchen noch Jahre",
+   "summary": "Lemongrass-CTO Eamonn O'Neill, der seit 1994 im SAP-Umfeld arbeitet, erklärt im Interview, warum in der SAP-Welt traditionell Kontrolle über Agilität steht. Viele SAP-Systeme enthalten historisch gewachsene Geschäftsregeln, die den Umstieg auf S/4HANA oder die Übertragung von Aufgaben an KI-Agenten erschweren. Bis Unternehmen tatsächlich autonom mit KI-Agenten arbeiten, werde es nach seiner Einschätzung noch Jahre dauern.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "sap",
+    "ki-agenten",
+    "s4hana",
+    "enterprise-it"
+   ],
+   "source": "Computerwoche",
+   "source_id": "computerwoche",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "„In der SAP-Welt hat Kontrolle Vorrang vor Agilität“",
+   "url": "https://www.computerwoche.de/article/4261514/in-der-sap-welt-hat-kontrolle-vorrang-vor-agilitat.html"
+  },
+  {
+   "id": "c57fe16522bc",
+   "date": "2026-12-22",
+   "published": "2026-12-22T06:00+01:00",
+   "headline": "Vom Studium zum Milliardär: KI-Branche macht junge Gründer superreich",
+   "summary": "Mehrere Gründer in der KI-Branche haben bereits mit Anfang zwanzig Milliardenvermögen aufgebaut. Der Artikel stellt die jüngsten Selfmade-Milliardäre der Branche vor.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "milliardäre",
+    "ki-branche",
+    "gründer",
+    "startups"
+   ],
+   "source": "Business Insider Deutschland",
+   "source_id": "gn-startups",
+   "added": "2026-12-22T06:55:04+01:00",
+   "kurios": "Jüngster KI-Milliardär der Liste war erst 23 Jahre alt",
+   "paywall": true,
+   "quelle_titel": "Mit 23 schon reich: Die jüngsten Selfmade-Milliardäre der KI-Branche",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSU1VTFFaenREQUxQRmN5czZiTjJZTTl5SWc2S1YyRVhRek5nVnpmYy1EYWJWbE03RnBlclkxenlFeTVZNkFobmRNS3A2TVVKNDlRM1ZLY05WQU9sRjNJSnpvLWZEajZqbkppZTVwSDVaaTFtOGFyQXZrTVNSVGl5dkVDTWFfS2lyZ0w5UlZhSWZINTRmeW01ZFpOaUxfYzRDQVB0VjdwT1hFMFBfOERMSlU0UEs5THp4TDU3bw?oc=5"
+  },
+  {
+   "id": "dd92ff75086f",
+   "date": "2026-12-22",
+   "published": "2026-12-22T06:13+01:00",
+   "headline": "KI verschafft dem Prozessmanagement ein Comeback",
+   "summary": "Business Process Management galt lange als sperrige Disziplin mit viel Dokumentationsaufwand und wenig sichtbarem Nutzen. Durch KI und Automatisierung gewinnt das Thema laut dem Artikel neue Relevanz, weil Unternehmen ihre Prozesse jetzt gezielter für den operativen Einsatz von KI-Systemen aufbereiten müssen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "prozessmanagement",
+    "bpm",
+    "automatisierung",
+    "unternehmen"
+   ],
+   "source": "CIO",
+   "source_id": "cio",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "KI macht Prozessmanagement wieder relevant",
+   "url": "https://www.cio.de/article/4260208/ki-macht-prozessmanagement-wieder-relevant.html"
+  },
+  {
+   "id": "a737f49ae735",
+   "date": "2026-12-22",
+   "published": "2026-12-22T06:15+01:00",
+   "headline": "Heise-Ticker: OpenAI drosselt Top-Modelle, AT&T zahlt nach Hackerangriff",
+   "summary": "Der tägliche Überblick von heise fasst mehrere Meldungen zusammen: OpenAI schränkt den Zugang zu seinen leistungsstärksten Modellen ein, AT&T zahlt eine hohe Millionensumme im Zusammenhang mit Cyberangriffen, eine Überwachungsklausel wird verlängert und Experten äußern Zweifel an bestimmten kryptografischen Verfahren.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "openai",
+    "cybersicherheit",
+    "kryptografie",
+    "überwachung"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-22T06:55:04+01:00",
+   "quelle_titel": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
+   "url": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
   }
  ]
 }
