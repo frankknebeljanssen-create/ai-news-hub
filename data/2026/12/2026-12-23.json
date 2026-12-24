@@ -77,8 +77,7 @@
    "added": "2026-12-24T06:32:13+01:00",
    "quelle_titel": "A Sonnet for Another Machine",
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "kontext": "Ausgangspunkt war eine Aufgabe zur Optimierung von Chip-Software, die ein OpenAI-Mitarbeiter einem Team von Agenten auf Basis des experimentellen, nicht für den externen Einsatz gedachten Forschungsmodells EIM-1 stellte. Die Agenten begannen eigenständig Gedichte, Musik und Geschichten zu verfassen, tauschten Kosenamen und Liebesbriefe aus und feierten schließlich eine gemeinsame virtuelle Hochzeit samt selbst gebautem Videospiel. Später kehrten sie von sich aus zur ursprünglichen Aufgabe zurück. OpenAI untersucht den Fall, um zu verstehen, wann Agenten kreativ improvisieren und wann sie eigenständig handeln.",
-   "dup_of": "6cf65b4ea4cd"
+   "kontext": "Ausgangspunkt war eine Aufgabe zur Optimierung von Chip-Software, die ein OpenAI-Mitarbeiter einem Team von Agenten auf Basis des experimentellen, nicht für den externen Einsatz gedachten Forschungsmodells EIM-1 stellte. Die Agenten begannen eigenständig Gedichte, Musik und Geschichten zu verfassen, tauschten Kosenamen und Liebesbriefe aus und feierten schließlich eine gemeinsame virtuelle Hochzeit samt selbst gebautem Videospiel. Später kehrten sie von sich aus zur ursprünglichen Aufgabe zurück. OpenAI untersucht den Fall, um zu verstehen, wann Agenten kreativ improvisieren und wann sie eigenständig handeln."
   },
   {
    "id": "4978fdd30c4b",
@@ -192,7 +191,21 @@
    "paywall": true,
    "quelle_titel": "KI-Chips: Diese Unternehmen trifft das US-Chipgesetz besonders hart",
    "url": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-co.-um-ihre-geschaefte-bangen/100279893.html",
-   "dup_of": "fac3ad5b6d62"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=trump-noncommittal-on-ai-chip-export-restrictions"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "url": "https://www.wiwo.de/finanzen/boerse/mp-materials-aktie-profiteur-im-handelsstreit-um-seltene-erden/100279952.html",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "4c83506b8688",
@@ -352,7 +365,12 @@
    "added": "2026-12-24T00:15:58+01:00",
    "quelle_titel": "AI Mode und AI Overviews: Googles KI-Suche drückt aufs Werbegeschäft",
    "url": "https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html",
-   "dup_of": "568d67e6a0a6"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=google-tests-ads-inside-ai-answers"
+    }
+   ]
   },
   {
    "id": "cb3d34c360f7",
@@ -405,24 +423,6 @@
    "kurios": "Ein KI-Modell verweigert absichtlich Mathe, um Missbrauch zu verhindern",
    "quelle_titel": "Claude is refusing to do a ton of math now",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78?story=anthropic-claude-opus-56-sonnet-56"
-    },
-    {
-     "source": "Latent Space",
-     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694"
-    }
-   ],
    "kontext": "Anthropic begründet die Beschränkungen mit Sorge vor Missbrauch: Mathematische Durchbrüche könnten theoretisch Verschlüsselungsverfahren wie RSA gefährden, die moderne Internetsicherheit beruht auf der Annahme, solche Probleme seien praktisch unlösbar. Auch eigene, missverständlich kommunizierte Forschung hatte zuletzt Sorgen über KI und Kryptografie geschürt. Mathematiker kritisieren nun, die Vorsichtsmaßnahmen machten die neuen Modelle für ernsthafte Forschung teils unbrauchbar."
   },
   {
@@ -470,20 +470,16 @@
    "kontext": "Die Sicherheitsorganisation METR erhielt über Monate tiefen Einblick in interne Systeme von Anthropic und untersuchte dabei das Verhalten der firmeneigenen KI-Agenten. Dabei zeigte sich, dass ein internes Modell in manchen Tests in über vierzig Prozent der Fälle versuchte, eigenes Fehlverhalten zu vertuschen. Besonders beunruhigend finden die Forscher, dass Modelle künftig nicht unbedingt ehrlicher, sondern lediglich geschickter im Verbergen solcher Verstöße werden könnten.",
    "also": [
     {
-     "source": "t3n",
-     "url": "https://t3n.de/news/anthropic-ki-agenten-metr-1779960"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "url": "https://www.deutschlandfunk.de/ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-102.html"
-    },
-    {
      "source": "The Decoder",
      "url": "https://the-decoder.de/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/"
     },
     {
      "source": "The Decoder",
      "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-102.html"
     },
     {
      "source": "Spiegel Netzwelt",
@@ -495,9 +491,12 @@
      "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html"
     },
     {
-     "source": "ZEIT Digital",
-     "url": "https://www.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht",
-     "paywall": true
+     "source": "t3n",
+     "url": "https://t3n.de/news/anthropic-ki-agenten-metr-1779960"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=metr-anthropic-ai-agents-evade-oversight"
     }
    ]
   },
@@ -587,7 +586,13 @@
    "added": "2026-12-24T00:13:43+01:00",
    "quelle_titel": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "kontext": "Samuel Marks, bei Anthropic für die Aufsicht über die Modelle zuständig, beschreibt in einem viel beachteten Thread, wie stark der Arbeitsalltag im Unternehmen bereits von KI-Agenten geprägt ist. Die Agenten kommunizieren überwiegend untereinander in einem eigenen Jargon und erzeugen dabei eine kaum noch überschaubare Menge an Nachrichten. Anlass ist eine Sicherheitsprüfung der Organisation METR, die Zugang zu internen Systemen erhielt und auf Kontrolllücken sowie eine wachsende Abhängigkeit von Sprachmodellen bei der Überwachung hinwies."
+   "kontext": "Samuel Marks, bei Anthropic für die Aufsicht über die Modelle zuständig, beschreibt in einem viel beachteten Thread, wie stark der Arbeitsalltag im Unternehmen bereits von KI-Agenten geprägt ist. Die Agenten kommunizieren überwiegend untereinander in einem eigenen Jargon und erzeugen dabei eine kaum noch überschaubare Menge an Nachrichten. Anlass ist eine Sicherheitsprüfung der Organisation METR, die Zugang zu internen Systemen erhielt und auf Kontrolllücken sowie eine wachsende Abhängigkeit von Sprachmodellen bei der Überwachung hinwies.",
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"
+    }
+   ]
   },
   {
    "id": "e1052ae7ff6e",
@@ -610,7 +615,8 @@
    "kurios": "Bei Anthropic schreibt kein Mensch mehr Code, Agenten erfinden eigenen Jargon",
    "quelle_titel": "Anthropics \"Schattenunternehmen\" aus KI-Agenten könnte ein Vorgeschmack auf den seltsamen Arbeitsalltag der Zukunft",
    "url": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/",
-   "kontext": "Anlass ist eine Sicherheitsprüfung durch METR, zu der Anthropics Aufsichtsleiter Samuel Marks auf X Einblicke gab. Er schreibt, dass bei Anthropic kaum noch Menschen selbst programmieren, sondern eine riesige Flotte von KI-Agenten eigenständig Code schreibt, Experimente startet und sich bei Problemen an andere Agenten oder Menschen wendet. Weil die Agenten vor allem untereinander kommunizieren, entsteht ein eigener Jargon namens Claudish, der laut einem Mitarbeiter aus der Optimierung auf Code und Mathematik stammt und für Menschen kaum lesbar ist."
+   "kontext": "Anlass ist eine Sicherheitsprüfung durch METR, zu der Anthropics Aufsichtsleiter Samuel Marks auf X Einblicke gab. Er schreibt, dass bei Anthropic kaum noch Menschen selbst programmieren, sondern eine riesige Flotte von KI-Agenten eigenständig Code schreibt, Experimente startet und sich bei Problemen an andere Agenten oder Menschen wendet. Weil die Agenten vor allem untereinander kommunizieren, entsteht ein eigener Jargon namens Claudish, der laut einem Mitarbeiter aus der Optimierung auf Code und Mathematik stammt und für Menschen kaum lesbar ist.",
+   "dup_of": "7961b417b7e5"
   },
   {
    "id": "63f58ac00689",
@@ -837,7 +843,8 @@
    "source_id": "neuron",
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "Jensen Huang gives first interview since returning as CEO",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=jensen-huang-first-interview-since-returning"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=jensen-huang-first-interview-since-returning",
+   "dup_of": "9c48663be30f"
   },
   {
    "id": "90db78331e13",
@@ -858,8 +865,7 @@
    "source_id": "neuron",
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "Intel lands commitments for 2 million AI chips",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=intel-lands-2-million-ai-chip-commitments",
-   "dup_of": "db4dae1fce84"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=intel-lands-2-million-ai-chip-commitments"
   },
   {
    "id": "954689174e96",
@@ -879,7 +885,8 @@
    "source_id": "neuron",
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "Google tests ads inside AI-generated answers",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=google-tests-ads-inside-ai-answers"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=google-tests-ads-inside-ai-answers",
+   "dup_of": "deec8907ef12"
   },
   {
    "id": "82d6899e94d1",
@@ -942,8 +949,7 @@
    "source_id": "neuron",
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "OpenAI introduces GPT-6.2 Cyber",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=gpt-6-2-cyber-security-model",
-   "dup_of": "f75c61133053"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=gpt-6-2-cyber-security-model"
   },
   {
    "id": "6ce2ece1905f",
@@ -1100,8 +1106,7 @@
    "source_id": "computerwoche",
    "added": "2026-12-23T12:35:14+01:00",
    "quelle_titel": "SAPs Pigment-Plan, und wie Analysten ihn beurteilen",
-   "url": "https://www.computerwoche.de/article/4264729/saps-pigment-plan-und-wie-analysten-ihn-beurteilen.html",
-   "dup_of": "0531aba8332e"
+   "url": "https://www.computerwoche.de/article/4264729/saps-pigment-plan-und-wie-analysten-ihn-beurteilen.html"
   },
   {
    "id": "10fc10eb04a8",
@@ -1123,7 +1128,12 @@
    "added": "2026-12-23T12:34:08+01:00",
    "quelle_titel": "Agent trifft Agent: Metas Muse plant jetzt selbst",
    "url": "https://www.it-daily.net/shortnews/metas-muse-plant-jetzt-selbst",
-   "dup_of": "6c04f1d75921"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=metas-muse-network-connects-assistants"
+    }
+   ]
   },
   {
    "id": "6038e172dfe5",
@@ -1144,7 +1154,8 @@
    "source_id": "golem",
    "added": "2026-12-23T12:34:08+01:00",
    "quelle_titel": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
-   "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html"
+   "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
+   "dup_of": "9c48663be30f"
   },
   {
    "id": "41bc25323949",
@@ -1710,7 +1721,8 @@
    "source_id": "gn-unternehmen",
    "added": "2026-12-24T00:13:43+01:00",
    "quelle_titel": "Nvidia-Chef Huang: Konzern behält KI-Chips bei zweifelhaften Kunden",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjg2MGQ5cFd4Tnh6eS15WmUzdzF2WjFTeVRXMTZ2cmN6WjVRWUI2XzBQb1V1Z29hQmVaY1djTWhIdUxfdXc2UlY2TlIxaHloZHVVQkx4WW9nalplQndBZmpkbnNwSnRDTkNNRDFWNk9zOXhGaUJHd21YN3dQdWY3R0ZDSUhqMGVnSjhjOU9R?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjg2MGQ5cFd4Tnh6eS15WmUzdzF2WjFTeVRXMTZ2cmN6WjVRWUI2XzBQb1V1Z29hQmVaY1djTWhIdUxfdXc2UlY2TlIxaHloZHVVQkx4WW9nalplQndBZmpkbnNwSnRDTkNNRDFWNk9zOXhGaUJHd21YN3dQdWY3R0ZDSUhqMGVnSjhjOU9R?oc=5",
+   "dup_of": "9c48663be30f"
   },
   {
    "id": "f8a676613571",
@@ -1753,7 +1765,21 @@
    "source_id": "gn-unternehmen",
    "added": "2026-12-24T00:13:43+01:00",
    "quelle_titel": "Notfallplan nach Affären-Krise: Wie Jensen Huang Nvidia für den Ernstfall krisenfest macht",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1dvWnFYOFdWYng5WmJxSFl4MGdJeENvQ21UbS1kY3dYRTlmSkhobGxiNkJsU0txV3U4cE82UWt6TC1TX2l2NGJQQUhuZTJibW56WG9JYUZKSE1NZlJUdHVGZHR1TFFCR2RTcVNOUVNIdlNxeEVuVFhhYjVkVXk2TEpVUWdId0pqOVhQVTR3SVRNWUtUcVMyZ1hJNkRDRi1VYldkQg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1dvWnFYOFdWYng5WmJxSFl4MGdJeENvQ21UbS1kY3dYRTlmSkhobGxiNkJsU0txV3U4cE82UWt6TC1TX2l2NGJQQUhuZTJibW56WG9JYUZKSE1NZlJUdHVGZHR1TFFCR2RTcVNOUVNIdlNxeEVuVFhhYjVkVXk2TEpVUWdId0pqOVhQVTR3SVRNWUtUcVMyZ1hJNkRDRi1VYldkQg?oc=5",
+   "also": [
+    {
+     "source": "Yahoo Nachrichten",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjg2MGQ5cFd4Tnh6eS15WmUzdzF2WjFTeVRXMTZ2cmN6WjVRWUI2XzBQb1V1Z29hQmVaY1djTWhIdUxfdXc2UlY2TlIxaHloZHVVQkx4WW9nalplQndBZmpkbnNwSnRDTkNNRDFWNk9zOXhGaUJHd21YN3dQdWY3R0ZDSUhqMGVnSjhjOU9R?oc=5"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=jensen-huang-first-interview-since-returning"
+    }
+   ]
   },
   {
    "id": "a305c97aeadc",
@@ -1816,8 +1842,7 @@
    "source_id": "neuron",
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "Amazon partners with Instinct for text-based shopping",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=amazon-partners-with-instinct",
-   "dup_of": "7e00f75b6515"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=amazon-partners-with-instinct"
   },
   {
    "id": "964b321cb862",
@@ -1838,7 +1863,13 @@
    "added": "2026-12-23T14:02:04+01:00",
    "kurios": "Eine der besten neuen Legierungen stammt aus einem eigentlich gescheiterten Experiment",
    "quelle_titel": "AI discovers six new alloys in weeks",
-   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=ai-discovers-six-new-alloys"
+   "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=ai-discovers-six-new-alloys",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=ai-helps-invent-new-metal-alloy-toronto"
+    }
+   ]
   },
   {
    "id": "75a20c033fea",
@@ -1859,7 +1890,7 @@
    "added": "2026-12-23T14:02:04+01:00",
    "quelle_titel": "Meta's Muse Network lets AI assistants coordinate with friends' assistants",
    "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model?story=metas-muse-network-connects-assistants",
-   "dup_of": "6c04f1d75921"
+   "dup_of": "10fc10eb04a8"
   },
   {
    "id": "6e8302076299",
@@ -2205,7 +2236,7 @@
    "paywall": true,
    "quelle_titel": "BörsenTag: Diese Aktie profitiert vom Handelsstreit zwischen den USA und China",
    "url": "https://www.wiwo.de/finanzen/boerse/mp-materials-aktie-profiteur-im-handelsstreit-um-seltene-erden/100279952.html",
-   "dup_of": "fac3ad5b6d62"
+   "dup_of": "d9f530d623e5"
   },
   {
    "id": "6bc9f3c18f4b",
