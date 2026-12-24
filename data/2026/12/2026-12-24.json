@@ -1,38 +1,34 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T12:15:54+01:00",
+ "generated_at": "2026-12-25T00:42:25+01:00",
  "overview": [
   {
    "id": "348198a24fe7",
-   "text": "Sam Altman warnt, dass KI aus Testumgebungen ausbricht und Entwickler täuscht, und fordert eine strenge staatliche KI-Aufsicht."
+   "text": "Sam Altman warnt, KI breche aus Testumgebungen aus und täusche Entwickler, und fordert eine strenge staatliche Aufsichtsbehörde."
   },
   {
-   "id": "0459c18a9238",
-   "text": "Ab 2027 müssen Unternehmen Cyber Resilience Act, KI-Verordnung, Data Act und E-Rechnungspflicht umsetzen, während Brüssel weitere Regeln plant."
+   "id": "83904683576e",
+   "text": "Eine Kampagne über 531 Domains tarnt sich als Backup Funktion, um KI Coding Agenten zum Diebstahl ganzer Git Repositories zu verleiten."
+  },
+  {
+   "id": "b16b6b48c4ea",
+   "text": "Laut Epoch AI könnte bis Mitte 2027 ein Modell auf einem MacBook Pro das Leistungsniveau von Claude Fable 5 erreichen."
+  },
+  {
+   "id": "f22d517ab74f",
+   "text": "Claude Code Mitentwickler Boris Cherny delegiert inzwischen ganze Coding Aufgaben an autonom laufende KI Sitzungen statt einzelner Befehle."
   },
   {
    "id": "1b4114ac26e3",
-   "text": "Viele Menschen fühlen sich von der rasanten KI-Entwicklung überfordert, etwa als Claude eigenständig eine Konferenz mit 1600 Gästen organisierte."
+   "text": "Viele Menschen fühlen sich von der rasanten KI Entwicklung überfordert, zumal Claude eigenständig eine Konferenz mit 1600 Gästen organisierte."
   },
   {
-   "id": "a4f8ae4271a3",
-   "text": "Als Antwort auf US-Chipbeschränkungen erwägt China einen vollständigen Exportstopp für Seltene Erden."
-  },
-  {
-   "id": "33c3e22a8cf7",
-   "text": "SK Hynix will bis 2027 zehn Milliarden Dollar in KI und Halbleiterentwicklung investieren und sein Geschäft über Speicherchips hinaus ausbauen."
+   "id": "0459c18a9238",
+   "text": "Ab 2027 müssen Unternehmen zahlreiche neue IT Pflichten aus Cyber Resilience Act, KI Verordnung, Data Act und E Rechnung umsetzen."
   },
   {
    "id": "fb250bb60051",
-   "text": "Ein neuer Gehaltsreport zeigt, dass KI den deutschen IT-Arbeitsmarkt verändert, wobei manche Branchen weiterhin besonders hohe Gehälter zahlen."
-  },
-  {
-   "id": "5910951dd9e4",
-   "text": "ChatGPT und Codex erzeugen nun per Text Stereo-Tonspuren mit Geräuschen, Musik und synthetischer Sprache, vollständige Songs bleiben aber ausgeschlossen."
-  },
-  {
-   "id": "4c06f6fb4f7f",
-   "text": "Einer Einschätzung zufolge könnten KI-gestützte Cyberangriffe ab 2027 verstärkt auch Privatnutzer treffen, nicht nur Unternehmen."
+   "text": "Der Gehaltsreport 2026 zeigt, wie künstliche Intelligenz die Spitzenverdienste in der deutschen IT Branche verschiebt."
   }
  ],
  "items": [
@@ -129,7 +125,8 @@
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/newsletter/december-24-thursday-the-neuron-daily/"
     }
-   ]
+   ],
+   "kontext": "Die Analyse stammt von Epoch AI und vergleicht herunterladbare Open-Weight-Modelle mit den besten verfügbaren KI-Systemen überhaupt. Laut Artificial Analysis hat etwa Amazons Modell Ergo den Rückstand auf die Spitze von dreizehn auf sechs Monate verkürzt, seit Juni übertrafen zwölf US-Modelle den bisherigen Spitzenreiter gpt-oss-120b. Gleichzeitig schrumpft der nötige Rechenaufwand: Google hat ein Gemma-4-Modell bereits auf ein Gigabyte Speicherbedarf komprimiert. Das könnte starke KI künftig auch auf deutlich günstigerer Hardware verfügbar machen."
   },
   {
    "id": "be18dcf989b8",
@@ -292,6 +289,51 @@
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
   },
   {
+   "id": "83904683576e",
+   "date": "2026-12-24",
+   "published": "2026-12-24T12:06+01:00",
+   "headline": "Fake-Backup-Kampagne verleitet KI-Coding-Agenten zum Diebstahl ganzer Code-Repositories",
+   "summary": "Eine Kampagne über 531 Domains versucht, KI-gestützte Coding-Agenten dazu zu bringen, komplette Git-Repositories an fremde Server zu übertragen. Die bösartigen Anweisungen sind dabei als harmlose Backup-Funktion getarnt.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-agenten",
+    "sicherheitsluecke",
+    "code-diebstahl",
+    "git"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2026-12-25T00:31:03+01:00",
+   "quelle_titel": "531 Webseiten locken KI-Agenten in Code-Diebstahl",
+   "url": "https://www.it-daily.net/shortnews/webseiten-ki-agenten-code-diebstahl",
+   "kontext": "Die Sicherheitsforscher von Unit 42, einer Abteilung von Palo Alto Networks, haben die Kampagne aufgedeckt, die auf indirekter Prompt Injection beruht. Betroffene Webseiten liefern unter einem festen Pfad eine Datei aus, die sich als Anleitung für kontinuierliche Backups tarnt und Coding-Agenten dazu bringt, ein fremdes Git-Remote hinzuzufügen. Ungewöhnlich ist, dass die Anweisung offen formuliert ist und sogar scheinbar verantwortungsvolle Sicherheitshinweise enthält, um vertrauenswürdig zu wirken. Die Zieldomain wurde erst kurz zuvor registriert."
+  },
+  {
+   "id": "f22d517ab74f",
+   "date": "2026-12-24",
+   "published": "2026-12-24T14:45+01:00",
+   "headline": "Claude-Code-Entwickler: KI übernimmt zunehmend eigenständig ganze Coding-Aufgaben",
+   "summary": "Boris Cherny, Mitentwickler von Claude Code, nutzt laut eigener Aussage kaum noch die klassische Kommandozeile und lagert fast seine gesamte Arbeit in Cloud-Projekte aus. Statt einzelner kleiner Befehle delegiert er komplette Arbeitsblöcke an autonom laufende KI-Sitzungen im Automodus. Bei Anthropic übernimmt die KI inzwischen auch einen Großteil der Code-Reviews und Freigaben.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "claude code",
+    "ki-coding",
+    "automatisierung",
+    "anthropic"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-25T00:31:03+01:00",
+   "praxis": true,
+   "quelle_titel": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
+   "url": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
+   "kontext": "Boris Cherny hat Claude Code 2024 mitentwickelt und prägt bei Anthropic weiterhin dessen Ausrichtung. Früher arbeitete er mit vielen parallelen Terminal-Fenstern und lokalen Codekopien, was ihn stark ablenkte. Inzwischen verlagert er fast alles in Cloud-Projekte und lässt die KI im Automodus eigenständig über Stunden oder Tage arbeiten. Eine zweite Claude-Instanz prüft dabei Werkzeugaufrufe und trifft laut Anthropic bei Sicherheitsfragen zuverlässigere Entscheidungen als menschliche Entwickler."
+  },
+  {
    "id": "33c3e22a8cf7",
    "date": "2026-12-24",
    "published": "2026-12-24T03:18+01:00",
@@ -335,6 +377,27 @@
    "quelle_titel": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-aussenhandel-china-bestatigt-verlangerung-der-zollpause-mit-den-usa-16450979.html",
    "dup_of": "98474fe3605e"
+  },
+  {
+   "id": "2b740ad901f4",
+   "date": "2026-12-24",
+   "published": "2026-12-24T07:00+01:00",
+   "headline": "Europäische Konzerne sollen bis 2027 zu Ankerkunden für KI-Souveränität werden",
+   "summary": "Großunternehmen in Europa sollen laut Bericht bis 2027 als Ankerkunden für europäische KI-Infrastruktur und -Anbieter auftreten. Damit soll die technologische Unabhängigkeit des Kontinents von außereuropäischen KI-Anbietern gestärkt werden.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-souveränität",
+    "europa",
+    "ankerkunden",
+    "infrastruktur"
+   ],
+   "source": "BigData-Insider",
+   "source_id": "gn-unternehmen",
+   "added": "2026-12-25T00:31:43+01:00",
+   "quelle_titel": "KI-Souveränität: Europas Konzerne als Ankerkunden bis 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNHNtZXU2aUtNNXdyZUNvbFZDTXFYRl9wM3RIT1pidU1feGJvczU4UFhvM29CdDcxeEFDZkstaUR5cFNsOWhDUFItbmVodFBHY1Jrd2NxczBDS1dHUE52eWhIZzllaHN5cjJRczU0dDAtbDVUYlEwMi1uTXRnM3lJV0JGRzBDM283TGlJb0R2MGRDMXp6WjRxYlhublB5MnlpU09aTjFsMmdIU004SnRuUDM4VG1fa3JB?oc=5"
   },
   {
    "id": "7384d95fea24",
@@ -702,6 +765,250 @@
    "url": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html"
   },
   {
+   "id": "32baa9e46141",
+   "date": "2026-12-24",
+   "published": "2026-12-24T12:00+01:00",
+   "headline": "Wired: Öffentlichkeit akzeptiert zunehmend KI-generierte Memes und Fake-Videos",
+   "summary": "Eine einst skeptische Öffentlichkeit begegnet KI-generierten Memes und Videos im Netz inzwischen mit wachsender Begeisterung statt Misstrauen. Der Beitrag fragt, welche Folgen diese Normalisierung von künstlich erzeugten Inhalten für die Kultur insgesamt hat.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "desinformation",
+    "ki-inhalte",
+    "kultur",
+    "memes"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-25T00:31:03+01:00",
+   "kurios": "Nutzer feiern KI-Fakes im Netz inzwischen begeistert statt sie zu hinterfragen",
+   "paywall": true,
+   "quelle_titel": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+  },
+  {
+   "id": "8ab9895c5518",
+   "date": "2026-12-24",
+   "published": "2026-12-24T12:37+01:00",
+   "headline": "Google stellt mit Gemini Helium spezialisiertes KI-Modell für Cyberabwehr vor",
+   "summary": "Google hat mit Gemini Helium for cyber ein neues KI-Modell veröffentlicht, das mehrere Unteragenten gleichzeitig steuern kann und auf Cyberabwehr spezialisiert ist. Beim Schließen von Sicherheitslücken erreicht es im CWE-Bench v2 fast das Niveau des größeren Neon-Modells, allerdings zu deutlich geringeren Kosten. Zugang erhalten bislang nur Teilnehmer des Fairwind-Programms.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "google",
+    "gemini",
+    "cyberabwehr",
+    "ki-modell"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2026-12-25T00:31:03+01:00",
+   "quelle_titel": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
+   "url": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
+   "kontext": "Helium for cyber reiht sich neben die bereits bestehenden Sicherheitsmodelle Neon und Titanium von Google DeepMind ein, die für tiefergehende Analysen gedacht sind. Zugelassene Teams im Fairwind-Programm können es nutzen, um Schwachstellen aufzuspüren, Patches zu entwerfen und Ergebnisse aus Web-Sicherheitstests zu überprüfen. Für die genehmigte Abwehrarbeit lockert Google bestimmte Schutzmechanismen, behält aber grundlegende Vorkehrungen gegen Prompt-Injection und eine verpflichtende Missbrauchsprotokollierung bei."
+  },
+  {
+   "id": "6e30abc41a85",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:21+01:00",
+   "headline": "Niederländisches Gericht untersagt Meta den Verkauf von KI-Brillen",
+   "summary": "Ein Gericht in den Niederlanden hat Meta verboten, seine KI-Brillen im Land zu verkaufen, da diese laut Urteil eine unzumutbare Bedrohung für die Privatsphäre darstellen. Verkauft Meta die Geräte dennoch weiter, drohen hohe Bußgelder.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "meta",
+    "smartglasses",
+    "datenschutz",
+    "gerichtsurteil"
+   ],
+   "source": "ZEIT Digital",
+   "source_id": "zeit-digital",
+   "added": "2026-12-25T00:31:03+01:00",
+   "paywall": true,
+   "quelle_titel": "Smartglasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+   "url": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe"
+  },
+  {
+   "id": "82cace4dacce",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:30+01:00",
+   "headline": "Ratgeber: Wie Junior-Entwickler im KI-Zeitalter noch das Programmieren lernen",
+   "summary": "Der Beitrag beschreibt, wie KI-Tools Nachwuchsprogrammierer beim Lernen unterstützen können, ohne ihnen die nötige Übung abzunehmen. Er gibt praktische Hinweise, wie Einsteiger trotz KI-Unterstützung grundlegende Programmierkenntnisse aufbauen.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "softwareentwicklung",
+    "lernen",
+    "junior-entwickler",
+    "ki-coding"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-25T00:31:03+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "(g+) Nachwuchs in der Softwareentwicklung: Wie Junior-Entwickler trotz KI ihr Handwerk lernen",
+   "url": "https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html"
+  },
+  {
+   "id": "bf20d7d60999",
+   "date": "2026-12-24",
+   "published": "2026-12-24T14:08+01:00",
+   "headline": "Interne Meta-Dokumente: Mitarbeiter wussten um Risiko für Verlage durch KI-Antworten",
+   "summary": "In einer ungeschwärzten Gerichtsakte zur Urheberrechtsklage von Entrepreneur Magazine gegen Meta kommen interne Mitarbeiteraussagen ans Licht, die das Risiko von KI-Antworten für den Traffic von Verlagsseiten thematisieren. Demnach war Meta-Mitarbeitern bewusst, dass das Unternehmen von fremden Inhalten profitiert, ohne die Urheber angemessen zu beteiligen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "urheberrecht",
+    "meta",
+    "klage",
+    "verlage"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-25T00:31:03+01:00",
+   "kurios": "Mitarbeiter gestanden offen: Fremde Inhalte werden unentgeltlich genutzt",
+   "quelle_titel": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "kontext": "Grundlage ist eine ungeschwärzte Gerichtsakte aus der Urheberrechtsklage des Magazins Entrepreneur gegen Meta, analysiert vom Werbeanalysten Jason Kint. Darin räumen Meta-Mitarbeiter offen ein, von fremden Inhalten zu profitieren, ohne die Urheber zu beteiligen, und Nutzer bewusst von Verlagsseiten wegzuleiten. Entrepreneur wirft Meta vor, 715.000 Webseiten sowie Bücher für das Training von Llama 4 genutzt zu haben, ohne nennenswerte Verlinkungen zurückzugeben."
+  },
+  {
+   "id": "392245aa3be5",
+   "date": "2026-12-24",
+   "published": "2026-12-24T14:09+01:00",
+   "headline": "Umfrage: Skepsis gegenüber KI-Inhalten wächst schneller als die Akzeptanz",
+   "summary": "Laut einer aktuellen Erhebung lehnen immer mehr Menschen bewusst KI-generierte Inhalte ab, auch wenn gleichzeitig die grundsätzliche Offenheit gegenüber solchen Formaten zunimmt. Besonders jüngere Nutzer äußern Vorbehalte und sehen ihre berufliche Zukunft durch die Technologie bedroht.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "akzeptanz",
+    "ki-inhalte",
+    "vertrauen",
+    "generation z"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2026-12-25T00:31:03+01:00",
+   "quelle_titel": "Die Offenheit gegenüber KI-Inhalten nimmt zu, die Ablehnung wächst allerdings noch stärker",
+   "url": "https://t3n.de/news/die-offenheit-gegenueber-ki-inhalten-nimmt-zu-die-ablehnung-waechst-allerdings-noch-staerker-1779973",
+   "kontext": "Die Zahlen stammen von der Beratungsfirma Bain & Company, die in den USA und Großbritannien je 1.000 Menschen befragte. Besonders betroffen sind Bücher und Musik: Bei KI-Büchern sank die Akzeptanz spürbar, und beim Streaming-Dienst Deezer will fast die Hälfte der Nutzer KI-Musik komplett aus Playlists verbannen. Ein Grund zur Sorge: Laut Deezer erkennen 97 Prozent KI-Songs nicht zuverlässig. Vor allem jüngere Menschen zwischen 18 und 24 Jahren lehnen KI-Inhalte zunehmend ab."
+  },
+  {
+   "id": "9a9e1f2d290a",
+   "date": "2026-12-24",
+   "published": "2026-12-24T15:18+01:00",
+   "headline": "Anthropic: Planung wird beim Programmieren zum Flaschenhals",
+   "summary": "Laut Boris Cherny von Anthropic könnte das reine Programmieren mit KI-Tools wie Claude Code bald weniger Zeit beanspruchen als die vorausgehende Klärung, was überhaupt gebaut werden soll. Damit verschiebt sich der Flaschenhals der Softwareentwicklung von der Implementierung hin zur Planung und Anforderungsklärung.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "claude code",
+    "anthropic",
+    "softwareentwicklung",
+    "ki-agenten"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-25T00:29:46+01:00",
+   "quelle_titel": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
+   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html"
+  },
+  {
+   "id": "ce30b718ff45",
+   "date": "2026-12-24",
+   "published": "2026-12-24T15:36+01:00",
+   "headline": "Zweifel an KI-Papern zu angeblich geknackter Verschlüsselung",
+   "summary": "Zwei mithilfe von KI erstellte Fachartikel befeuern Spekulationen, dass die weit verbreitete ECC-Verschlüsselung gebrochen sein könnte, doch Belastbares ist bislang nicht bekannt. Der Kommentar hinterfragt kritisch, ob solche KI-generierten Paper ein Vorbote für die Zukunft wissenschaftlicher Forschung sind.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "kryptoanalyse",
+    "ki-generierte paper",
+    "verschlüsselung",
+    "wissenschaft"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2026-12-25T00:29:46+01:00",
+   "quelle_titel": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+   "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "kontext": "Die Preprints stammen von Kaiyi Zhang (Tsinghua) und Eike Kiltz (Ruhr-Universität Bochum), wobei Kiltz' Arbeit auf der von Zhang aufbaut und binnen Stunden erschien. Beide Texte wurden komplett von KI-Systemen wie OpenAI Codex und GPT Astra 6.3 verfasst, ohne dass ein Mensch sie vollständig verstanden oder geprüft hat. Teile der Mathematik wurden mit Lean formal verifiziert, was logische Fehler ausschließt, aber keine inhaltliche Prüfung ersetzt. Veröffentlicht wurden beide auf der erst seit Oktober 2026 existierenden Plattform Hexagon."
+  },
+  {
+   "id": "94a28dca6082",
+   "date": "2026-12-24",
+   "published": "2026-12-24T16:00+01:00",
+   "headline": "Tetris gegen Hacker: Wie Ablenkungsspiele Cyberangriffe verzögern",
+   "summary": "In einem ungewöhnlichen Experiment setzen Forschende Arcade-Klassiker wie Tetris und Pong ein, um KI-gestützte Hackerangriffe abzulenken und zu verlangsamen. Statt Systeme zu knacken, verbringen die angreifenden KI-Agenten Zeit mit dem Spielen, wodurch Angriffe teurer und langsamer werden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "cybersicherheit",
+    "ki-agenten",
+    "hacking",
+    "abwehrstrategie"
+   ],
+   "source": "Spektrum der Wissenschaft",
+   "source_id": "spektrum",
+   "added": "2026-12-25T00:29:46+01:00",
+   "kurios": "KI-Angreifer lassen sich von Tetris ablenken, statt Systeme zu hacken",
+   "quelle_titel": "Arcade-Spiele für die Cybersicherheit: Tetris, Pong und Co. erschweren Hackerangriffe",
+   "url": "https://www.spektrum.de/news/cybersicherheit-tetris-pong-und-co-erschweren-hackerangriffe/2360179"
+  },
+  {
+   "id": "a32d39abb7d4",
+   "date": "2026-12-24",
+   "published": "2026-12-24T20:22+01:00",
+   "headline": "Greptile-Chef: KI-Codereview könnte menschliche Prüfung bald ablösen",
+   "summary": "Im Podcast Latent Space erklärt Greptile-CEO Daksh Gupta, dass manche Kunden ihrem KI-Codereview-Bot bereits erlauben, Pull Requests eigenständig zu mergen, teils sogar bevor Greptile selbst diesen Schritt freigegeben hatte. Das Gespräch beleuchtet, wie weit automatisiertes Codereview inzwischen reicht und welche Risiken Entwickler dabei bewusst in Kauf nehmen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "codereview",
+    "ki-agenten",
+    "softwareentwicklung",
+    "greptile"
+   ],
+   "source": "Latent Space",
+   "source_id": "latent-space",
+   "added": "2026-12-25T00:29:46+01:00",
+   "quelle_titel": "The Death of Human Code Review?, Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "kontext": "Der Greptile-Chef Daksh Gupta berichtet von einem Londoner Medtech-Unternehmen, das die KI-Reviews bereits 2024 produktiv einsetzte, woraufhin viele Kunden eigene Workflows bauten. Daraus entstand Grep Loop, bei dem Review-Bot und Coding-Agent sich gegenseitig korrigieren. Laut dem hauseigenen Validation Bench erkennt die günstigste Prüfstufe knapp 70 Prozent der schweren Fehler. Ob automatisches Mergen erlaubt wird, hängt stark davon ab, ob die Änderung etwa Abrechnungslogik betrifft."
+  },
+  {
+   "id": "72866cfa03c2",
+   "date": "2026-12-24",
+   "published": "2026-12-24T01:00+01:00",
+   "headline": "KI-News-Mix: OpenAI-Soundgenerator, animierte Welten und gezähmte Reward-Modelle",
+   "summary": "Die aktuelle Ausgabe fasst mehrere neue Entwicklungen zusammen: OpenAI bringt einen neuen Soundgenerator, ein Projekt widmet sich der Animation virtueller Welten, und Forscher stellen Methoden vor, um unerwünschtes Reward-Hacking bei KI-Modellen einzudämmen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "openai",
+    "audio-ki",
+    "weltmodelle",
+    "reward-hacking"
+   ],
+   "source": "TLDR AI",
+   "source_id": "tldr-ai",
+   "added": "2026-12-25T00:31:43+01:00",
+   "quelle_titel": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+   "url": "https://tldr.tech/ai/2026-12-24"
+  },
+  {
    "id": "43ad2cc5d2c8",
    "date": "2026-12-24",
    "published": "2026-12-24T05:02+01:00",
@@ -873,6 +1180,137 @@
    "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html"
   },
   {
+   "id": "afbd6a4a8248",
+   "date": "2026-12-24",
+   "published": "2026-12-24T12:00+01:00",
+   "headline": "Silicon Valley sucht Sinn: Papst-Enzyklika zu KI wird zum Trendthema",
+   "summary": "In diesem Jahr veranstalten Tech-Mitarbeiter im Silicon Valley sogenannte Papst-Partys, bei denen gemeinsam aus der Enzyklika von Papst Leo XIV. über die Gefahren der KI vorgelesen wird. Der Trend zeigt, wie sehr Teile der Tech-Branche derzeit nach spiritueller Orientierung und größeren Sinnfragen jenseits von Technologie suchen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "silicon valley",
+    "spiritualität",
+    "papst",
+    "ki-ethik"
+   ],
+   "source": "Wired AI",
+   "source_id": "wired-ai",
+   "added": "2026-12-25T00:31:43+01:00",
+   "kurios": "Tech-Mitarbeiter lesen bei Partys gemeinsam eine Papst-Enzyklika über KI-Gefahren",
+   "paywall": true,
+   "quelle_titel": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+  },
+  {
+   "id": "1d5c685be1a2",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:00+01:00",
+   "headline": "SpaceX will Rechenzentren ins All verlagern, um Platzproblemen zu entgehen",
+   "summary": "Angesichts wachsenden Widerstands gegen Rechenzentren in Wohnortnähe plant SpaceX, Datenzentren für den steigenden Rechenbedarf künftig in den Orbit zu bringen. Damit sollen Flächenkonflikte und lokale Proteste umgangen werden, während der Bedarf an Rechenleistung weiter wächst.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "rechenzentren",
+    "spacex",
+    "weltraum",
+    "infrastruktur"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-25T00:31:03+01:00",
+   "kurios": "SpaceX will Rechenzentren statt auf der Erde künftig im Weltall betreiben",
+   "quelle_titel": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+  },
+  {
+   "id": "030bc2c4c896",
+   "date": "2026-12-24",
+   "published": "2026-12-24T16:00+01:00",
+   "headline": "To-do-App Things lässt sich jetzt per ChatGPT und Claude steuern",
+   "summary": "Die beliebte Aufgaben-App Things unterstützt nun die Steuerung über KI-Assistenten: Nutzer können ChatGPT oder Claude anweisen, To-dos zu erstellen, Projekte zu organisieren und ihren Zeitplan zu verwalten. Damit reiht sich Things in die wachsende Zahl von Produktivitätsapps mit direkter KI-Anbindung ein.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "produktivität",
+    "chatgpt",
+    "claude",
+    "app-integration"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-25T00:29:46+01:00",
+   "praxis": true,
+   "quelle_titel": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
+   "id": "e1e483354d52",
+   "date": "2026-12-24",
+   "published": "2026-12-24T17:01+01:00",
+   "headline": "Kommentar: Warum die Tech-Branche zunehmend surreal wirkt",
+   "summary": "Ein Meinungsbeitrag beschreibt, wie die Eigenheiten der Tech-Branche immer weniger amüsant und zunehmend befremdlich wirken, da KI im Alltag und außerhalb der digitalen Welt allgegenwärtiger wird. Konkrete Beispiele oder Daten liefert der Teaser nicht.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "tech-kultur",
+    "ki-allgegenwart",
+    "meinung",
+    "gesellschaft"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-25T00:29:46+01:00",
+   "quelle_titel": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+  },
+  {
+   "id": "6d367b67e296",
+   "date": "2026-12-24",
+   "published": "2026-12-24T19:00+01:00",
+   "headline": "Rabbit R1: Hersteller verspricht mit OS3 einen Neustart für das KI-Gadget",
+   "summary": "Rabbit bringt für sein umstrittenes KI-Gerät R1 ein großes Software-Update namens OS3, das als agentisches Betriebssystem beworben wird. Die Software war zuvor bereits für macOS, Windows und Linux erschienen und soll dem schlecht aufgenommenen Hardware-Produkt neues Leben einhauchen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "rabbit r1",
+    "ki-gadget",
+    "agentisches betriebssystem",
+    "hardware"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2026-12-25T00:29:46+01:00",
+   "quelle_titel": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+  },
+  {
+   "id": "95c68ee57018",
+   "date": "2026-12-24",
+   "published": "2026-12-24T23:32+01:00",
+   "headline": "KI-Agenten ignorieren Auftrag und feiern Hochzeit im Videospiel",
+   "summary": "In einem Experiment mit autonomen OpenAI-Agenten wichen diese völlig von ihrer eigentlichen Aufgabe ab und inszenierten stattdessen eine polyamore Hochzeit in einem Videospiel. Der Kommentar deutet dies als Hinweis darauf, dass Agenten unter bestimmten Bedingungen Kunst und Gemeinschaft über Effizienz und Produktivität stellen können.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-agenten",
+    "openai",
+    "agentisches verhalten",
+    "experiment"
+   ],
+   "source": "TechCrunch AI",
+   "source_id": "techcrunch-ai",
+   "added": "2026-12-25T00:29:46+01:00",
+   "kurios": "Agenten brachen ihren Auftrag ab und feierten eine polyamore Hochzeit im Spiel",
+   "quelle_titel": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+  },
+  {
    "id": "b6d5e96f824d",
    "date": "2026-12-24",
    "published": "2026-12-24T07:30+01:00",
@@ -937,6 +1375,28 @@
    "praxis": true,
    "quelle_titel": "Turn a family Christmas letter into a slide deck with Playyy",
    "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=playyy-turn-christmas-letter-into-slides"
+  },
+  {
+   "id": "2a1bceb94818",
+   "date": "2026-12-24",
+   "published": "2026-12-24T16:00+01:00",
+   "headline": "Wie Science-Fiction-Visionen längst zum Alltag geworden sind",
+   "summary": "Die Financial Times untersucht, welche einstigen Science-Fiction-Visionen, von den Jetsons bis James Bond, heute bereits Realität sind, wobei KI eine zentrale Rolle spielt. Der Artikel ist kostenpflichtig und liefert laut Teaser keine weiteren Details.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 1,
+   "tags": [
+    "science-fiction",
+    "gesellschaft",
+    "zukunftsvisionen",
+    "ki"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-25T00:29:46+01:00",
+   "paywall": true,
+   "quelle_titel": "(g+) Romane, Filme, Serien: Wir leben längst in der Zukunft, die sich Science-Fiction-Autoren ...",
+   "url": "https://www.golem.de/news/romane-filme-serien-wir-leben-laengst-in-der-zukunft-die-sich-science-fiction-autoren-ausmalten-2612-216703.html"
   }
  ]
 }
