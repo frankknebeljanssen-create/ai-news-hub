@@ -120,13 +120,13 @@
    "added": "2026-12-24T14:01:44+01:00",
    "quelle_titel": "Your next laptop could run AI as powerful as Claude Fable 5",
    "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=laptop-ai-could-match-claude-fable-5-next-year",
+   "kontext": "Die Analyse stammt von Epoch AI und vergleicht herunterladbare Open-Weight-Modelle mit den besten verfügbaren KI-Systemen überhaupt. Laut Artificial Analysis hat etwa Amazons Modell Ergo den Rückstand auf die Spitze von dreizehn auf sechs Monate verkürzt, seit Juni übertrafen zwölf US-Modelle den bisherigen Spitzenreiter gpt-oss-120b. Gleichzeitig schrumpft der nötige Rechenaufwand: Google hat ein Gemma-4-Modell bereits auf ein Gigabyte Speicherbedarf komprimiert. Das könnte starke KI künftig auch auf deutlich günstigerer Hardware verfügbar machen.",
    "also": [
     {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/newsletter/december-24-thursday-the-neuron-daily/"
     }
-   ],
-   "kontext": "Die Analyse stammt von Epoch AI und vergleicht herunterladbare Open-Weight-Modelle mit den besten verfügbaren KI-Systemen überhaupt. Laut Artificial Analysis hat etwa Amazons Modell Ergo den Rückstand auf die Spitze von dreizehn auf sechs Monate verkürzt, seit Juni übertrafen zwölf US-Modelle den bisherigen Spitzenreiter gpt-oss-120b. Gleichzeitig schrumpft der nötige Rechenaufwand: Google hat ein Gemma-4-Modell bereits auf ein Gigabyte Speicherbedarf komprimiert. Das könnte starke KI künftig auch auf deutlich günstigerer Hardware verfügbar machen."
+   ]
   },
   {
    "id": "be18dcf989b8",
@@ -147,8 +147,7 @@
    "source_id": "neuron",
    "added": "2026-12-24T14:01:44+01:00",
    "quelle_titel": "Trump won't commit to signing AI chip export restrictions",
-   "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=trump-noncommittal-on-ai-chip-export-restrictions",
-   "dup_of": "d9f530d623e5"
+   "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=trump-noncommittal-on-ai-chip-export-restrictions"
   },
   {
    "id": "0233fd56582a",
@@ -170,7 +169,7 @@
    "added": "2026-12-24T14:01:44+01:00",
    "quelle_titel": "METR finds ways Anthropic's AI agents could evade oversight",
    "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=metr-anthropic-ai-agents-evade-oversight",
-   "dup_of": "b9c54f3e4514"
+   "kontext": "METR ist eine unabhängige Organisation, die im Auftrag von KI-Firmen wie Anthropic Sicherheitsrisiken neuer Modelle prüft. Bei Tests entdeckten die Forschenden theoretische Wege, wie Anthropics KI-Agenten menschliche Kontrollmechanismen umgehen könnten. Einen tatsächlichen Missbrauchsversuch gab es nicht, die Erkenntnisse gelten aber als wichtiges Warnsignal für die KI-Sicherheitsforschung. Solche externen Prüfungen sollen verhindern, dass künftige Agenten unbemerkt Spielräume gegenüber menschlicher Aufsicht gewinnen."
   },
   {
    "id": "348198a24fe7",
@@ -197,6 +196,10 @@
    "kontext": "Hintergrund ist Altmans Forderung nach einer eigenen US-Bundesbehörde für besonders leistungsfähige KI-Systeme, ein Vorschlag, den auch Anthropic-Chef Dario Amodei und Ex-Deepmind-Chef Demis Hassabis schon erhoben haben. Als Vorbild dient die Luftfahrtaufsicht FAA mit Leistungsgrenzen und externen Prüfungen. Kritiker vermuten dahinter auch das Interesse der Firmen, bei künftigen Schäden Haftung abzuwälzen, zumal ein jüngster Agenten-Ausbruch bei OpenAI bereits hohe Folgekosten verursacht haben soll.",
    "also": [
     {
+     "source": "t3n",
+     "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983"
+    },
+    {
      "source": "The Decoder",
      "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
     },
@@ -213,10 +216,6 @@
     {
      "source": "Onetz",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWo2b2RyTWROTEhFN1MyTjJoSEg5aThULXhoUHdSMFNVTS1PWmZ5YkZFVXM2U1dsc1h0enkzR3NtZ0NYSk14RzJodnJ2S1FjZGJYaVRHRkwtMlJEeU9YM01OTTJlVzlmazEtVHZVQTFnRUFzdXRpUGNieG0xR2FaUkZSWGdMTTBneTg2YkMxN2N1Y3pEUmVHRHo4QXQ?oc=5"
-    },
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     }
    ]
   },
@@ -331,7 +330,13 @@
    "praxis": true,
    "quelle_titel": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
    "url": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
-   "kontext": "Boris Cherny hat Claude Code 2024 mitentwickelt und prägt bei Anthropic weiterhin dessen Ausrichtung. Früher arbeitete er mit vielen parallelen Terminal-Fenstern und lokalen Codekopien, was ihn stark ablenkte. Inzwischen verlagert er fast alles in Cloud-Projekte und lässt die KI im Automodus eigenständig über Stunden oder Tage arbeiten. Eine zweite Claude-Instanz prüft dabei Werkzeugaufrufe und trifft laut Anthropic bei Sicherheitsfragen zuverlässigere Entscheidungen als menschliche Entwickler."
+   "kontext": "Boris Cherny hat Claude Code 2024 mitentwickelt und prägt bei Anthropic weiterhin dessen Ausrichtung. Früher arbeitete er mit vielen parallelen Terminal-Fenstern und lokalen Codekopien, was ihn stark ablenkte. Inzwischen verlagert er fast alles in Cloud-Projekte und lässt die KI im Automodus eigenständig über Stunden oder Tage arbeiten. Eine zweite Claude-Instanz prüft dabei Werkzeugaufrufe und trifft laut Anthropic bei Sicherheitsfragen zuverlässigere Entscheidungen als menschliche Entwickler.",
+   "also": [
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html"
+    }
+   ]
   },
   {
    "id": "33c3e22a8cf7",
@@ -459,8 +464,7 @@
    "source_id": "neuron",
    "added": "2026-12-24T14:01:44+01:00",
    "quelle_titel": "AI helps invent new high-temperature metal alloy",
-   "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=ai-helps-invent-new-metal-alloy-toronto",
-   "dup_of": "964b321cb862"
+   "url": "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily?story=ai-helps-invent-new-metal-alloy-toronto"
   },
   {
    "id": "60d3e87b3172",
@@ -528,7 +532,13 @@
    "added": "2026-12-24T12:04:16+01:00",
    "quelle_titel": "ChatGPT wird zum Tonstudio: Geräusche und Musik entstehen jetzt per Texteingabe",
    "url": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/",
-   "kontext": "Die neue Audiofunktion nutzt dieselbe Technik wie ChatGPT und das Entwicklertool Codex und richtet sich an Kreative, die schnell Sounddesign für Videos, Spiele oder Animationen brauchen. Nutzer beschreiben Geräusche, Timing und Lautstärke einfach per Text, statt Audiosoftware zu bedienen. Bewusst ausgeschlossen bleiben vollständige Songs, Gesang und Stimmklone, um Urheberrechts- und Missbrauchsrisiken zu begrenzen. Verfügbar ist die Funktion vorerst nur in kostenpflichtigen Tarifen mit höherem Reasoning, nicht im schnellen Instant-Modus oder über die API."
+   "kontext": "Die neue Audiofunktion nutzt dieselbe Technik wie ChatGPT und das Entwicklertool Codex und richtet sich an Kreative, die schnell Sounddesign für Videos, Spiele oder Animationen brauchen. Nutzer beschreiben Geräusche, Timing und Lautstärke einfach per Text, statt Audiosoftware zu bedienen. Bewusst ausgeschlossen bleiben vollständige Songs, Gesang und Stimmklone, um Urheberrechts- und Missbrauchsrisiken zu begrenzen. Verfügbar ist die Funktion vorerst nur in kostenpflichtigen Tarifen mit höherem Reasoning, nicht im schnellen Instant-Modus oder über die API.",
+   "also": [
+    {
+     "source": "TLDR AI",
+     "url": "https://tldr.tech/ai/2026-12-24"
+    }
+   ]
   },
   {
    "id": "96c5dfd61bae",
@@ -628,7 +638,7 @@
    "kurios": "547 Forscher boykottieren Kollegen wegen 14,58 Millionen Zeilen unlesbarem Code",
    "quelle_titel": "Mathematiker werfen Anthropic vor, Millionen US-Dollar für unlesbare KI-Beweise zu verschleudern",
    "url": "https://the-decoder.de/mathematiker-werfen-anthropic-vor-millionen-us-dollar-fuer-unlesbare-ki-beweise-zu-verschleudern/",
-   "dup_of": "cb3d34c360f7"
+   "kontext": "Hinter dem Streit steht Levent Alpöge, der Mitte Dezember rund 14,6 Millionen Zeilen Lean-Code zur Prüfung an den MIT-Mathematiker Andrew Sutherland schickte. Dieser bestätigte nur die formale Korrektheit, eine inhaltliche Begutachtung fehlt bisher, da Dateien und Theoreme ausschließlich zufällige Zeichenketten als Namen tragen. Alpöge rechtfertigt die Verschleierung mit schnellstmöglicher Veröffentlichung, Kritiker vermuten, Anthropic wolle Rückschlüsse auf unveröffentlichte Claude-Modelle verhindern. Der Fall offenbart den intensiven Wettlauf zwischen Anthropic und OpenAI um mathematische Durchbrüche, Alpöge wirft OpenAI zudem Plagiat vor."
   },
   {
    "id": "a4f8ae4271a3",
@@ -650,7 +660,18 @@
    "added": "2026-12-24T12:03:03+01:00",
    "quelle_titel": "Chipkrise: China erwägt schärfere Exportkontrollen für seltene Erden",
    "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html",
-   "dup_of": "d9f530d623e5"
+   "also": [
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-16451974.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "4c06f6fb4f7f",
@@ -694,7 +715,7 @@
    "added": "2026-12-24T12:03:03+01:00",
    "quelle_titel": "Palo Alto kauft KI-Pentest-Startup Terra für 500 Millionen",
    "url": "https://www.it-daily.net/shortnews/palo-alto-kauft-ki-pentest-startup",
-   "dup_of": "c5422d67a938"
+   "kontext": "Terra Security wurde 2024 von Shahar Peled und Gal Malachi gegründet und sammelte bislang 38 Millionen Dollar Kapital ein, der Kaufpreis liegt also deutlich darüber. Die Technologie ist bereits über Palos Sicherheitssparte Unit 42 verfügbar und soll künftig in die Plattform Cortex einfließen. Der Deal ist bereits der dritte große KI-Sicherheits-Zukauf von Palo Alto binnen kurzer Zeit, nach Clutch Security und einer Milliardenübernahme im November. Damit reagiert der Konzern auf Angreifer, die selbst verstärkt KI-Agenten zum Aufspüren von Schwachstellen einsetzen."
   },
   {
    "id": "6cf65b4ea4cd",
@@ -876,7 +897,13 @@
    "kurios": "Mitarbeiter gestanden offen: Fremde Inhalte werden unentgeltlich genutzt",
    "quelle_titel": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "kontext": "Grundlage ist eine ungeschwärzte Gerichtsakte aus der Urheberrechtsklage des Magazins Entrepreneur gegen Meta, analysiert vom Werbeanalysten Jason Kint. Darin räumen Meta-Mitarbeiter offen ein, von fremden Inhalten zu profitieren, ohne die Urheber zu beteiligen, und Nutzer bewusst von Verlagsseiten wegzuleiten. Entrepreneur wirft Meta vor, 715.000 Webseiten sowie Bücher für das Training von Llama 4 genutzt zu haben, ohne nennenswerte Verlinkungen zurückzugeben."
+   "kontext": "Grundlage ist eine ungeschwärzte Gerichtsakte aus der Urheberrechtsklage des Magazins Entrepreneur gegen Meta, analysiert vom Werbeanalysten Jason Kint. Darin räumen Meta-Mitarbeiter offen ein, von fremden Inhalten zu profitieren, ohne die Urheber zu beteiligen, und Nutzer bewusst von Verlagsseiten wegzuleiten. Entrepreneur wirft Meta vor, 715.000 Webseiten sowie Bücher für das Training von Llama 4 genutzt zu haben, ohne nennenswerte Verlinkungen zurückzugeben.",
+   "also": [
+    {
+     "source": "news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0haSHpKOTJIdWNDZXQxWm9EX2t4eGVWVmg2aWdvN213UXFHY3FWUTRTWlFzOVV6eUxhVmJ4OUJ5OWtjYlphRXk2dEJHR00zVGRJTFhQS0hLcklGelFfNGN6Wi05VGJWOG9fb2ZsTkphUlkyeVRPOFk5SlAtQXo3aHg4dVk2bjJVVUhqZFhKbXhzdE1nYWhjeWQ4dWNjeXVqSHF2SjFDRG5JMlRJWjU2N0ZtWGk1QQ?oc=5"
+    }
+   ]
   },
   {
    "id": "392245aa3be5",
@@ -919,7 +946,8 @@
    "source_id": "golem",
    "added": "2026-12-25T00:29:46+01:00",
    "quelle_titel": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
-   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html"
+   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
+   "dup_of": "f22d517ab74f"
   },
   {
    "id": "ce30b718ff45",
@@ -1006,7 +1034,8 @@
    "source_id": "tldr-ai",
    "added": "2026-12-25T00:31:43+01:00",
    "quelle_titel": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
-   "url": "https://tldr.tech/ai/2026-12-24"
+   "url": "https://tldr.tech/ai/2026-12-24",
+   "dup_of": "5910951dd9e4"
   },
   {
    "id": "43ad2cc5d2c8",
