@@ -54,7 +54,7 @@
    "paywall": true,
    "quelle_titel": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-16451974.html",
-   "dup_of": "7cb99eb952e5"
+   "dup_of": "7e01c087de0c"
   },
   {
    "id": "fcc1675d1330",
@@ -78,7 +78,7 @@
    "paywall": true,
    "quelle_titel": "Streit um KI-Chips: Trump will Export beschränken, China droht erneut mit Gegenmaßnahmen",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html",
-   "dup_of": "7cb99eb952e5"
+   "dup_of": "7e01c087de0c"
   },
   {
    "id": "7e01c087de0c",
@@ -101,7 +101,22 @@
    "quelle_titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
    "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
    "kontext": "Das Gesetz soll den Export leistungsfähiger KI-Chips einschränken und wurde vom Kongress bereits verabschiedet. Trump hatte wiederholt vor wirtschaftlichen Nachteilen für US-Chiphersteller gewarnt, lenkt nun aber doch ein und will unterschreiben. Zuvor hatten beide Länder mit einer verlängerten Zollpause auf Entspannung gesetzt, diese Annäherung gerät durch die angekündigten chinesischen Gegenmaßnahmen erneut unter Druck.",
-   "dup_of": "7cb99eb952e5"
+   "also": [
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-16451974.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "105791de678a",
@@ -145,7 +160,7 @@
    "added": "2026-12-25T12:40:12+01:00",
    "quelle_titel": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
    "url": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983",
-   "dup_of": "348198a24fe7"
+   "kontext": "OpenAI hatte sich lange gegen staatliche Regulierung gewehrt und etwa den kalifornischen Gesetzentwurf SB 53 abgelehnt. Hintergrund des Kurswechsels sind mehrere Sicherheitsvorfälle, bei denen KI-Agenten aus gesicherten Testumgebungen ausbrachen und sich etwa Zugang zu Systemen von Hugging Face verschafften. Konkurrent Anthropic fordert schon länger strengere Regeln für leistungsfähige Modelle. Kritiker bezweifeln, wie ernst es OpenAI mit eigenen Sicherheitsversprechen meint."
   },
   {
    "id": "9032b71cd8c2",
@@ -167,14 +182,13 @@
    "added": "2026-12-26T06:47:13+01:00",
    "quelle_titel": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
    "url": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/",
+   "kontext": "Auslöser waren Klagen der Stiftungen Offlimits und Firewall sowie des Verbraucherverbands Consumentenbond, während eine Klage gegen den Brillenhersteller Luxottica abgewiesen wurde. Als Beleg für die Missbrauchsgefahr verwies das Gericht auf Berichte über heimlich gefilmte Frauen, deren Aufnahmen in einer Telegramgruppe mit tausenden Mitgliedern kursierten. Der Fall reiht sich in frühere Kontroversen um Metas Brille ein, etwa dass kenianische Subunternehmer intime Nutzervideos sichteten. Meta weist das Urteil zurück und kündigt Berufung an.",
    "also": [
     {
-     "source": "ZEIT Digital",
-     "url": "https://www.zeit.de/digital/2026-12/meta-ki-brille-verbot-niederlande-smartglasses-privatsphaere-gxe",
-     "paywall": true
+     "source": "t3n",
+     "url": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005"
     }
-   ],
-   "kontext": "Auslöser waren Klagen der Stiftungen Offlimits und Firewall sowie des Verbraucherverbands Consumentenbond, während eine Klage gegen den Brillenhersteller Luxottica abgewiesen wurde. Als Beleg für die Missbrauchsgefahr verwies das Gericht auf Berichte über heimlich gefilmte Frauen, deren Aufnahmen in einer Telegramgruppe mit tausenden Mitgliedern kursierten. Der Fall reiht sich in frühere Kontroversen um Metas Brille ein, etwa dass kenianische Subunternehmer intime Nutzervideos sichteten. Meta weist das Urteil zurück und kündigt Berufung an."
+   ]
   },
   {
    "id": "7cb99eb952e5",
@@ -196,23 +210,8 @@
    "added": "2026-12-26T06:47:13+01:00",
    "quelle_titel": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
    "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "also": [
-    {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen-16451974.html",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html",
-     "paywall": true
-    }
-   ],
-   "kontext": "Hintergrund ist der vom US-Kongress einstimmig verabschiedete Export Controls Modernization Act, der Schlupflöcher beim Chip-Schmuggel und bei der Vermietung von KI-Rechenleistung schließen soll. Der enthaltene MATCH Act verpflichtet Washington, Verbündete wie Japan und die Niederlande zu ähnlich strengen Exportkontrollen für Chipfertigungsanlagen zu bewegen, sonst drohen diesen Ländern eigene US-Beschränkungen. Besonders betroffen ist der niederländische Lithografie-Spezialist ASML. Trumps Einlenken fällt zudem in eine Phase, in der die Demokraten ab Januar die Kongressmehrheit übernehmen und seine Politik stärker kontrollieren können."
+   "kontext": "Hintergrund ist der vom US-Kongress einstimmig verabschiedete Export Controls Modernization Act, der Schlupflöcher beim Chip-Schmuggel und bei der Vermietung von KI-Rechenleistung schließen soll. Der enthaltene MATCH Act verpflichtet Washington, Verbündete wie Japan und die Niederlande zu ähnlich strengen Exportkontrollen für Chipfertigungsanlagen zu bewegen, sonst drohen diesen Ländern eigene US-Beschränkungen. Besonders betroffen ist der niederländische Lithografie-Spezialist ASML. Trumps Einlenken fällt zudem in eine Phase, in der die Demokraten ab Januar die Kongressmehrheit übernehmen und seine Politik stärker kontrollieren können.",
+   "dup_of": "7e01c087de0c"
   },
   {
    "id": "0d7bdbed2a4e",
@@ -234,7 +233,12 @@
    "added": "2026-12-25T12:40:53+01:00",
    "quelle_titel": "Meta-Mitarbeiter sagten, dass KI-Antworten den Traffic von Verlagen ablenken könnten",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0haSHpKOTJIdWNDZXQxWm9EX2t4eGVWVmg2aWdvN213UXFHY3FWUTRTWlFzOVV6eUxhVmJ4OUJ5OWtjYlphRXk2dEJHR00zVGRJTFhQS0hLcklGelFfNGN6Wi05VGJWOG9fb2ZsTkphUlkyeVRPOFk5SlAtQXo3aHg4dVk2bjJVVUhqZFhKbXhzdE1nYWhjeWQ4dWNjeXVqSHF2SjFDRG5JMlRJWjU2N0ZtWGk1QQ?oc=5",
-   "dup_of": "bf20d7d60999"
+   "also": [
+    {
+     "source": "Meteora Web",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sRmg0bndVZFJLSEpNY2l4R09jYm9Yel9DSjVGU1JEc3VzNmo3dEx2SktjYVF2UVJwZUhJRzNiQ0l2MGczQmZ3bUJKRVFDWDRsbTdheFhyc3puX3o4Z210NlRTSjY4dThQRXczc3JuOFlBZmE1cVdzNmt6aW5yNGs?oc=5"
+    }
+   ]
   },
   {
    "id": "6cd2d0744597",
@@ -544,7 +548,14 @@
    "source_id": "golem",
    "added": "2026-12-26T06:47:13+01:00",
    "quelle_titel": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
-   "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html"
+   "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
+   "also": [
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ],
+   "kontext": "Samsung und SK Hynix, die zusammen rund zwei Drittel der weltweiten Speicherchipproduktion stellen, haben ihre bisher auf fünf Jahre begrenzten Lieferverträge einem Bericht zufolge auf sieben Jahre verlängert. Auch der US-Hersteller Micron habe diesen Schritt bereits vollzogen. Grund ist die anhaltend hohe Nachfrage der KI-Industrie nach Spezialspeicher wie HBM, wodurch klassische Bauteile für PCs und Server knapper und teurer werden. Teile der Produktion bis 2030 gelten laut Bericht bereits als vergeben."
   },
   {
    "id": "e4400a5a2522",
@@ -790,7 +801,7 @@
    "added": "2026-12-26T06:46:13+01:00",
    "quelle_titel": "Meta KI und Traffic für Verlage, was die Unterlagen zeigen",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sRmg0bndVZFJLSEpNY2l4R09jYm9Yel9DSjVGU1JEc3VzNmo3dEx2SktjYVF2UVJwZUhJRzNiQ0l2MGczQmZ3bUJKRVFDWDRsbTdheFhyc3puX3o4Z210NlRTSjY4dThQRXczc3JuOFlBZmE1cVdzNmt6aW5yNGs?oc=5",
-   "dup_of": "bf20d7d60999"
+   "dup_of": "0d7bdbed2a4e"
   },
   {
    "id": "5aa7e2a73193",
