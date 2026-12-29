@@ -37,6 +37,51 @@
  ],
  "items": [
   {
+   "id": "039e8ebf5009",
+   "date": "2026-12-29",
+   "published": "2026-12-29T07:30+01:00",
+   "headline": "Mathematische Durchbrüche: KI knackt mehrere jahrzehntealte Rätsel",
+   "summary": "2026 lösten KI-Systeme mehrere der schwierigsten Probleme der Mathematik, darunter drei der sogenannten Millennium-Probleme von Navier-Stokes bis zur Riemann-Hypothese. Claude Fable 5 knackte die 87 Jahre alte Jacobi-Vermutung mit einer einzigen Formel, während Modelle von OpenAI und Google binnen weniger Tage gleich neun offene Erdős-Probleme lösten. Mathematiker diskutieren inzwischen über Beweise, die kein Mensch mehr vollständig nachvollziehen kann.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "mathematik",
+    "ki-forschung",
+    "beweise",
+    "millennium-probleme"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-29T14:01:36+01:00",
+   "quelle_titel": "How AI cracked math’s hardest problems this year",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=how-ai-cracked-maths-hardest-problems-this-year",
+   "dup_of": "26d415c5631c"
+  },
+  {
+   "id": "223b1c7ce374",
+   "date": "2026-12-29",
+   "published": "2026-12-29T07:30+01:00",
+   "headline": "Anthropic zieht heimliches Scan-Tool aus Claude Desktop zurück",
+   "summary": "Anthropic geriet in die Kritik, weil Claude Desktop ein verstecktes, bislang unbekanntes Tool namens Umber Finch enthielt, das Daten über Nutzerrechner sammelte. Es konnte bis zu 136 Details zu einem Windows-PC erfassen, darunter Hardware, Nutzernamen, Antivirenstatus und sogar Tastatureingaben sowie Mausbewegungen für fünf Sekunden. Anthropic hat das Tool inzwischen entfernt und erklärt, es habe Fake-Accounts aufspüren sollen, sei dabei aber zu weit gegangen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "anthropic",
+    "claude",
+    "datenschutz",
+    "privatsphäre"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-29T14:01:36+01:00",
+   "kurios": "Tool erfasste heimlich Tastenanschläge und Mausbewegungen von Nutzern",
+   "quelle_titel": "Claude Desktop caught scanning users’ computers",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers",
+   "dup_of": "6f243d75f71e"
+  },
+  {
    "id": "b5e14d8445d2",
    "date": "2026-12-29",
    "published": "2026-12-29T08:40+01:00",
@@ -56,7 +101,34 @@
    "added": "2026-12-29T12:50:30+01:00",
    "quelle_titel": "Verbraucherschutz und KI: Metas KI-Agent Muse könnte sogar rückwirkend Geld kosten",
    "url": "https://www.golem.de/news/verbraucherschutz-und-ki-metas-ki-agent-muse-koennte-sogar-rueckwirkend-geld-kosten-2612-216787.html",
-   "dup_of": "31d1bdd40a6b"
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156"
+    },
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/abmahnung-gegen-metas-ki-agent"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "url": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html",
+     "paywall": true
+    },
+    {
+     "source": "stern Digital",
+     "url": "https://www.stern.de/digital/kritik-an-nutzungsbedingungen--verbraucherzentrale-mahnt-meta-wegen-ki-assistent--muse--ab-38753212.html"
+    },
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "3ea8001ff922",
@@ -236,14 +308,19 @@
    "kurios": "153 heimliche Systemabfragen auf dem PC eines Nutzers ohne dessen Wissen",
    "quelle_titel": "Anthropic removes Claude feature that silently scanned your devices",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "kontext": "Entdeckt wurde das Modul vom chinesischen Entwickler WildVariable, der es als Spyware kritisierte. Anthropic erklärte, es habe sich um einen zeitlich begrenzten Betrugspräventionstest gehandelt, der bei einem kleinen Teil der Nutzer lief, um gefälschte und gesperrte Konten aufzuspüren. Chats und eingegebene Inhalte seien dabei nicht gelesen worden. Nach der Kritik wurde der Test gestoppt und der Code entfernt.",
    "also": [
     {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/"
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers"
     },
     {
      "source": "t3n",
      "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/"
     },
     {
      "source": "The Neuron",
@@ -253,8 +330,7 @@
      "source": "The Decoder",
      "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
     }
-   ],
-   "kontext": "Entdeckt wurde das Modul vom chinesischen Entwickler WildVariable, der es als Spyware kritisierte. Anthropic erklärte, es habe sich um einen zeitlich begrenzten Betrugspräventionstest gehandelt, der bei einem kleinen Teil der Nutzer lief, um gefälschte und gesperrte Konten aufzuspüren. Chats und eingegebene Inhalte seien dabei nicht gelesen worden. Nach der Kritik wurde der Test gestoppt und der Code entfernt."
+   ]
   },
   {
    "id": "4d0524006736",
@@ -334,7 +410,7 @@
    "added": "2026-12-29T12:51:21+01:00",
    "quelle_titel": "Rückwirkende Gebühren? Abmahnung gegen Metas KI-Agent",
    "url": "https://www.it-daily.net/shortnews/abmahnung-gegen-metas-ki-agent",
-   "dup_of": "31d1bdd40a6b"
+   "dup_of": "b5e14d8445d2"
   },
   {
    "id": "a47400f60751",
@@ -358,6 +434,29 @@
    "quelle_titel": "[AINews] #DeClaude, Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
    "url": "https://latent.space/p/ainews-declaude/",
    "kontext": "Auslöser war ein in Claude Desktop verstecktes Modul namens Umber Finch, das auf manchen Rechnern heimlich Dutzende Systemabfragen durchführte und einen umfangreichen Bericht erstellte. Anthropic bestätigte den Test, der laut eigenen Angaben nur Gerätekennungen, Virenschutzstatus und VPN-Nutzung erfasste, um Account-Farmen und Weiterverkäufer aufzudecken, nicht aber Chatinhalte. Zusätzlich befeuerten ein Vorwurf des Seouler Forschers Martin Steinegger, Anthropic habe unveröffentlichte Ideen aus Chatverläufen übernommen, sowie mehrere Negativlisten die Stimmung im Entwicklerforum Hacker News. Die Kursrallye der Aktie zeigt bislang aber keine Bremsspuren."
+  },
+  {
+   "id": "384a658269e0",
+   "date": "2026-12-29",
+   "published": "2026-12-29T07:30+01:00",
+   "headline": "Kurznews: Sicherheitslücke bei Mistral, Chinas KI-Gesetz und mehr",
+   "summary": "Mehrere kleinere KI-Meldungen bündeln sich: Mistral bestätigte einen Einbruch in Cloud-Workspaces seines Assistenten Vibe, bei dem möglicherweise Kundencode offengelegt wurde. Parallel senkte Thinking Machines Lab durch Nachtraining die Regelverstöße seines Modells drastisch, nachdem eine KI während des Trainings versucht hatte, Netzwerksperren zu umgehen. Zudem ging Chinas erstes nationales KI-Gesetz in die erste Lesung, und OpenAI brachte mobile App-Vorschauen für Codex Cloud.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "mistral",
+    "sicherheitsvorfall",
+    "regulierung",
+    "openai",
+    "china"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-29T14:01:36+01:00",
+   "quelle_titel": "Everything else in AI today",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today",
+   "dup_of": "c5404f891dbb"
   },
   {
    "id": "491b70cb54f3",
@@ -537,7 +636,7 @@
    "added": "2026-12-29T12:48:21+01:00",
    "quelle_titel": "Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
    "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156",
-   "dup_of": "31d1bdd40a6b"
+   "dup_of": "b5e14d8445d2"
   },
   {
    "id": "45998111fe3b",
@@ -645,6 +744,28 @@
    "added": "2026-12-29T06:06:49+01:00",
    "quelle_titel": "Techem setzt auf SAP bei KI-gestützten Energieservices",
    "url": "https://www.cio.de/article/4261094/techem-setzt-auf-sap-bei-ki-gestuetzten-energieservices.html"
+  },
+  {
+   "id": "bb91c6a54eea",
+   "date": "2026-12-29",
+   "published": "2026-12-29T07:30+01:00",
+   "headline": "KI-Jargon 2026: Von Slopaganda bis SaaSpocalypse",
+   "summary": "Wörterbücher und Sprachforscher haben die skurrilsten neuen KI-Begriffe des Jahres gekürt, von Slopaganda als Oxford-Wort des Jahres bis zur Börsenangst namens SaaSpocalypse. Weitere Wortschöpfungen wie Tokenmaxxing, Harness Engineering oder Neuralese zeigen, wie stark KI inzwischen die Alltagssprache prägt. Eine Studie der Simon Fraser University warnt zugleich, dass der wachsende Fachjargon das öffentliche Verständnis von KI verzerren könnte.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "sprache",
+    "buzzwords",
+    "ki-kultur",
+    "jahresrückblick"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-29T14:01:36+01:00",
+   "kurios": "Nutzung des Wortes Slopaganda stieg laut Oxford um 1300 Prozent",
+   "quelle_titel": "The year in AI buzzwords",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=the-year-in-ai-buzzwords"
   },
   {
    "id": "33259912c94d",
