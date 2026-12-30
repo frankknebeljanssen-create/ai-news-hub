@@ -1,34 +1,34 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-30T00:44:15+01:00",
+ "generated_at": "2026-12-30T06:53:49+01:00",
  "overview": [
   {
    "id": "039e8ebf5009",
-   "text": "KI-Systeme lösten 2026 mehrere jahrzehntealte Mathematikrätsel, darunter drei Millennium-Probleme und die 87 Jahre alte Jacobi-Vermutung."
+   "text": "KI-Systeme lösten 2026 mehrere jahrzehntealte mathematische Rätsel, darunter drei Millennium-Probleme und die 87 Jahre alte Jacobi-Vermutung."
   },
   {
    "id": "ab9c27e1c960",
-   "text": "Chinas Parlament berät erstmals ein umfassendes KI-Gesetz mit gestaffelten Regeln und Haftung bei Sicherheitsverstößen."
+   "text": "Chinas Parlament berät erstmals ein umfassendes KI-Gesetz mit abgestuften Regeln und Haftung bei Sicherheitsverstößen."
   },
   {
-   "id": "95ba55380aaa",
-   "text": "Ein Angreifer erbeutete über gestohlene Mitarbeiterzugangsdaten Code von Googles Gemini-4-Modellen aus einer Testumgebung."
+   "id": "2670e095abe6",
+   "text": "OpenAI verfehlt laut Financial Times seine Umsatzziele im vierten Quartal und will ab 2027 Werbung die Kosten kostenloser Abos decken lassen."
   },
   {
-   "id": "a45e211a102a",
-   "text": "OpenAI richtet sich vor dem geplanten Börsengang 2027 stärker auf Umsatz statt Nutzerwachstum aus."
+   "id": "6f243d75f71e",
+   "text": "Anthropic entfernte aus Claude Desktop nach heftiger Kritik ein verdecktes Modul, das heimlich Systemabfragen zum PC der Nutzer durchführte."
   },
   {
-   "id": "bec08435c288",
-   "text": "Moonshot bietet sein multimodales Modell Kimi K3.2 Flash nun günstig per API mit bis zu einer Million Tokens Kontext an."
+   "id": "660798850402",
+   "text": "Ein Ratgeber zeigt, welche Fähigkeiten wie besseres Prompten und schärferes Code-Review Entwickler neben reinem Coding-Wissen jetzt brauchen."
   },
   {
    "id": "491b70cb54f3",
-   "text": "Laut Bitkom verdanken Startups ihren KI-Vorsprung gegenüber etablierten Firmen vor allem veränderten Arbeitsabläufen."
+   "text": "Laut einer Bitkom-Befragung verdanken Startups ihren KI-Vorsprung gegenüber etablierten Unternehmen vor allem veränderten Arbeitsabläufen."
   },
   {
    "id": "4be98073d9a9",
-   "text": "Der Giftnotruf Erfurt nutzt trotz rund 32.450 Anrufen einen Chatbot nur ergänzend, heikle Fragen gehen weiter an Menschen."
+   "text": "Der Giftnotruf Erfurt verzeichnet rund 32.450 Anrufe, doch sein KI-Chatbot leitet heikle Fragen weiterhin an menschliche Mitarbeiter weiter."
   }
  ],
  "items": [
@@ -52,6 +52,7 @@
    "added": "2026-12-29T14:01:36+01:00",
    "quelle_titel": "How AI cracked math’s hardest problems this year",
    "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=how-ai-cracked-maths-hardest-problems-this-year",
+   "kontext": "Die Millennium-Probleme wurden vom Clay Mathematics Institute im Jahr 2000 mit jeweils einer Million Dollar ausgelobt und galten jahrzehntelang als nahezu unlösbar. Neben OpenAI, Anthropic und Google lieferte auch das Startup Axiom einen Beitrag, indem es mit KI-Agenten einen 15.000 Seiten langen Beweis maschinell prüfte und dabei einen Fehler fand. Problematisch bleibt, dass manche KI-Beweise inzwischen so komplex sind, dass selbst Fachleute sie nicht mehr vollständig nachvollziehen und unabhängig bestätigen können.",
    "also": [
     {
      "source": "The Rundown AI",
@@ -62,8 +63,7 @@
      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
      "paywall": true
     }
-   ],
-   "kontext": "Die Millennium-Probleme wurden vom Clay Mathematics Institute im Jahr 2000 mit jeweils einer Million Dollar ausgelobt und galten jahrzehntelang als nahezu unlösbar. Neben OpenAI, Anthropic und Google lieferte auch das Startup Axiom einen Beitrag, indem es mit KI-Agenten einen 15.000 Seiten langen Beweis maschinell prüfte und dabei einen Fehler fand. Problematisch bleibt, dass manche KI-Beweise inzwischen so komplex sind, dass selbst Fachleute sie nicht mehr vollständig nachvollziehen und unabhängig bestätigen können."
+   ]
   },
   {
    "id": "223b1c7ce374",
@@ -133,7 +133,7 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "OpenAI is trailing its fourth-quarter revenue targets",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=openai-trailing-q4-revenue-targets",
-   "dup_of": "a45e211a102a"
+   "kontext": "Der Bericht der Financial Times zeigt, wie sehr OpenAI trotz hoher Nutzerzahlen mit den Kosten seines Gratismodells kämpft. Der geplante Werbeeinsatz in ChatGPT ab 2027 soll genau diese Lücke schließen, ohne zahlende Abonnenten stärker zu belasten. Der hohe Barmittelverbrauch im Vorquartal unterstreicht den Druck, der auf OpenAI lastet, seine Infrastrukturkosten durch neue Einnahmequellen zu decken."
   },
   {
    "id": "ab9c27e1c960",
@@ -199,7 +199,7 @@
    "added": "2026-12-29T12:50:30+01:00",
    "quelle_titel": "Mistral AI: Hacker knacken Vibe-Sandboxes, das müssen Nutzer jetzt wissen",
    "url": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144",
-   "dup_of": "05bc95b22502"
+   "dup_of": "c5404f891dbb"
   },
   {
    "id": "27713c553aa1",
@@ -265,7 +265,7 @@
    "added": "2026-12-29T12:49:34+01:00",
    "quelle_titel": "Einbruch bei Mistral: Kunden-Code womöglich offengelegt",
    "url": "https://www.it-daily.net/shortnews/einbruch-bei-mistral",
-   "dup_of": "05bc95b22502"
+   "dup_of": "c5404f891dbb"
   },
   {
    "id": "1426d1d6b78d",
@@ -309,18 +309,8 @@
    "added": "2026-12-29T12:48:21+01:00",
    "quelle_titel": "Umsatz statt Nutzerwachstum: OpenAI schaltet vor dem geplanten Börsengang auf Effizienzkurs",
    "url": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=openai-trailing-q4-revenue-targets"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/angestrebte-billionenbewertung-openais-schwieriger-weg-an-die-boerse-2612-216779.html",
-     "paywall": true
-    }
-   ],
-   "kontext": "OpenAI hatte im November fast alle Quartalsziele verfehlt und liegt laut Berichten deutlich unter der eigenen Umsatzprognose, was den Kurswechsel hin zu mehr wirtschaftlicher Disziplin erklärt. Brockman, der neben Sam Altman zunehmend operative Verantwortung übernimmt, setzt dabei auf neue Einnahmequellen wie Spezialmodelle, Werbung und eigene Chips. Konkurrent Anthropic ist diesen Schritt bereits gegangen und wird nach seinem Börsengang mit 2,1 Billionen Dollar bewertet, was den Erwartungsdruck auf OpenAI zusätzlich erhöht."
+   "kontext": "OpenAI hatte im November fast alle Quartalsziele verfehlt und liegt laut Berichten deutlich unter der eigenen Umsatzprognose, was den Kurswechsel hin zu mehr wirtschaftlicher Disziplin erklärt. Brockman, der neben Sam Altman zunehmend operative Verantwortung übernimmt, setzt dabei auf neue Einnahmequellen wie Spezialmodelle, Werbung und eigene Chips. Konkurrent Anthropic ist diesen Schritt bereits gegangen und wird nach seinem Börsengang mit 2,1 Billionen Dollar bewertet, was den Erwartungsdruck auf OpenAI zusätzlich erhöht.",
+   "dup_of": "211da8d8717e"
   },
   {
    "id": "ce5294bb64b1",
@@ -378,20 +368,20 @@
      "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=claude-hidden-pc-check"
     },
     {
-     "source": "t3n",
-     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/"
-    },
-    {
      "source": "heise KI",
      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     },
     {
      "source": "The Decoder",
      "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/"
     },
     {
      "source": "The Neuron",
@@ -423,7 +413,47 @@
    "added": "2026-12-30T00:37:15+01:00",
    "quelle_titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-   "dup_of": "4d0524006736"
+   "also": [
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "id": "660798850402",
+   "date": "2026-12-29",
+   "published": "2026-12-29T13:30+01:00",
+   "headline": "Welche Fähigkeiten Entwickler jetzt lernen müssen, wenn KI mitprogrammiert",
+   "summary": "Der Ratgeber zeigt anhand konkreter Beispiele, welche neuen Kompetenzen Softwareentwickler brauchen, wenn KI-Tools zunehmend Code generieren. Im Fokus stehen besseres Prompten und ein geschärftes Code-Review, da reines Coding-Wissen allein nicht mehr ausreicht.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "softwareentwicklung",
+    "prompting",
+    "code-review",
+    "weiterbildung"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-30T06:47:29+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt",
+   "url": "https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html"
   },
   {
    "id": "8b0615707819",
@@ -447,6 +477,27 @@
    "quelle_titel": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten",
    "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/",
    "dup_of": "6f243d75f71e"
+  },
+  {
+   "id": "0aa145b93b8a",
+   "date": "2026-12-29",
+   "published": "2026-12-29T14:51+01:00",
+   "headline": "Nadella hinterfragt den praktischen Nutzen heutiger KI",
+   "summary": "Microsoft-Chef Satya Nadella fordert, KI stärker an ihrem tatsächlichen Nutzen im Alltag zu messen statt an Benchmark-Ergebnissen, und zieht dabei Vergleiche zur Renaissance. Unklar bleibt, ob diese Haltung Microsofts eigene KI-Strategie verändern wird.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "microsoft",
+    "satya-nadella",
+    "ki-nutzen",
+    "benchmarks"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2026-12-30T06:47:08+01:00",
+   "quelle_titel": "Satya Nadella: Microsoft-Chef zweifelt am KI-Nutzen im Alltag",
+   "url": "https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html"
   },
   {
    "id": "0ed1a924859f",
@@ -580,11 +631,8 @@
    "added": "2026-12-30T00:35:00+01:00",
    "quelle_titel": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
    "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
+   "kontext": "Der Vorfall reiht sich in eine wachsende Zahl von Versuchen ein, KI-Modelle führender Anbieter abzugreifen, erst kürzlich war Googles Gemini 4 Ziel mutmaßlich chinesischer Destillationsversuche. Betroffen war diesmal lediglich eine isolierte Testumgebung, nicht die Produktivsysteme oder Nutzerdaten. Der Fall zeigt, wie wertvoll und zugleich angreifbar das geistige Eigentum rund um große KI-Modelle inzwischen ist, und befeuert Debatten über Sicherheitsrisiken auf dem Weg zu immer leistungsfähigeren Systemen.",
    "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/"
-    },
     {
      "source": "ZEIT Digital",
      "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
@@ -609,9 +657,12 @@
      "source": "WirtschaftsWoche",
      "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
      "paywall": true
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/"
     }
-   ],
-   "kontext": "Der Vorfall reiht sich in eine wachsende Zahl von Versuchen ein, KI-Modelle führender Anbieter abzugreifen, erst kürzlich war Googles Gemini 4 Ziel mutmaßlich chinesischer Destillationsversuche. Betroffen war diesmal lediglich eine isolierte Testumgebung, nicht die Produktivsysteme oder Nutzerdaten. Der Fall zeigt, wie wertvoll und zugleich angreifbar das geistige Eigentum rund um große KI-Modelle inzwischen ist, und befeuert Debatten über Sicherheitsrisiken auf dem Weg zu immer leistungsfähigeren Systemen."
+   ]
   },
   {
    "id": "40d4948299bd",
@@ -703,17 +754,13 @@
    "kurios": "18 Millionen Zeilen KI-Code für einen anonym veröffentlichten Mammutbeweis",
    "quelle_titel": "Langlands-Programm: Anonyme Person veröffentlicht möglichen KI-Beweis für die \"große vereinheitlichte Theorie der Mathematik\"",
    "url": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/",
+   "kontext": "Das Langlands-Programm aus den 1960er Jahren soll Zahlentheorie und Geometrie über gemeinsame Symmetrien verbinden und gilt als große vereinheitlichte Theorie der Mathematik. Spekuliert wird über eine Beteiligung des Anthropic-Mathematikers Levent Alpöge, der zuletzt bereits mit einem umstrittenen KI-Beweis zur Riemannschen Vermutung für Kritik gesorgt hatte. Die schiere Größe des Beweises macht eine vollständige menschliche Prüfung kaum möglich, weshalb Fachleute selbst wieder auf KI-Unterstützung zur Verifikation setzen.",
    "also": [
     {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/news/anonymous-langlands-proof-math-ai/"
-    },
-    {
-     "source": "Spektrum der Wissenschaft",
-     "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526"
     }
-   ],
-   "kontext": "Das Langlands-Programm aus den 1960er Jahren soll Zahlentheorie und Geometrie über gemeinsame Symmetrien verbinden und gilt als große vereinheitlichte Theorie der Mathematik. Spekuliert wird über eine Beteiligung des Anthropic-Mathematikers Levent Alpöge, der zuletzt bereits mit einem umstrittenen KI-Beweis zur Riemannschen Vermutung für Kritik gesorgt hatte. Die schiere Größe des Beweises macht eine vollständige menschliche Prüfung kaum möglich, weshalb Fachleute selbst wieder auf KI-Unterstützung zur Verifikation setzen."
+   ]
   },
   {
    "id": "34e919214433",
@@ -759,7 +806,13 @@
    "kurios": "Meta-KI-Chef nennt Menschen abfällig zurückgeblieben vor Publikum aus Gründern",
    "quelle_titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "kontext": "Wang leitete zuvor das Datenunternehmen Scale AI und verantwortet heute bei Meta die KI-Strategie. In einer von der New York Times veröffentlichten Aufnahme äußerte er sich vor Start-up-Gründern abfällig über menschliche Fähigkeiten im Vergleich zu KI. Die Aussagen stehen im Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der KI eher als Werkzeug für mehr Unternehmertum darstellt. Wang erklärte später, seine Äußerungen seien aus dem Zusammenhang gerissen worden."
+   "kontext": "Wang leitete zuvor das Datenunternehmen Scale AI und verantwortet heute bei Meta die KI-Strategie. In einer von der New York Times veröffentlichten Aufnahme äußerte er sich vor Start-up-Gründern abfällig über menschliche Fähigkeiten im Vergleich zu KI. Die Aussagen stehen im Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der KI eher als Werkzeug für mehr Unternehmertum darstellt. Wang erklärte später, seine Äußerungen seien aus dem Zusammenhang gerissen worden.",
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ]
   },
   {
    "id": "0c21dda74a5d",
@@ -803,23 +856,8 @@
    "paywall": true,
    "quelle_titel": "EY-Auswertung: KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
-   "also": [
-    {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
-     "paywall": true
-    },
-    {
-     "source": "Handelsblatt",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-     "paywall": true
-    }
-   ],
-   "kontext": "Laut EY sitzen inzwischen fast zwei Drittel der hundert wertvollsten Unternehmen weltweit in den USA, angetrieben vom Boom um Künstliche Intelligenz. Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsenwelt, neun der zehn wertvollsten Unternehmen stammen aus den USA. Europäische und auch deutsche Firmen verlieren dagegen zunehmend an Börsenwert und fallen in der Rangliste weiter zurück."
+   "kontext": "Laut EY sitzen inzwischen fast zwei Drittel der hundert wertvollsten Unternehmen weltweit in den USA, angetrieben vom Boom um Künstliche Intelligenz. Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsenwelt, neun der zehn wertvollsten Unternehmen stammen aus den USA. Europäische und auch deutsche Firmen verlieren dagegen zunehmend an Börsenwert und fallen in der Rangliste weiter zurück.",
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "d7b3dd6fa0e6",
@@ -843,7 +881,7 @@
    "paywall": true,
    "quelle_titel": "KI-Boom festigt Position von US-Firmen: Apple ist der wertvollste Konzern der Welt",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
-   "dup_of": "4d0524006736"
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "ec8787c7a9eb",
@@ -865,7 +903,8 @@
    "added": "2026-12-30T00:37:15+01:00",
    "praxis": true,
    "quelle_titel": "Diktieren statt tippen: Diese kostenlosen KI-Tools machen es möglich",
-   "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040"
+   "url": "https://t3n.de/news/diktieren-ki-apps-gratis-1773040",
+   "kontext": "Vor 36 Jahren kam mit Dragon Dictate die erste kommerzielle Spracherkennungssoftware auf den Markt, die rund 9000 US-Dollar kostete, nur etwa 30.000 Wörter kannte und nach jedem Wort eine Pause erforderte. Moderne KI-Modelle haben diese Technik seitdem enorm verbessert, sodass Diktieren heute flüssig und präzise funktioniert. t3n stellt drei kostenlose Open-Source-Werkzeuge vor, die das Tippen ersetzen können. Damit wird Spracherkennung ohne teure Lizenzen für alle zugänglich."
   },
   {
    "id": "8f15ca6d959a",
@@ -932,8 +971,7 @@
    "source_id": "rundown",
    "added": "2026-12-29T14:01:36+01:00",
    "quelle_titel": "Everything else in AI today",
-   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today",
-   "dup_of": "05bc95b22502"
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today"
   },
   {
    "id": "df669665b2bc",
@@ -976,7 +1014,7 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "Google rolls out cryptanalysis safeguards for Gemini",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=google-gemini-cryptanalysis-safeguards",
-   "dup_of": "edd57fbd91aa"
+   "dup_of": "c6f8563dbeac"
   },
   {
    "id": "da91e96f1a1e",
@@ -1374,13 +1412,13 @@
    "kurios": "Sony sammelte monatelang heimlich Daten, bevor Nutzer informiert wurden",
    "quelle_titel": "PlayStation has been training AI on your personal data for months",
    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "kontext": "Die neue, weltweit einheitliche Datenschutzrichtlinie fasst bisher regional unterschiedliche Regelungen zusammen und erlaubt Sony ausdrücklich, automatisch erfasste Nutzerdaten für die Entwicklung und das Training von KI und maschinellem Lernen zu verwenden. Die Änderung gilt bereits seit Ende September, informiert wurden Nutzer aber erst per E-Mail kurz vor Weihnachten. Eine klare Möglichkeit zum Widerspruch bietet Sony bislang nicht.",
    "also": [
     {
      "source": "Golem",
      "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html"
     }
-   ],
-   "kontext": "Die neue, weltweit einheitliche Datenschutzrichtlinie fasst bisher regional unterschiedliche Regelungen zusammen und erlaubt Sony ausdrücklich, automatisch erfasste Nutzerdaten für die Entwicklung und das Training von KI und maschinellem Lernen zu verwenden. Die Änderung gilt bereits seit Ende September, informiert wurden Nutzer aber erst per E-Mail kurz vor Weihnachten. Eine klare Möglichkeit zum Widerspruch bietet Sony bislang nicht."
+   ]
   },
   {
    "id": "dc70443ce465",
@@ -1654,7 +1692,7 @@
    "paywall": true,
    "quelle_titel": "Unternehmen: US-Konzerne festigen ihre weltweite Dominanz, Europa verliert",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-   "dup_of": "4d0524006736"
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "91ec2aa69210",
@@ -1938,6 +1976,27 @@
    "url": "https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
   },
   {
+   "id": "3dc9ed0aba1c",
+   "date": "2026-12-29",
+   "published": "2026-12-29T13:49+01:00",
+   "headline": "Wiener KI-Startup Havio sichert sich sechsstellige Investition",
+   "summary": "Das Wiener Startup Havio hat von sechs Business Angels eine Finanzierung im sechsstelligen Bereich erhalten. Details zum Geschäftsmodell oder zur konkreten Summe liegen nicht vor.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "startup",
+    "investment",
+    "business angels",
+    "österreich"
+   ],
+   "source": "brutkasten",
+   "source_id": "gn-startups",
+   "added": "2026-12-30T06:47:29+01:00",
+   "quelle_titel": "Havio: Wiener KI-Startup holt sechsstelliges Investment von sechs Business Angels",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkJZVmhYUVFQM0dTMVpBcGw1WXgybnNTVWpWZDRBNzNTOHFRWGFtTUJNXzRLZFd5Z0pTSEhsQS1aQ0FSbzVNXzk5UGFtYVZzeGt0VFJlcGk5M3RUQk95S3pIcU5YLWcybzREcVFrR2NGc3U1ejF5SFdsaVpyTmp5RDhTeGVOX19vQVBkZlZUdTBWREFzNUl1SV9DeEZSVlI4VGMwWHBiMzI1UnhDZm9fQi1SX20?oc=5"
+  },
+  {
    "id": "a6b6cce5068b",
    "date": "2026-12-29",
    "published": "2026-12-29T14:00+01:00",
@@ -2042,6 +2101,27 @@
    "quelle_titel": "Führende KI-Chefs zu Anhörung im US-Kongress",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUdfQmMwYjhsRFBOMEx5ZlUzT0Y3d2s2dHZzY1Q2UFQxdV9HQWlqRU9MME5BTDlmaHFuaktXX0ZKSzQwNEs5elZLaWZfUTBjd1ZpeHg1X3VHd1BrTVRPYlNnRHAxSVh0aFl0NnFUejNCVEhkak05dDJzZFpjZkxwbW85VDVhUnU0STQ4RUd3?oc=5",
    "dup_of": "91f08bc4bdc8"
+  },
+  {
+   "id": "758b14a8516e",
+   "date": "2026-12-29",
+   "published": "2026-12-29T17:55+01:00",
+   "headline": "Ex-Meituan-Manager sammelt über 100 Millionen Yuan für Robotik-Plattform",
+   "summary": "Ein ehemaliger leitender Mitarbeiter von Meituan hat ein Startup für eine neue, roboternative Plattform gegründet und dafür eine Finanzierung von umgerechnet über 100 Millionen Yuan erhalten. Investoren sind unter anderem Qianfang, CDH Investments und Jiuhe Ventures.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "robotik",
+    "startup",
+    "finanzierung",
+    "china"
+   ],
+   "source": "eu.36kr.com",
+   "source_id": "gn-startups",
+   "added": "2026-12-30T06:47:08+01:00",
+   "quelle_titel": "Ehemaliger leitender Meituan-Mitarbeiter gründet Startup für roboternative Plattform der neuen Generation, sichert über 100 Mio. Yuan Finanzierung von Qianfang, CDH Investments, Jiuhe Ventures | Exklusive HardKr-Erstveröffentlichung",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55THlDMlRlX3FWNzJSdU55SHBoUFhKb2VabWw5cnY0V3Q0a1RTajduSUJUMDczdEc2WXpsNlhaQ3ZtR0lTOExUamlkOHd3ekFfN1dZ?oc=5"
   },
   {
    "id": "e6a1cd965b2a",
