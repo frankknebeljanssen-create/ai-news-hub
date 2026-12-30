@@ -275,6 +275,10 @@
     {
      "source": "t3n",
      "url": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today"
     }
    ]
   },
@@ -370,6 +374,14 @@
    "kontext": "Entdeckt wurde das Modul vom chinesischen Entwickler WildVariable, der es als Spyware kritisierte. Anthropic erklärte, es habe sich um einen zeitlich begrenzten Betrugspräventionstest gehandelt, der bei einem kleinen Teil der Nutzer lief, um gefälschte und gesperrte Konten aufzuspüren. Chats und eingegebene Inhalte seien dabei nicht gelesen worden. Nach der Kritik wurde der Test gestoppt und der Code entfernt.",
    "also": [
     {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=anthropic-confirms-removing-device-check"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=anthropic-addy-osmani-apologizes-for-hidden-device-check"
+    },
+    {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers"
     },
@@ -382,12 +394,12 @@
      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
     },
     {
-     "source": "t3n",
-     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
-    },
-    {
      "source": "The Decoder",
      "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173"
     },
     {
      "source": "The Neuron",
@@ -415,7 +427,23 @@
    "added": "2026-12-30T00:37:15+01:00",
    "quelle_titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-   "dup_of": "d7b3dd6fa0e6"
+   "also": [
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "660798850402",
@@ -512,7 +540,7 @@
    "added": "2026-12-30T00:34:14+01:00",
    "quelle_titel": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
    "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "6f15d55e0362",
@@ -579,7 +607,7 @@
    "paywall": true,
    "quelle_titel": "Gemini 4: Hacker erbeuten Code von zwei Google-KI-Modellen",
    "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "4e8340c071db",
@@ -625,7 +653,7 @@
    "quelle_titel": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
    "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
    "kontext": "Der Vorfall reiht sich in eine wachsende Zahl von Versuchen ein, KI-Modelle führender Anbieter abzugreifen, erst kürzlich war Googles Gemini 4 Ziel mutmaßlich chinesischer Destillationsversuche. Betroffen war diesmal lediglich eine isolierte Testumgebung, nicht die Produktivsysteme oder Nutzerdaten. Der Fall zeigt, wie wertvoll und zugleich angreifbar das geistige Eigentum rund um große KI-Modelle inzwischen ist, und befeuert Debatten über Sicherheitsrisiken auf dem Weg zu immer leistungsfähigeren Systemen.",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "40d4948299bd",
@@ -648,7 +676,64 @@
    "paywall": true,
    "quelle_titel": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon",
    "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
-   "dup_of": "1d236ac1b5bc"
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html"
+    },
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/google-hacker-ki-modelle"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=someone-stole-gemini-code-for-christmas"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=a-christmas-hack-hits-googles-gemini-4-models"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/someone-stole-gemini-code-for-christmas/"
+    },
+    {
+     "source": "ZEIT Digital",
+     "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt Technologie",
+     "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
+     "paywall": true
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen-16464685.html",
+     "paywall": true
+    },
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
+     "paywall": true
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/"
+    }
+   ]
   },
   {
    "id": "c23ba21797cf",
@@ -671,7 +756,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen-16464685.html",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "c5446c42de5b",
@@ -694,7 +779,7 @@
    "paywall": true,
    "quelle_titel": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
    "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "5f070fe0c8bd",
@@ -724,6 +809,10 @@
      "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=anonymous-langlands-proof-ai-math"
     },
     {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=anonymous-github-user-claims-riemann-hypothesis-proof"
+    },
+    {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/news/anonymous-langlands-proof-math-ai/"
     }
@@ -750,7 +839,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Hacker stiehlt Code zweier KI-Modelle bei Google",
    "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
-   "dup_of": "1d236ac1b5bc"
+   "dup_of": "40d4948299bd"
   },
   {
    "id": "5290b11f2773",
@@ -774,7 +863,7 @@
    "quelle_titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
    "kontext": "Wang leitete zuvor das Datenunternehmen Scale AI und verantwortet heute bei Meta die KI-Strategie. In einer von der New York Times veröffentlichten Aufnahme äußerte er sich vor Start-up-Gründern abfällig über menschliche Fähigkeiten im Vergleich zu KI. Die Aussagen stehen im Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der KI eher als Werkzeug für mehr Unternehmertum darstellt. Wang erklärte später, seine Äußerungen seien aus dem Zusammenhang gerissen worden.",
-   "dup_of": "674dbfc108e9"
+   "dup_of": "e0d95e8efe5d"
   },
   {
    "id": "0c21dda74a5d",
@@ -819,7 +908,7 @@
    "quelle_titel": "EY-Auswertung: KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
    "kontext": "Laut EY sitzen inzwischen fast zwei Drittel der hundert wertvollsten Unternehmen weltweit in den USA, angetrieben vom Boom um Künstliche Intelligenz. Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsenwelt, neun der zehn wertvollsten Unternehmen stammen aus den USA. Europäische und auch deutsche Firmen verlieren dagegen zunehmend an Börsenwert und fallen in der Rangliste weiter zurück.",
-   "dup_of": "d7b3dd6fa0e6"
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "d7b3dd6fa0e6",
@@ -844,22 +933,7 @@
    "quelle_titel": "KI-Boom festigt Position von US-Firmen: Apple ist der wertvollste Konzern der Welt",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
    "kontext": "Das jährliche Börsenranking zeigt, wie der KI-Boom die Machtverhältnisse an den Weltmärkten verschiebt. Konzerne wie Apple, Alphabet und Microsoft profitieren von der anhaltenden Nachfrage nach KI-Technologie und verdrängen europäische Schwergewichte. Deutschland ist nur noch mit drei Unternehmen unter den 100 wertvollsten vertreten, ein Zeichen für schwindenden Einfluss europäischer Industrie. Selbst bisherige KI-Gewinner wie Nvidia und Tesla verlieren trotz der Rallye an Boden.",
-   "also": [
-    {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
-     "paywall": true
-    },
-    {
-     "source": "Handelsblatt",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-     "paywall": true
-    }
-   ]
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "ec8787c7a9eb",
@@ -949,7 +1023,8 @@
    "source_id": "rundown",
    "added": "2026-12-29T14:01:36+01:00",
    "quelle_titel": "Everything else in AI today",
-   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today"
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today",
+   "dup_of": "4ce6838b6078"
   },
   {
    "id": "df669665b2bc",
@@ -1015,7 +1090,13 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "Singapore files charges against Megaspeed over Nvidia chip transfer",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=singapore-megaspeed-nvidia-chip-fraud",
-   "kontext": "Nvidia-Chips für KI-Training gelten als besonders begehrte und teure Hardware, weshalb ihr Handel unter genauer Beobachtung steht. Die Staatsanwaltschaft in Singapur wirft Megaspeed vor, 576 Server mit solchen Chips auf betrügerische Weise weitergegeben zu haben. Deshalb erhebt sie zwei Anklagepunkte gegen das Unternehmen. Der Fall zeigt, dass auch der Weiterverkauf von KI-Hardware zunehmend rechtliche Risiken birgt."
+   "kontext": "Nvidia-Chips für KI-Training gelten als besonders begehrte und teure Hardware, weshalb ihr Handel unter genauer Beobachtung steht. Die Staatsanwaltschaft in Singapur wirft Megaspeed vor, 576 Server mit solchen Chips auf betrügerische Weise weitergegeben zu haben. Deshalb erhebt sie zwei Anklagepunkte gegen das Unternehmen. Der Fall zeigt, dass auch der Weiterverkauf von KI-Hardware zunehmend rechtliche Risiken birgt.",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=singapore-charges-megaspeed-over-illegal-nvidia-server-trans"
+    }
+   ]
   },
   {
    "id": "5bbf9cf4a0a4",
@@ -1314,12 +1395,7 @@
    "quelle_titel": "Claude’s office suite is a logical step toward workplace slopification",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
    "kontext": "Anthropic integriert mit Docs, Sheets und Slides eine eigene Büro-Suite direkt in Claude und tritt damit in Konkurrenz zu Google Docs und Microsoft Office. Nutzer können Dokumente wie gewohnt von Hand bearbeiten oder per Prompt von Claude erstellen und zwischen Chat, Text und Präsentation wechseln lassen. Beobachter wie The Verge warnen, dass dies die Grenze zwischen menschlich und KI-generierten Inhalten im Arbeitsalltag weiter verwischt.",
-   "also": [
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/claude-office-1773849"
-    }
-   ]
+   "dup_of": "cd03a8214a03"
   },
   {
    "id": "7650302d5c5e",
@@ -1512,7 +1588,7 @@
    "quelle_titel": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-fuhrende-ki-chefs-zu-anhorung-im-us-kongress-16464485.html",
    "kontext": "Die Anhörung am 9. Februar findet im US-Repräsentantenhaus statt und bringt die Chefs großer KI-Konzerne vor den Kongress. Nach dem Machtwechsel gewinnen die Demokraten wieder mehr Einfluss und drängen auf schärfere Regeln für Künstliche Intelligenz. Bislang gibt es in den USA kaum bundesweite Vorgaben für die Branche, Regulierung lag meist bei den Bundesstaaten. Die Anhörung könnte zeigen, wie stark sich die politischen Kräfteverhältnisse in Washington gerade verschieben.",
-   "dup_of": "568581b5036e"
+   "dup_of": "3b15c9595c10"
   },
   {
    "id": "0bf964206ac1",
@@ -1581,12 +1657,7 @@
    "quelle_titel": "OpenCode’s Creators Just Launched Blood, a Programming Language Built for the AI Era",
    "url": "https://www.theneuron.ai/explainer-articles/opencodes-creators-just-launched-blood-a-programming-language-built-for-the-ai-era/",
    "kontext": "Anomaly, das Unternehmen hinter dem populären Open-Source-Coding-Agenten OpenCode, hat mit Blood eine Programmiersprache veröffentlicht, die speziell auf die Zusammenarbeit mit KI-Agenten zugeschnitten ist. Die Sprache soll typische Stolperfallen vermeiden, die klassische Programmiersprachen für Agenten mit sich bringen, und so zuverlässigeren, von KI generierten Code ermöglichen. Das Projekt stieß auf enormes Interesse und sammelte binnen einer Woche fast 22000 Sterne auf GitHub. Einsteiger können per einzigem Prompt direkt eigene Projekte in Blood starten.",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=blood-programming-language-ai-agents"
-    }
-   ]
+   "dup_of": "5e0f26c140f4"
   },
   {
    "id": "5e79705e9718",
@@ -1675,7 +1746,7 @@
    "paywall": true,
    "quelle_titel": "Unternehmen: US-Konzerne festigen ihre weltweite Dominanz, Europa verliert",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-   "dup_of": "d7b3dd6fa0e6"
+   "dup_of": "eb3a71b92444"
   },
   {
    "id": "91ec2aa69210",
@@ -2084,7 +2155,7 @@
    "added": "2026-12-30T00:35:39+01:00",
    "quelle_titel": "Führende KI-Chefs zu Anhörung im US-Kongress",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUdfQmMwYjhsRFBOMEx5ZlUzT0Y3d2s2dHZzY1Q2UFQxdV9HQWlqRU9MME5BTDlmaHFuaktXX0ZKSzQwNEs5elZLaWZfUTBjd1ZpeHg1X3VHd1BrTVRPYlNnRHAxSVh0aFl0NnFUejNCVEhkak05dDJzZFpjZkxwbW85VDVhUnU0STQ4RUd3?oc=5",
-   "dup_of": "568581b5036e"
+   "dup_of": "3b15c9595c10"
   },
   {
    "id": "758b14a8516e",
