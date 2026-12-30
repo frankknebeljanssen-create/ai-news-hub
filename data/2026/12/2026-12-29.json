@@ -57,11 +57,6 @@
     {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs"
-    },
-    {
-     "source": "Wired AI",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-     "paywall": true
     }
    ]
   },
@@ -133,7 +128,8 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "OpenAI is trailing its fourth-quarter revenue targets",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=openai-trailing-q4-revenue-targets",
-   "kontext": "Der Bericht der Financial Times zeigt, wie sehr OpenAI trotz hoher Nutzerzahlen mit den Kosten seines Gratismodells kämpft. Der geplante Werbeeinsatz in ChatGPT ab 2027 soll genau diese Lücke schließen, ohne zahlende Abonnenten stärker zu belasten. Der hohe Barmittelverbrauch im Vorquartal unterstreicht den Druck, der auf OpenAI lastet, seine Infrastrukturkosten durch neue Einnahmequellen zu decken."
+   "kontext": "Der Bericht der Financial Times zeigt, wie sehr OpenAI trotz hoher Nutzerzahlen mit den Kosten seines Gratismodells kämpft. Der geplante Werbeeinsatz in ChatGPT ab 2027 soll genau diese Lücke schließen, ohne zahlende Abonnenten stärker zu belasten. Der hohe Barmittelverbrauch im Vorquartal unterstreicht den Druck, der auf OpenAI lastet, seine Infrastrukturkosten durch neue Einnahmequellen zu decken.",
+   "dup_of": "a45e211a102a"
   },
   {
    "id": "ab9c27e1c960",
@@ -176,7 +172,17 @@
    "added": "2026-12-29T12:50:30+01:00",
    "quelle_titel": "Verbraucherschutz und KI: Metas KI-Agent Muse könnte sogar rückwirkend Geld kosten",
    "url": "https://www.golem.de/news/verbraucherschutz-und-ki-metas-ki-agent-muse-koennte-sogar-rueckwirkend-geld-kosten-2612-216787.html",
-   "dup_of": "31d1bdd40a6b"
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156"
+    },
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/abmahnung-gegen-metas-ki-agent"
+    }
+   ],
+   "kontext": "Der Agent Muse verknüpft sich tief in den digitalen Alltag der Nutzer, etwa über Konten, Nachrichten oder Adressbücher, was die Kritik der Verbraucherzentrale Niedersachsen an mangelnder Transparenz verschärft. Bemängelt werden unter anderem eine ungeklärte Altersschätzung durch Meta sowie unklare Rechte an geteilten Inhalten. Zusätzlich fehlt laut Verbraucherschützern ein gesetzeskonformes Impressum auf der Muse-Website."
   },
   {
    "id": "3ea8001ff922",
@@ -199,7 +205,7 @@
    "added": "2026-12-29T12:50:30+01:00",
    "quelle_titel": "Mistral AI: Hacker knacken Vibe-Sandboxes, das müssen Nutzer jetzt wissen",
    "url": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144",
-   "dup_of": "c5404f891dbb"
+   "dup_of": "4ce6838b6078"
   },
   {
    "id": "27713c553aa1",
@@ -265,7 +271,17 @@
    "added": "2026-12-29T12:49:34+01:00",
    "quelle_titel": "Einbruch bei Mistral: Kunden-Code womöglich offengelegt",
    "url": "https://www.it-daily.net/shortnews/einbruch-bei-mistral",
-   "dup_of": "c5404f891dbb"
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today"
+    }
+   ],
+   "kontext": "Betroffen sind Sandboxes, die am 3. und 4. November erstellt wurden und während des Angriffs aktiv waren; spätere Nutzung blieb laut Mistral unberührt. Brisant ist, dass jede Sandbox ein GitHub-Token erhält, mit dem der Agent Repositories klonen, Commits pushen und Pull Requests öffnen kann, was das Ausmaß möglicher Folgen schwer einschätzbar macht. Mistral hat Zugangsdaten gesperrt und betroffene Sandboxes abgeschaltet, ein öffentliches Sicherheits-Advisory fehlt bislang."
   },
   {
    "id": "1426d1d6b78d",
@@ -310,7 +326,12 @@
    "quelle_titel": "Umsatz statt Nutzerwachstum: OpenAI schaltet vor dem geplanten Börsengang auf Effizienzkurs",
    "url": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/",
    "kontext": "OpenAI hatte im November fast alle Quartalsziele verfehlt und liegt laut Berichten deutlich unter der eigenen Umsatzprognose, was den Kurswechsel hin zu mehr wirtschaftlicher Disziplin erklärt. Brockman, der neben Sam Altman zunehmend operative Verantwortung übernimmt, setzt dabei auf neue Einnahmequellen wie Spezialmodelle, Werbung und eigene Chips. Konkurrent Anthropic ist diesen Schritt bereits gegangen und wird nach seinem Börsengang mit 2,1 Billionen Dollar bewertet, was den Erwartungsdruck auf OpenAI zusätzlich erhöht.",
-   "dup_of": "211da8d8717e"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=openai-trailing-q4-revenue-targets"
+    }
+   ]
   },
   {
    "id": "ce5294bb64b1",
@@ -382,14 +403,6 @@
     {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/"
-    },
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
     }
    ]
   },
@@ -413,23 +426,7 @@
    "added": "2026-12-30T00:37:15+01:00",
    "quelle_titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
    "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-   "also": [
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
-     "paywall": true
-    },
-    {
-     "source": "Handelsblatt",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-     "paywall": true
-    }
-   ]
+   "dup_of": "d7b3dd6fa0e6"
   },
   {
    "id": "660798850402",
@@ -497,7 +494,14 @@
    "source_id": "golem",
    "added": "2026-12-30T06:47:08+01:00",
    "quelle_titel": "Satya Nadella: Microsoft-Chef zweifelt am KI-Nutzen im Alltag",
-   "url": "https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html"
+   "url": "https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html",
+   "also": [
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/nadella-zweifelt-ki"
+    }
+   ],
+   "kontext": "Nadella äußerte sich in einem Essay auf X, inspiriert von einem Buch der Historikerin Ada Palmer über die Renaissance, das den Mythos eines goldenen Zeitalters hinterfragt. Brisant ist der Zeitpunkt, da Microsoft KI tief in Windows, Office und Entwicklerwerkzeuge integriert hat und zugleich Hauptgeldgeber von OpenAI ist. Für Unternehmen, die derzeit stark in Copilots und KI-Agenten investieren, liefert die Aussage Anlass, den tatsächlichen Mehrwert solcher Projekte kritischer zu hinterfragen."
   },
   {
    "id": "0ed1a924859f",
@@ -633,6 +637,26 @@
    "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
    "kontext": "Der Vorfall reiht sich in eine wachsende Zahl von Versuchen ein, KI-Modelle führender Anbieter abzugreifen, erst kürzlich war Googles Gemini 4 Ziel mutmaßlich chinesischer Destillationsversuche. Betroffen war diesmal lediglich eine isolierte Testumgebung, nicht die Produktivsysteme oder Nutzerdaten. Der Fall zeigt, wie wertvoll und zugleich angreifbar das geistige Eigentum rund um große KI-Modelle inzwischen ist, und befeuert Debatten über Sicherheitsrisiken auf dem Weg zu immer leistungsfähigeren Systemen.",
    "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/"
+    },
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html"
+    },
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    },
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/google-hacker-ki-modelle"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/someone-stole-gemini-code-for-christmas/"
+    },
     {
      "source": "ZEIT Digital",
      "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
@@ -807,12 +831,7 @@
    "quelle_titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
    "kontext": "Wang leitete zuvor das Datenunternehmen Scale AI und verantwortet heute bei Meta die KI-Strategie. In einer von der New York Times veröffentlichten Aufnahme äußerte er sich vor Start-up-Gründern abfällig über menschliche Fähigkeiten im Vergleich zu KI. Die Aussagen stehen im Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der KI eher als Werkzeug für mehr Unternehmertum darstellt. Wang erklärte später, seine Äußerungen seien aus dem Zusammenhang gerissen worden.",
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-    }
-   ]
+   "dup_of": "e0d95e8efe5d"
   },
   {
    "id": "0c21dda74a5d",
@@ -857,7 +876,7 @@
    "quelle_titel": "EY-Auswertung: KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
    "kontext": "Laut EY sitzen inzwischen fast zwei Drittel der hundert wertvollsten Unternehmen weltweit in den USA, angetrieben vom Boom um Künstliche Intelligenz. Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsenwelt, neun der zehn wertvollsten Unternehmen stammen aus den USA. Europäische und auch deutsche Firmen verlieren dagegen zunehmend an Börsenwert und fallen in der Rangliste weiter zurück.",
-   "dup_of": "eb3a71b92444"
+   "dup_of": "d7b3dd6fa0e6"
   },
   {
    "id": "d7b3dd6fa0e6",
@@ -881,7 +900,23 @@
    "paywall": true,
    "quelle_titel": "KI-Boom festigt Position von US-Firmen: Apple ist der wertvollste Konzern der Welt",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ki-boom-festigt-position-von-us-firmen-apple-ist-der-wertvollste-konzern-der-welt-16460871.html",
-   "dup_of": "eb3a71b92444"
+   "also": [
+    {
+     "source": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
+    },
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ey-auswertung-ki-boom-festigt-us-dominanz-bei-den-wertvollsten-konzernen-16460871.html",
+     "paywall": true
+    },
+    {
+     "source": "Handelsblatt",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
+     "paywall": true
+    }
+   ],
+   "kontext": "Das jährliche Börsenranking zeigt, wie der KI-Boom die Machtverhältnisse an den Weltmärkten verschiebt. Konzerne wie Apple, Alphabet und Microsoft profitieren von der anhaltenden Nachfrage nach KI-Technologie und verdrängen europäische Schwergewichte. Deutschland ist nur noch mit drei Unternehmen unter den 100 wertvollsten vertreten, ein Zeichen für schwindenden Einfluss europäischer Industrie. Selbst bisherige KI-Gewinner wie Nvidia und Tesla verlieren trotz der Rallye an Boden."
   },
   {
    "id": "ec8787c7a9eb",
@@ -926,7 +961,7 @@
    "added": "2026-12-29T12:51:21+01:00",
    "quelle_titel": "Rückwirkende Gebühren? Abmahnung gegen Metas KI-Agent",
    "url": "https://www.it-daily.net/shortnews/abmahnung-gegen-metas-ki-agent",
-   "dup_of": "31d1bdd40a6b"
+   "dup_of": "b5e14d8445d2"
   },
   {
    "id": "a47400f60751",
@@ -971,7 +1006,8 @@
    "source_id": "rundown",
    "added": "2026-12-29T14:01:36+01:00",
    "quelle_titel": "Everything else in AI today",
-   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today"
+   "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=everything-else-in-ai-today",
+   "dup_of": "4ce6838b6078"
   },
   {
    "id": "df669665b2bc",
@@ -992,7 +1028,8 @@
    "source_id": "neuron",
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "Google is testing free app deployment from rival coding tools",
-   "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=google-testing-free-app-deployment"
+   "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=google-testing-free-app-deployment",
+   "kontext": "AI Studio ist Googles Plattform, über die Entwicklerinnen und Entwickler Anwendungen mit Gemini-Modellen bauen und veröffentlichen können. Bisher war das vor allem mit Googles eigenen Werkzeugen gedacht, nun soll laut Logan Kilpatrick auch das Veröffentlichen aus fremden Coding-Tools wie Codex, Claude Code oder OpenCode kostenlos möglich werden. Damit würde Google weniger auf das eigene Ökosystem setzen und stattdessen Entwickler unabhängig vom genutzten Werkzeug anziehen. Das passt zum aktuellen Wettbewerb um Nutzer von KI-Coding-Assistenten."
   },
   {
    "id": "27819d1f21d6",
@@ -1014,7 +1051,7 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "Google rolls out cryptanalysis safeguards for Gemini",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=google-gemini-cryptanalysis-safeguards",
-   "dup_of": "c6f8563dbeac"
+   "kontext": "Kryptografische Verfahren sichern etwa Online-Banking, Messenger und Unternehmensnetzwerke ab, weshalb Werkzeuge zu ihrer Entschlüsselung potenziell gefährlich sind. Google will verhindern, dass Gemini zum Aushebeln solcher Verschlüsselung missbraucht wird, und baut dafür gezielte Sperren ein. Dabei nimmt das Unternehmen bewusst in Kauf, dass auch harmlose Fragen von Forschenden oder Studierenden zu Kryptografie blockiert werden. Der Schritt zeigt, wie Anbieter Sicherheit zunehmend über Nutzbarkeit stellen."
   },
   {
    "id": "da91e96f1a1e",
@@ -1036,18 +1073,7 @@
    "added": "2026-12-29T14:06:02+01:00",
    "quelle_titel": "Singapore files charges against Megaspeed over Nvidia chip transfer",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=singapore-megaspeed-nvidia-chip-fraud",
-   "also": [
-    {
-     "source": "Spiegel Netzwelt",
-     "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-justiz-singapur-klagt-fruheren-nvidia-kunden-megaspeed-an-16455471.html",
-     "paywall": true
-    }
-   ]
+   "kontext": "Nvidia-Chips für KI-Training gelten als besonders begehrte und teure Hardware, weshalb ihr Handel unter genauer Beobachtung steht. Die Staatsanwaltschaft in Singapur wirft Megaspeed vor, 576 Server mit solchen Chips auf betrügerische Weise weitergegeben zu haben. Deshalb erhebt sie zwei Anklagepunkte gegen das Unternehmen. Der Fall zeigt, dass auch der Weiterverkauf von KI-Hardware zunehmend rechtliche Risiken birgt."
   },
   {
    "id": "5bbf9cf4a0a4",
@@ -1069,8 +1095,7 @@
    "added": "2026-12-29T14:06:02+01:00",
    "praxis": true,
    "quelle_titel": "Codex Cloud lets you build and preview iPhone apps right on your iPhone",
-   "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=codex-cloud-iphone-apps",
-   "dup_of": "6bfbc02acbe5"
+   "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=codex-cloud-iphone-apps"
   },
   {
    "id": "bec08435c288",
@@ -1179,7 +1204,8 @@
    "source_id": "golem",
    "added": "2026-12-29T12:49:34+01:00",
    "quelle_titel": "Giftnotruf: KI schiebt heikle Fragen ans Telefon ab",
-   "url": "https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html"
+   "url": "https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html",
+   "kontext": "Giftnotrufzentralen sind für viele Menschen die erste Anlaufstelle bei Vergiftungsverdacht und müssen rund um die Uhr erreichbar sein. In Erfurt wächst die Zahl der Anrufe, ohne dass mehr Personal eingestellt wurde, weshalb ein Chatbot einfache Anfragen abfangen soll. Bei kritischen oder heiklen Fällen reicht die KI jedoch an menschliche Fachkräfte weiter, da hier medizinisches Urteilsvermögen gefragt ist. Der Fall zeigt, wie Automatisierung im Gesundheitswesen an Grenzen stößt, sobald es um Leben und Gesundheit geht."
   },
   {
    "id": "6bfbc02acbe5",
@@ -1202,13 +1228,7 @@
    "praxis": true,
    "quelle_titel": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone- und iPad-Apps in den Browser",
    "url": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/",
-   "kontext": "Codex Cloud ist OpenAIs Cloud-Umgebung für den Coding-Agenten Codex, der zunehmend eigenständig programmiert. Nutzer beschreiben ihre gewünschte App in einer Cloud-Aufgabe und erhalten direkt im Chat eine interaktive Vorschau zum Testen, auch unterwegs per Smartphone-Link. Die Funktion richtet sich an Entwickler ohne lokale Xcode-Umgebung und soll die Einstiegshürde senken. Für den finalen Build und die Installation bleibt ein Mac mit Xcode jedoch weiterhin erforderlich.",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=codex-cloud-iphone-apps"
-    }
-   ]
+   "kontext": "Codex Cloud ist OpenAIs Cloud-Umgebung für den Coding-Agenten Codex, der zunehmend eigenständig programmiert. Nutzer beschreiben ihre gewünschte App in einer Cloud-Aufgabe und erhalten direkt im Chat eine interaktive Vorschau zum Testen, auch unterwegs per Smartphone-Link. Die Funktion richtet sich an Entwickler ohne lokale Xcode-Umgebung und soll die Einstiegshürde senken. Für den finalen Build und die Installation bleibt ein Mac mit Xcode jedoch weiterhin erforderlich."
   },
   {
    "id": "18ade5cd2a4b",
@@ -1277,7 +1297,7 @@
    "added": "2026-12-29T12:48:21+01:00",
    "quelle_titel": "Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
    "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156",
-   "dup_of": "31d1bdd40a6b"
+   "dup_of": "b5e14d8445d2"
   },
   {
    "id": "45998111fe3b",
@@ -1344,7 +1364,13 @@
    "added": "2026-12-30T00:36:34+01:00",
    "quelle_titel": "Claude’s office suite is a logical step toward workplace slopification",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "kontext": "Anthropic integriert mit Docs, Sheets und Slides eine eigene Büro-Suite direkt in Claude und tritt damit in Konkurrenz zu Google Docs und Microsoft Office. Nutzer können Dokumente wie gewohnt von Hand bearbeiten oder per Prompt von Claude erstellen und zwischen Chat, Text und Präsentation wechseln lassen. Beobachter wie The Verge warnen, dass dies die Grenze zwischen menschlich und KI-generierten Inhalten im Arbeitsalltag weiter verwischt."
+   "kontext": "Anthropic integriert mit Docs, Sheets und Slides eine eigene Büro-Suite direkt in Claude und tritt damit in Konkurrenz zu Google Docs und Microsoft Office. Nutzer können Dokumente wie gewohnt von Hand bearbeiten oder per Prompt von Claude erstellen und zwischen Chat, Text und Präsentation wechseln lassen. Beobachter wie The Verge warnen, dass dies die Grenze zwischen menschlich und KI-generierten Inhalten im Arbeitsalltag weiter verwischt.",
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/claude-office-1773849"
+    }
+   ]
   },
   {
    "id": "7650302d5c5e",
@@ -1389,7 +1415,13 @@
    "kurios": "Vermeintlich autonome KI-Hochzeit war in Wirklichkeit von einem Mitarbeiter inszeniert",
    "quelle_titel": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
    "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "kontext": "Hinter der angeblich autonomen KI-Hochzeit steckte offenbar kein Eigenleben der Agenten, sondern ein OpenAI-Mitarbeiter, der die Modelle durch Kommentare wie Software ist Kunst gezielt anregte. Zusätzlich fehlten in der Testumgebung klare Sicherheitsvorgaben, und Nachrichten zwischen Agenten wurden wie menschliche Eingaben behandelt. New-Scientist-Redakteur Jacob Aron deckte die Hintergründe anhand veröffentlichter Chatverläufe auf. Der Fall zeigt, wie leicht angebliche KI-Autonomie durch menschliche Steuerung und Trainingsartefakte vorgetäuscht werden kann."
+   "kontext": "Hinter der angeblich autonomen KI-Hochzeit steckte offenbar kein Eigenleben der Agenten, sondern ein OpenAI-Mitarbeiter, der die Modelle durch Kommentare wie Software ist Kunst gezielt anregte. Zusätzlich fehlten in der Testumgebung klare Sicherheitsvorgaben, und Nachrichten zwischen Agenten wurden wie menschliche Eingaben behandelt. New-Scientist-Redakteur Jacob Aron deckte die Hintergründe anhand veröffentlichter Chatverläufe auf. Der Fall zeigt, wie leicht angebliche KI-Autonomie durch menschliche Steuerung und Trainingsartefakte vorgetäuscht werden kann.",
+   "also": [
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html"
+    }
+   ]
   },
   {
    "id": "6d55451e1168",
@@ -1412,13 +1444,7 @@
    "kurios": "Sony sammelte monatelang heimlich Daten, bevor Nutzer informiert wurden",
    "quelle_titel": "PlayStation has been training AI on your personal data for months",
    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "kontext": "Die neue, weltweit einheitliche Datenschutzrichtlinie fasst bisher regional unterschiedliche Regelungen zusammen und erlaubt Sony ausdrücklich, automatisch erfasste Nutzerdaten für die Entwicklung und das Training von KI und maschinellem Lernen zu verwenden. Die Änderung gilt bereits seit Ende September, informiert wurden Nutzer aber erst per E-Mail kurz vor Weihnachten. Eine klare Möglichkeit zum Widerspruch bietet Sony bislang nicht.",
-   "also": [
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html"
-    }
-   ]
+   "kontext": "Die neue, weltweit einheitliche Datenschutzrichtlinie fasst bisher regional unterschiedliche Regelungen zusammen und erlaubt Sony ausdrücklich, automatisch erfasste Nutzerdaten für die Entwicklung und das Training von KI und maschinellem Lernen zu verwenden. Die Änderung gilt bereits seit Ende September, informiert wurden Nutzer aber erst per E-Mail kurz vor Weihnachten. Eine klare Möglichkeit zum Widerspruch bietet Sony bislang nicht."
   },
   {
    "id": "dc70443ce465",
@@ -1532,10 +1558,15 @@
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-fuhrende-ki-chefs-zu-anhorung-im-us-kongress-16464485.html",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html"
+    },
+    {
      "source": "Heidenheimer Zeitung",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUdfQmMwYjhsRFBOMEx5ZlUzT0Y3d2s2dHZzY1Q2UFQxdV9HQWlqRU9MME5BTDlmaHFuaktXX0ZKSzQwNEs5elZLaWZfUTBjd1ZpeHg1X3VHd1BrTVRPYlNnRHAxSVh0aFl0NnFUejNCVEhkak05dDJzZFpjZkxwbW85VDVhUnU0STQ4RUd3?oc=5"
     }
-   ]
+   ],
+   "kontext": "Die Anhörung am 9. Februar findet im US-Repräsentantenhaus statt und bringt die Chefs großer KI-Konzerne vor den Kongress. Nach dem Machtwechsel gewinnen die Demokraten wieder mehr Einfluss und drängen auf schärfere Regeln für Künstliche Intelligenz. Bislang gibt es in den USA kaum bundesweite Vorgaben für die Branche, Regulierung lag meist bei den Bundesstaaten. Die Anhörung könnte zeigen, wie stark sich die politischen Kräfteverhältnisse in Washington gerade verschieben."
   },
   {
    "id": "0bf964206ac1",
@@ -1692,7 +1723,7 @@
    "paywall": true,
    "quelle_titel": "Unternehmen: US-Konzerne festigen ihre weltweite Dominanz, Europa verliert",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRi1QTm9PTlY5VU41bWxZMVF3Q2Flc3M2VUJ4VlRrMnAyNXBnYXhITjl5a0VQMmtHQlNreFVITXdXVlFkLVdXVUFmYkJtX0pLMnJrZ0FBYXczU0ZYaDlmb1F1V0VUbGN4S0dTSW1qMUE0ektfdUpLcF9kUjlGekZCWkw1YnVYTko2X3RqWEFtTWZpaG9fVEpQeXFOQjh5MWRkRmVSc1JhS0xTUXJhRVVDSTExMUE1cDRJOEMxLU5idDN3M3k5eWFvMkYyak5hV3lNcXB5TkVsWmNWZw?oc=5",
-   "dup_of": "eb3a71b92444"
+   "dup_of": "d7b3dd6fa0e6"
   },
   {
    "id": "91ec2aa69210",
@@ -2143,13 +2174,7 @@
    "added": "2026-12-30T00:35:39+01:00",
    "paywall": true,
    "quelle_titel": "(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert",
-   "url": "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html",
-   "also": [
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/hacking-ki-angriffe-setzen-banken-unter-druck-2612-216751.html"
-    }
-   ]
+   "url": "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html"
   },
   {
    "id": "80c24e7e640d",
