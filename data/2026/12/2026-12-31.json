@@ -37,6 +37,34 @@
  ],
  "items": [
   {
+   "id": "74bad682e8f1",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "Aussteiger werfen OpenAI, Anthropic und Meta gesenkte Sicherheitsstandards vor",
+   "summary": "Sieben aktuelle und ehemalige Mitarbeiter von OpenAI, Anthropic und Meta haben in einer Klage in vier US-Bundesstaaten eidesstattliche Erklärungen abgegeben, wonach die Unternehmen Sicherheitsstandards zugunsten schnelleren Fortschritts gesenkt haben sollen. OpenAI und Anthropic weisen die Vorwürfe zurück.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-sicherheit",
+    "klage",
+    "openai",
+    "anthropic",
+    "meta"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "quelle_titel": "Researchers allege AI labs lowered safety standards",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=researchers-allege-ai-labs-lowered-safety-standards",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=researchers-allege-ai-labs-cut-safety-corners"
+    }
+   ]
+  },
+  {
    "id": "a17a46d570ac",
    "date": "2026-12-31",
    "published": "2026-12-31T11:55+01:00",
@@ -56,14 +84,14 @@
    "added": "2026-12-31T12:07:28+01:00",
    "quelle_titel": "Anthropic wehrt KI-Hackerangriff ab: CEO Dario Amodei will Sicherheit zur \"obersten Priorität\" machen",
    "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/",
+   "kontext": "Der Angriff reiht sich in jüngste KI-gestützte Hackerattacken auf Google und Mistral ein, bei denen Angreifer bei Google laut Bericht Code von Gemini-Modellen erbeuten konnten. Amodei verlagert deshalb erfahrene Entwickler in die Sicherheitsabteilung und erklärt Schutzmaßnahmen für 2027 zur obersten Priorität. Sein Argument: Ein technologischer Vorsprung demokratischer Staaten vor Autokratien bringt wenig, wenn Modelle und geistiges Eigentum gestohlen werden können. Ob bei Google tatsächlich Modellgewichte entwendet wurden, ist bislang offen.",
    "also": [
     {
      "source": "WirtschaftsWoche",
      "url": "https://www.wiwo.de/unternehmen/it/cyberangriff-ki-firma-anthropic-hat-hackerangriff-abgewehrt/100281253.html",
      "paywall": true
     }
-   ],
-   "kontext": "Der Angriff reiht sich in jüngste KI-gestützte Hackerattacken auf Google und Mistral ein, bei denen Angreifer bei Google laut Bericht Code von Gemini-Modellen erbeuten konnten. Amodei verlagert deshalb erfahrene Entwickler in die Sicherheitsabteilung und erklärt Schutzmaßnahmen für 2027 zur obersten Priorität. Sein Argument: Ein technologischer Vorsprung demokratischer Staaten vor Autokratien bringt wenig, wenn Modelle und geistiges Eigentum gestohlen werden können. Ob bei Google tatsächlich Modellgewichte entwendet wurden, ist bislang offen."
+   ]
   },
   {
    "id": "276a353425a1",
@@ -111,6 +139,116 @@
    "kontext": "Banken sehen sich zunehmend Cyberangriffen ausgesetzt, bei denen Angreifer KI-Werkzeuge nutzen, um ihre Attacken wirksamer zu gestalten. Die Bundesregierung stuft die bestehenden Sicherheitswarnungen dennoch als ausreichend ein und plant vorerst keine schärferen Vorgaben für die Finanzbranche. Damit bleibt der Schutz vor KI-gestützten Angriffen zunächst in der Verantwortung der Banken selbst."
   },
   {
+   "id": "b7f088fbb425",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "Warum KI-Delegation vor allem Prüfaufwand verursacht",
+   "summary": "Nate Grahek erklärt, dass die Übergabe einer Aufgabe an KI oft nur den Aufwand verlagert, weil die Ergebnisse geprüft werden müssen. Als Beispiel nennt er einen Fall, in dem ein Modell von 10.000 Verkaufsgesprächen nur 80 als relevant markierte, während niemand die übrigen fast 10.000 kontrollierte. Er schlägt vor, vorab ein kleines Testset mit bekannten Antworten zu erstellen, um die Qualität von Prompts und Modellen systematisch zu messen.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "ki-delegation",
+    "evaluation",
+    "workflow",
+    "prompting"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "praxis": true,
+   "quelle_titel": "Nate's Notebook: When AI says \"I'm done\"",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=nates-notebook-when-ai-says-im-done"
+  },
+  {
+   "id": "2fde8acb43d6",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "Neue KI-Tools: Bildbearbeitung, Video und Mac-Steuerung im Trend",
+   "summary": "Mehrere neue KI-Tools sorgen aktuell für Aufmerksamkeit: Alibabas Qwen-Image-3.5 ermöglicht konsistente Bildbearbeitung über mehr als 100 Schritte, Sand AIs MAGI-2.5 bearbeitet und verlängert Videos, und Metas Muse Video 2 erstellt kreative 30-Sekunden-Clips. OpenAIs neuer ChatGPT-Modus Skydive lässt sich per Sprache steuern und übernimmt dabei die Bedienung des Mac.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "bildgenerierung",
+    "video-ki",
+    "openai",
+    "alibaba"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "praxis": true,
+   "quelle_titel": "Trending AI Tools",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=trending-ai-tools"
+  },
+  {
+   "id": "79d8fa93118f",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "Bericht: SpaceX-Ingenieure halfen monatelang mit Claude beim Training von Grok",
+   "summary": "Laut New York Times nutzten SpaceX-Ingenieure über ein Jahr lang Anthropics Claude, um xAIs Modell Grok zu trainieren. Elon Musk bezeichnete den Umfang der Nutzung als verschwindend gering und erklärte, er habe den Zugang während eines Streits mit Anthropic persönlich gestoppt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "xai",
+    "anthropic",
+    "spacex",
+    "grok"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "kurios": "Konkurrenzmodell Claude half offenbar beim Training von Musks eigenem Grok",
+   "quelle_titel": "SpaceX engineers reportedly used Claude to train Grok",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=spacex-engineers-used-claude-to-help-train-grok",
+   "dup_of": "37bd97f6a47e"
+  },
+  {
+   "id": "666275611d93",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "NIH will nach KI-Analyse von Millionen Studien gegen Forschungsbetrug vorgehen",
+   "summary": "Die US-Gesundheitsbehörde NIH kündigt an, Verdachtsfälle von Forschungsbetrug künftig an eine Bundesaufsicht zu melden und Fördergelder bei nachgewiesenem Betrug zurückzufordern. Grundlage ist eine KI-Analyse von rund neun Millionen Fachartikeln, bei der über 700 Studien mit auffällig computergenerierten Zahlen entdeckt wurden.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "forschungsbetrug",
+    "nih",
+    "wissenschaft",
+    "ki-analyse"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "quelle_titel": "NIH pledges crackdown on AI-flagged research fraud",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=nih-pledges-crackdown-on-ai-flagged-research-fraud"
+  },
+  {
+   "id": "7e9d8f96b679",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "OpenAI erwägt eigene Chipfabrik für KI-Hardware",
+   "summary": "Der Hardware-Vizepräsident von OpenAI, Richard Ho, hat gegenüber Semafor angedeutet, dass das Unternehmen langfristig eine eigene Chipfabrik betreiben könnte. Gleichzeitig bleibe man offen für Partnerschaften mit Konkurrenten wie Google bei der Entwicklung neuer Hardware.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "openai",
+    "chips",
+    "hardware",
+    "halbleiter"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "quelle_titel": "OpenAI hardware VP floats running its own chip factory",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=openai-hardware-vp-considers-own-chip-factory"
+  },
+  {
    "id": "e0dbd7b60689",
    "date": "2026-12-31",
    "published": "2026-12-31T07:33+01:00",
@@ -131,13 +269,8 @@
    "added": "2026-12-31T12:08:20+01:00",
    "quelle_titel": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
-    }
-   ],
-   "kontext": "Qwen Image 3.5 gilt laut Einstufung von Artificial Analysis als drittbestes Bildmodell hinter Angeboten von OpenAI und Microsoft, Qwen Audio 4 soll sogar als weltweit führendes Sprachmodell vor Mistral Voxtral und ElevenLabs gelten. Alibabas Qwen-Team gehörte bislang zu den Vorreitern offener chinesischer KI-Modelle, nach personellen Umbrüchen im vergangenen Jahr bleibt die Entwicklung zwar an der Spitze, Trainingsdetails und offene Gewichte gibt es aber nicht mehr standardmäßig."
+   "kontext": "Qwen Image 3.5 gilt laut Einstufung von Artificial Analysis als drittbestes Bildmodell hinter Angeboten von OpenAI und Microsoft, Qwen Audio 4 soll sogar als weltweit führendes Sprachmodell vor Mistral Voxtral und ElevenLabs gelten. Alibabas Qwen-Team gehörte bislang zu den Vorreitern offener chinesischer KI-Modelle, nach personellen Umbrüchen im vergangenen Jahr bleibt die Entwicklung zwar an der Spitze, Trainingsdetails und offene Gewichte gibt es aber nicht mehr standardmäßig.",
+   "dup_of": "0798370301b4"
   },
   {
    "id": "321bb7989a47",
@@ -183,7 +316,7 @@
    "kurios": "Meta-Manager sagt KI-Überlegenheit über Menschen voraus und rudert dann zurück",
    "quelle_titel": "Meta-KI-Chef: KI baut bald bessere Firmen als Menschen",
    "url": "https://www.it-daily.net/shortnews/meta-ki-bessere-firme",
-   "dup_of": "f10a5c2c5afa"
+   "dup_of": "b3b27ffbf3d5"
   },
   {
    "id": "9013eaf78402",
@@ -407,6 +540,29 @@
    "kurios": "KI für den Katastrophenfall gibt teils gefährlich falsche Überlebenstipps",
    "quelle_titel": "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
    "url": "https://t3n.de/news/survival-llm-katastrophen-ki-1773996"
+  },
+  {
+   "id": "2a6cdb255a44",
+   "date": "2026-12-31",
+   "published": "2026-12-31T07:30+01:00",
+   "headline": "Meta-KI-Chef entschuldigt sich für Aussage über 'dumme Menschen'",
+   "summary": "Alexandr Wang, KI-Chef bei Meta, hat sich für Äußerungen aus einer durchgesickerten Aufnahme entschuldigt, die er selbst als völlig dumm und falsch bezeichnete. In der Aufnahme von einer privaten Veranstaltung soll er gesagt haben, Menschen seien dumm, und vorausgesagt haben, KI werde künftig bessere Unternehmen gründen als Menschen es könnten.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "meta",
+    "alexandr-wang",
+    "leak",
+    "ki-chef"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2026-12-31T21:01:35+01:00",
+   "kurios": "Meta-KI-Chef soll Menschen in privater Aufnahme als dumm bezeichnet haben",
+   "quelle_titel": "Meta AI chief Alexandr Wang apologizes over leaked comments",
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=meta-ai-chief-apologizes-for-leaked-audio-comments",
+   "dup_of": "f10a5c2c5afa"
   },
   {
    "id": "87b1e4cbfc11",
