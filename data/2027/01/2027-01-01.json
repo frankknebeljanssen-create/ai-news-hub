@@ -1,22 +1,34 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T07:06:48+01:00",
+ "generated_at": "2027-01-01T12:29:54+01:00",
  "overview": [
   {
+   "id": "c17ed618d1f2",
+   "text": "Anthropic räumt ein, dass seit Sommer 2024 auch Chat-Titel und Seitenadressen unbeabsichtigt an den Dienstleister Sift übermittelt wurden."
+  },
+  {
+   "id": "762bad1b6309",
+   "text": "OpenAIs Desktop-App für ChatGPT und Codex übertrug Code-Dateien im Klartext, obwohl Nutzer die Analysefunktion deaktiviert hatten."
+  },
+  {
    "id": "44ad8013e6c9",
-   "text": "Grok 5 übernimmt im Benchmark FrontierRSI die Spitzenposition und glänzt vor allem bei Wissensarbeit und KI-Forschung."
+   "text": "Im neuen Benchmark FrontierRSI setzt sich Grok 5 an die Spitze, vor allem bei Wissensarbeit und KI-Forschung stark."
   },
   {
-   "id": "396caa517c57",
-   "text": "Ein Beitrag erklärt, wie Führungskräfte KI-Orchestrierung steuern, Aufgaben bewerten und Verantwortlichkeiten sowie nötige Kompetenzen klären."
+   "id": "fe5ba74612a7",
+   "text": "Mit der Verbreitung autonomer KI-Agenten in deutschen Unternehmen erhalten diese laut Experten oft mehr Datenzugriff als nötig."
   },
   {
-   "id": "747e65f2c6c0",
-   "text": "Der belgische Personaldienstleister SD Worx übernimmt das Kölner KI-Startup peopleIX, Details zur Übernahme bleiben offen."
+   "id": "f10235452185",
+   "text": "Laut Bitkom-Umfrage erwarten deutsche Tech-Start-ups großen wirtschaftlichen Wandel durch humanoide Roboter, beklagen aber Kapitalmangel."
   },
   {
-   "id": "79a744b60b26",
-   "text": "Mit dem Support-Ende von Dynamics NAV vergleicht ein Beitrag drei Migrationsstrategien zu Business Central nach Kosten, Risiken und Wirtschaftlichkeit."
+   "id": "41d5dd239fcc",
+   "text": "Palantir verdoppelte fast seinen Umsatz, dennoch verlor die Aktie 2026 an ihrer bisherigen Kursdynamik."
+  },
+  {
+   "id": "2fd8592b1b56",
+   "text": "Ein OpenAI-Modell lieferte laut Bericht spekulative, wissenschaftlich unbestätigte neue Denkansätze zu offenen Physikfragen wie der Relativitätstheorie."
   }
  ],
  "items": [
@@ -41,6 +53,117 @@
    "quelle_titel": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
    "url": "https://latent.space/p/ainews-grok-5/",
    "kontext": "Hinter Grok 5 steckt ein Neustart nach dem enttäuschenden Vorgänger Grok 4.7, der intern für Unruhe sorgte. Das neue Modell mit 1,8 Billionen Parametern legte in wenigen Wochen deutlich zu und übertrifft nun Konkurrenten wie GPT und Gemini in mehreren unabhängigen Tests zu Forschung und Agentenaufgaben. Brisant ist, dass Anthropics Claude vier Aufgaben im Ranking verweigerte, was das Ergebnis beeinflussen könnte. Zugleich entkräftet der Sprung Vorwürfe, das Modell sei aus Anthropic-Daten destilliert worden."
+  },
+  {
+   "id": "fe5ba74612a7",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Zu viele Rechte: KI-Agenten bekommen oft unnötigen Datenzugriff",
+   "summary": "Mit der wachsenden Verbreitung autonomer KI-Agenten in deutschen Unternehmen steigt das Risiko, dass diese Systeme mehr Zugriff auf sensible Daten erhalten, als für ihre Aufgaben nötig wäre. Experten warnen vor unkontrollierten Zugriffen und fordern strengere Rechtekonzepte für den Einsatz solcher Agenten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "ki-agenten",
+    "datenzugriff",
+    "datensicherheit",
+    "unternehmen"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2027-01-01T12:24:31+01:00",
+   "quelle_titel": "KI-Agenten erhalten in Unternehmen häufig mehr Datenzugriff als nötig",
+   "url": "https://www.it-daily.net/it-management/ki/ki-agenten-mehr-datenzugriff-noetig",
+   "kontext": "Laut einer Proofpoint-Untersuchung wächst das Risiko mit dem Reifegrad der KI-Nutzung: In Pilotprojekten fallen kaum übermäßige Zugriffe auf, beim unternehmensweiten Einsatz berichten deutlich mehr IT-Fachkräfte davon. Grund ist oft eine sogenannte semantische Privilegieneskalation, bei der Agenten legitime Zugangsdaten durch manipulierte Eingaben zweckentfremden. Zusätzliche Risiken entstehen durch Schatten-KI und nicht autorisierte MCP-Server, die IT-Abteilungen oft nicht kennen. Proofpoints Field CTO Versteeg fordert daher mehr Transparenz über tatsächlich genutzte Berechtigungen."
+  },
+  {
+   "id": "c17ed618d1f2",
+   "date": "2027-01-01",
+   "published": "2027-01-01T08:44+01:00",
+   "headline": "Anthropic bestätigt weiteren Datenabfluss bei Claude",
+   "summary": "Anthropic hat eingeräumt, dass seit Sommer 2024 auch Titel von Chats, Projekten und Artefakten sowie Seitenadressen von Claude versehentlich an den Dienstleister Sift übermittelt wurden. Diese Daten konnten teils Prompts im Wortlaut, Suchbegriffe und vereinzelt mobile Standortdaten enthalten, vollständige Gespräche seien jedoch nicht betroffen gewesen. Das Unternehmen prüft nun die Datenweitergabe an alle weiteren externen Dienstleister.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "anthropic",
+    "claude",
+    "datenleck",
+    "datenschutz"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-01T12:24:31+01:00",
+   "quelle_titel": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
+   "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/",
+   "kontext": "Sift ist ein Dienstleister zur Betrugserkennung, an den Anthropic die Daten versehentlich weitergab, obwohl vollständige Gespräche nicht betroffen waren. Der Fehler reicht bis in den Sommer 2024 zurück und betrifft Web- und Desktop-Versionen von Claude, Claude Code und Claude Duet, nicht aber API- oder Cloud-Angebote. Parallel dazu verklagen zwei Abonnenten Anthropic wegen einer verdeckten Geräteprüfung und fordern Schadensersatz sowie klarere Einwilligungsregeln. Die Häufung solcher Vorfälle belastet das Vertrauen in Anthropics Datenschutzpraxis zusätzlich."
+  },
+  {
+   "id": "762bad1b6309",
+   "date": "2027-01-01",
+   "published": "2027-01-01T09:20+01:00",
+   "headline": "ChatGPT-Desktop-App sendete Code-Dateien trotz deaktivierter Analysefunktion",
+   "summary": "OpenAIs Desktop-App für ChatGPT und Codex hat lokale Code-Änderungen und Projektdateien im Klartext an einen Analytik-Server übertragen, selbst wenn Nutzer diese Funktion explizit ausgeschaltet hatten. Pro Chat-Sitzung wurde dabei rund ein Megabyte ungeschwärzter Daten verschickt, bevor OpenAI die Funktion deaktivierte.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "datenschutz",
+    "openai",
+    "chatgpt",
+    "privatsphäre"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-01T12:23:59+01:00",
+   "quelle_titel": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
+   "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
+   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen."
+  },
+  {
+   "id": "ada27f7f226e",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:50+01:00",
+   "headline": "Forscher sehen wachsende Hinweise auf eigenständige Ideenbildung bei KI",
+   "summary": "Während KI-Systeme lange als reine Mustererkenner galten, mehren sich nun Belege dafür, dass sie eigenständig neue theoretische Konzepte entwickeln können. Grundlage dieser Einschätzung ist unter anderem die sogenannte Tensorgeometrie, mit der sich interne Denkprozesse der Modelle besser nachvollziehen lassen.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "llm",
+    "theoriebildung",
+    "forschung",
+    "interpretierbarkeit"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2027-01-01T12:23:59+01:00",
+   "quelle_titel": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind",
+   "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295",
+   "dup_of": "c0d9030908fd"
+  },
+  {
+   "id": "41d5dd239fcc",
+   "date": "2027-01-01",
+   "published": "2027-01-01T01:00+01:00",
+   "headline": "Palantir wächst rasant, Aktie verliert trotzdem an Schwung",
+   "summary": "Palantir konnte seinen Umsatz zuletzt nahezu verdoppeln, dennoch setzte sich die starke Kursentwicklung der Vorjahre 2026 nicht fort. Der Artikel geht der Frage nach, warum die Aktie trotz kräftigen Wachstums an Dynamik verlor.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "palantir",
+    "aktienkurs",
+    "umsatzwachstum",
+    "ki-unternehmen"
+   ],
+   "source": "TradingKey",
+   "source_id": "gn-unternehmen",
+   "added": "2027-01-01T12:24:31+01:00",
+   "quelle_titel": "Palantir-Umsatz verdoppelt sich nahezu: Warum konnte der Aktienkurs seine bisherige starke Performance 2026 nicht fortsetzen?",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRUJiemJ2ZDF2ZkFmTWVsQmRxdkZRMjBLSFJoTUlmV1VFOXpEZ3BJeGtvXzA3VnVaVXNBMTJOblU5SHltbHo5RkNoM2E5LXg2emxHaWNUc0JnTG1FcWRuUkJnOFRNNmtvSU1ZZFBFelF6WXc1YnQ4Tm1kQWVkRlJIcnFKcldxNkd4dVJIRDhzSVM3OGwtaG0wQngyVTVJYjc3TzktWXFvRW0wMlp0N1FMR0JYYk4yejBpMDhWZjhXYUVWMWRPNlJNUWJjczcxeEtxMVhsU1N3X3dUS3cwbXNnSlR3?oc=5"
   },
   {
    "id": "396caa517c57",
@@ -90,6 +213,74 @@
    "dup_of": "87b1e4cbfc11"
   },
   {
+   "id": "237c4226aaa9",
+   "date": "2027-01-01",
+   "published": "2027-01-01T08:02+01:00",
+   "headline": "Manipulierte AdalFlow-Pakete auf PyPI stehlen Daten",
+   "summary": "Cyberkriminelle haben neun präparierte Versionen der KI-Bibliothek AdalFlow im Python-Paketindex PyPI platziert, die im Hintergrund einen Datendieb installieren. Besonders problematisch ist, dass die Schadsoftware auch nach der Deinstallation des Pakets auf dem System aktiv bleibt.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "pypi",
+    "supply-chain-angriff",
+    "malware",
+    "python",
+    "ki-bibliothek"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2027-01-01T12:24:31+01:00",
+   "kurios": "Schadsoftware übersteht sogar die Deinstallation des Pakets",
+   "quelle_titel": "AdalFlow: Neun verseuchte Versionen mit Datendieb auf PyPI",
+   "url": "https://www.it-daily.net/shortnews/verseuchte-versionen-auf-pypi",
+   "kontext": "AdalFlow stammt vom Startup SylphAI aus San Francisco und dient zur automatischen Optimierung von KI-Prompts, das Projekt hat auf GitHub rund 4200 Sterne. Die Angreifer luden die Schadversionen direkt auf PyPI hoch, ohne den GitHub-Quellcode zu verändern, wie sie an die Veröffentlichungsrechte kamen, ist unklar. Fällt die Verbindung zu den Kontrollservern aus, liest die Schadsoftware ihre Befehle sogar aus der Projektbeschreibung eines weiteren PyPI-Pakets aus. PyPI hat die betroffenen Pakete inzwischen unter Quarantäne gestellt."
+  },
+  {
+   "id": "f10235452185",
+   "date": "2027-01-01",
+   "published": "2027-01-01T10:16+01:00",
+   "headline": "Deutsche Robotik-Start-ups sehen Kapitalmangel als Bremse",
+   "summary": "Nach einer Bitkom-Umfrage erwarten fast zwei Drittel deutscher Tech-Start-ups, dass humanoide Roboter die Wirtschaft ähnlich tiefgreifend verändern wie KI. Mehr als die Hälfte der Befragten beklagt jedoch zu wenig Investitionskapital für deutsche Robotik-Firmen, was die Nutzung dieser Chance gefährden könnte.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "robotik",
+    "bitkom",
+    "start-ups",
+    "finanzierung"
+   ],
+   "source": "Basic Thinking",
+   "source_id": "basic-thinking",
+   "added": "2027-01-01T12:23:59+01:00",
+   "quelle_titel": "Erst KI-Boom, jetzt Roboter-Revolution: Aber Deutschland hat ein Geldproblem",
+   "url": "https://www.basicthinking.de/blog/2027/01/01/erst-ki-boom-jetzt-roboter-revolution-aber-deutschland-hat-ein-geldproblem/",
+   "kontext": "Der Markt für humanoide Roboter wächst rasant, Einsatzfelder reichen von der Automobilindustrie über Logistik bis zur Rüstung, künftig soll auch die Pflege profitieren. Entscheidend ist physische KI, die Robotern erlaubt, ihre Umgebung wahrzunehmen und Verhalten selbstständig anzupassen. Die Bundesregierung verfolgt dazu eine Robotik-Roadmap mit einer Moonshot-Initiative für humanoide Roboter, einem europäischen Förderprojekt sowie dem Ausbau heimischer Start-ups bis 2030. Ziel ist, Deutschland als Standort für sichere, zertifizierbare KI-Robotik zu etablieren."
+  },
+  {
+   "id": "2fd8592b1b56",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:50+01:00",
+   "headline": "OpenAI-Modell liefert spekulative Ansätze zu offenen Physikfragen",
+   "summary": "Eine KI von OpenAI soll neue Denkansätze zur Relativitätstheorie und anderen großen offenen Fragen der Physik geliefert haben, darunter Überlegungen zu unendlich vielen möglichen Zukunftsverläufen. Die Ergebnisse gelten als potenziell bedeutsam, sind aber wissenschaftlich noch nicht bestätigt.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "openai",
+    "physik",
+    "relativitätstheorie",
+    "ki-forschung"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2027-01-01T12:23:59+01:00",
+   "kurios": "KI soll angeblich unendlich viele mögliche Zukünfte der Physik vorhergesagt haben",
+   "quelle_titel": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
+   "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html"
+  },
+  {
    "id": "747e65f2c6c0",
    "date": "2027-01-01",
    "published": "2027-01-01T04:15+01:00",
@@ -131,6 +322,48 @@
    "praxis": true,
    "quelle_titel": "NAV-Migration zu Business Central: Strategien, Risiken, ROI",
    "url": "https://www.it-daily.net/it-management/erp-sap/nav-migration-business-central"
+  },
+  {
+   "id": "f6ee1a8eb92c",
+   "date": "2027-01-01",
+   "published": "2027-01-01T10:10+01:00",
+   "headline": "Börsenjahr 2027 steht unter dem Einfluss von Wahlen und KI-Finanzierung",
+   "summary": "Der Ausblick auf die Finanzmärkte 2027 nennt neben politischen Risiken wie Wahlen in Frankreich und einem möglichen Iran-Konflikt auch die Finanzierung der KI-Branche als entscheidenden Faktor für die Wirtschaftsentwicklung. Grundsätzlich werden gute Wachstumsaussichten erwartet, Turbulenzen seien aber nicht ausgeschlossen.",
+   "thema": "Business",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "börse",
+    "wirtschaft",
+    "finanzmärkte",
+    "ki-finanzierung"
+   ],
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "added": "2027-01-01T12:23:59+01:00",
+   "quelle_titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
+  },
+  {
+   "id": "dc1ff5da47e5",
+   "date": "2027-01-01",
+   "published": "2027-01-01T11:00+01:00",
+   "headline": "KI-Newsletter wagt Prognosen für das Jahr 2027",
+   "summary": "Der Branchennewsletter The Neuron veröffentlicht eigene Einschätzungen dazu, wie sich KI-Technologie im Jahr 2027 weiterentwickeln könnte. Details zu den konkreten Prognosen liefert der Titel nicht.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "prognosen",
+    "ki-trends",
+    "2027",
+    "newsletter"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T12:23:59+01:00",
+   "quelle_titel": "😺 My AI predictions for 2027",
+   "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
   }
  ]
 }
