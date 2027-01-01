@@ -57,12 +57,6 @@
    "added": "2026-12-31T21:01:35+01:00",
    "quelle_titel": "Researchers allege AI labs lowered safety standards",
    "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=researchers-allege-ai-labs-lowered-safety-standards",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=researchers-allege-ai-labs-cut-safety-corners"
-    }
-   ],
    "kontext": "Die eidesstattlichen Erklärungen stammen von Mitarbeitern, die in einem Gerichtsverfahren in vier US-Bundesstaaten aussagen. Sie werfen den Unternehmen vor, interne Prüfprozesse für riskante Modelle abgeschwächt zu haben, um im Wettlauf um neue KI-Systeme nicht zurückzufallen. OpenAI und Anthropic bestreiten die Darstellung und verweisen auf ihre bestehenden Sicherheitsmaßnahmen. Der Fall dürfte die Debatte über unabhängige Kontrolle der KI-Branche weiter befeuern."
   },
   {
@@ -87,7 +81,7 @@
    "kurios": "SpaceX-Team sammelte heimlich 100.000 Claude-Beispiele, Ziel war eine Million",
    "quelle_titel": "Did Claude teach Grok to code? Here's what Musk says",
    "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says?story=did-claude-teach-grok-to-code-musk-weighs-in",
-   "dup_of": "37bd97f6a47e"
+   "dup_of": "15fe94863ef7"
   },
   {
    "id": "bd32efdd3c7f",
@@ -157,6 +151,10 @@
    "kontext": "Der Angriff reiht sich in jüngste KI-gestützte Hackerattacken auf Google und Mistral ein, bei denen Angreifer bei Google laut Bericht Code von Gemini-Modellen erbeuten konnten. Amodei verlagert deshalb erfahrene Entwickler in die Sicherheitsabteilung und erklärt Schutzmaßnahmen für 2027 zur obersten Priorität. Sein Argument: Ein technologischer Vorsprung demokratischer Staaten vor Autokratien bringt wenig, wenn Modelle und geistiges Eigentum gestohlen werden können. Ob bei Google tatsächlich Modellgewichte entwendet wurden, ist bislang offen.",
    "also": [
     {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=amodei-names-security-top-priority-for-2027"
+    },
+    {
      "source": "Yahoo Nachrichten",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS01dTJHR3pBcTJRYWtaWG9MQTMyX1NjWTh5UlpPVG9HbmxwN01PVDlfQVA0V19nam82dXZpaE1JcjVtcExLLXE0Rmprb1N2NXNYRWltWXRCUWo5U1R3dXFqZkM5RjEzN1RTR250dFVGX21DRjQxTFh0dFpKZk5wd3gzeW4wX1VSdEIzVzhBYVFkTU1Db2c?oc=5"
     },
@@ -191,7 +189,8 @@
    "added": "2027-01-01T00:40:18+01:00",
    "quelle_titel": "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
    "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276",
-   "kontext": "Suleyman leitet seit 2024 Microsoft AI und ist seit 17 Jahren im Feld tätig, seine Warnung kommt damit aus erster Hand. Er befürchtet, dass Spitzenmodelle sich schneller weiterentwickeln als die Fähigkeit des Menschen, sie zu kontrollieren, und erwartet 2027 ernsthafte Kontrollprobleme in Rechenzentren. Besondere Sorge bereiten ihm Schwärme autonomer KI-Agenten, die schon im Juli günstige Cyberangriffe über gewöhnliche Laptops statt teurer Infrastruktur ermöglichen könnten. Auch das BSI stuft agentische KI als wachsende Bedrohung ein."
+   "kontext": "Suleyman leitet seit 2024 Microsoft AI und ist seit 17 Jahren im Feld tätig, seine Warnung kommt damit aus erster Hand. Er befürchtet, dass Spitzenmodelle sich schneller weiterentwickeln als die Fähigkeit des Menschen, sie zu kontrollieren, und erwartet 2027 ernsthafte Kontrollprobleme in Rechenzentren. Besondere Sorge bereiten ihm Schwärme autonomer KI-Agenten, die schon im Juli günstige Cyberangriffe über gewöhnliche Laptops statt teurer Infrastruktur ermöglichen könnten. Auch das BSI stuft agentische KI als wachsende Bedrohung ein.",
+   "dup_of": "e10aaf77f62c"
   },
   {
    "id": "a7344959a6b5",
@@ -400,7 +399,7 @@
    "kurios": "Konkurrenzmodell Claude half offenbar beim Training von Musks eigenem Grok",
    "quelle_titel": "SpaceX engineers reportedly used Claude to train Grok",
    "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=spacex-engineers-used-claude-to-help-train-grok",
-   "dup_of": "37bd97f6a47e"
+   "dup_of": "15fe94863ef7"
   },
   {
    "id": "666275611d93",
@@ -535,13 +534,7 @@
    "added": "2026-12-31T12:08:20+01:00",
    "quelle_titel": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-   "kontext": "Qwen Image 3.5 gilt laut Einstufung von Artificial Analysis als drittbestes Bildmodell hinter Angeboten von OpenAI und Microsoft, Qwen Audio 4 soll sogar als weltweit führendes Sprachmodell vor Mistral Voxtral und ElevenLabs gelten. Alibabas Qwen-Team gehörte bislang zu den Vorreitern offener chinesischer KI-Modelle, nach personellen Umbrüchen im vergangenen Jahr bleibt die Entwicklung zwar an der Spitze, Trainingsdetails und offene Gewichte gibt es aber nicht mehr standardmäßig.",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
-    }
-   ]
+   "kontext": "Qwen Image 3.5 gilt laut Einstufung von Artificial Analysis als drittbestes Bildmodell hinter Angeboten von OpenAI und Microsoft, Qwen Audio 4 soll sogar als weltweit führendes Sprachmodell vor Mistral Voxtral und ElevenLabs gelten. Alibabas Qwen-Team gehörte bislang zu den Vorreitern offener chinesischer KI-Modelle, nach personellen Umbrüchen im vergangenen Jahr bleibt die Entwicklung zwar an der Spitze, Trainingsdetails und offene Gewichte gibt es aber nicht mehr standardmäßig."
   },
   {
    "id": "321bb7989a47",
@@ -587,7 +580,7 @@
    "kurios": "Meta-Manager sagt KI-Überlegenheit über Menschen voraus und rudert dann zurück",
    "quelle_titel": "Meta-KI-Chef: KI baut bald bessere Firmen als Menschen",
    "url": "https://www.it-daily.net/shortnews/meta-ki-bessere-firme",
-   "dup_of": "a6d084108312"
+   "dup_of": "d781b69f4892"
   },
   {
    "id": "9013eaf78402",
@@ -633,7 +626,13 @@
    "added": "2026-12-31T12:08:20+01:00",
    "quelle_titel": "US-Behörden warnen erneut vor Risiken bei gängiger Internet-Verschlüsselung und drängen auf schnellen Wechsel",
    "url": "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/",
-   "kontext": "Die gemeinsame Erklärung von NSA, CISA, NIST, ODNI und ONCD verschärft eine frühere Warnung vom 2. Dezember 2026 und benennt erstmals konkret gefährdete Verfahren wie DSA und ältere Diffie-Hellman-Gruppen. Auslöser sind mathematische Erkenntnisse von Anthropic und OpenAI, deren technische Details aus Sicherheitsgründen geheim bleiben. Betroffen sind vor allem Software- und Betriebssystemhersteller, weniger Endnutzer direkt. Ziel ist eine zügige Migration auf die neuen PQC-Standards des NIST."
+   "kontext": "Die gemeinsame Erklärung von NSA, CISA, NIST, ODNI und ONCD verschärft eine frühere Warnung vom 2. Dezember 2026 und benennt erstmals konkret gefährdete Verfahren wie DSA und ältere Diffie-Hellman-Gruppen. Auslöser sind mathematische Erkenntnisse von Anthropic und OpenAI, deren technische Details aus Sicherheitsgründen geheim bleiben. Betroffen sind vor allem Software- und Betriebssystemhersteller, weniger Endnutzer direkt. Ziel ist eine zügige Migration auf die neuen PQC-Standards des NIST.",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=nsa-flags-encryption-at-risk-from-ai-math"
+    }
+   ]
   },
   {
    "id": "44476cc3d9d0",
@@ -678,7 +677,7 @@
    "added": "2026-12-31T12:07:28+01:00",
    "quelle_titel": "😺 Did Claude teach Grok to code? Here’s what Musk says",
    "url": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/",
-   "dup_of": "37bd97f6a47e"
+   "dup_of": "15fe94863ef7"
   },
   {
    "id": "f95ed0443bc0",
@@ -743,7 +742,20 @@
    "added": "2026-12-31T12:07:28+01:00",
    "quelle_titel": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
    "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
-   "dup_of": "37bd97f6a47e"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says?story=did-claude-teach-grok-to-code-musk-weighs-in"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=spacex-engineers-used-claude-to-help-train-grok"
+    }
+   ]
   },
   {
    "id": "cd4c50ae2d0d",
@@ -812,7 +824,16 @@
    "quelle_titel": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
    "url": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
    "kontext": "Alexandr Wang ist Chief AI Officer bei Meta und prägt damit die KI-Strategie des Konzerns maßgeblich mit. Die Aufnahme stammt von einer geschlossenen Gründerveranstaltung im Sommer 2026 und wurde zunächst der New York Times zugespielt. In seiner Entschuldigung vom 29. Dezember auf X nannte er die Aussagen dumm und falsch, stellte sie aber zugleich als zugespitzte Gedankenexperimente für ein kleines Publikum dar.",
-   "dup_of": "a6d084108312"
+   "also": [
+    {
+     "source": "it-daily.net",
+     "url": "https://www.it-daily.net/shortnews/meta-ki-bessere-firme"
+    },
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=meta-ai-chief-apologizes-for-leaked-audio-comments"
+    }
+   ]
   },
   {
    "id": "6cd4a9868734",
@@ -1057,7 +1078,7 @@
    "kurios": "Meta-KI-Chef soll Menschen in privater Aufnahme als dumm bezeichnet haben",
    "quelle_titel": "Meta AI chief Alexandr Wang apologizes over leaked comments",
    "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=meta-ai-chief-apologizes-for-leaked-audio-comments",
-   "dup_of": "a6d084108312"
+   "dup_of": "d781b69f4892"
   },
   {
    "id": "87b1e4cbfc11",

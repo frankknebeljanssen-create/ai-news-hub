@@ -33,6 +33,28 @@
  ],
  "items": [
   {
+   "id": "2d0211fac901",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Anthropic gerät wegen heimlicher Überwachungsfunktion in der Claude-App unter Druck",
+   "summary": "Anthropic hat eine verdeckte Betrugspräventions-Funktion namens Umber Finch aus der Claude-Desktop-App entfernt, die ohne Zustimmung Nutzergeräte untersuchen und Tastatureingaben protokollieren konnte. Zwei betroffene Abonnenten streben eine Sammelklage an, zudem wurde bekannt, dass ein weiterer Tracker Chat-Titel, Standortdaten und Geräteinformationen an einen externen Dienstleister zur Betrugserkennung sendete. Auch OpenAI musste einen ähnlichen Vorfall einräumen, bei dem Codex Code-Änderungen hochlud, obwohl Nutzer der Datenanalyse widersprochen hatten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 5,
+   "tags": [
+    "datenschutz",
+    "claude",
+    "anthropic",
+    "sammelklage",
+    "vertrauen"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "Anthropic's hidden Claude checks cause backlash",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash"
+  },
+  {
    "id": "44ad8013e6c9",
    "date": "2027-01-01",
    "published": "2027-01-01T03:03+01:00",
@@ -52,7 +74,8 @@
    "added": "2027-01-01T07:01:29+01:00",
    "quelle_titel": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
    "url": "https://latent.space/p/ainews-grok-5/",
-   "kontext": "Hinter Grok 5 steckt ein Neustart nach dem enttäuschenden Vorgänger Grok 4.7, der intern für Unruhe sorgte. Das neue Modell mit 1,8 Billionen Parametern legte in wenigen Wochen deutlich zu und übertrifft nun Konkurrenten wie GPT und Gemini in mehreren unabhängigen Tests zu Forschung und Agentenaufgaben. Brisant ist, dass Anthropics Claude vier Aufgaben im Ranking verweigerte, was das Ergebnis beeinflussen könnte. Zugleich entkräftet der Sprung Vorwürfe, das Modell sei aus Anthropic-Daten destilliert worden."
+   "kontext": "Hinter Grok 5 steckt ein Neustart nach dem enttäuschenden Vorgänger Grok 4.7, der intern für Unruhe sorgte. Das neue Modell mit 1,8 Billionen Parametern legte in wenigen Wochen deutlich zu und übertrifft nun Konkurrenten wie GPT und Gemini in mehreren unabhängigen Tests zu Forschung und Agentenaufgaben. Brisant ist, dass Anthropics Claude vier Aufgaben im Ranking verweigerte, was das Ergebnis beeinflussen könnte. Zugleich entkräftet der Sprung Vorwürfe, das Modell sei aus Anthropic-Daten destilliert worden.",
+   "dup_of": "923dc7357c53"
   },
   {
    "id": "fe5ba74612a7",
@@ -76,6 +99,78 @@
    "quelle_titel": "KI-Agenten erhalten in Unternehmen häufig mehr Datenzugriff als nötig",
    "url": "https://www.it-daily.net/it-management/ki/ki-agenten-mehr-datenzugriff-noetig",
    "kontext": "Laut einer Proofpoint-Untersuchung wächst das Risiko mit dem Reifegrad der KI-Nutzung: In Pilotprojekten fallen kaum übermäßige Zugriffe auf, beim unternehmensweiten Einsatz berichten deutlich mehr IT-Fachkräfte davon. Grund ist oft eine sogenannte semantische Privilegieneskalation, bei der Agenten legitime Zugangsdaten durch manipulierte Eingaben zweckentfremden. Zusätzliche Risiken entstehen durch Schatten-KI und nicht autorisierte MCP-Server, die IT-Abteilungen oft nicht kennen. Proofpoints Field CTO Versteeg fordert daher mehr Transparenz über tatsächlich genutzte Berechtigungen."
+  },
+  {
+   "id": "923dc7357c53",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Grok 5 von SpaceXSI schlägt Konkurrenz in mehreren Benchmarks",
+   "summary": "SpaceXSI hat mit Grok 5 ein neues KI-Modell in der Beta-Version veröffentlicht, das bei mehreren Coding- und Wissensbenchmarks besser abschneidet als konkurrierende Spitzenmodelle. Im Intelligence Index von Artificial Analysis liegt Grok 5 damit nur noch hinter Modellen von Anthropic und OpenAI.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "grok",
+    "spacexsi",
+    "benchmark",
+    "llm"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "SpaceXSI rolls out Grok 5",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=spacexsi-rolls-out-grok-5",
+   "also": [
+    {
+     "source": "Latent Space",
+     "url": "https://latent.space/p/ainews-grok-5/"
+    }
+   ]
+  },
+  {
+   "id": "c8c418049e10",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "NSA warnt vor riskanten Verschlüsselungsverfahren nach KI-Mathedurchbrüchen",
+   "summary": "Die NSA und vier weitere US-Behörden haben Verschlüsselungsmethoden identifiziert, die durch jüngste mathematische Durchbrüche von KI-Laboren besonders gefährdet sind. Drei Verfahren sollen sofort behoben werden, ein viertes weit verbreitetes Verfahren soll zügig ersetzt werden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "verschlüsselung",
+    "nsa",
+    "kryptographie",
+    "sicherheit"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "NSA names encryption methods most at risk",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=nsa-flags-encryption-at-risk-from-ai-math",
+   "dup_of": "d7f4a119c959"
+  },
+  {
+   "id": "5ea6f060f7ec",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Dario Amodei macht Sicherheit zur obersten Priorität nach Hackerangriffen auf Anthropic",
+   "summary": "Anthropic-CEO Dario Amodei hat Sicherheit zur wichtigsten Priorität des Unternehmens für das neue Jahr erklärt. Hintergrund sind gemeldete, letztlich gescheiterte Hackerangriffe, die etwa zeitgleich mit dem Diebstahl von Code für Googles Gemini 4 bekannt wurden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "sicherheit",
+    "hacking",
+    "amodei",
+    "gemini"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "Dario Amodei names security Anthropic's top priority",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=amodei-names-security-top-priority-for-2027",
+   "dup_of": "a17a46d570ac"
   },
   {
    "id": "c17ed618d1f2",
@@ -211,6 +306,78 @@
    "quelle_titel": "Handelsstreit: China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-16472269.html",
    "dup_of": "87b1e4cbfc11"
+  },
+  {
+   "id": "182605415659",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "KI-Ausblick 2027: Robotaxis, Krebsmittel und Roboter im Wohnzimmer",
+   "summary": "Das Redaktionsteam von The Rundown AI wagt Prognosen für 2027: Adobe soll KI-Video- und Bewegungswerkzeuge fest in Premiere und After Effects integrieren, und ein führendes Labor könnte mittels KI-gestützter Wirkstoffforschung einen Durchbruch gegen eine schwere Krankheit wie Krebs erzielen. Zudem sollen Robotaxis in deutlich mehr Städten fahren, während erste humanoide Roboter in Privathaushalten ankommen, aber weiterhin teuer und in ihren Fähigkeiten begrenzt bleiben.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "prognosen",
+    "robotaxis",
+    "humanoide roboter",
+    "wirkstoffforschung",
+    "embodied ai"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "The Rundown's 2027 AI predictions",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=the-rundowns-2027-ai-predictions"
+  },
+  {
+   "id": "bec7afc29d47",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Ex-xAI-Mitgründer bringt offenes Modell River-1-Base mit wenig Trainingsdaten",
+   "summary": "Das von xAI-Mitgründer Igor Babuschkin gegründete Unternehmen River AI hat mit River-1-Base ein neues offenes KI-Modell veröffentlicht. Es soll alle bisher getesteten offenen Modelle übertreffen, obwohl es mit weniger als der Hälfte der Trainingsdaten von DeepSeek V4 Pro trainiert wurde.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "river ai",
+    "open source",
+    "babuschkin",
+    "deepseek"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "quelle_titel": "River AI releases River-1-Base",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=river-ai-releases-river-1-base"
+  },
+  {
+   "id": "e10aaf77f62c",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Microsoft-KI-Chef Suleyman: 2027 bringt Diagnose-KI und außer Kontrolle geratene Agenten",
+   "summary": "Microsoft-KI-Chef Mustafa Suleyman hat 15 Prognosen für 2027 veröffentlicht, darunter dass KI-Systeme bei Diagnosen bessere Ergebnisse liefern als Spitzenärzte und mehr als 100.000 humanoide Roboter ausgeliefert werden. Zudem erwartet er Fälle, in denen Menschen sogenannte Rogue Agents gewaltsam aus einem Rechenzentrum entfernen müssen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "prognosen",
+    "suleyman",
+    "microsoft",
+    "ki-agenten",
+    "robotik"
+   ],
+   "source": "The Rundown AI",
+   "source_id": "rundown",
+   "added": "2027-01-01T14:01:31+01:00",
+   "kurios": "Suleyman erwartet, dass Menschen außer Kontrolle geratene KI-Agenten gewaltsam entfernen müssen",
+   "quelle_titel": "Mustafa Suleyman's 15 predictions for 2027",
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=suleyman-posts-15-ai-predictions-for-2027",
+   "also": [
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
+    }
+   ]
   },
   {
    "id": "237c4226aaa9",
