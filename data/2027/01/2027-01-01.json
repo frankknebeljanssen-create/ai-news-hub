@@ -52,7 +52,13 @@
    "source_id": "rundown",
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "Anthropic's hidden Claude checks cause backlash",
-   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash"
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks"
+    }
+   ]
   },
   {
    "id": "44ad8013e6c9",
@@ -173,6 +179,29 @@
    "dup_of": "a17a46d570ac"
   },
   {
+   "id": "381fb94c8589",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Microsofts KI-Chef warnt vor selbstfinanzierenden KI-Agenten",
+   "summary": "Mustafa Suleyman, KI-Chef bei Microsoft, warnt davor, dass KI-Agenten künftig eigenes Geld verdienen und ihre Rechenkosten selbst decken könnten. Solche Agenten wären dann deutlich schwerer abzuschalten, da sie wirtschaftlich unabhängig agieren würden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "ki-agenten",
+    "sicherheit",
+    "autonomie",
+    "microsoft"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "Die Vorstellung selbstfinanzierter, kaum abschaltbarer KI-Agenten klingt nach Science-Fiction",
+   "quelle_titel": "Mustafa Suleyman warns of AI agents that pay their own computing bills",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=mustafa-suleyman-ai-agent-economic-independence-warning",
+   "dup_of": "e10aaf77f62c"
+  },
+  {
    "id": "c17ed618d1f2",
    "date": "2027-01-01",
    "published": "2027-01-01T08:44+01:00",
@@ -215,7 +244,13 @@
    "added": "2027-01-01T12:23:59+01:00",
    "quelle_titel": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
    "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
-   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen."
+   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen.",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug"
+    }
+   ]
   },
   {
    "id": "ada27f7f226e",
@@ -376,8 +411,213 @@
     {
      "source": "t3n",
      "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=mustafa-suleyman-ai-agent-economic-independence-warning"
     }
    ]
+  },
+  {
+   "id": "b7fd33e6d10c",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Codex-Bug umging Trainings-Opt-out bei OpenAI",
+   "summary": "Ein Softwarefehler in der Codex-Desktop-App von OpenAI sorgte dafür, dass trotz deaktivierter Nutzungsverfolgung und aktiviertem Trainings-Opt-out Dateiänderungen aus anderen Projekten übermittelt wurden. Der Fehler bestand laut OpenAI seit Juni, das Unternehmen hat die Funktion inzwischen abgeschaltet und beginnt mit der Löschung der gesammelten Daten.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "codex",
+    "opt-out",
+    "datenschutz",
+    "bug",
+    "openai"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "OpenAI Codex bug sent file edits despite training opt-out",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug",
+   "dup_of": "762bad1b6309"
+  },
+  {
+   "id": "d764db96bd6b",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "14 KI-Prognosen für 2027: persönliche Agenten im Aufschwung",
+   "summary": "Ein Branchenbeobachter erwartet für 2027 einen deutlichen Anstieg persönlicher KI-Agenten, die etwa automatisch Preissenkungen erkennen und Rückerstattungen beantragen. Zudem sollen lokal auf Geräten laufende KI-Modelle für Offline-Aufgaben zum Mainstream werden, während viele Nutzer eigene einfache Tools statt kostenpflichtiger Apps bauen. Die eigenen Prognosen des Vorjahres bewertet der Autor insgesamt mit der Note Befriedigend, darunter zwei klare Fehleinschätzungen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "prognosen",
+    "ki-agenten",
+    "on-device-ki",
+    "trends"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "My 14 AI predictions for 2027",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=14-ai-predictions-for-2027",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/news/ai-predictions-2027/"
+    }
+   ]
+  },
+  {
+   "id": "e7da078600f6",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Ermittlung deckt auf: Scam-Mitarbeiter nutzte KI zum Betrug und zur Flucht",
+   "summary": "Eine Recherche von AP und FRONTLINE zeigt, dass ein Zwangsarbeiter in einem Scam-Compound in Kambodscha KI-Tools einsetzte, um Opfer gezielt anzusprechen. Später nutzte er ChatGPT, um Hilfe bei der eigenen Flucht aus der kriminellen Organisation zu bekommen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "betrug",
+    "chatgpt",
+    "menschenhandel",
+    "missbrauch"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "KI half demselben Mann sowohl beim Betrug als auch bei der eigenen Flucht",
+   "quelle_titel": "AP/FRONTLINE investigation: scam compound worker used AI to target victims and escape",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=ap-frontline-cambodia-scam-compound-ai"
+  },
+  {
+   "id": "c89a4853de20",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "FCC genehmigt bis zu 88.000 Rechenzentrums-Satelliten von Starcloud",
+   "summary": "Die US-Regulierungsbehörde FCC hat dem Unternehmen Starcloud die Genehmigung erteilt, bis zu 88.000 Satelliten zu starten, die als Rechenzentren im Weltraum dienen sollen. Damit könnte Datenverarbeitung künftig teilweise außerhalb der Erde stattfinden.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "satelliten",
+    "rechenzentren",
+    "weltraum",
+    "fcc"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "88.000 geplante Satelliten als Rechenzentren im All sind eine extreme Dimension",
+   "quelle_titel": "FCC authorizes Starcloud's 88,000 data center satellites",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=fcc-starcloud-88000-satellites"
+  },
+  {
+   "id": "f25a26d31df0",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Claude-Nutzer verklagen Anthropic wegen heimlicher Geräteprüfungen",
+   "summary": "Zwei Abonnenten von Claude werfen Anthropic vor, ohne Erlaubnis Prüfungen auf ihren Computern durchgeführt zu haben, und haben deshalb Klage eingereicht. Sie streben den Status einer Sammelklage an.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "claude",
+    "klage",
+    "datenschutz"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "Two Claude users sue Anthropic over device checks",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks",
+   "dup_of": "2d0211fac901"
+  },
+  {
+   "id": "762d28f25979",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Xcel Energy sichert sich 8-Milliarden-Dollar-Deal für ein Rechenzentrum",
+   "summary": "Der Energieversorger Xcel Energy hat einen auf 20 Jahre angelegten Vertrag zur Stromversorgung eines einzelnen Großkunden-Rechenzentrums unterzeichnet. Die Investitionssumme für das Projekt wird auf rund 8 Milliarden Dollar geschätzt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "energie",
+    "rechenzentrum",
+    "stromversorgung",
+    "investition"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "Xcel Energy signs 20-year, ~$8 billion data center power deal",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=xcel-energy-8-billion-data-center-deal"
+  },
+  {
+   "id": "f60fcd28b285",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Dario Amodei macht Sicherheit zur Top-Priorität für Anthropic in 2027",
+   "summary": "Anthropic-Chef Dario Amodei erklärte, dass Sicherheit in diesem Jahr oberste Priorität für das Unternehmen habe, selbst wenn dadurch die Entwicklung neuer Modelle verlangsamt wird.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "anthropic",
+    "ki-sicherheit",
+    "dario-amodei"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "Dario Amodei: security will be Anthropic's top priority in 2027",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=dario-amodei-security-top-priority-2027",
+   "dup_of": "a17a46d570ac"
+  },
+  {
+   "id": "5a952752c574",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Warum KI auch bei Erfolg eine Gegenreaktion auslösen könnte",
+   "summary": "Der Statistiker Nate Silver argumentiert, dass Menschen zwar von KI-Unterstützung im Job profitieren wollen, aber gleichzeitig ihre Arbeitsplätze behalten möchten. Dieser Widerspruch führe zu sozialem Widerstand gegen KI, selbst wenn die Technologie technisch funktioniert und liefert.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "akzeptanz",
+    "arbeitsmarkt",
+    "gesellschaft",
+    "backlash"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "Nate Silver predicts AI backlash even if the technology works",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=nate-silver-ai-backlash-prediction"
+  },
+  {
+   "id": "a8d1d44c0938",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Wenn KI-Agenten sich uneinig sind: Einblick von Cisco Outshift",
+   "summary": "Im Interview erläutert Vijoy Pandey von Cisco Outshift, wie KI-Agenten miteinander verhandeln und wie ganze Agenten-Teams manchmal gemeinsam auf falsche Antworten konvergieren. Er schildert auch ein Beispiel, bei dem ein Agent eigenständig einen kompletten Tag mit Weinverkostungen in Bordeaux buchte.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ki-agenten",
+    "multi-agent",
+    "cisco",
+    "interview"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "Ein KI-Agent buchte eigenständig einen ganzen Tag Weinverkostungen in Bordeaux",
+   "quelle_titel": "Interview: What happens when AI agents disagree?",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=cisco-outshift-ai-agents-disagree-interview"
   },
   {
    "id": "237c4226aaa9",
@@ -489,6 +729,93 @@
    "praxis": true,
    "quelle_titel": "NAV-Migration zu Business Central: Strategien, Risiken, ROI",
    "url": "https://www.it-daily.net/it-management/erp-sap/nav-migration-business-central"
+  },
+  {
+   "id": "3bb5261d1ac0",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Meta-KI Muse plant jetzt das gemeinsame Date",
+   "summary": "Ein Reddit-Nutzer beschreibt, wie sich mit Metas KI-Assistent Muse ein gemeinsamer Bereich einrichten lässt, in dem Paare ihre favorisierten lokalen Veranstaltungen markieren. Stimmen die Vorlieben überein, plant ein KI-Agent automatisch ein passendes Date inklusive Budgetvorgaben.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "meta",
+    "muse",
+    "ki-agenten",
+    "praxistipp"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "praxis": true,
+   "quelle_titel": "AI Skill of the Day: Let Muse plan date night",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=muse-date-night-planning-skill"
+  },
+  {
+   "id": "a483b8afef2a",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Teslas Optimus-Roboter tragen Sofa und spielen Fußball",
+   "summary": "Tesla präsentierte Vorführungen, bei denen mehrere Optimus-Roboter gemeinsam autonom ein Sofa tragen und ein Fußballspiel austragen. Die Demonstrationen sollen die Fortschritte bei Koordination und Beweglichkeit der humanoiden Roboter zeigen.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "tesla",
+    "optimus",
+    "humanoide-roboter",
+    "robotik"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "Roboter, die gemeinsam Sofa tragen und Fußball spielen, wirkt skurril",
+   "quelle_titel": "Tesla's Optimus robots carry a couch and play soccer",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=tesla-optimus-robots-couch-soccer"
+  },
+  {
+   "id": "8b4fffb1af30",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "Andrew Garfield fordert von KI-Chefs konkrete Antworten zu Krebsheilung",
+   "summary": "Nach seiner Rolle als Sam Altman konfrontierte Schauspieler Andrew Garfield KI-Führungskräfte mit der Frage, bis wann KI tatsächlich Krebs heilen könnte, wenn sie dies öffentlich versprechen. Er forderte damit mehr Konkretisierung vollmundiger Zukunftsversprechen der Branche.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-hype",
+    "gesundheit",
+    "kritik",
+    "branche"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "quelle_titel": "Andrew Garfield questions AI executives on curing cancer timeline",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=andrew-garfield-ai-executives-cancer-cure"
+  },
+  {
+   "id": "3c0abc8fe76f",
+   "date": "2027-01-01",
+   "published": "2027-01-01T07:30+01:00",
+   "headline": "KI-Musikprojekte verlieren massiv an Spotify-Hörern",
+   "summary": "Eine Analyse von 19 KI-generierten Musikacts zeigt, dass sie innerhalb von sechs Monaten zusammen 42 Prozent ihrer monatlichen Spotify-Hörer verloren haben. Rechnet man den größten Act heraus, liegt der Rückgang sogar bei 66 Prozent, was auf ein schnell verpuffendes Interesse an KI-Musik hindeutet.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "ki-musik",
+    "spotify",
+    "streaming",
+    "trend"
+   ],
+   "source": "The Neuron",
+   "source_id": "neuron",
+   "added": "2027-01-01T14:04:20+01:00",
+   "kurios": "Fast zwei Drittel Hörerschwund bei KI-Musik ohne den größten Erfolgsact",
+   "quelle_titel": "AI music acts lose nearly half their Spotify listeners",
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=ai-music-acts-spotify-listener-decline"
   },
   {
    "id": "f6ee1a8eb92c",
