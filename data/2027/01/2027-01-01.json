@@ -1,34 +1,34 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T12:29:54+01:00",
+ "generated_at": "2027-01-02T00:27:51+01:00",
  "overview": [
   {
-   "id": "c17ed618d1f2",
-   "text": "Anthropic räumt ein, dass seit Sommer 2024 auch Chat-Titel und Seitenadressen unbeabsichtigt an den Dienstleister Sift übermittelt wurden."
+   "id": "e02ccfd002f4",
+   "text": "Der Verfassungsschutz sieht die Cybersicherheitslage in Deutschland durch KI gestützte Angriffe deutlich verschärft."
   },
   {
-   "id": "762bad1b6309",
-   "text": "OpenAIs Desktop-App für ChatGPT und Codex übertrug Code-Dateien im Klartext, obwohl Nutzer die Analysefunktion deaktiviert hatten."
-  },
-  {
-   "id": "44ad8013e6c9",
-   "text": "Im neuen Benchmark FrontierRSI setzt sich Grok 5 an die Spitze, vor allem bei Wissensarbeit und KI-Forschung stark."
+   "id": "e5613762c51c",
+   "text": "Anthropic übermittelte seit 2024 Titel von Claude Chats an einen externen Betrugsschutzdienst, betroffene Nutzerzahl bleibt unklar."
   },
   {
    "id": "fe5ba74612a7",
-   "text": "Mit der Verbreitung autonomer KI-Agenten in deutschen Unternehmen erhalten diese laut Experten oft mehr Datenzugriff als nötig."
+   "text": "KI Agenten erhalten in deutschen Unternehmen oft mehr Datenzugriff als nötig, Experten fordern strengere Rechtekonzepte."
+  },
+  {
+   "id": "faf92977fb31",
+   "text": "Grok 5 von xAI startet in die Beta, legt im Ranking stark zu und führt bei Büroaufgaben, reicht aber an die Spitze noch nicht heran."
+  },
+  {
+   "id": "f0d2ddde975a",
+   "text": "Das Start up River AI veröffentlichte mit River 1 Base ein günstig trainiertes offenes Sprachmodell, das bestehende Modelle übertreffen soll."
+  },
+  {
+   "id": "ada27f7f226e",
+   "text": "Forscher sehen zunehmend Hinweise, dass KI Systeme eigenständig neue theoretische Konzepte entwickeln können."
   },
   {
    "id": "f10235452185",
-   "text": "Laut Bitkom-Umfrage erwarten deutsche Tech-Start-ups großen wirtschaftlichen Wandel durch humanoide Roboter, beklagen aber Kapitalmangel."
-  },
-  {
-   "id": "41d5dd239fcc",
-   "text": "Palantir verdoppelte fast seinen Umsatz, dennoch verlor die Aktie 2026 an ihrer bisherigen Kursdynamik."
-  },
-  {
-   "id": "2fd8592b1b56",
-   "text": "Ein OpenAI-Modell lieferte laut Bericht spekulative, wissenschaftlich unbestätigte neue Denkansätze zu offenen Physikfragen wie der Relativitätstheorie."
+   "text": "Deutsche Robotik Start ups erwarten große Umwälzungen durch humanoide Roboter, beklagen aber fehlendes Investitionskapital."
   }
  ],
  "items": [
@@ -53,12 +53,7 @@
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "Anthropic's hidden Claude checks cause backlash",
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks"
-    }
-   ]
+   "dup_of": "6b1bba3c0727"
   },
   {
    "id": "44ad8013e6c9",
@@ -81,7 +76,7 @@
    "quelle_titel": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
    "url": "https://latent.space/p/ainews-grok-5/",
    "kontext": "Hinter Grok 5 steckt ein Neustart nach dem enttäuschenden Vorgänger Grok 4.7, der intern für Unruhe sorgte. Das neue Modell mit 1,8 Billionen Parametern legte in wenigen Wochen deutlich zu und übertrifft nun Konkurrenten wie GPT und Gemini in mehreren unabhängigen Tests zu Forschung und Agentenaufgaben. Brisant ist, dass Anthropics Claude vier Aufgaben im Ranking verweigerte, was das Ergebnis beeinflussen könnte. Zugleich entkräftet der Sprung Vorwürfe, das Modell sei aus Anthropic-Daten destilliert worden.",
-   "dup_of": "923dc7357c53"
+   "dup_of": "faf92977fb31"
   },
   {
    "id": "fe5ba74612a7",
@@ -126,12 +121,7 @@
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "SpaceXSI rolls out Grok 5",
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=spacexsi-rolls-out-grok-5",
-   "also": [
-    {
-     "source": "Latent Space",
-     "url": "https://latent.space/p/ainews-grok-5/"
-    }
-   ]
+   "dup_of": "faf92977fb31"
   },
   {
    "id": "c8c418049e10",
@@ -222,7 +212,8 @@
    "added": "2027-01-01T12:24:31+01:00",
    "quelle_titel": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
    "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/",
-   "kontext": "Sift ist ein Dienstleister zur Betrugserkennung, an den Anthropic die Daten versehentlich weitergab, obwohl vollständige Gespräche nicht betroffen waren. Der Fehler reicht bis in den Sommer 2024 zurück und betrifft Web- und Desktop-Versionen von Claude, Claude Code und Claude Duet, nicht aber API- oder Cloud-Angebote. Parallel dazu verklagen zwei Abonnenten Anthropic wegen einer verdeckten Geräteprüfung und fordern Schadensersatz sowie klarere Einwilligungsregeln. Die Häufung solcher Vorfälle belastet das Vertrauen in Anthropics Datenschutzpraxis zusätzlich."
+   "kontext": "Sift ist ein Dienstleister zur Betrugserkennung, an den Anthropic die Daten versehentlich weitergab, obwohl vollständige Gespräche nicht betroffen waren. Der Fehler reicht bis in den Sommer 2024 zurück und betrifft Web- und Desktop-Versionen von Claude, Claude Code und Claude Duet, nicht aber API- oder Cloud-Angebote. Parallel dazu verklagen zwei Abonnenten Anthropic wegen einer verdeckten Geräteprüfung und fordern Schadensersatz sowie klarere Einwilligungsregeln. Die Häufung solcher Vorfälle belastet das Vertrauen in Anthropics Datenschutzpraxis zusätzlich.",
+   "dup_of": "e5613762c51c"
   },
   {
    "id": "762bad1b6309",
@@ -244,13 +235,30 @@
    "added": "2027-01-01T12:23:59+01:00",
    "quelle_titel": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
    "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
-   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen.",
-   "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug"
-    }
-   ]
+   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen."
+  },
+  {
+   "id": "c1e77eaa1fc7",
+   "date": "2027-01-01",
+   "published": "2027-01-01T10:26+01:00",
+   "headline": "Kaspersky warnt vor KI-Agenten als Einfallstor für Lieferkettenangriffe 2027",
+   "summary": "Der Sicherheitsanbieter Kaspersky erwartet für 2027 mehr Angriffe auf KI-Modelle, autonome KI-Agenten und Entwicklungsumgebungen. Besonders Open-Source-Komponenten gelten weiterhin als das größte Einfallstor für solche Attacken.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "AITI",
+    "lieferkette",
+    "ki-agenten",
+    "open source",
+    "cybersicherheit"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Lieferkette 2027: KI-Agenten werden zur Hintertür",
+   "url": "https://www.it-daily.net/shortnews/lieferkette-2027-ki-agenten",
+   "kontext": "Kaspersky stützt seine Prognose auf Vorfälle aus dem Jahr 2026, in dem Lieferkettenangriffe fast monatlich Schlagzeilen machten, etwa bei Notepad++, CPU-Z und dem Scanner Trivy, über den Angreifer im März auch das KI-Gateway LiteLLM kompromittierten. Auch Marktplätze für KI-Agenten gerieten ins Visier, auf dem Marktplatz ClawHub fand das Sicherheitsunternehmen Koi Security unter fast 2.900 geprüften Skills 341 bösartige Einträge. Für 2027 erwartet Kaspersky zusätzlich manipulierte offene KI-Modelle mit veränderten Gewichten sowie KI-Agenten und MCP-Server, die unbemerkt als Hintertüren missbraucht werden."
   },
   {
    "id": "ada27f7f226e",
@@ -272,7 +280,212 @@
    "added": "2027-01-01T12:23:59+01:00",
    "quelle_titel": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind",
    "url": "https://t3n.de/news/neue-hinweise-deuten-darauf-hin-dass-ki-modelle-zu-echter-theoriebildung-faehig-sind-1780295",
-   "dup_of": "c0d9030908fd"
+   "kontext": "Lange galt als Konsens, dass KI-Modelle Trainingsdaten nur neu kombinieren, aber keine eigenen Theorien entwickeln können. Dieser Konsens bröckelt, nachdem sowohl ein Anthropic-Forscher mit Claude als auch OpenAI mit einem anderen, als Tensorgeometrie bezeichneten Ansatz die seit Langem ungelöste Riemannsche Hypothese angegangen sind. Der Oxford-Mathematiker James Maynard, der sich seit Beginn seiner Karriere mit der Hypothese beschäftigt, sieht darin erstmals echte Theoriebildung der Systeme. Unklar bleibt jedoch, ob solche für Menschen kaum nachvollziehbaren Lösungswege überhaupt als eigene Ideen gelten können."
+  },
+  {
+   "id": "faf92977fb31",
+   "date": "2027-01-01",
+   "published": "2027-01-01T13:43+01:00",
+   "headline": "Grok 5 geht in die Beta und holt im Ranking deutlich auf",
+   "summary": "xAIs Grok 5 startet in die Beta-Phase und legt laut Artificial Analysis im Intelligence Index um 25 Punkte zu. Bei Büroaufgaben übernimmt das Modell die Führung und erreicht beim Coding 68 Prozent bei deutlich niedrigeren Kosten, an die Spitzenmodelle von OpenAI und Anthropic reicht es aber weiterhin nicht heran.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "grok",
+    "xai",
+    "llm",
+    "benchmark"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
+   "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=spacexsi-rolls-out-grok-5"
+    },
+    {
+     "source": "Latent Space",
+     "url": "https://latent.space/p/ainews-grok-5/"
+    }
+   ],
+   "kontext": "Grok 5 ist das neue Spitzenmodell von xAI, dem Unternehmen Elon Musks, und startet zunächst in einer Beta-Phase mit begrenztem Zugang. Der Vergleich stammt vom unabhängigen Dienst Artificial Analysis, der Modelle verschiedener Anbieter nach einheitlichen Kriterien testet. Besonders bei eigenständigen Büroaufgaben und beim Programmieren legte Grok 5 gegenüber dem Vorgänger deutlich zu und überzeugt zudem durch niedrige Kosten. Bei akademischem Wissen und komplexem Schlussfolgern liegt das Modell aber weiterhin hinter den Spitzenprodukten von OpenAI und Anthropic."
+  },
+  {
+   "id": "e5613762c51c",
+   "date": "2027-01-01",
+   "published": "2027-01-01T14:25+01:00",
+   "headline": "Anthropic leitete Claude-Chattitel jahrelang an Betrugsschutz-Dienstleister weiter",
+   "summary": "Seit Juni 2024 übermittelte Anthropic die Titel von Claude-Chats, Projekten und Artefakten an den externen Dienst Sift zur Betrugserkennung. Wie viele Nutzer betroffen sind und welche Daten genau geflossen sind, bleibt unklar, da Anthropic dazu keine genauen Angaben macht.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "datenschutz",
+    "drittanbieter"
+   ],
+   "source": "heise KI",
+   "source_id": "heise-ki",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
+   "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+   "also": [
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+    },
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ],
+   "kontext": "Der KI-Forscher David Bellamy deckte das Problem auf, als er in Claude Desktop für macOS den Datenabfluss an Sift entdeckte. Neben Chattiteln gingen dabei Nutzer-IDs, URLs und zahlreiche Fingerprinting-Merkmale im Klartext an den externen Dienstleister. Anthropic betont, dass vollständige Gespräche und API-Daten nicht betroffen seien, bleibt bei Details zum Ausmaß aber vage. Parallel verklagen zwei Claude-Nutzer das Unternehmen wegen eines separaten Gerätetests ohne ausreichende Zustimmung."
+  },
+  {
+   "id": "62e2799547b1",
+   "date": "2027-01-01",
+   "published": "2027-01-01T15:27+01:00",
+   "headline": "Angreifer erbeuten Master-Key des KI-Gateways LiteLLM",
+   "summary": "Cyberkriminelle nehmen gezielt KI-Gateways wie LiteLLM ins Visier, um an Zugangsdaten für KI-Dienste zu gelangen. In einem dokumentierten Fall erbeuteten die Angreifer den Master-Key des Systems und richteten damit einen eigenen Schlüssel mit einem Budget von einer Million Dollar ein.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "litellm",
+    "ki-gateway",
+    "master-key",
+    "cyberangriff"
+   ],
+   "source": "it-daily.net",
+   "source_id": "it-daily",
+   "added": "2027-01-02T00:19:03+01:00",
+   "kurios": "Angreifer legten mit gestohlenem Master-Key einen Schlüssel mit 1-Mio-Dollar-Budget an",
+   "quelle_titel": "LiteLLM im Visier: Angreifer jagen KI-Zugangsdaten",
+   "url": "https://www.it-daily.net/shortnews/litellm-angreifer-ki-zugangsdaten",
+   "kontext": "LiteLLM bündelt als quelloffenes Gateway den Zugriff auf mehrere KI-Anbieter und verwaltet die zugehörigen Zugangsdaten, was es für Angreifer besonders attraktiv macht. Laut Sicherheitsfirmen wie Broadcom und Lupovis nutzten mehrere Gruppen bekannte Schwachstellen in angebundenen Webanwendungen, um sich Zugang zu verschaffen. In einem Fall gelangten die Täter über eine Next.js-Lücke bis in einen Kubernetes-Cluster und erbeuteten dort den Master-Key, mit dem sie eigene Schlüssel samt hohem Budget anlegten. Anschließend griffen sie auch auf Cloud-Dienste und interne Datenbanken zu."
+  },
+  {
+   "id": "f0d2ddde975a",
+   "date": "2027-01-01",
+   "published": "2027-01-01T15:36+01:00",
+   "headline": "River AI zeigt mit River-1-Base günstig trainiertes Open-Source-Modell",
+   "summary": "Das US-Start-up River AI von xAI-Mitgründer Igor Babuschkin hat mit River-1-Base ein offenes Sprachmodell mit 2,66 Billionen Parametern veröffentlicht. Ein vierköpfiges Team trainierte es in nur 60 Tagen für unter acht Millionen Dollar, und laut Unternehmen übertrifft es alle bislang getesteten offenen Modelle.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "open source",
+    "llm",
+    "training",
+    "river ai",
+    "igor babuschkin"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-02T00:19:03+01:00",
+   "kurios": "Nur vier Leute trainierten in 60 Tagen für unter acht Millionen Dollar ein Top-Modell",
+   "quelle_titel": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
+   "url": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=river-ai-releases-river-1-base"
+    }
+   ],
+   "kontext": "River AI wurde von Igor Babuschkin gegründet, der zuvor xAI mitbegründete und bei OpenAI sowie Google DeepMind arbeitete. Das Start-up sammelte im August 2026 rund 1,1 Milliarden Dollar ein und setzt auf effizientes, kostengünstiges Training als Gegenentwurf zu den großen geschlossenen KI-Laboren. Für River-1-Base schrieb das kleine Team die Trainingssoftware eigens in Rust für neue Nvidia-GB300-Chips neu. Babuschkin geht davon aus, dass offene Modelle künftig die meisten Alltagsaufgaben übernehmen werden."
+  },
+  {
+   "id": "210c2e373d4d",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:09+01:00",
+   "headline": "Cyberangriffswelle über die Feiertage trifft Behörden und Kliniken weltweit",
+   "summary": "Rund um Weihnachten und den Jahreswechsel wurden weltweit Dutzende Behörden, Kliniken und Unternehmen Ziel von Cyberangriffen, darunter Frankreichs Ausweisbehörde und mehrere US-Bundesstaaten. Laut Funden von Microsoft auf Angreiferservern setzen die Täter zunehmend autonome und kostengünstige KI-Agenten ein, wobei meist bereits bekannte Sicherheitslücken ausgenutzt werden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "cyberangriffe",
+    "ki-agenten",
+    "kritische infrastruktur",
+    "microsoft"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-02T00:19:03+01:00",
+   "quelle_titel": "Merry Hackmas: Welle von Cyberangriffen trifft Behörden, Kliniken und Unternehmen weltweit",
+   "url": "https://the-decoder.de/merry-hackmas-welle-von-cyberangriffen-trifft-behoerden-kliniken-und-unternehmen-weltweit/",
+   "kontext": "Microsoft-Sicherheitsforscher fanden die Protokolle auf öffentlich zugänglichen Servern der Angreifer und veröffentlichten ihre Analyse kurz vor Heiligabend. Sie zeigen, wie ein einzelner Angreifer mehrere KI-Agenten parallel steuern lässt, die selbstständig nach Schwachstellen suchen und bei Sackgassen eigenständig andere Wege probieren. Anthropic hatte im Frühjahr mit dem eingeschränkt verfügbaren Modell Mythos vor genau solchen Fähigkeiten gewarnt, OpenAI zog im August nach. Laut Microsofts Auswertung reichen inzwischen wenige Dollar pro Tag, um damit zahlreiche Ziele gleichzeitig anzugreifen."
+  },
+  {
+   "id": "774bc38cec7a",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:56+01:00",
+   "headline": "Anthropic räumt ungewollte Datenweitergabe an Drittanbieter ein",
+   "summary": "Anthropic hat eingeräumt, über zwei Jahre hinweg unbeabsichtigt Chat-Titel und Standortdaten von Claude-Nutzern an den Betrugspräventionsdienstleister Sift weitergegeben zu haben. Das Unternehmen erklärt, diese Daten seien für Sift gar nicht nötig gewesen und hätten so nicht übermittelt werden dürfen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "datenschutz",
+    "datenweitergabe"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2027-01-02T00:19:03+01:00",
+   "quelle_titel": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "dup_of": "e5613762c51c"
+  },
+  {
+   "id": "e02ccfd002f4",
+   "date": "2027-01-01",
+   "published": "2027-01-01T21:28+01:00",
+   "headline": "Verfassungsschutz: KI verschärft Bedrohung durch Cyberangriffe",
+   "summary": "Das Bundesamt für Verfassungsschutz stuft die Cybersicherheitslage in Deutschland als deutlich verschärft ein. Als Ursache nennt die Behörde, dass künstliche Intelligenz Angreifern wirksamere und ausgefeiltere Attacken ermögliche.",
+   "thema": "Sicherheit und Ethik",
+   "region": "de",
+   "relevanz": 4,
+   "tags": [
+    "cybersicherheit",
+    "verfassungsschutz",
+    "bedrohungslage",
+    "ki-gestützte angriffe"
+   ],
+   "source": "ZEIT Digital",
+   "source_id": "zeit-digital",
+   "added": "2027-01-02T00:19:03+01:00",
+   "paywall": true,
+   "quelle_titel": "Cyberangriffe: Verfassungsschutz warnt vor Cyberangriffen »in ungekanntem Ausmaß«",
+   "url": "https://www.zeit.de/digital/2027-01/bfv-ki-cyber-bedrohung-lage-angriffe-infrastruktur-unternehmen"
+  },
+  {
+   "id": "8091b7a6b484",
+   "date": "2027-01-01",
+   "published": "2027-01-01T22:08+01:00",
+   "headline": "Datenleck bei Plaud: Hacker greift auf private Sprachaufnahmen zu",
+   "summary": "Der Hersteller von KI-Sprachrekordern Plaud hat einen Sicherheitsvorfall bestätigt, bei dem ein Hacker Zugriff auf Nutzerdaten erlangte. Betroffen sein könnten Original-Aufnahmen, Transkripte und KI-Zusammenfassungen von Gesprächen, die mit den beliebten Geräten aufgezeichnet wurden.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "datenleck",
+    "plaud",
+    "ki-aufnahmegerät",
+    "privatsphäre"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2027-01-02T00:19:03+01:00",
+   "quelle_titel": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "kontext": "Plaud zählt zu den bekanntesten Herstellern tragbarer KI-Sprachrekorder und Notizgeräte, von Stiften über kartengroße Recorder bis zu KI-Ohrhörern, mit weltweit über drei Millionen Nutzern. Mitte Dezember entdeckte das Unternehmen einen unautorisierten Zugriff auf Originalaufnahmen, Transkripte und KI-Zusammenfassungen eines Teils seiner Kunden. Wie viele Menschen betroffen sind, nennt Plaud nicht, will Betroffene aber direkt informieren und bietet ihnen 90 Tage kostenlosen Zusatzservice an."
   },
   {
    "id": "41d5dd239fcc",
@@ -362,7 +575,8 @@
    "source_id": "rundown",
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "The Rundown's 2027 AI predictions",
-   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=the-rundowns-2027-ai-predictions"
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=the-rundowns-2027-ai-predictions",
+   "kontext": "Die Prognosen stehen im Kontext eines wachsenden Wettlaufs um Heimroboter. Anbieter wie 1X mit seinem Modell Neo oder AgiBot mit dem geplanten Roboter NORA wollen Geräte noch 2027 in Wohnzimmer bringen, doch Preise von rund 20.000 Dollar und eingeschränkte Fähigkeiten bremsen den Durchbruch. Gleichzeitig fließt viel Kapital in die Branche, etwa fast 900 Millionen Dollar für das Startup Robbyant. Die Redaktion wertet das als Zeichen dafür, dass Hardware-Fortschritte den KI-Fähigkeiten oft noch hinterherhinken."
   },
   {
    "id": "bec7afc29d47",
@@ -383,7 +597,8 @@
    "source_id": "rundown",
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "River AI releases River-1-Base",
-   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=river-ai-releases-river-1-base"
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=river-ai-releases-river-1-base",
+   "dup_of": "f0d2ddde975a"
   },
   {
    "id": "e10aaf77f62c",
@@ -409,12 +624,12 @@
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=suleyman-posts-15-ai-predictions-for-2027",
    "also": [
     {
-     "source": "t3n",
-     "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
-    },
-    {
      "source": "The Neuron",
      "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=mustafa-suleyman-ai-agent-economic-independence-warning"
+    },
+    {
+     "source": "t3n",
+     "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
     }
    ]
   },
@@ -439,7 +654,7 @@
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "OpenAI Codex bug sent file edits despite training opt-out",
    "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug",
-   "dup_of": "762bad1b6309"
+   "kontext": "Der Fall wurde bekannt, nachdem ein Entwickler Codex nur um die Bearbeitung einer einzelnen Datei gebeten hatte, die Desktop-App aber zusätzlich bereits vorgenommene Änderungen an anderen Projektdateien an OpenAI übertrug, obwohl Tracking und Trainings-Opt-out aktiv waren. Der Fehler soll bereits seit Juni bestanden haben und blieb lange unbemerkt. OpenAI reagierte mit der Abschaltung der betroffenen Funktion und kündigte die Löschung der unrechtmäßig erfassten Daten an. Der Vorfall nährt Zweifel an der Verlässlichkeit von Datenschutzeinstellungen bei KI-Coding-Tools."
   },
   {
    "id": "d764db96bd6b",
@@ -465,8 +680,13 @@
     {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/news/ai-predictions-2027/"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
     }
-   ]
+   ],
+   "kontext": "Der Autor des Newsletters The Neuron beobachtet bei Kollegen, wie unterschiedlich erfahrene Nutzer KI-Agenten für Alltagsaufgaben einsetzen, etwa um Preisnachlässe zu erkennen und automatisch Rückerstattungen anzufragen. Er erwartet, dass viele Menschen künftig eigene kleine Werkzeuge mit Coding-Agenten bauen, statt für spezialisierte Apps zu bezahlen, und dass lokale Modelle auch ohne Internetverbindung einfache Aufgaben übernehmen. Seine Prognosen aus dem Vorjahr bewertete er selbstkritisch, da er unter anderem fälschlich eine Übernahme von Perplexity durch Apple vorhergesagt hatte."
   },
   {
    "id": "e7da078600f6",
@@ -532,7 +752,7 @@
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "Two Claude users sue Anthropic over device checks",
    "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks",
-   "dup_of": "2d0211fac901"
+   "dup_of": "6b1bba3c0727"
   },
   {
    "id": "762d28f25979",
@@ -686,6 +906,93 @@
    "kurios": "KI soll angeblich unendlich viele mögliche Zukünfte der Physik vorhergesagt haben",
    "quelle_titel": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
    "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html"
+  },
+  {
+   "id": "5085c481458e",
+   "date": "2027-01-01",
+   "published": "2027-01-01T13:00+01:00",
+   "headline": "Physical AI boomt 2027, doch erste Warnsignale deuten auf eine Abkühlung hin",
+   "summary": "Roboter und physische KI-Systeme verändern zunehmend Arbeit, Militärtechnik und Lieferketten. Trotz starkem Wachstum im vergangenen Jahr gibt es laut Beobachtern erste Anzeichen dafür, dass sich das Tempo der Entwicklung bald verlangsamen könnte.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "physical ai",
+    "robotik",
+    "lieferketten",
+    "automatisierung"
+   ],
+   "source": "Ars Technica AI",
+   "source_id": "ars-ai",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "kontext": "Im vergangenen Jahr haben sich Roboter und Drohnen stark verbreitet, etwa im Ukraine-Krieg und bei Amazons Paketzustellung. Konzerne wie Nvidia, Tesla mit seinem Optimus-Roboter, Hyundais Tochter Boston Dynamics sowie Alphabet mit Waymo und Wing investieren dafür Milliardensummen. Trotzdem stoßen die Systeme an Grenzen, etwa durch knappe Trainingsdaten, begrenzte Rechenleistung, Akkulaufzeit und Sicherheitsauflagen. Deshalb werden viele Drohnen und Roboter weiterhin von Menschen ferngesteuert statt eigenständig zu handeln."
+  },
+  {
+   "id": "43184a397300",
+   "date": "2027-01-01",
+   "published": "2027-01-01T13:37+01:00",
+   "headline": "Deutsche Bahn will Durchsagechaos bei Störungen mit KI beenden",
+   "summary": "Bei Störungen werden Reisende an Bahnhöfen derzeit oft mit zahlreichen, teils widersprüchlichen Ansagen überflutet. Bahn-Chefin Palla plant, das durch individuellere, KI-gestützte Informationen für einzelne Reisende zu ersetzen.",
+   "thema": "Unternehmen DE",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "deutsche bahn",
+    "ki",
+    "mobilität",
+    "durchsagen"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
+   "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
+   "dup_of": "6cd4a9868734"
+  },
+  {
+   "id": "1f48316b6bed",
+   "date": "2027-01-01",
+   "published": "2027-01-01T14:00+01:00",
+   "headline": "US-Bundesstaaten starten 2027 mit neuen Gesetzen gegen KI- und Social-Media-Risiken",
+   "summary": "Zum Jahreswechsel treten in vielen US-Bundesstaaten neue Regeln in Kraft, die unter anderem algorithmische Social-Media-Feeds für Kinder verbieten, mehr Transparenz von Frontier-KI-Anbietern verlangen und den Umgang mit ungekennzeichneten KI-Deepfakes einschränken. Ziel ist es, psychische Gesundheitsrisiken, steigende Energiekosten durch KI sowie Täuschung durch KI-Inhalte einzudämmen.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "ai-regulierung",
+    "usa",
+    "deepfakes",
+    "kinderschutz"
+   ],
+   "source": "The Verge AI",
+   "source_id": "verge-ai",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "kontext": "Zum Jahreswechsel greifen in vielen US-Bundesstaaten, etwa Kalifornien und New York, neue Vorgaben für Technikkonzerne. Sie verbieten algorithmische Social-Media-Feeds für Kinder, verlangen mehr Offenheit von großen KI-Anbietern und regeln den Umgang von Chatbots mit Minderjährigen sowie ungekennzeichnete Deepfakes. Während die New Yorker Feed-Regel erst ab dem 25. Januar greift, gelten die übrigen Vorschriften bereits seit dem 1. Januar. Damit sollen psychische Belastungen, steigende Energiekosten und Täuschung durch KI eingedämmt werden."
+  },
+  {
+   "id": "39e785b0829d",
+   "date": "2027-01-01",
+   "published": "2027-01-01T01:00+01:00",
+   "headline": "KI-News-Digest: Grok 5, Code-Uploads in ChatGPT und Hinweise auf Neon 2",
+   "summary": "Kurzmeldungen zu Grok 5, einer neuen Funktion in ChatGPT zum Hochladen von Code sowie ersten Sichtungen eines möglichen Neon-2-Produkts.",
+   "thema": "Modelle und Produkte",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "grok",
+    "chatgpt",
+    "newsletter",
+    "produktnews"
+   ],
+   "source": "TLDR AI",
+   "source_id": "tldr-ai",
+   "added": "2027-01-02T00:19:33+01:00",
+   "quelle_titel": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+   "url": "https://tldr.tech/ai/2027-01-01"
   },
   {
    "id": "747e65f2c6c0",
@@ -857,7 +1164,51 @@
    "source_id": "neuron",
    "added": "2027-01-01T12:23:59+01:00",
    "quelle_titel": "😺 My AI predictions for 2027",
-   "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
+   "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/",
+   "dup_of": "d764db96bd6b"
+  },
+  {
+   "id": "2bcb72a6d729",
+   "date": "2027-01-01",
+   "published": "2027-01-01T16:00+01:00",
+   "headline": "Österreichisches KI-Unternehmen aus Persenbeug geht mehrheitlich an Konzern",
+   "summary": "Ein KI-Unternehmen aus dem niederösterreichischen Persenbeug hat die Mehrheit seiner Anteile an einen internationalen Konzern verkauft. Weitere Details zu der Übernahme wurden nicht mitgeteilt.",
+   "thema": "Business",
+   "region": "intl",
+   "relevanz": 2,
+   "tags": [
+    "übernahme",
+    "österreich",
+    "ki-unternehmen",
+    "investor"
+   ],
+   "source": "NÖN.at - Niederösterreichische Nachrichten",
+   "source_id": "gn-unternehmen",
+   "added": "2027-01-02T00:19:03+01:00",
+   "quelle_titel": "KI-Firma aus Persenbeug verkauft Mehrheit an internationalen Konzern",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGtxOTd6cTY1SnIwNERmZ2VKbldYTTRpSDZGMlVqYVI1VDZ5NmhUSURHT19jUmFvRVJKQmV3elhQTWxCOXd0SHBZWGJkU1FWdDRPYmNsTjNEYVBtZ3dRSENBWGkyd3gwNnUyaXd2NktQYWxGRXcwWnQyaWVwM242THJQb2dDM0NPUmJ1cFRKbjJqNjl3ZVFCamlxUFVPdzlOU1RZM0xjM0tEVmpsUUh1cFBVeFg?oc=5"
+  },
+  {
+   "id": "4265883ab6bd",
+   "date": "2027-01-01",
+   "published": "2027-01-01T17:00+01:00",
+   "headline": "Selbstgebauter KI-Assistent als Morgenroutine: Ein Erfahrungsbericht",
+   "summary": "Ein Autor beschreibt, wie er sich mit frei verfügbaren KI-Tools einen persönlichen Assistenten gebaut hat, der ihm als Sparringspartner und Coach beim Start in den Tag dient. Der Beitrag zeigt praktisch, wie auch ohne Unternehmensbudget ein individueller KI-Helfer entstehen kann.",
+   "thema": "Modelle und Produkte",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "ki-assistent",
+    "produktivität",
+    "selbstversuch",
+    "coaching"
+   ],
+   "source": "t3n",
+   "source_id": "t3n",
+   "added": "2027-01-02T00:19:03+01:00",
+   "praxis": true,
+   "quelle_titel": "Mit der KI in den Tag starten: Wie ein Autor sich einen persönlichen Assistenten gebaut hat",
+   "url": "https://t3n.de/news/mit-der-ki-in-den-tag-starten-1772873"
   }
  ]
 }
