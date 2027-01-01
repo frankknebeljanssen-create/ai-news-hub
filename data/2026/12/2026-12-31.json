@@ -1,38 +1,38 @@
 {
  "date": "2026-12-31",
- "generated_at": "2027-01-01T00:47:35+01:00",
+ "generated_at": "2027-01-01T07:06:41+01:00",
  "overview": [
   {
    "id": "a17a46d570ac",
-   "text": "Anthropic hat laut CEO Amodei einen Hackerangriff mit viel Glück abgewehrt und macht IT-Sicherheit 2027 zur obersten Priorität."
+   "text": "Anthropic wehrte einen Hackerangriff ab und macht Sicherheit laut CEO Amodei 2027 zur obersten Priorität."
   },
   {
    "id": "74bad682e8f1",
-   "text": "Sieben aktuelle und ehemalige Mitarbeiter werfen OpenAI, Anthropic und Meta vor, Sicherheitsstandards zugunsten schnelleren Fortschritts gesenkt zu haben."
+   "text": "Mitarbeiter von OpenAI, Anthropic und Meta werfen den Firmen in einer Klage gesenkte Sicherheitsstandards vor."
+  },
+  {
+   "id": "bd32efdd3c7f",
+   "text": "KI-gestützte Angriffe auf Cloudflare stiegen seit Dezember um rund 3000 Prozent an."
   },
   {
    "id": "6ea31e8918d9",
-   "text": "Microsofts KI-Chef Mustafa Suleyman warnt, dass Menschen 2027 die Kontrolle über immer schneller fortschreitende KI-Systeme verlieren könnten."
-  },
-  {
-   "id": "4defbbf0dff6",
-   "text": "Mit Hilfe von Claude bewies ein Anthropic-Mathematiker die Riemann-Hypothese, fürchtet aber den Verlust eines zentralen Leitsterns der Mathematik."
+   "text": "Microsofts KI-Chef Suleyman warnt für 2027 vor drohendem Kontrollverlust über sich rasant entwickelnde KI-Systeme."
   },
   {
    "id": "276a353425a1",
-   "text": "DGB-Chefin Yasmin Fahimi fordert, dass Unternehmen klare Regeln für den KI-Einsatz am Arbeitsplatz aufstellen, bevor er flächendeckend eingeführt wird."
+   "text": "Der DGB fordert von Unternehmen verbindliche KI-Regeln am Arbeitsplatz noch vor deren flächendeckender Einführung."
   },
   {
    "id": "ee728674e44e",
-   "text": "Die Bundesregierung sieht trotz zunehmender KI-gestützter Hackerangriffe auf Banken derzeit keinen Bedarf für verschärfte Sicherheitsvorgaben."
+   "text": "Die Bundesregierung sieht trotz KI-gestützter Hackerangriffe auf Banken keinen akuten zusätzlichen Regulierungsbedarf."
   },
   {
-   "id": "7e9d8f96b679",
-   "text": "OpenAI erwägt laut Hardware-Vize Richard Ho den Bau einer eigenen Chipfabrik, bleibt aber offen für Partnerschaften etwa mit Google."
+   "id": "4defbbf0dff6",
+   "text": "Anthropic-Mathematiker Alpöge bewies mit Claude die Riemann-Hypothese und vermisst dabei einen zentralen mathematischen Leitstern."
   },
   {
-   "id": "d531e9f6f87d",
-   "text": "xAI testet eine Betaversion von Grok 5, während Anthropic seinen Sicherheitsfokus schärft und Alibaba das neue Bildmodell Qwen-Image-3.5 vorstellt."
+   "id": "a7344959a6b5",
+   "text": "Mehrere europäische Banken drosselten aus Angst vor KI-gestützten Cyberangriffen vorübergehend ihre Onlinedienste."
   }
  ],
  "items": [
@@ -56,7 +56,13 @@
    "source_id": "rundown",
    "added": "2026-12-31T21:01:35+01:00",
    "quelle_titel": "Researchers allege AI labs lowered safety standards",
-   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=researchers-allege-ai-labs-lowered-safety-standards"
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=researchers-allege-ai-labs-lowered-safety-standards",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=researchers-allege-ai-labs-cut-safety-corners"
+    }
+   ]
   },
   {
    "id": "7eb732aa741a",
@@ -106,6 +112,28 @@
    "kontext": "Cloudflare betreibt seit Oktober 2025 das Notfallteam REACT, das Unternehmen nach Angriffen und Datenlecks unterstützt; die genannte Zahl bezieht sich nur auf dessen Anfragen, absolute Werte nennt das Unternehmen nicht. Hintergrund ist der wachsende Einsatz sogenannter agentischer Angriffs-Frameworks, bei denen KI-Agenten selbstständig Zugangsdaten durchprobieren und Schwachstellen aufspüren. Besonders betroffen sind schlecht überwachte Test- und Entwicklungsumgebungen. Auch Reuters berichtete zuletzt, dass Sicherheitsfirmen wegen der Flut an KI-Angriffen bereits Anfragen ablehnen müssen."
   },
   {
+   "id": "696075de4adf",
+   "date": "2026-12-31",
+   "published": "2026-12-31T10:00+01:00",
+   "headline": "Anthropic wehrt Cyberangriff ab, Google meldet Diebstahl von KI-Code",
+   "summary": "Anthropic gibt an, einen Cyberangriff gestoppt zu haben. Zeitgleich berichtet Google von einem Diebstahl eigenen KI-Quellcodes.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "cyberangriff",
+    "anthropic",
+    "google",
+    "ki-sicherheit"
+   ],
+   "source": "Yahoo Nachrichten",
+   "source_id": "gn-unternehmen",
+   "added": "2027-01-01T07:01:29+01:00",
+   "quelle_titel": "Anthropic stoppt Cyberangriff: Google meldet Diebstahl von KI-Code",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS01dTJHR3pBcTJRYWtaWG9MQTMyX1NjWTh5UlpPVG9HbmxwN01PVDlfQVA0V19nam82dXZpaE1JcjVtcExLLXE0Rmprb1N2NXNYRWltWXRCUWo5U1R3dXFqZkM5RjEzN1RTR250dFVGX21DRjQxTFh0dFpKZk5wd3gzeW4wX1VSdEIzVzhBYVFkTU1Db2c?oc=5",
+   "dup_of": "a17a46d570ac"
+  },
+  {
    "id": "a17a46d570ac",
    "date": "2026-12-31",
    "published": "2026-12-31T11:55+01:00",
@@ -128,9 +156,17 @@
    "kontext": "Der Angriff reiht sich in jüngste KI-gestützte Hackerattacken auf Google und Mistral ein, bei denen Angreifer bei Google laut Bericht Code von Gemini-Modellen erbeuten konnten. Amodei verlagert deshalb erfahrene Entwickler in die Sicherheitsabteilung und erklärt Schutzmaßnahmen für 2027 zur obersten Priorität. Sein Argument: Ein technologischer Vorsprung demokratischer Staaten vor Autokratien bringt wenig, wenn Modelle und geistiges Eigentum gestohlen werden können. Ob bei Google tatsächlich Modellgewichte entwendet wurden, ist bislang offen.",
    "also": [
     {
+     "source": "Yahoo Nachrichten",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS01dTJHR3pBcTJRYWtaWG9MQTMyX1NjWTh5UlpPVG9HbmxwN01PVDlfQVA0V19nam82dXZpaE1JcjVtcExLLXE0Rmprb1N2NXNYRWltWXRCUWo5U1R3dXFqZkM5RjEzN1RTR250dFVGX21DRjQxTFh0dFpKZk5wd3gzeW4wX1VSdEIzVzhBYVFkTU1Db2c?oc=5"
+    },
+    {
      "source": "WirtschaftsWoche",
      "url": "https://www.wiwo.de/unternehmen/it/cyberangriff-ki-firma-anthropic-hat-hackerangriff-abgewehrt/100281253.html",
      "paywall": true
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says?story=around-the-horn"
     }
    ]
   },
@@ -311,7 +347,8 @@
    "added": "2026-12-31T21:01:35+01:00",
    "praxis": true,
    "quelle_titel": "Nate's Notebook: When AI says \"I'm done\"",
-   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=nates-notebook-when-ai-says-im-done"
+   "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=nates-notebook-when-ai-says-im-done",
+   "kontext": "Nate Grahek warnt davor, dass das Abgeben von Aufgaben an KI die Kontrollarbeit nicht abschafft, sondern nur verschiebt. In seinem Beispiel stufte ein Modell von zehntausend Verkaufsgesprächen nur achtzig als relevant ein, ohne dass jemand die übrigen überprüfte, was blinde Flecken schafft. Sein Rat: Vor dem produktiven Einsatz ein kleines Testset mit bereits bekannten richtigen Antworten anlegen, um Prompts und Modelle gezielt auf Qualität zu prüfen."
   },
   {
    "id": "2fde8acb43d6",
@@ -445,7 +482,8 @@
    "added": "2026-12-31T21:04:40+01:00",
    "kurios": "Entwickler ließ KI-Modell ein nur mündlich beschriebenes Objekt per 3D-Druck nachbauen",
    "quelle_titel": "Around the Horn",
-   "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says?story=around-the-horn"
+   "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says?story=around-the-horn",
+   "dup_of": "a17a46d570ac"
   },
   {
    "id": "7438453cb9dc",
@@ -542,7 +580,7 @@
    "kurios": "Meta-Manager sagt KI-Überlegenheit über Menschen voraus und rudert dann zurück",
    "quelle_titel": "Meta-KI-Chef: KI baut bald bessere Firmen als Menschen",
    "url": "https://www.it-daily.net/shortnews/meta-ki-bessere-firme",
-   "dup_of": "d781b69f4892"
+   "dup_of": "674dbfc108e9"
   },
   {
    "id": "9013eaf78402",
@@ -766,11 +804,8 @@
    "kurios": "Metas KI-Chef bezeichnete Menschen als behindert und dumm und entschuldigte sich nur halbherzig",
    "quelle_titel": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
    "url": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
+   "kontext": "Alexandr Wang ist Chief AI Officer bei Meta und prägt damit die KI-Strategie des Konzerns maßgeblich mit. Die Aufnahme stammt von einer geschlossenen Gründerveranstaltung im Sommer 2026 und wurde zunächst der New York Times zugespielt. In seiner Entschuldigung vom 29. Dezember auf X nannte er die Aussagen dumm und falsch, stellte sie aber zugleich als zugespitzte Gedankenexperimente für ein kleines Publikum dar.",
    "also": [
-    {
-     "source": "it-daily.net",
-     "url": "https://www.it-daily.net/shortnews/meta-ki-bessere-firme"
-    },
     {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/?newsletter=2026-12-31&story=meta-ai-chief-apologizes-for-leaked-audio-comments"
@@ -784,8 +819,7 @@
      "url": "https://www.zeit.de/digital/2026-12/meta-alexandr-wang-ki-chef-x-new-york-times",
      "paywall": true
     }
-   ],
-   "kontext": "Alexandr Wang ist Chief AI Officer bei Meta und prägt damit die KI-Strategie des Konzerns maßgeblich mit. Die Aufnahme stammt von einer geschlossenen Gründerveranstaltung im Sommer 2026 und wurde zunächst der New York Times zugespielt. In seiner Entschuldigung vom 29. Dezember auf X nannte er die Aussagen dumm und falsch, stellte sie aber zugleich als zugespitzte Gedankenexperimente für ein kleines Publikum dar."
+   ]
   },
   {
    "id": "6cd4a9868734",
@@ -1053,7 +1087,14 @@
    "added": "2026-12-31T12:08:20+01:00",
    "paywall": true,
    "quelle_titel": "Handelsstreit: China protestiert gegen neues US-Autogesetz",
-   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-protestiert-gegen-neues-us-autogesetz-16470986.html"
+   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-protestiert-gegen-neues-us-autogesetz-16470986.html",
+   "also": [
+    {
+     "source": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-16472269.html",
+     "paywall": true
+    }
+   ]
   },
   {
    "id": "a2ff1a917fa2",
