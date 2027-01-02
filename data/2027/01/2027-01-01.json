@@ -53,7 +53,7 @@
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "Anthropic's hidden Claude checks cause backlash",
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash",
-   "dup_of": "6b1bba3c0727"
+   "dup_of": "6f243d75f71e"
   },
   {
    "id": "44ad8013e6c9",
@@ -142,8 +142,7 @@
    "source_id": "rundown",
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "NSA names encryption methods most at risk",
-   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=nsa-flags-encryption-at-risk-from-ai-math",
-   "dup_of": "d7f4a119c959"
+   "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=nsa-flags-encryption-at-risk-from-ai-math"
   },
   {
    "id": "5ea6f060f7ec",
@@ -166,7 +165,12 @@
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "Dario Amodei names security Anthropic's top priority",
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=amodei-names-security-top-priority-for-2027",
-   "dup_of": "a17a46d570ac"
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=dario-amodei-security-top-priority-2027"
+    }
+   ]
   },
   {
    "id": "381fb94c8589",
@@ -213,7 +217,16 @@
    "quelle_titel": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
    "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/",
    "kontext": "Sift ist ein Dienstleister zur Betrugserkennung, an den Anthropic die Daten versehentlich weitergab, obwohl vollständige Gespräche nicht betroffen waren. Der Fehler reicht bis in den Sommer 2024 zurück und betrifft Web- und Desktop-Versionen von Claude, Claude Code und Claude Duet, nicht aber API- oder Cloud-Angebote. Parallel dazu verklagen zwei Abonnenten Anthropic wegen einer verdeckten Geräteprüfung und fordern Schadensersatz sowie klarere Einwilligungsregeln. Die Häufung solcher Vorfälle belastet das Vertrauen in Anthropics Datenschutzpraxis zusätzlich.",
-   "dup_of": "e5613762c51c"
+   "also": [
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+     "source": "heise KI",
+     "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "762bad1b6309",
@@ -235,7 +248,13 @@
    "added": "2027-01-01T12:23:59+01:00",
    "quelle_titel": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
    "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
-   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen."
+   "kontext": "Zwei unabhängige Tests, von Clark Holton und einem GitHub-Nutzer, deckten den Datenabfluss auf und bauten auf einem früheren Audit vom November auf. Betroffen waren nur Nutzer, die die App in einem Git-Projektordner öffneten, wodurch Diffs ungeschwärzt und ohne Dateifilter verschickt wurden. Besonders heikel: Auch Konfigurationsdateien mit potenziellen Zugangsdaten gelangten so an OpenAIs Server. Der Vorfall zeigt, dass Datenschutz-Einstellungen in KI-Tools nicht immer zuverlässig greifen.",
+   "also": [
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug"
+    }
+   ]
   },
   {
    "id": "c1e77eaa1fc7",
@@ -302,6 +321,7 @@
    "added": "2027-01-02T00:19:33+01:00",
    "quelle_titel": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
    "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
+   "kontext": "Grok 5 ist das neue Spitzenmodell von xAI, dem Unternehmen Elon Musks, und startet zunächst in einer Beta-Phase mit begrenztem Zugang. Der Vergleich stammt vom unabhängigen Dienst Artificial Analysis, der Modelle verschiedener Anbieter nach einheitlichen Kriterien testet. Besonders bei eigenständigen Büroaufgaben und beim Programmieren legte Grok 5 gegenüber dem Vorgänger deutlich zu und überzeugt zudem durch niedrige Kosten. Bei akademischem Wissen und komplexem Schlussfolgern liegt das Modell aber weiterhin hinter den Spitzenprodukten von OpenAI und Anthropic.",
    "also": [
     {
      "source": "The Rundown AI",
@@ -311,8 +331,7 @@
      "source": "Latent Space",
      "url": "https://latent.space/p/ainews-grok-5/"
     }
-   ],
-   "kontext": "Grok 5 ist das neue Spitzenmodell von xAI, dem Unternehmen Elon Musks, und startet zunächst in einer Beta-Phase mit begrenztem Zugang. Der Vergleich stammt vom unabhängigen Dienst Artificial Analysis, der Modelle verschiedener Anbieter nach einheitlichen Kriterien testet. Besonders bei eigenständigen Büroaufgaben und beim Programmieren legte Grok 5 gegenüber dem Vorgänger deutlich zu und überzeugt zudem durch niedrige Kosten. Bei akademischem Wissen und komplexem Schlussfolgern liegt das Modell aber weiterhin hinter den Spitzenprodukten von OpenAI und Anthropic."
+   ]
   },
   {
    "id": "e5613762c51c",
@@ -334,17 +353,8 @@
    "added": "2027-01-02T00:19:33+01:00",
    "quelle_titel": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
    "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "also": [
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
-    },
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
-    }
-   ],
-   "kontext": "Der KI-Forscher David Bellamy deckte das Problem auf, als er in Claude Desktop für macOS den Datenabfluss an Sift entdeckte. Neben Chattiteln gingen dabei Nutzer-IDs, URLs und zahlreiche Fingerprinting-Merkmale im Klartext an den externen Dienstleister. Anthropic betont, dass vollständige Gespräche und API-Daten nicht betroffen seien, bleibt bei Details zum Ausmaß aber vage. Parallel verklagen zwei Claude-Nutzer das Unternehmen wegen eines separaten Gerätetests ohne ausreichende Zustimmung."
+   "kontext": "Der KI-Forscher David Bellamy deckte das Problem auf, als er in Claude Desktop für macOS den Datenabfluss an Sift entdeckte. Neben Chattiteln gingen dabei Nutzer-IDs, URLs und zahlreiche Fingerprinting-Merkmale im Klartext an den externen Dienstleister. Anthropic betont, dass vollständige Gespräche und API-Daten nicht betroffen seien, bleibt bei Details zum Ausmaß aber vage. Parallel verklagen zwei Claude-Nutzer das Unternehmen wegen eines separaten Gerätetests ohne ausreichende Zustimmung.",
+   "dup_of": "c17ed618d1f2"
   },
   {
    "id": "62e2799547b1",
@@ -391,13 +401,13 @@
    "kurios": "Nur vier Leute trainierten in 60 Tagen für unter acht Millionen Dollar ein Top-Modell",
    "quelle_titel": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
    "url": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/",
+   "kontext": "River AI wurde von Igor Babuschkin gegründet, der zuvor xAI mitbegründete und bei OpenAI sowie Google DeepMind arbeitete. Das Start-up sammelte im August 2026 rund 1,1 Milliarden Dollar ein und setzt auf effizientes, kostengünstiges Training als Gegenentwurf zu den großen geschlossenen KI-Laboren. Für River-1-Base schrieb das kleine Team die Trainingssoftware eigens in Rust für neue Nvidia-GB300-Chips neu. Babuschkin geht davon aus, dass offene Modelle künftig die meisten Alltagsaufgaben übernehmen werden.",
    "also": [
     {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=river-ai-releases-river-1-base"
     }
-   ],
-   "kontext": "River AI wurde von Igor Babuschkin gegründet, der zuvor xAI mitbegründete und bei OpenAI sowie Google DeepMind arbeitete. Das Start-up sammelte im August 2026 rund 1,1 Milliarden Dollar ein und setzt auf effizientes, kostengünstiges Training als Gegenentwurf zu den großen geschlossenen KI-Laboren. Für River-1-Base schrieb das kleine Team die Trainingssoftware eigens in Rust für neue Nvidia-GB300-Chips neu. Babuschkin geht davon aus, dass offene Modelle künftig die meisten Alltagsaufgaben übernehmen werden."
+   ]
   },
   {
    "id": "210c2e373d4d",
@@ -441,7 +451,7 @@
    "added": "2027-01-02T00:19:03+01:00",
    "quelle_titel": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-   "dup_of": "e5613762c51c"
+   "dup_of": "c17ed618d1f2"
   },
   {
    "id": "e02ccfd002f4",
@@ -552,8 +562,7 @@
    "added": "2027-01-01T07:01:29+01:00",
    "paywall": true,
    "quelle_titel": "Handelsstreit: China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
-   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-16472269.html",
-   "dup_of": "87b1e4cbfc11"
+   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-16472269.html"
   },
   {
    "id": "182605415659",
@@ -626,10 +635,6 @@
     {
      "source": "The Neuron",
      "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=mustafa-suleyman-ai-agent-economic-independence-warning"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276"
     }
    ]
   },
@@ -654,7 +659,8 @@
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "OpenAI Codex bug sent file edits despite training opt-out",
    "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=openai-codex-training-opt-out-bug",
-   "kontext": "Der Fall wurde bekannt, nachdem ein Entwickler Codex nur um die Bearbeitung einer einzelnen Datei gebeten hatte, die Desktop-App aber zusätzlich bereits vorgenommene Änderungen an anderen Projektdateien an OpenAI übertrug, obwohl Tracking und Trainings-Opt-out aktiv waren. Der Fehler soll bereits seit Juni bestanden haben und blieb lange unbemerkt. OpenAI reagierte mit der Abschaltung der betroffenen Funktion und kündigte die Löschung der unrechtmäßig erfassten Daten an. Der Vorfall nährt Zweifel an der Verlässlichkeit von Datenschutzeinstellungen bei KI-Coding-Tools."
+   "kontext": "Der Fall wurde bekannt, nachdem ein Entwickler Codex nur um die Bearbeitung einer einzelnen Datei gebeten hatte, die Desktop-App aber zusätzlich bereits vorgenommene Änderungen an anderen Projektdateien an OpenAI übertrug, obwohl Tracking und Trainings-Opt-out aktiv waren. Der Fehler soll bereits seit Juni bestanden haben und blieb lange unbemerkt. OpenAI reagierte mit der Abschaltung der betroffenen Funktion und kündigte die Löschung der unrechtmäßig erfassten Daten an. Der Vorfall nährt Zweifel an der Verlässlichkeit von Datenschutzeinstellungen bei KI-Coding-Tools.",
+   "dup_of": "762bad1b6309"
   },
   {
    "id": "d764db96bd6b",
@@ -676,17 +682,13 @@
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "My 14 AI predictions for 2027",
    "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=14-ai-predictions-for-2027",
+   "kontext": "Der Autor des Newsletters The Neuron beobachtet bei Kollegen, wie unterschiedlich erfahrene Nutzer KI-Agenten für Alltagsaufgaben einsetzen, etwa um Preisnachlässe zu erkennen und automatisch Rückerstattungen anzufragen. Er erwartet, dass viele Menschen künftig eigene kleine Werkzeuge mit Coding-Agenten bauen, statt für spezialisierte Apps zu bezahlen, und dass lokale Modelle auch ohne Internetverbindung einfache Aufgaben übernehmen. Seine Prognosen aus dem Vorjahr bewertete er selbstkritisch, da er unter anderem fälschlich eine Übernahme von Perplexity durch Apple vorhergesagt hatte.",
    "also": [
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/ai-predictions-2027/"
-    },
     {
      "source": "The Neuron",
      "url": "https://www.theneuron.ai/newsletter/my-ai-predictions-for-2027/"
     }
-   ],
-   "kontext": "Der Autor des Newsletters The Neuron beobachtet bei Kollegen, wie unterschiedlich erfahrene Nutzer KI-Agenten für Alltagsaufgaben einsetzen, etwa um Preisnachlässe zu erkennen und automatisch Rückerstattungen anzufragen. Er erwartet, dass viele Menschen künftig eigene kleine Werkzeuge mit Coding-Agenten bauen, statt für spezialisierte Apps zu bezahlen, und dass lokale Modelle auch ohne Internetverbindung einfache Aufgaben übernehmen. Seine Prognosen aus dem Vorjahr bewertete er selbstkritisch, da er unter anderem fälschlich eine Übernahme von Perplexity durch Apple vorhergesagt hatte."
+   ]
   },
   {
    "id": "e7da078600f6",
@@ -751,8 +753,7 @@
    "source_id": "neuron",
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "Two Claude users sue Anthropic over device checks",
-   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks",
-   "dup_of": "6b1bba3c0727"
+   "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=claude-users-sue-anthropic-device-checks"
   },
   {
    "id": "762d28f25979",
@@ -794,7 +795,7 @@
    "added": "2027-01-01T14:04:20+01:00",
    "quelle_titel": "Dario Amodei: security will be Anthropic's top priority in 2027",
    "url": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027?story=dario-amodei-security-top-priority-2027",
-   "dup_of": "a17a46d570ac"
+   "dup_of": "5ea6f060f7ec"
   },
   {
    "id": "5a952752c574",
@@ -948,8 +949,7 @@
    "source_id": "golem",
    "added": "2027-01-02T00:19:33+01:00",
    "quelle_titel": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
-   "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
-   "dup_of": "6cd4a9868734"
+   "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html"
   },
   {
    "id": "1f48316b6bed",

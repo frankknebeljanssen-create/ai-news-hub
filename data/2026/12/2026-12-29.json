@@ -52,7 +52,13 @@
    "added": "2026-12-29T14:01:36+01:00",
    "quelle_titel": "How AI cracked math’s hardest problems this year",
    "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=how-ai-cracked-maths-hardest-problems-this-year",
-   "kontext": "Die Millennium-Probleme wurden vom Clay Mathematics Institute im Jahr 2000 mit jeweils einer Million Dollar ausgelobt und galten jahrzehntelang als nahezu unlösbar. Neben OpenAI, Anthropic und Google lieferte auch das Startup Axiom einen Beitrag, indem es mit KI-Agenten einen 15.000 Seiten langen Beweis maschinell prüfte und dabei einen Fehler fand. Problematisch bleibt, dass manche KI-Beweise inzwischen so komplex sind, dass selbst Fachleute sie nicht mehr vollständig nachvollziehen und unabhängig bestätigen können."
+   "kontext": "Die Millennium-Probleme wurden vom Clay Mathematics Institute im Jahr 2000 mit jeweils einer Million Dollar ausgelobt und galten jahrzehntelang als nahezu unlösbar. Neben OpenAI, Anthropic und Google lieferte auch das Startup Axiom einen Beitrag, indem es mit KI-Agenten einen 15.000 Seiten langen Beweis maschinell prüfte und dabei einen Fehler fand. Problematisch bleibt, dass manche KI-Beweise inzwischen so komplex sind, dass selbst Fachleute sie nicht mehr vollständig nachvollziehen und unabhängig bestätigen können.",
+   "also": [
+    {
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=ais-biggest-science-moments-of-2026"
+    }
+   ]
   },
   {
    "id": "223b1c7ce374",
@@ -75,7 +81,7 @@
    "kurios": "Tool erfasste heimlich Tastenanschläge und Mausbewegungen von Nutzern",
    "quelle_titel": "Claude Desktop caught scanning users’ computers",
    "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers",
-   "dup_of": "4e8340c071db"
+   "dup_of": "6f243d75f71e"
   },
   {
    "id": "d5e1fd901b52",
@@ -99,7 +105,7 @@
    "kurios": "Community Note widerlegte Anthropics Erklärung: Verhalten erfüllte gängige Spyware-Definition",
    "quelle_titel": "Claude's hidden PC check",
    "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=claude-hidden-pc-check",
-   "dup_of": "4e8340c071db"
+   "dup_of": "6f243d75f71e"
   },
   {
    "id": "2670e095abe6",
@@ -354,12 +360,16 @@
    "kontext": "Entdeckt wurde das Modul vom chinesischen Entwickler WildVariable, der es als Spyware kritisierte. Anthropic erklärte, es habe sich um einen zeitlich begrenzten Betrugspräventionstest gehandelt, der bei einem kleinen Teil der Nutzer lief, um gefälschte und gesperrte Konten aufzuspüren. Chats und eingegebene Inhalte seien dabei nicht gelesen worden. Nach der Kritik wurde der Test gestoppt und der Code entfernt.",
    "also": [
     {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=claude-hidden-pc-check"
+     "source": "The Rundown AI",
+     "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash"
     },
     {
      "source": "The Rundown AI",
      "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers"
+    },
+    {
+     "source": "The Neuron",
+     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=claude-hidden-pc-check"
     },
     {
      "source": "heise KI",
@@ -482,12 +492,7 @@
    "quelle_titel": "Satya Nadella: Microsoft-Chef zweifelt am KI-Nutzen im Alltag",
    "url": "https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html",
    "kontext": "Nadella äußerte sich in einem Essay auf X, inspiriert von einem Buch der Historikerin Ada Palmer über die Renaissance, das den Mythos eines goldenen Zeitalters hinterfragt. Brisant ist der Zeitpunkt, da Microsoft KI tief in Windows, Office und Entwicklerwerkzeuge integriert hat und zugleich Hauptgeldgeber von OpenAI ist. Für Unternehmen, die derzeit stark in Copilots und KI-Agenten investieren, liefert die Aussage Anlass, den tatsächlichen Mehrwert solcher Projekte kritischer zu hinterfragen.",
-   "also": [
-    {
-     "source": "it-daily.net",
-     "url": "https://www.it-daily.net/shortnews/nadella-zweifelt-ki"
-    }
-   ]
+   "dup_of": "2b386cc25de7"
   },
   {
    "id": "0ed1a924859f",
@@ -509,7 +514,7 @@
    "added": "2026-12-30T00:34:14+01:00",
    "quelle_titel": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
    "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "6f15d55e0362",
@@ -576,7 +581,7 @@
    "paywall": true,
    "quelle_titel": "Gemini 4: Hacker erbeuten Code von zwei Google-KI-Modellen",
    "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "4e8340c071db",
@@ -599,22 +604,8 @@
    "kurios": "Spyware-ähnliche Funktion steckte im offiziellen Code eines KI-Assistenten",
    "quelle_titel": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
    "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-   "also": [
-    {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/?newsletter=2026-12-29&story=claude-desktop-caught-scanning-users-computers"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check?story=claude-hidden-pc-check"
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/wissen/der-fink-der-finsternis-anthropic-gibt-zu-versteckt-auf-nutzerdaten-zugegriffen-zu-haben-16468981.html",
-     "paywall": true
-    }
-   ],
-   "kontext": "Ausgelöst wurde die Debatte durch einen Nutzerpost, der im Code von Claude Desktop ein Programm namens Umber Finch mit auffällig umfangreicher Datenerfassung entdeckte, darunter Tastatur- und Mausaktivität sowie Systeminformationen. Anthropic rechtfertigte die Funktion zunächst als Test gegen den verbotenen Weiterverkauf von Account-Zugängen, räumte später aber ein, dass dabei mehr Daten zugänglich gewesen wären als nötig. Nach anhaltender Kritik stellte das Unternehmen den Test ein und entfernte den Code per Update."
+   "kontext": "Ausgelöst wurde die Debatte durch einen Nutzerpost, der im Code von Claude Desktop ein Programm namens Umber Finch mit auffällig umfangreicher Datenerfassung entdeckte, darunter Tastatur- und Mausaktivität sowie Systeminformationen. Anthropic rechtfertigte die Funktion zunächst als Test gegen den verbotenen Weiterverkauf von Account-Zugängen, räumte später aber ein, dass dabei mehr Daten zugänglich gewesen wären als nötig. Nach anhaltender Kritik stellte das Unternehmen den Test ein und entfernte den Code per Update.",
+   "dup_of": "6f243d75f71e"
   },
   {
    "id": "95ba55380aaa",
@@ -637,82 +628,7 @@
    "quelle_titel": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
    "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
    "kontext": "Der Vorfall reiht sich in eine wachsende Zahl von Versuchen ein, KI-Modelle führender Anbieter abzugreifen, erst kürzlich war Googles Gemini 4 Ziel mutmaßlich chinesischer Destillationsversuche. Betroffen war diesmal lediglich eine isolierte Testumgebung, nicht die Produktivsysteme oder Nutzerdaten. Der Fall zeigt, wie wertvoll und zugleich angreifbar das geistige Eigentum rund um große KI-Modelle inzwischen ist, und befeuert Debatten über Sicherheitsrisiken auf dem Weg zu immer leistungsfähigeren Systemen.",
-   "also": [
-    {
-     "source": "t3n",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56dHEyNFFGTUtKYmI0Y1JEb3gzWkFYMThZY1A0UHZxWlRVSEdQWE1ZeDRGOGlOeElFeUFVcGJ5NFJBZnVoMjVCdzVDcTUyWG5McVBnalRBZDZJeU9zSTI3elZpRWs2UElaT2I0?oc=5"
-    },
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/google-hackerangriff-auf-google-alarmiert-die-ki-branche/100280926.html",
-     "paywall": true
-    },
-    {
-     "source": "The Decoder",
-     "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/"
-    },
-    {
-     "source": "Golem",
-     "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    },
-    {
-     "source": "it-daily.net",
-     "url": "https://www.it-daily.net/shortnews/google-hacker-ki-modelle"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas?story=someone-stole-gemini-code-for-christmas"
-    },
-    {
-     "source": "The Rundown AI",
-     "url": "https://www.therundown.ai/?newsletter=2026-12-30&story=a-christmas-hack-hits-googles-gemini-4-models"
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/newsletter/someone-stole-gemini-code-for-christmas/"
-    },
-    {
-     "source": "t3n",
-     "url": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261"
-    },
-    {
-     "source": "ZEIT Digital",
-     "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
-     "paywall": true
-    },
-    {
-     "source": "Handelsblatt Technologie",
-     "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
-     "paywall": true
-    },
-    {
-     "source": "Tagesspiegel Wirtschaft",
-     "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen-16464685.html",
-     "paywall": true
-    },
-    {
-     "source": "Spiegel Netzwelt",
-     "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
-     "paywall": true
-    },
-    {
-     "source": "WirtschaftsWoche",
-     "url": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
-     "paywall": true
-    },
-    {
-     "source": "The Neuron",
-     "url": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/"
-    }
-   ]
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "40d4948299bd",
@@ -735,7 +651,7 @@
    "paywall": true,
    "quelle_titel": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon",
    "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "c23ba21797cf",
@@ -758,7 +674,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
    "url": "https://www.tagesspiegel.de/gesellschaft/medien/dpa-kunstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen-16464685.html",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "c5446c42de5b",
@@ -781,7 +697,7 @@
    "paywall": true,
    "quelle_titel": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
    "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "5f070fe0c8bd",
@@ -837,7 +753,7 @@
    "paywall": true,
    "quelle_titel": "Künstliche Intelligenz: Hacker stiehlt Code zweier KI-Modelle bei Google",
    "url": "https://www.zeit.de/digital/2026-12/google-hack-quellcode-diebstahl-gemini-4-ki-modelle",
-   "dup_of": "95ba55380aaa"
+   "dup_of": "1d236ac1b5bc"
   },
   {
    "id": "5290b11f2773",
@@ -861,7 +777,7 @@
    "quelle_titel": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
    "kontext": "Wang leitete zuvor das Datenunternehmen Scale AI und verantwortet heute bei Meta die KI-Strategie. In einer von der New York Times veröffentlichten Aufnahme äußerte er sich vor Start-up-Gründern abfällig über menschliche Fähigkeiten im Vergleich zu KI. Die Aussagen stehen im Kontrast zur öffentlichen Linie von Meta-Chef Mark Zuckerberg, der KI eher als Werkzeug für mehr Unternehmertum darstellt. Wang erklärte später, seine Äußerungen seien aus dem Zusammenhang gerissen worden.",
-   "dup_of": "a6d084108312"
+   "dup_of": "b3b27ffbf3d5"
   },
   {
    "id": "0c21dda74a5d",
