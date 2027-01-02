@@ -53,7 +53,7 @@
    "added": "2027-01-01T14:01:31+01:00",
    "quelle_titel": "Anthropic's hidden Claude checks cause backlash",
    "url": "https://www.therundown.ai/?newsletter=2027-01-01&story=anthropics-hidden-claude-checks-cause-backlash",
-   "dup_of": "6f243d75f71e"
+   "kontext": "Die heimliche Funktion Umber Finch konnte Nutzergeräte durchsuchen und Tastatureingaben mitschneiden, was Anthropic nach Bekanntwerden einräumte und den Code entfernte. Zwei Abonnenten wollen nun gerichtlich gegen das Unternehmen vorgehen. Auch bei OpenAI sorgte ein ähnlicher Fall für Aufsehen: Ein seit Juni bestehender Fehler in der Codex-App ignorierte den Trainings-Opt-out und übertrug dennoch Codeänderungen an OpenAI. Das Unternehmen schaltete die Funktion ab und begann, die Daten zu löschen."
   },
   {
    "id": "44ad8013e6c9",
@@ -217,16 +217,7 @@
    "quelle_titel": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
    "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/",
    "kontext": "Sift ist ein Dienstleister zur Betrugserkennung, an den Anthropic die Daten versehentlich weitergab, obwohl vollständige Gespräche nicht betroffen waren. Der Fehler reicht bis in den Sommer 2024 zurück und betrifft Web- und Desktop-Versionen von Claude, Claude Code und Claude Duet, nicht aber API- oder Cloud-Angebote. Parallel dazu verklagen zwei Abonnenten Anthropic wegen einer verdeckten Geräteprüfung und fordern Schadensersatz sowie klarere Einwilligungsregeln. Die Häufung solcher Vorfälle belastet das Vertrauen in Anthropics Datenschutzpraxis zusätzlich.",
-   "also": [
-    {
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
-    },
-    {
-     "source": "heise KI",
-     "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag"
-    }
-   ]
+   "dup_of": "e5613762c51c"
   },
   {
    "id": "762bad1b6309",
@@ -354,7 +345,20 @@
    "quelle_titel": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
    "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
    "kontext": "Der KI-Forscher David Bellamy deckte das Problem auf, als er in Claude Desktop für macOS den Datenabfluss an Sift entdeckte. Neben Chattiteln gingen dabei Nutzer-IDs, URLs und zahlreiche Fingerprinting-Merkmale im Klartext an den externen Dienstleister. Anthropic betont, dass vollständige Gespräche und API-Daten nicht betroffen seien, bleibt bei Details zum Ausmaß aber vage. Parallel verklagen zwei Claude-Nutzer das Unternehmen wegen eines separaten Gerätetests ohne ausreichende Zustimmung.",
-   "dup_of": "c17ed618d1f2"
+   "also": [
+    {
+     "source": "Golem",
+     "url": "https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html"
+    },
+    {
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+     "source": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+    }
+   ]
   },
   {
    "id": "62e2799547b1",
@@ -451,7 +455,7 @@
    "added": "2027-01-02T00:19:03+01:00",
    "quelle_titel": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-   "dup_of": "c17ed618d1f2"
+   "dup_of": "e5613762c51c"
   },
   {
    "id": "e02ccfd002f4",

@@ -1,17 +1,102 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T06:50:45+01:00",
+ "generated_at": "2027-01-02T12:20:04+01:00",
  "overview": [
   {
-   "id": "aa785febf630",
-   "text": "Hammerspace vereint globalen Namespace und DPU-Flash-Technik zu einem System, das die Datenversorgung von GPU-Clustern für KI-Workloads beschleunigen soll."
+   "id": "d7be77089d4b",
+   "text": "Google meldet einen schweren Cyberangriff mit gestohlenem Code aus zwei Gemini Modellen, das FBI ermittelt bereits."
   },
   {
-   "id": "28062f429abe",
-   "text": "Ein heise-Test prüft, wie gut die KI-Software SamurAI den schwer zu restaurierenden Digitalfilm Speed Racer für die 4K-Wiedergabe aufbereitet."
+   "id": "f838bd1c1e8a",
+   "text": "China legt ein KI-Gesetz vor, das Open-Source-Entwickler vor Haftung schützt, erlaubt Behörden aber Notabschaltungen."
+  },
+  {
+   "id": "3d170bc0d823",
+   "text": "Während Wirtschaftsministerin Reiche Deutschland bis 2030 zum KI-Standort machen will, wird über eine Robotersteuer diskutiert."
+  },
+  {
+   "id": "aa785febf630",
+   "text": "Hammerspace verbindet globalen Namespace, Datenintelligenz und DPU-Flash-Technik, um KI-Cluster schneller mit Daten zu versorgen."
+  },
+  {
+   "id": "7f0b2ec609c4",
+   "text": "Ein Deepmind-Forscher sieht KI nicht als rivalisierende Spezies, sondern als steuerbare Ressource mit klaren Kontrollmechanismen."
+  },
+  {
+   "id": "4ba2bf86910d",
+   "text": "KI-Forscher Ethan Mollick erklärt, wie er ChatGPT im Alltag nutzt und gezielt nach ungewöhnlichen Nischenanwendungen sucht."
+  },
+  {
+   "id": "3aea6f22a7b2",
+   "text": "Siemens zieht nach Fertigstellung des Erlanger Campus eine positive Jahresbilanz und sieht ihn als Einstieg ins KI-Zeitalter."
   }
  ],
  "items": [
+  {
+   "id": "d7be77089d4b",
+   "date": "2027-01-02",
+   "published": "2027-01-02T10:16+01:00",
+   "headline": "Cyberangriff auf Google: FBI ermittelt wegen gestohlenem Gemini-Code",
+   "summary": "Google berichtet von einem schwerwiegenden Cyberangriff, bei dem Code aus zwei Gemini-Modellen entwendet wurde. Das FBI hat inzwischen Ermittlungen zu dem Vorfall aufgenommen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "google",
+    "gemini",
+    "cyberangriff",
+    "fbi"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten",
+   "url": "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html"
+  },
+  {
+   "id": "0abdb2c69f6a",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:59+01:00",
+   "headline": "Anthropic räumt jahrelange Datenweitergabe aus Claude-Chats ein",
+   "summary": "Laut Golem hat Anthropic 2,5 Jahre lang Chat-Titel aus Claude-Konversationen an den Betrugspräventionsdienstleister Sift weitergegeben. Das Unternehmen bestätigt den Vorgang und lässt ihn nun überprüfen.",
+   "thema": "Sicherheit und Ethik",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "anthropic",
+    "claude",
+    "datenschutz",
+    "sift"
+   ],
+   "source": "Golem",
+   "source_id": "golem",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Anthropic: Claude gibt Infos jahrelang an Sift weiter",
+   "url": "https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html",
+   "dup_of": "e5613762c51c"
+  },
+  {
+   "id": "f838bd1c1e8a",
+   "date": "2027-01-02",
+   "published": "2027-01-02T12:04+01:00",
+   "headline": "Peking plant KI-Gesetz mit Haftungsschutz für Open-Source-Entwickler",
+   "summary": "China legt den Entwurf für ein umfassendes KI-Gesetz vor, das die heimische Branche stärken und Open-Source-Entwickler vor Haftungsrisiken schützen soll. Zugleich sollen Behörden im Notfall KI-Systeme abschalten dürfen, während Fragen des Urheberrechts offen bleiben.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 4,
+   "tags": [
+    "china",
+    "ki-gesetz",
+    "open-source",
+    "regulierung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Chinas KI-Gesetzentwurf soll Haftung von Open-Source-Entwicklern begrenzen",
+   "url": "https://the-decoder.de/chinas-ki-gesetzentwurf-soll-haftung-von-open-source-entwicklern-begrenzen/",
+   "kontext": "Der am 31. Dezember 2026 veröffentlichte Entwurf geht auf wiederholte Weisungen von Xi Jinping und Beschlüsse der Parteiführung zurück; bis Ende Januar 2027 können Stellungnahmen eingereicht werden. Open-Source-Entwickler sollen von Schadensersatz befreit werden, wenn sie Modelle kostenlos bereitstellen und über Risiken aufklären, außer bei Vorsatz oder grober Fahrlässigkeit. Gleichzeitig gelten hochautonome Cyberangriffe als extremes Risiko, gegen das strenge Schutzmaßnahmen nötig sind, sonst drohen Bußgelder bis zu zehn Millionen Yuan. Hintergrund ist auch der Missbrauch offener chinesischer Modelle wie Deepseek für Angriffe auf Finanzinstitute."
+  },
   {
    "id": "aa785febf630",
    "date": "2027-01-02",
@@ -34,6 +119,147 @@
    "quelle_titel": "Hammerspace: Datenorchestrierung für KI-Cluster",
    "url": "https://www.it-daily.net/it-management/data-center/hammerspace-fuer-ki-cluster",
    "kontext": "Hammerspace stellte das neue Data System Mitte November 2026 auf der Supercomputing-Konferenz SC26 in Chicago vor. Kern ist ein globaler Namespace, der Daten aus verschiedenen Speicherumgebungen logisch zusammenführt, ohne sie physisch zu verschieben. Zugriffe erfolgen über Standardprotokolle wie NFS, SMB oder S3, während Metadaten und Datenpfad getrennt verwaltet werden. Ziel ist, dass teure GPU-Cluster nicht länger auf verstreut liegende Trainingsdaten warten müssen."
+  },
+  {
+   "id": "3d170bc0d823",
+   "date": "2027-01-02",
+   "published": "2027-01-02T08:59+01:00",
+   "headline": "Debatte um Robotersteuer begleitet Deutschlands KI-Ambitionen",
+   "summary": "Wirtschaftsministerin Katherina Reiche will Deutschland bis 2030 zu einem führenden KI-Standort machen. Parallel diskutieren Fachleute, ob eine Steuer auf Automatisierung und Roboter sinnvoll wäre oder Innovationen eher bremst.",
+   "thema": "Politik und Regulierung",
+   "region": "de",
+   "relevanz": 3,
+   "tags": [
+    "robotersteuer",
+    "ki-standort",
+    "deutschland",
+    "automatisierung"
+   ],
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "kontext": "Reiche verfolgt das Ziel, Deutschland bis 2030 zum führenden KI-Standort zu machen, während die Branche auf entsprechendes Wachstum hofft. Schon heute übernehmen etwa bei Autoherstellern Roboterarme präzise Arbeiten wie das Lackieren von Karossen. Fachleute diskutieren nun, ob eine Steuer auf Automatisierung und Roboter einen sozialen Ausgleich schaffen könnte oder Investitionen und Innovationen in der Industrie eher bremst."
+  },
+  {
+   "id": "7f0b2ec609c4",
+   "date": "2027-01-02",
+   "published": "2027-01-02T10:09+01:00",
+   "headline": "Deepmind-Forscher: KI strebt nicht nach Weltherrschaft",
+   "summary": "Laut Google-Deepmind-Forscher Sébastien Krier sollte KI nicht als rivalisierende Spezies, sondern als steuerbare Ressource verstanden werden. Statt Blackbox-Systeme zu entschlüsseln, plädiert er für bewährte Steuerungsprinzipien wie Gewaltenteilung und Überwachung, um Risiken zu begrenzen.",
+   "thema": "Forschung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "deepmind",
+    "ki-sicherheit",
+    "governance",
+    "forschung"
+   ],
+   "source": "The Decoder",
+   "source_id": "decoder-de",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Warum Künstliche Intelligenz laut einem Google-Deepmind-Forscher nicht nach der Weltherrschaft strebt",
+   "url": "https://the-decoder.de/warum-kuenstliche-intelligenz-laut-einem-google-deepmind-forscher-nicht-nach-der-weltherrschaft-strebt/",
+   "kontext": "Krier plädiert in seinem Papier 'Intelligence as a Resource' dafür, KI nicht als fremde Spezies, sondern als steuerbare Ressource zu behandeln, angelehnt an das Konzept der 'Comprehensive AI Services' von Eric Drexler. Er argumentiert, Software habe anders als Lebewesen keinen biologischen Drang zu Selbsterhalt oder Fortpflanzung, weshalb ein allmächtiges KI-Monopol unwahrscheinlich sei. Fortschritt entstehe eher durch Arbeitsteilung vernetzter Spezialdienste als durch ein einziges übermächtiges System. Sicherheit lasse sich wie in der Luftfahrt durch klassische Systemarchitektur, strikte Zugriffsbeschränkungen und menschliche Aufsicht gewährleisten."
+  },
+  {
+   "id": "4ba2bf86910d",
+   "date": "2027-01-02",
+   "published": "2027-01-02T10:31+01:00",
+   "headline": "KI-Forscher Ethan Mollick verrät, wie er ChatGPT im Alltag nutzt",
+   "summary": "Im Gespräch gibt KI-Forscher Ethan Mollick Einblick, wie er ChatGPT und andere KI-Tools im Alltag einsetzt und wo er bewusst darauf verzichtet. Ein Kerngedanke: gezielt nach ungewöhnlichen Nischenanwendungen suchen, um den eigenen Umgang mit KI zu verbessern.",
+   "thema": "KI & Lernen",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "AITI",
+    "chatgpt",
+    "ki-tipps",
+    "ethan mollick",
+    "produktivität"
+   ],
+   "source": "Spiegel Netzwelt",
+   "source_id": "spiegel-netzwelt",
+   "added": "2027-01-02T12:17:31+01:00",
+   "praxis": true,
+   "paywall": true,
+   "quelle_titel": "Künstliche Intelligenz: So holen Sie mehr aus ChatGPT und Co. heraus",
+   "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-so-holen-sie-mehr-aus-chatgpt-und-co-heraus-a-fe007eab-58c9-4fa3-a1de-37ac5b1e01db#ref=rss"
+  },
+  {
+   "id": "40a46a3588d4",
+   "date": "2027-01-02",
+   "published": "2027-01-02T10:42+01:00",
+   "headline": "Handelsstreit spitzt sich zu: US-Chipgesetz gegen China gilt nun",
+   "summary": "Die USA haben schärfere Exportregeln für KI-Chips gegenüber China in Kraft gesetzt, die das Verhältnis zu Peking belasten könnten. Trump unterschrieb das Gesetz nicht, verhinderte es aber auch nicht.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "chipgesetz",
+    "handelsstreit",
+    "usa",
+    "china"
+   ],
+   "source": "Tagesspiegel Wirtschaft",
+   "source_id": "tagesspiegel-wirtschaft",
+   "added": "2027-01-02T12:17:31+01:00",
+   "paywall": true,
+   "quelle_titel": "Handelsstreit: US-Chipgesetz gegen China tritt in Kraft",
+   "url": "https://www.tagesspiegel.de/wirtschaft/dpa-handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft-16474935.html",
+   "also": [
+    {
+     "source": "WirtschaftsWoche",
+     "url": "https://www.wiwo.de/politik/ausland/ki-chips-us-chipgesetz-gegen-china-tritt-in-kraft/100281490.html",
+     "paywall": true
+    }
+   ]
+  },
+  {
+   "id": "60e257216306",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:37+01:00",
+   "headline": "US-Exportgesetz für KI-Chips gegen China tritt in Kraft",
+   "summary": "Das neue US-Gesetz zur Exportkontrolle von KI-Chips gegenüber China ist nun wirksam. Donald Trump äußerte sich kritisch dazu, ließ es aber passieren, während Peking mit Gegenmaßnahmen droht.",
+   "thema": "Politik und Regulierung",
+   "region": "intl",
+   "relevanz": 3,
+   "tags": [
+    "chips",
+    "exportkontrolle",
+    "china",
+    "usa"
+   ],
+   "source": "WirtschaftsWoche",
+   "source_id": "wiwo",
+   "added": "2027-01-02T12:17:31+01:00",
+   "paywall": true,
+   "quelle_titel": "KI-Chips: US-Chipgesetz gegen China tritt in Kraft",
+   "url": "https://www.wiwo.de/politik/ausland/ki-chips-us-chipgesetz-gegen-china-tritt-in-kraft/100281490.html",
+   "dup_of": "40a46a3588d4"
+  },
+  {
+   "id": "3aea6f22a7b2",
+   "date": "2027-01-02",
+   "published": "2027-01-02T04:55+01:00",
+   "headline": "Siemens feiert Erlanger Campus als Einstieg ins KI-Zeitalter",
+   "summary": "Siemens zieht nach Fertigstellung seines Erlanger Campus eine positive Jahresbilanz 2026 und sieht den Standort als Ausgangspunkt für das KI-Zeitalter des Unternehmens.",
+   "thema": "Unternehmen DE",
+   "region": "de",
+   "relevanz": 2,
+   "tags": [
+    "siemens",
+    "ki",
+    "campus",
+    "erlangen"
+   ],
+   "source": "NN.de",
+   "source_id": "gn-unternehmen",
+   "added": "2027-01-02T12:17:31+01:00",
+   "quelle_titel": "Erfolgreiches Jahr 2026: Siemens vollendet Erlanger Campus und läutet KI-Zeitalter ein",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjYtaWhodHZvVFBQeWdYckxNZktfR0tWaFZ0NUJ6enIyd0lad2xWNkhtOFUxUXFaVTVkdm15VDY1N0gtTUFRWkhmSVF5WDdGRGlLSExId0JsNzZteUxRcTgyWkFueVQyMFpzc2tJTmhBb2RiYkhDQVpIQTczTmxoYkFsZnVfbFlGYnc2ZDd6bnV4Um9rN0hDYWZYaDZEQndPdG5JbEFKOUtKZnBDZ1N5ZVkwWDNNdmdlWE5nbmd4MEM1VmM?oc=5"
   },
   {
    "id": "28062f429abe",
